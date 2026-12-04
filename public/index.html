@@ -94,10 +94,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stage::before{content:"";position:absolute;left:10%;right:10%;bottom:2%;height:10%;border-radius:50%;background:#000;box-shadow:0 0 60px 30px rgba(255,255,255,.04)}
 .sweep{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.5;-webkit-mask:url(a/b-3pass.webp) center/contain no-repeat;mask:url(a/b-3pass.webp) center/contain no-repeat;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%) 0 0/250% 100% no-repeat;animation:sweep 6s 2s ease-in-out infinite}
 .buy{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin-top:clamp(16px,3vw,32px);opacity:0;animation:up 1s .9s var(--ease) forwards}
-.stage video.hv{position:absolute;inset:-6% -10%;width:120%!important;height:112%!important;object-fit:cover;opacity:0;transition:opacity 1.4s var(--ease);-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+.stage video.hv{position:absolute;top:-12%;left:-14%;width:136%!important;height:124%!important;object-fit:cover;opacity:0;transition:opacity 1.4s var(--ease);-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
 .stage.hasv video.hv{opacity:1}
 .stage.hasv img,.stage.hasv .sweep{opacity:0!important;animation:none;transition:opacity 1s}
 .stage.hasv::before{display:none}
+.hero .buy{position:relative;z-index:2}
+@media (max-width:600px){.stage video.hv{top:-4%;left:-4%;width:112%!important;height:108%!important}}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes lights{to{opacity:1;transform:scale(1);filter:brightness(1)}}
 @keyframes sweep{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
