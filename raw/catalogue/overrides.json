@@ -4,77 +4,95 @@
   "line": "1,500–10,000 kg/h · 12–15 bar",
   "specs": {
    "Efficiency": ">90%"
-  }
+  },
+  "sub": "Steam boilers"
  },
  "b-condensing": {
   "name": "Condensing boiler",
-  "line": "1,000–3,000 kW · >107% efficiency"
+  "line": "1,000–3,000 kW · >107% efficiency",
+  "sub": "Condensing boilers"
  },
  "b-water": {
   "name": "Hot water boiler",
-  "line": "3,000–20,000 kW · 6 bar"
+  "line": "3,000–20,000 kW · 6 bar",
+  "sub": "Hot water boilers"
  },
  "b-steam": {
   "name": "Steam boiler",
-  "line": "300–6,000 kg/h · 12 bar"
+  "line": "300–6,000 kg/h · 12 bar",
+  "sub": "Steam boilers"
  },
  "b-steam-2": {
   "name": "Three-pass steam boiler",
-  "line": "800–4,000 kg/h · 12 bar"
+  "line": "800–4,000 kg/h · 12 bar",
+  "sub": "Steam boilers"
  },
  "b-monobloc": {
   "name": "Industrial monobloc steam boiler",
-  "line": "2,000–25,000 kg/h · 12 bar"
+  "line": "2,000–25,000 kg/h · 12 bar",
+  "sub": "Steam boilers"
  },
  "b-water-2": {
   "name": "Three-pass hot water boiler",
-  "line": "2,200–10,200 kW"
+  "line": "2,200–10,200 kW",
+  "sub": "Hot water boilers"
  },
  "b-container": {
   "name": "Containerized steam boiler",
   "line": "1–6 t/h · built in Doha",
   "summary": "Complete steam plant built into a shipping container by EQ Technical in Doha: boiler, burner, feed water and controls, ready to connect.",
-  "img": "a/c-3d.webp"
+  "img": "a/c-3d.webp",
+  "sub": "Steam boilers"
  },
  "e-modular-8": {
   "name": "Modular electric steam generator",
-  "line": "40–320 kg/h · up to 7.5 bar"
+  "line": "40–320 kg/h · up to 7.5 bar",
+  "sub": "Modular generators"
  },
  "e-modular-5": {
   "name": "Electric steam generator",
-  "line": "20–250 kg/h · 5 bar"
+  "line": "20–250 kg/h · 5 bar",
+  "sub": "Compact generators"
  },
  "x-condenser": {
   "name": "Steam / water condenser",
-  "line": "10 kW – 2 MW"
+  "line": "10 kW – 2 MW",
+  "sub": "Shell and tube"
  },
  "x-water": {
   "name": "Shell-and-tube heat exchanger",
-  "line": "Liquids and gases"
+  "line": "Liquids and gases",
+  "sub": "Shell and tube"
  },
  "x-oilgas": {
   "name": "Oil & gas heat exchanger",
-  "line": "Up to 100 bar"
+  "line": "Up to 100 bar",
+  "sub": "Shell and tube"
  },
  "x-whr": {
   "name": "Waste heat recovery unit",
-  "line": "Flue gas condensing"
+  "line": "Flue gas condensing",
+  "sub": "Heat recovery"
  },
  "h-aw-12": {
   "name": "Air–water heat pump",
-  "line": "6.5–12.2 kW · A+++"
+  "line": "6.5–12.2 kW · A+++",
+  "sub": "Residential"
  },
  "h-aw-18": {
   "name": "Air–water heat pump",
-  "line": "6.1–17.9 kW · A+++"
+  "line": "6.1–17.9 kW · A+++",
+  "sub": "Residential"
  },
  "h-fi-70": {
   "name": "Full inverter heat pump",
-  "line": "50–70 kW"
+  "line": "50–70 kW",
+  "sub": "Commercial"
  },
  "h-dc-805": {
   "name": "DC inverter heat pump",
-  "line": "115–805 kW in cascade"
+  "line": "115–805 kW in cascade",
+  "sub": "Commercial"
  },
  "w-gas-cond": {
   "name": "Gas condensing water heater",
@@ -83,7 +101,8 @@
    "Storage": "280 L",
    "Recovery": "435 L/h at 56 K rise",
    "Max temperature": "83 °C"
-  }
+  },
+  "sub": "Gas water heaters"
  },
  "w-pilot": {
   "name": "Pilot flame water heater",
@@ -91,156 +110,193 @@
   "specs": {
    "Storage": "280 L",
    "Recovery": "276 L/h at 56 K rise"
-  }
+  },
+  "sub": "Gas water heaters"
  },
  "w-gas": {
   "name": "Gas water heater",
   "line": "380 L · ultra low NOx",
   "specs": {
    "Storage": "380 L"
-  }
+  },
+  "sub": "Gas water heaters"
  },
  "w-electric": {
   "name": "Electric water heater",
   "line": "300 L · 12–54 kW",
   "specs": {
    "Storage": "300 L (range 200–450 L)"
-  }
+  },
+  "sub": "Electric water heaters"
  },
  "d-single": {
   "name": "Single coil cylinder",
-  "line": "150–1,500 L"
+  "line": "150–1,500 L",
+  "sub": "Indirect cylinders"
  },
  "d-double": {
   "name": "Double coil cylinder",
-  "line": "150–1,500 L"
+  "line": "150–1,500 L",
+  "sub": "Indirect cylinders"
  },
  "d-alt": {
   "name": "Multi-energy cylinder",
-  "line": "Buffer + instant hot water"
+  "line": "Buffer + instant hot water",
+  "sub": "Indirect cylinders"
  },
  "d-flange": {
   "name": "Removable flange cylinder",
-  "line": "200–5,000 L"
+  "line": "200–5,000 L",
+  "sub": "Indirect cylinders"
  },
  "d-tank": {
   "name": "Solar hot water tank",
-  "line": "200–500 L"
+  "line": "200–500 L",
+  "sub": "Solar cylinders"
  },
  "s-unical": {
   "name": "Thermosyphon solar system",
-  "line": "150 / 200 / 300 L"
+  "line": "150 / 200 / 300 L",
+  "sub": "Solar systems"
  },
  "s-collector": {
   "name": "Flat plate solar collector",
-  "line": "2.6 m²"
+  "line": "2.6 m²",
+  "sub": "Collectors"
  },
  "s-thermo": {
   "name": "Evacuated tube solar water heater",
-  "line": "150–200 L"
+  "line": "150–200 L",
+  "sub": "Solar systems"
  },
  "s-system": {
   "name": "Forced circulation solar system",
-  "line": "Collectors + cylinder"
+  "line": "Collectors + cylinder",
+  "sub": "Solar systems"
  },
  "s-tanks": {
   "name": "Solar storage tank",
-  "line": "200–2,000 L"
+  "line": "200–2,000 L",
+  "sub": "Solar tanks"
  },
  "t-storage": {
   "name": "Storage tank",
   "line": "200–5,000 L",
   "drop": [
    "Second image"
-  ]
+  ],
+  "sub": "Storage tanks"
  },
  "t-buffer": {
   "name": "Buffer tank",
-  "line": "300–2,000 L"
+  "line": "300–2,000 L",
+  "sub": "Buffer tanks"
  },
  "t-coil": {
   "name": "Steam heating coil calorifier",
-  "line": "500–5,000 L"
+  "line": "500–5,000 L",
+  "sub": "Steam calorifiers"
  },
  "t-electric": {
   "name": "Wall electric water heater",
-  "line": "50–150 L"
+  "line": "50–150 L",
+  "sub": "Electric water heaters"
  },
  "c-panel": {
   "name": "Boiler control panel",
-  "line": "PLC with touch screen"
+  "line": "PLC with touch screen",
+  "sub": "Boiler panels"
  },
  "c-plc": {
   "name": "PLC CPU and I/O",
-  "line": "Siemens SIMATIC S7-1200"
+  "line": "Siemens SIMATIC S7-1200",
+  "sub": "PLCs"
  },
  "c-logo": {
   "name": "PLC LOGO!",
-  "line": "Siemens LOGO! 9"
+  "line": "Siemens LOGO! 9",
+  "sub": "PLCs"
  },
  "c-hmi": {
   "name": "Touch screen HMI",
-  "line": "Siemens SIMATIC HMI"
+  "line": "Siemens SIMATIC HMI",
+  "sub": "Touch screens"
  },
  "r-dual": {
   "name": "Dual fuel burner",
-  "line": "163–1,395 kW"
+  "line": "163–1,395 kW",
+  "sub": "Dual fuel burners",
+  "op": "Two-stage progressive"
  },
  "r-oil": {
   "name": "Light oil burner",
-  "line": "154–2,700 kW"
+  "line": "154–2,700 kW",
+  "sub": "Light oil burners",
+  "op": "Two-stage"
  },
  "r-mod": {
   "name": "Modulating gas burner",
-  "line": "45–2,650 kW"
+  "line": "45–2,650 kW",
+  "sub": "Gas burners",
+  "op": "Modulating"
  },
  "r-stage": {
   "name": "One / two-stage burner",
-  "line": "18–735 kW"
+  "line": "18–735 kW",
+  "sub": "Light oil burners",
+  "op": "One-stage / two-stage"
  },
  "ch-ss": {
   "name": "Stainless steel chimney",
   "line": "Supply and installation",
-  "summary": "Stainless steel flue systems supplied and installed by EQ Technical for boiler rooms across Qatar."
+  "summary": "Stainless steel flue systems supplied and installed by EQ Technical for boiler rooms across Qatar.",
+  "sub": "Installed chimneys"
  },
  "ch-cont": {
   "name": "Containerized chimney",
   "line": "Supply and installation",
-  "summary": "Chimneys for containerized boiler plants, designed and installed by EQ Technical."
+  "summary": "Chimneys for containerized boiler plants, designed and installed by EQ Technical.",
+  "sub": "Installed chimneys"
  },
  "ch-ms": {
   "name": "Mild steel chimney",
   "line": "Supply and installation",
-  "summary": "Mild steel chimneys supplied and installed by EQ Technical."
+  "summary": "Mild steel chimneys supplied and installed by EQ Technical.",
+  "sub": "Installed chimneys"
  },
  "ch-dw": {
   "name": "Double wall chimney",
-  "line": "Insulated stainless steel"
+  "line": "Insulated stainless steel",
+  "sub": "Chimney systems"
  },
  "sp-ign-el": {
   "name": "Ignition electrodes",
   "line": "For gas and oil burners",
   "summary": "Replacement ignition electrodes for gas and oil burners, supplied to match the burner make and model.",
   "maker": "",
-  "model": ""
+  "model": "",
+  "sub": "Ignition and flame"
  },
  "sp-ion": {
   "name": "Ionization electrode",
   "line": "Flame monitoring",
   "summary": "Ionization probes that confirm the flame for gas burner controls. Supplied to suit the burner head.",
   "maker": "",
-  "model": ""
+  "model": "",
+  "sub": "Ignition and flame"
  },
  "sp-flame-uv": {
   "name": "UV flame sensor",
-  "line": "Siemens QRA"
+  "line": "Siemens QRA",
+  "sub": "Ignition and flame"
  },
  "sp-flame-ir": {
   "name": "Photocell flame sensor",
   "line": "Siemens QRB",
   "drop": [
    "datasheet"
-  ]
+  ],
+  "sub": "Ignition and flame"
  },
  "sp-lme": {
   "name": "Burner controller LME / LGB",
@@ -248,121 +304,147 @@
   "summary": "Siemens LME and LGB burner controls for gas burners, supplied as direct replacements.",
   "drop": [
    "datasheet"
-  ]
+  ],
+  "sub": "Burner controls"
  },
  "sp-lfl": {
   "name": "Burner controller LFL / LAL",
   "line": "Siemens",
   "drop": [
    "datasheet"
-  ]
+  ],
+  "sub": "Burner controls"
  },
  "sp-rmg": {
   "name": "Burner controller RMG / RMO",
   "line": "Siemens",
-  "summary": "Siemens RMG / RMO burner control boxes for gas and oil burners, supplied as direct replacements."
+  "summary": "Siemens RMG / RMO burner control boxes for gas and oil burners, supplied as direct replacements.",
+  "sub": "Burner controls"
  },
  "sp-mg": {
   "name": "Burner controller MG / RFGO",
   "line": "Riello",
-  "summary": "Riello MG and RFGO control boxes for Riello burners, supplied as direct replacements."
+  "summary": "Riello MG and RFGO control boxes for Riello burners, supplied as direct replacements.",
+  "sub": "Burner controls"
  },
  "sp-transformer": {
   "name": "Ignition transformer",
-  "line": "Danfoss EBI4"
+  "line": "Danfoss EBI4",
+  "sub": "Ignition and flame"
  },
  "sp-servo": {
   "name": "Servomotor LKS / SQN",
   "line": "Siemens",
   "drop": [
    "datasheet"
-  ]
+  ],
+  "sub": "Actuators and switches"
  },
  "sp-disc": {
   "name": "Diffuser discs",
   "line": "Burner combustion heads",
   "summary": "Replacement diffuser (turbulator) discs for burner combustion heads, matched to the burner model.",
   "maker": "",
-  "model": ""
+  "model": "",
+  "sub": "Combustion heads"
  },
  "sp-aps": {
   "name": "Air pressure switch",
-  "line": "Dungs LGW"
+  "line": "Dungs LGW",
+  "sub": "Actuators and switches"
  },
  "f-multibloc": {
   "name": "Multibloc gas valve",
-  "line": "Dungs MB-DLE"
+  "line": "Dungs MB-DLE",
+  "sub": "Gas train"
  },
  "f-pump": {
   "name": "Oil pump",
-  "line": "Danfoss BFP"
+  "line": "Danfoss BFP",
+  "sub": "Oil line"
  },
  "f-reg": {
   "name": "Gas pressure regulator",
-  "line": "Dungs FRS"
+  "line": "Dungs FRS",
+  "sub": "Gas train"
  },
  "f-nozzle": {
   "name": "Oil nozzles",
-  "line": "Danfoss"
+  "line": "Danfoss",
+  "sub": "Oil line"
  },
  "k-tds": {
   "name": "TDS blowdown controller",
-  "line": "Spirax Sarco BCR"
+  "line": "Spirax Sarco BCR",
+  "sub": "Blowdown"
  },
  "k-gauge": {
   "name": "Level gauge and gaskets",
-  "line": "Klinger reflex"
+  "line": "Klinger reflex",
+  "sub": "Level control"
  },
  "k-lc": {
   "name": "Level controller",
-  "line": "Spirax Sarco LCR"
+  "line": "Spirax Sarco LCR",
+  "sub": "Level control"
  },
  "k-wlc": {
   "name": "Water level controller",
-  "line": "Gestra NRS"
+  "line": "Gestra NRS",
+  "sub": "Level control"
  },
  "k-gasket": {
   "name": "Inspection gasket",
   "line": "Manhole and handhole",
   "summary": "Gaskets for boiler manholes and handholes, cut to suit the inspection opening and rated for steam service.",
   "maker": "",
-  "model": ""
+  "model": "",
+  "sub": "Gaskets"
  },
  "k-safety": {
   "name": "Safety / relief valve",
-  "line": "Spirax Sarco SV7"
+  "line": "Spirax Sarco SV7",
+  "sub": "Safety valves"
  },
  "k-psensor": {
   "name": "Pressure switch",
-  "line": "Danfoss KP"
+  "line": "Danfoss KP",
+  "sub": "Sensors and switches"
  },
  "k-tsensor": {
   "name": "Temperature sensors",
-  "line": "Danfoss MBT · Pt100"
+  "line": "Danfoss MBT · Pt100",
+  "sub": "Sensors and switches"
  },
  "a-pneu": {
   "name": "Pneumatic control valve",
-  "line": "Spirax Sarco"
+  "line": "Spirax Sarco",
+  "sub": "Valves"
  },
  "a-blowdown": {
   "name": "Bottom blowdown valve",
-  "line": "DN15–DN65"
+  "line": "DN15–DN65",
+  "sub": "Valves"
  },
  "a-check": {
   "name": "Disc check valve (NRV)",
-  "line": "Spirax Sarco DCV"
+  "line": "Spirax Sarco DCV",
+  "sub": "Valves"
  },
  "a-valves": {
   "name": "Ball, globe and gate valves",
-  "line": "Spirax Sarco"
+  "line": "Spirax Sarco",
+  "sub": "Valves"
  },
  "a-exp": {
   "name": "Expansion vessel",
-  "line": "Up to 10 bar"
+  "line": "Up to 10 bar",
+  "sub": "Expansion vessels"
  },
  "a-drv": {
   "name": "Double regulating valve",
-  "line": "DN15–DN300"
+  "line": "DN15–DN300",
+  "sub": "Valves"
  },
  "a-tbv": {
   "name": "Thermal balancing valve",
@@ -376,26 +458,32 @@
    "max_working_pressure",
    "max_inlet_temperature",
    "temperature_adjustment"
-  ]
+  ],
+  "sub": "Valves"
  },
  "a-divert": {
   "name": "Diverting valves, 2 and 3-way",
-  "line": "DN15–DN50 · PN16"
+  "line": "DN15–DN50 · PN16",
+  "sub": "Valves"
  },
  "a-trap": {
   "name": "Steam traps",
-  "line": "Spirax Sarco"
+  "line": "Spirax Sarco",
+  "sub": "Steam traps and sight glasses"
  },
  "a-sight": {
   "name": "Sight glass",
-  "line": "Spirax Sarco"
+  "line": "Spirax Sarco",
+  "sub": "Steam traps and sight glasses"
  },
  "a-pgauge": {
   "name": "Pressure gauges",
-  "line": "Spirax Sarco"
+  "line": "Spirax Sarco",
+  "sub": "Gauges"
  },
  "a-tgauge": {
   "name": "Temperature gauge",
-  "line": "WIKA bimetal"
+  "line": "WIKA bimetal",
+  "sub": "Gauges"
  }
 }

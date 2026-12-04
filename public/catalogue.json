@@ -16,7 +16,12 @@
 "Fuel": "Natural gas, LPG, diesel, naphtha; biogas, biomethane, biodiesel, syngas; H2-ready up to 100%",
 "Controls": "GSS electronic control; GSS24/GSS72 unattended operation"
 },
-"img": "a/cat/b-3pass.webp"
+"img": "a/cat/b-3pass.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/evosteam/",
+"pdf": ""
 },
 {
 "slug": "b-condensing",
@@ -34,7 +39,12 @@
 "Efficiency": ">107% (on NCV)",
 "Fuel": "Gaseous fuels"
 },
-"img": "a/cat/b-condensing.webp"
+"img": "a/cat/b-condensing.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.icicaldaie.com/en/product/commercial-solutions/condensing-boilers/greenox-bt-cond/",
+"pdf": ""
 },
 {
 "slug": "b-water",
@@ -53,7 +63,12 @@
 "Efficiency": ">92%",
 "Fuel": "Liquid or gaseous fuels"
 },
-"img": "a/cat/b-water.webp"
+"img": "a/cat/b-water.webp",
+"sub": "Hot water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.icicaldaie.com/en/product/industrial-boilers/hot-water-boilers/tnx/",
+"pdf": ""
 },
 {
 "slug": "b-steam",
@@ -73,7 +88,12 @@
 "Models": "300, 400, 500, 600, 800, 1000, 1250, 1500, 1750, 2000, 2500, 3000, 3500, 4000, 5000, 6000",
 "Standard": "EN 12953-3, PED 2014/68/EU"
 },
-"img": "a/cat/b-steam.webp"
+"img": "a/cat/b-steam.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/industrial-369/steam/375/bahr-12",
+"pdf": ""
 },
 {
 "slug": "b-steam-2",
@@ -92,7 +112,12 @@
 "Fuel": "Gas, diesel, fuel oil, biogas, biomethane, H2+CH4",
 "Models": "800, 1000, 1250, 1500, 1750, 2000, 2500, 3000, 3500, 4000"
 },
-"img": "a/cat/b-steam-2.webp"
+"img": "a/cat/b-steam-2.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/industrial-369/steam/2092/bahr-12-3g",
+"pdf": ""
 },
 {
 "slug": "b-monobloc",
@@ -111,7 +136,12 @@
 "Fuel": "Gas, diesel, biogas, biomethane, H2+CH4",
 "Models": "2000, 2500, 3000, 3500, 4000, 5000, 6000, 7000, 8000, 10000, 12000, 15000, 18000, 20000, 25000"
 },
-"img": "a/cat/b-monobloc.webp"
+"img": "a/cat/b-monobloc.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/industrial-369/steam/378/trypass-",
+"pdf": ""
 },
 {
 "slug": "b-water-2",
@@ -129,7 +159,12 @@
 "Fuel": "Natural gas, LPG, light oil, heavy fuel oil, biogas, biomethane, H2+CH4 (forced-draught burner)",
 "Options": "Low NOx version, economiser, condenser"
 },
-"img": "a/cat/b-water-2.webp"
+"img": "a/cat/b-water-2.webp",
+"sub": "Hot water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
+"pdf": ""
 },
 {
 "slug": "b-container",
@@ -142,7 +177,12 @@
 "specs": {
 "Steam output": "1–6 t/h"
 },
-"img": "a/c-3d.webp"
+"img": "a/c-3d.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "e-modular-8",
@@ -162,7 +202,12 @@
 "Efficiency": "99%",
 "Models": "40, 80, 160, 240, 320 (stackable modules)"
 },
-"img": "a/cat/e-modular-8.webp"
+"img": "a/cat/e-modular-8.webp",
+"sub": "Modular generators",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/industrial-369/steam/5082/stem",
+"pdf": ""
 },
 {
 "slug": "e-modular-5",
@@ -181,7 +226,12 @@
 "Efficiency": "99%",
 "Models": "20, 30, 80, 160, 250"
 },
-"img": "a/cat/e-modular-5.webp"
+"img": "a/cat/e-modular-5.webp",
+"sub": "Compact generators",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/industrial-369/steam/2091/el7",
+"pdf": ""
 },
 {
 "slug": "x-condenser",
@@ -197,7 +247,12 @@
 "Applications": "Refrigerant condensing in air conditioning and refrigeration plants, heat recovery",
 "Origin": "Italy"
 },
-"img": "a/cat/x-condenser.webp"
+"img": "a/cat/x-condenser.webp",
+"sub": "Shell and tube",
+"op": "",
+"nox": "",
+"page": "https://www.onda-it.com/eng/products/shell-and-tube-heat-exchangers/shell-and-tube-condenser-c/",
+"pdf": ""
 },
 {
 "slug": "x-water",
@@ -212,7 +267,12 @@
 "Media": "Liquids or gases, viscous or non-viscous",
 "Features": "Baffle plates, finned or corrugated tubes for turbulent flow; horizontal or vertical mounting"
 },
-"img": "a/cat/x-water.webp"
+"img": "a/cat/x-water.webp",
+"sub": "Shell and tube",
+"op": "",
+"nox": "",
+"page": "https://www.alfalaval.com/products/heat-transfer/tubular-heat-exchangers/shell-and-tube-heat-exchangers/",
+"pdf": ""
 },
 {
 "slug": "x-oilgas",
@@ -231,7 +291,12 @@
 "Weight": "up to 20000 kg",
 "Testing": "Third-party certification on request"
 },
-"img": "a/cat/x-oilgas.webp"
+"img": "a/cat/x-oilgas.webp",
+"sub": "Shell and tube",
+"op": "",
+"nox": "",
+"page": "https://www.onda-it.com/eng/products/special-heat-exchangers/special-heat-exchangers/",
+"pdf": ""
 },
 {
 "slug": "x-whr",
@@ -248,7 +313,12 @@
 "Condensing": "When system return temperature is below 57 °C",
 "Connection": "Hydraulically in series with the boiler, after the flue gas outlet"
 },
-"img": "a/cat/x-whr.webp"
+"img": "a/cat/x-whr.webp",
+"sub": "Heat recovery",
+"op": "",
+"nox": "",
+"page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/boiler-efficiency/bax/",
+"pdf": ""
 },
 {
 "slug": "h-aw-12",
@@ -269,7 +339,12 @@
 "Refrigerant": "R32",
 "Power supply": "220–240 V / 1 / 50 Hz"
 },
-"img": "a/cat/h-aw-12.webp"
+"img": "a/cat/h-aw-12.webp",
+"sub": "Residential",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4979/hp_qor",
+"pdf": ""
 },
 {
 "slug": "h-aw-18",
@@ -288,7 +363,12 @@
 "Cascade": "up to 7 machines",
 "Compressor": "Twin rotary DC inverter"
 },
-"img": "a/cat/h-aw-18.webp"
+"img": "a/cat/h-aw-18.webp",
+"sub": "Residential",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4028/hp_ower-one-r",
+"pdf": ""
 },
 {
 "slug": "h-fi-70",
@@ -308,7 +388,12 @@
 "Compressor": "DC scroll inverter",
 "Refrigerant": "R32"
 },
-"img": "a/cat/h-fi-70.webp"
+"img": "a/cat/h-fi-70.webp",
+"sub": "Commercial",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4733/hp_ower-500-700rk",
+"pdf": ""
 },
 {
 "slug": "h-dc-805",
@@ -328,7 +413,12 @@
 "Power supply": "400 V / 3 / 50 Hz",
 "Installation": "Outdoor, galvanised and powder-coated casing"
 },
-"img": "a/cat/h-dc-805.webp"
+"img": "a/cat/h-dc-805.webp",
+"sub": "Commercial",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4518/hp_ower-1150n",
+"pdf": ""
 },
 {
 "slug": "w-gas-cond",
@@ -347,7 +437,12 @@
 "Heat exchanger": "Spiral (helical) condensing coil",
 "Certification": "ENERGY STAR"
 },
-"img": "a/cat/w-gas-cond.webp"
+"img": "a/cat/w-gas-cond.webp",
+"sub": "Gas water heaters",
+"op": "",
+"nox": "",
+"page": "https://www.hotwater.com/products/condensing-top-fired-water-heater-cyclone-xi-power-direct-vent/btxl-100-300/100305456.html",
+"pdf": ""
 },
 {
 "slug": "w-pilot",
@@ -366,7 +461,12 @@
 "Burner": "Green Choice low-NOx",
 "Tank": "Blue Diamond glass lining"
 },
-"img": "a/cat/w-pilot.webp"
+"img": "a/cat/w-pilot.webp",
+"sub": "Gas water heaters",
+"op": "",
+"nox": "",
+"page": "https://www.hotwater.com/products/high-recovery-conservationist/bt-80-401/100280066.html",
+"pdf": ""
 },
 {
 "slug": "w-gas",
@@ -382,7 +482,12 @@
 "Venting": "Category I, standard double-wall B vent",
 "Emissions": "Complies with SCAQMD Rule 1146.2"
 },
-"img": "a/cat/w-gas.webp"
+"img": "a/cat/w-gas.webp",
+"sub": "Gas water heaters",
+"op": "",
+"nox": "",
+"page": "https://www.hotwater.com/products/BTL-199-SG200.html",
+"pdf": ""
 },
 {
 "slug": "w-electric",
@@ -399,7 +504,12 @@
 "Elements": "Incoloy-sheathed, fused, individually thermostat-controlled",
 "Standard": "ASHRAE/IES 90.1; ASME version DRE-80A"
 },
-"img": "a/cat/w-electric.webp"
+"img": "a/cat/w-electric.webp",
+"sub": "Electric water heaters",
+"op": "",
+"nox": "",
+"page": "https://www.hotwater.com/products/surface-thermostat-gold-series/dre-80-100/100121773.html",
+"pdf": ""
 },
 {
 "slug": "d-single",
@@ -420,7 +530,12 @@
 "Protection": "Magnesium anode",
 "Warranty": "5 years"
 },
-"img": "a/cat/d-single.webp"
+"img": "a/cat/d-single.webp",
+"sub": "Indirect cylinders",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/bolly-1-st-fb/",
+"pdf": ""
 },
 {
 "slug": "d-double",
@@ -438,7 +553,12 @@
 "Protection": "Magnesium anode",
 "Warranty": "5 years"
 },
-"img": "a/cat/d-double.webp"
+"img": "a/cat/d-double.webp",
+"sub": "Indirect cylinders",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/bolly-2-st-fb/",
+"pdf": ""
 },
 {
 "slug": "d-alt",
@@ -456,7 +576,12 @@
 "Application": "Heating storage plus rapid DHW production from boilers, biomass, solar and heat pumps",
 "Warranty": "5 years"
 },
-"img": "a/cat/d-alt.webp"
+"img": "a/cat/d-alt.webp",
+"sub": "Indirect cylinders",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/eco-combi-2/",
+"pdf": ""
 },
 {
 "slug": "d-flange",
@@ -476,7 +601,12 @@
 "Protection": "Magnesium anode (2 above 1500 L)",
 "Warranty": "5 years"
 },
-"img": "a/cat/d-flange.webp"
+"img": "a/cat/d-flange.webp",
+"sub": "Indirect cylinders",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/extra-1-plus/",
+"pdf": ""
 },
 {
 "slug": "d-tank",
@@ -494,7 +624,12 @@
 "Insulation": "50 mm polyurethane foam",
 "Supplied with": "Solar circulation group, digital solar controller, flow/return thermometers, solar expansion vessel kit, electric heater connection"
 },
-"img": "a/cat/d-tank.webp"
+"img": "a/cat/d-tank.webp",
+"sub": "Solar cylinders",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/1658/bkm",
+"pdf": ""
 },
 {
 "slug": "s-unical",
@@ -510,7 +645,12 @@
 "Collectors": "1.90 m² (150), 2.4 m² (200); 300 version with L SUN collectors of 2.6 m²",
 "Supplied with": "Mounting frames, antifreeze liquid, 1.2 kW electric heater (300 version)"
 },
-"img": "a/cat/s-unical.webp"
+"img": "a/cat/s-unical.webp",
+"sub": "Solar systems",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/solar-heat-system-5508/natural-circulation/2714/l-sun-300",
+"pdf": ""
 },
 {
 "slug": "s-collector",
@@ -526,7 +666,12 @@
 "Absorber": "Full-plate aluminium, highly selective coating",
 "Use": "Forced circulation solar systems"
 },
-"img": "a/cat/s-collector.webp"
+"img": "a/cat/s-collector.webp",
+"sub": "Collectors",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/817/suns",
+"pdf": ""
 },
 {
 "slug": "s-thermo",
@@ -545,7 +690,12 @@
 "Protection": "Magnesium anode",
 "Warranty": "5 years"
 },
-"img": "a/cat/s-thermo.webp"
+"img": "a/cat/s-thermo.webp",
+"sub": "Solar systems",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/favignana-system/",
+"pdf": ""
 },
 {
 "slug": "s-system",
@@ -562,7 +712,12 @@
 "Standards": "EN 12975 / ISO 9806, EN 12897",
 "Back-up": "Prepared for electric heater; suits heat pump integration"
 },
-"img": "a/cat/s-system.webp"
+"img": "a/cat/s-system.webp",
+"sub": "Solar systems",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/solar-thermal-system-bolly-2-xl-cvt/",
+"pdf": ""
 },
 {
 "slug": "s-tanks",
@@ -578,7 +733,12 @@
 "Coils": "Double coil (solar panel + auxiliary boiler)",
 "Lining": "Double glass lining at 860 °C"
 },
-"img": "a/cat/s-tanks.webp"
+"img": "a/cat/s-tanks.webp",
+"sub": "Solar tanks",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/246/biser",
+"pdf": ""
 },
 {
 "slug": "t-storage",
@@ -595,7 +755,12 @@
 "Max temperature": "90 °C",
 "Material": "Mild steel, Polywarm® coated"
 },
-"img": "a/cat/t-storage.webp"
+"img": "a/cat/t-storage.webp",
+"sub": "Storage tanks",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/vaso-storage-1/",
+"pdf": ""
 },
 {
 "slug": "t-buffer",
@@ -614,7 +779,12 @@
 "Energy class": "B–C",
 "Warranty": "5 years"
 },
-"img": "a/cat/t-buffer.webp"
+"img": "a/cat/t-buffer.webp",
+"sub": "Buffer tanks",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/puffer-1/",
+"pdf": ""
 },
 {
 "slug": "t-coil",
@@ -631,7 +801,12 @@
 "Heat exchanger": "6 bar / 165 °C (steam side)",
 "Material": "Mild steel, Polywarm® coated tank"
 },
-"img": "a/cat/t-coil.webp"
+"img": "a/cat/t-coil.webp",
+"sub": "Steam calorifiers",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/extra-1-steam/",
+"pdf": ""
 },
 {
 "slug": "t-electric",
@@ -649,7 +824,12 @@
 "Features": "Electronic temperature control with display, ECO EVO function, removable inspection flange, vertical or horizontal (H) mounting",
 "Origin": "Made in Italy"
 },
-"img": "a/cat/t-electric.webp"
+"img": "a/cat/t-electric.webp",
+"sub": "Electric water heaters",
+"op": "",
+"nox": "",
+"page": "https://www.ariston.com/it-it/prodotti/scaldacqua/elettrici/pro1-eco",
+"pdf": ""
 },
 {
 "slug": "c-panel",
@@ -663,7 +843,12 @@
 "Type": "Boiler control panel for hot water generators (PLC with touch-screen display)",
 "Used on": "Unical industrial boilers (TERNOX, TRYPASS, BAHR series)"
 },
-"img": "a/cat/c-panel.webp"
+"img": "a/cat/c-panel.webp",
+"sub": "Boiler panels",
+"op": "",
+"nox": "",
+"page": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
+"pdf": ""
 },
 {
 "slug": "c-plc",
@@ -678,7 +863,12 @@
 "Engineering": "TIA Portal",
 "Pairs with": "SIMATIC HMI Basic / Comfort / Unified panels"
 },
-"img": "a/cat/c-plc.webp"
+"img": "a/cat/c-plc.webp",
+"sub": "PLCs",
+"op": "",
+"nox": "",
+"page": "https://www.siemens.com/global/en/products/automation/systems/industrial/plc/s7-1200.html",
+"pdf": ""
 },
 {
 "slug": "c-logo",
@@ -693,7 +883,12 @@
 "Programming": "LOGO! Soft Comfort",
 "Display": "LOGO! TDE text display"
 },
-"img": "a/cat/c-logo.webp"
+"img": "a/cat/c-logo.webp",
+"sub": "PLCs",
+"op": "",
+"nox": "",
+"page": "https://www.siemens.com/global/en/products/automation/systems/industrial/plc/logo.html",
+"pdf": ""
 },
 {
 "slug": "c-hmi",
@@ -708,7 +903,12 @@
 "Range": "Basic Panels family in several screen sizes",
 "Engineering": "WinCC in TIA Portal"
 },
-"img": "a/cat/c-hmi.webp"
+"img": "a/cat/c-hmi.webp",
+"sub": "Touch screens",
+"op": "",
+"nox": "",
+"page": "https://www.siemens.com/global/en/products/automation/simatic-hmi/panels/basic-panels.html",
+"pdf": ""
 },
 {
 "slug": "r-dual",
@@ -723,7 +923,12 @@
 "Firing range (RLS series)": "163–1395 kW",
 "Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
 },
-"img": "a/cat/r-dual.webp"
+"img": "a/cat/r-dual.webp",
+"sub": "Dual fuel burners",
+"op": "Two-stage progressive",
+"nox": "",
+"page": "https://www.riello.com/international/products/burners?range=21AADEAWRF",
+"pdf": ""
 },
 {
 "slug": "r-oil",
@@ -739,7 +944,12 @@
 "Fuel": "Light oil (diesel)",
 "Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
 },
-"img": "a/cat/r-oil.webp"
+"img": "a/cat/r-oil.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "",
+"page": "https://www.riello.com/international/products/burners?range=21ABOEAWRF",
+"pdf": ""
 },
 {
 "slug": "r-mod",
@@ -755,7 +965,12 @@
 "Fuel": "Natural gas / LPG",
 "Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
 },
-"img": "a/cat/r-mod.webp"
+"img": "a/cat/r-mod.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "",
+"page": "https://www.riello.com/international/products/burners?range=21ABGLAWRF",
+"pdf": ""
 },
 {
 "slug": "r-stage",
@@ -772,7 +987,12 @@
 "Features": "Hinged flange (MAX 35/45/70), easy-access combustion head",
 "Standards": "EN 267, EMC 2014/30/EU, LVD 2014/35/EU"
 },
-"img": "a/cat/r-stage.webp"
+"img": "a/cat/r-stage.webp",
+"sub": "Light oil burners",
+"op": "One-stage / two-stage",
+"nox": "",
+"page": "https://www.ecoflam-burners.com/int/en/range/light-oil/41/max",
+"pdf": ""
 },
 {
 "slug": "ch-ss",
@@ -783,7 +1003,12 @@
 "model": "Stainless steel chimney",
 "summary": "Stainless steel flue systems supplied and installed by EQ Technical for boiler rooms across Qatar.",
 "specs": {},
-"img": "a/cat/ch-ss.webp"
+"img": "a/cat/ch-ss.webp",
+"sub": "Installed chimneys",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "ch-cont",
@@ -794,7 +1019,12 @@
 "model": "Containerized chimney",
 "summary": "Chimneys for containerized boiler plants, designed and installed by EQ Technical.",
 "specs": {},
-"img": "a/cat/ch-cont.webp"
+"img": "a/cat/ch-cont.webp",
+"sub": "Installed chimneys",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "ch-ms",
@@ -805,7 +1035,12 @@
 "model": "Mild steel chimney",
 "summary": "Mild steel chimneys supplied and installed by EQ Technical.",
 "specs": {},
-"img": "a/cat/ch-ms.webp"
+"img": "a/cat/ch-ms.webp",
+"sub": "Installed chimneys",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "ch-dw",
@@ -821,7 +1056,12 @@
 "Fuels": "oil, gas, solid fuel",
 "Standard": "EN 1856-1, CE"
 },
-"img": "a/cat/ch-dw.webp"
+"img": "a/cat/ch-dw.webp",
+"sub": "Chimney systems",
+"op": "",
+"nox": "",
+"page": "https://jeremias.de/en/dw-eco",
+"pdf": ""
 },
 {
 "slug": "sp-ign-el",
@@ -832,7 +1072,12 @@
 "model": "",
 "summary": "Replacement ignition electrodes for gas and oil burners, supplied to match the burner make and model.",
 "specs": {},
-"img": "a/cat/sp-ign-el.webp"
+"img": "a/cat/sp-ign-el.webp",
+"sub": "Ignition and flame",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "sp-ion",
@@ -843,7 +1088,12 @@
 "model": "",
 "summary": "Ionization probes that confirm the flame for gas burner controls. Supplied to suit the burner head.",
 "specs": {},
-"img": "a/cat/sp-ion.webp"
+"img": "a/cat/sp-ion.webp",
+"sub": "Ignition and flame",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "sp-flame-uv",
@@ -856,7 +1106,12 @@
 "specs": {
 "Detection": "UV flame detection"
 },
-"img": "a/cat/sp-flame-uv.webp"
+"img": "a/cat/sp-flame-uv.webp",
+"sub": "Ignition and flame",
+"op": "",
+"nox": "",
+"page": "https://sid.siemens.com/",
+"pdf": ""
 },
 {
 "slug": "sp-flame-ir",
@@ -870,7 +1125,12 @@
 "Detection": "photoresistive, visible light (yellow oil flames)",
 "Burner controls": "LAL, LOA, LMO, LMV"
 },
-"img": "a/cat/sp-flame-ir.webp"
+"img": "a/cat/sp-flame-ir.webp",
+"sub": "Ignition and flame",
+"op": "",
+"nox": "",
+"page": "https://sid.siemens.com/",
+"pdf": ""
 },
 {
 "slug": "sp-lme",
@@ -881,7 +1141,12 @@
 "model": "LME / LGB burner controls",
 "summary": "Siemens LME and LGB burner controls for gas burners, supplied as direct replacements.",
 "specs": {},
-"img": "a/cat/sp-lme.webp"
+"img": "a/cat/sp-lme.webp",
+"sub": "Burner controls",
+"op": "",
+"nox": "",
+"page": "https://sid.siemens.com/",
+"pdf": ""
 },
 {
 "slug": "sp-lfl",
@@ -895,7 +1160,12 @@
 "Fuels": "gas, oil or dual-fuel forced draft burners, medium to high capacity",
 "Flame detection": "QRA2/QRA4/QRA10 UV detectors or ionization probe"
 },
-"img": "a/cat/sp-lfl.webp"
+"img": "a/cat/sp-lfl.webp",
+"sub": "Burner controls",
+"op": "",
+"nox": "",
+"page": "https://sid.siemens.com/",
+"pdf": ""
 },
 {
 "slug": "sp-rmg",
@@ -906,7 +1176,12 @@
 "model": "RMG / RMO burner controls",
 "summary": "Siemens RMG / RMO burner control boxes for gas and oil burners, supplied as direct replacements.",
 "specs": {},
-"img": "a/cat/sp-rmg.webp"
+"img": "a/cat/sp-rmg.webp",
+"sub": "Burner controls",
+"op": "",
+"nox": "",
+"page": "https://sid.siemens.com/",
+"pdf": ""
 },
 {
 "slug": "sp-mg",
@@ -917,7 +1192,12 @@
 "model": "MG and RFGO control boxes",
 "summary": "Riello MG and RFGO control boxes for Riello burners, supplied as direct replacements.",
 "specs": {},
-"img": "a/cat/sp-mg.webp"
+"img": "a/cat/sp-mg.webp",
+"sub": "Burner controls",
+"op": "",
+"nox": "",
+"page": "https://www.riello.com/international/products/burners",
+"pdf": ""
 },
 {
 "slug": "sp-transformer",
@@ -930,7 +1210,12 @@
 "specs": {
 "Efficiency": "about 80% of energy converted to high voltage"
 },
-"img": "a/cat/sp-transformer.webp"
+"img": "a/cat/sp-transformer.webp",
+"sub": "Ignition and flame",
+"op": "",
+"nox": "",
+"page": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/ignition-units/",
+"pdf": ""
 },
 {
 "slug": "sp-servo",
@@ -944,7 +1229,12 @@
 "Holding torque": "approx. 0.8 to 3 Nm (SQN3), 6 Nm (SQN4)",
 "Running time": "4.5 to 30 s (SQN3), 120 s (SQN4)"
 },
-"img": "a/cat/sp-servo.webp"
+"img": "a/cat/sp-servo.webp",
+"sub": "Actuators and switches",
+"op": "",
+"nox": "",
+"page": "https://sid.siemens.com/",
+"pdf": ""
 },
 {
 "slug": "sp-disc",
@@ -955,7 +1245,12 @@
 "model": "",
 "summary": "Replacement diffuser (turbulator) discs for burner combustion heads, matched to the burner model.",
 "specs": {},
-"img": "a/cat/sp-disc.webp"
+"img": "a/cat/sp-disc.webp",
+"sub": "Combustion heads",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "sp-aps",
@@ -972,7 +1267,12 @@
 "Variant": "LGW...A2P with test button",
 "Standard": "EN 1854"
 },
-"img": "a/cat/sp-aps.webp"
+"img": "a/cat/sp-aps.webp",
+"sub": "Actuators and switches",
+"op": "",
+"nox": "",
+"page": "https://www.dungs.com/en-gb/Products/controls/pressure-switches-gas-air/lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases-597060716",
+"pdf": ""
 },
 {
 "slug": "f-multibloc",
@@ -989,7 +1289,12 @@
 "DLE": "Main volume restrictor plus adjustable slow-opening behaviour",
 "B07": "Integrated bypass valve"
 },
-"img": "a/cat/f-multibloc.webp"
+"img": "a/cat/f-multibloc.webp",
+"sub": "Gas train",
+"op": "",
+"nox": "",
+"page": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-d-le-403-420-b01-b07-one-stage-mode-195837390035327",
+"pdf": ""
 },
 {
 "slug": "f-pump",
@@ -1003,7 +1308,12 @@
 "Stages": "1- and 2-stage versions",
 "Technology": "Diamond-Like Carbon (DLC) coated parts"
 },
-"img": "a/cat/f-pump.webp"
+"img": "a/cat/f-pump.webp",
+"sub": "Oil line",
+"op": "",
+"nox": "",
+"page": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/fuel-pumps/",
+"pdf": ""
 },
 {
 "slug": "f-reg",
@@ -1020,7 +1330,12 @@
 "Connections": "Rp 3/8 – Rp 2 1/2, DN 40 – DN 150",
 "Approvals": "AGA, CE, EAC, UA, UKCA"
 },
-"img": "a/cat/f-reg.webp"
+"img": "a/cat/f-reg.webp",
+"sub": "Gas train",
+"op": "",
+"nox": "",
+"page": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frs-gas-pressure-regulator-597060694",
+"pdf": ""
 },
 {
 "slug": "f-nozzle",
@@ -1035,7 +1350,12 @@
 "Standards": "EN 293, EN 299",
 "Testing": "100% electronically tested for capacity and spray pattern"
 },
-"img": "a/cat/f-nozzle.webp"
+"img": "a/cat/f-nozzle.webp",
+"sub": "Oil line",
+"op": "",
+"nox": "",
+"page": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/oil-nozzles/",
+"pdf": ""
 },
 {
 "slug": "k-tds",
@@ -1049,7 +1369,12 @@
 "Blowdown valves": "BCV DN15 to DN50",
 "Mounting": "DIN rail"
 },
-"img": "a/cat/k-tds.webp"
+"img": "a/cat/k-tds.webp",
+"sub": "Blowdown",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/tds-blowdown-controls",
+"pdf": ""
 },
 {
 "slug": "k-gauge",
@@ -1062,7 +1387,12 @@
 "specs": {
 "Glass": "borosilicate reflex glass"
 },
-"img": "a/cat/k-gauge.webp"
+"img": "a/cat/k-gauge.webp",
+"sub": "Level control",
+"op": "",
+"nox": "",
+"page": "https://www.klinger-international.com/en/product-category/instrumentation/",
+"pdf": ""
 },
 {
 "slug": "k-lc",
@@ -1075,7 +1405,12 @@
 "specs": {
 "Mounting": "DIN rail"
 },
-"img": "a/cat/k-lc.webp"
+"img": "a/cat/k-lc.webp",
+"sub": "Level control",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/level-controls",
+"pdf": ""
 },
 {
 "slug": "k-wlc",
@@ -1088,7 +1423,12 @@
 "specs": {
 "Mounting": "DIN rail"
 },
-"img": "a/cat/k-wlc.webp"
+"img": "a/cat/k-wlc.webp",
+"sub": "Level control",
+"op": "",
+"nox": "",
+"page": "https://www.gestra.com/global/en-GB/products/boilerhouse/level-controls/spectormodul",
+"pdf": ""
 },
 {
 "slug": "k-gasket",
@@ -1099,7 +1439,12 @@
 "model": "",
 "summary": "Gaskets for boiler manholes and handholes, cut to suit the inspection opening and rated for steam service.",
 "specs": {},
-"img": "a/cat/k-gasket.webp"
+"img": "a/cat/k-gasket.webp",
+"sub": "Gaskets",
+"op": "",
+"nox": "",
+"page": "",
+"pdf": ""
 },
 {
 "slug": "k-safety",
@@ -1110,7 +1455,12 @@
 "model": "SV7 safety valve",
 "summary": "Spirax Sarco safety valves (SV7, SV60 series) protect boilers and steam systems against overpressure.",
 "specs": {},
-"img": "a/cat/k-safety.webp"
+"img": "a/cat/k-safety.webp",
+"sub": "Safety valves",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/safety-valves",
+"pdf": ""
 },
 {
 "slug": "k-psensor",
@@ -1126,7 +1476,12 @@
 "Enclosure": "IP55",
 "Ambient temperature": "-40 to 65 °C"
 },
-"img": "a/cat/k-psensor.webp"
+"img": "a/cat/k-psensor.webp",
+"sub": "Sensors and switches",
+"op": "",
+"nox": "",
+"page": "https://designcenter.danfoss.com/products/sensing-solutions/switches/pressure-switches/kp---kpi/p/060-538666",
+"pdf": ""
 },
 {
 "slug": "k-tsensor",
@@ -1141,7 +1496,12 @@
 "Range": "-50 to 200 °C (MBT 5250)",
 "Insert": "interchangeable measuring insert"
 },
-"img": "a/cat/k-tsensor.webp"
+"img": "a/cat/k-tsensor.webp",
+"sub": "Sensors and switches",
+"op": "",
+"nox": "",
+"page": "https://www.danfoss.com/en/products/sen/sensors-and-transmitters/industrial-temperature-sensors/mbt-5250-5252",
+"pdf": ""
 },
 {
 "slug": "a-pneu",
@@ -1152,7 +1512,12 @@
 "model": "QL control valve with pneumatic actuator",
 "summary": "Spirax Sarco pneumatically actuated control valve; pneumatic actuators (PN9000, TN2000) operate SPIRA-TROL and QL valves from air pressure.",
 "specs": {},
-"img": "a/cat/a-pneu.webp"
+"img": "a/cat/a-pneu.webp",
+"sub": "Valves",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/pneumatic-actuators",
+"pdf": ""
 },
 {
 "slug": "a-blowdown",
@@ -1166,7 +1531,12 @@
 "Sizes": "DN15 to DN65",
 "Actuation": "automatic or manual"
 },
-"img": "a/cat/a-blowdown.webp"
+"img": "a/cat/a-blowdown.webp",
+"sub": "Valves",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/bottom-blowdown-systems",
+"pdf": ""
 },
 {
 "slug": "a-check",
@@ -1179,7 +1549,12 @@
 "specs": {
 "Type": "wafer disc check valve"
 },
-"img": "a/cat/a-check.webp"
+"img": "a/cat/a-check.webp",
+"sub": "Valves",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/check-valves",
+"pdf": ""
 },
 {
 "slug": "a-valves",
@@ -1192,7 +1567,12 @@
 "specs": {
 "Sizes": "DN 1/4\" to 2 1/2\""
 },
-"img": "a/cat/a-valves.webp"
+"img": "a/cat/a-valves.webp",
+"sub": "Valves",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/isolation-valves/ball-valves",
+"pdf": ""
 },
 {
 "slug": "a-exp",
@@ -1208,7 +1588,12 @@
 "Max working pressure": "10 bar",
 "Standard": "PED 2014/68/EU, CE"
 },
-"img": "a/cat/a-exp.webp"
+"img": "a/cat/a-exp.webp",
+"sub": "Expansion vessels",
+"op": "",
+"nox": "",
+"page": "https://www.cordivari.it/en/prodotto/expansion-vessels-membrane-painted-ped-vt-or-24-lt/",
+"pdf": ""
 },
 {
 "slug": "a-drv",
@@ -1225,7 +1610,12 @@
 "Max glycol": "50%",
 "Sizes": "DN15 to DN50 threaded, DN65 to DN300 flanged"
 },
-"img": "a/cat/a-drv.webp"
+"img": "a/cat/a-drv.webp",
+"sub": "Valves",
+"op": "",
+"nox": "",
+"page": "https://www.caleffi.com/en-int/balancing-valve-for-hydraulic-systems-130-caleffi-130400",
+"pdf": ""
 },
 {
 "slug": "a-tbv",
@@ -1241,7 +1631,12 @@
 "Max inlet temperature": "90 °C",
 "Temperature adjustment": "35–65 °C"
 },
-"img": "a/cat/a-tbv.webp"
+"img": "a/cat/a-tbv.webp",
+"sub": "Valves",
+"op": "",
+"nox": "",
+"page": "https://www.caleffi.com/en-us/adjustable-thermal-balancing-valve-with-thermal-disinfection-capability-1161-caleffi-116140a",
+"pdf": ""
 },
 {
 "slug": "a-divert",
@@ -1258,7 +1653,12 @@
 "Max temperature": "130 °C",
 "Actuators": "AMV(E) 435, AMV(E) 438 SU"
 },
-"img": "a/cat/a-divert.webp"
+"img": "a/cat/a-divert.webp",
+"sub": "Valves",
+"op": "",
+"nox": "",
+"page": "https://designcenter.danfoss.com/products/climate-solutions-for-heating/mixing-and-diverting/motorized-valves-and-actuators/rotary-valves/vrg-2-vrg-3",
+"pdf": ""
 },
 {
 "slug": "a-trap",
@@ -1269,7 +1669,12 @@
 "model": "FTGS14 ball float steam trap",
 "summary": "Spirax Sarco ball float steam trap for light and heavy condensate loads; second image shows the thermodynamic trap range.",
 "specs": {},
-"img": "a/cat/a-trap.webp"
+"img": "a/cat/a-trap.webp",
+"sub": "Steam traps and sight glasses",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/ball-float-steam-traps",
+"pdf": ""
 },
 {
 "slug": "a-sight",
@@ -1280,7 +1685,12 @@
 "model": "Sight glasses (SGS40 and range)",
 "summary": "Spirax Sarco sight glasses for visual checking of flow and steam trap operation in condensate lines.",
 "specs": {},
-"img": "a/cat/a-sight.webp"
+"img": "a/cat/a-sight.webp",
+"sub": "Steam traps and sight glasses",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/sight-glasses",
+"pdf": ""
 },
 {
 "slug": "a-pgauge",
@@ -1291,7 +1701,12 @@
 "model": "Pressure gauge range",
 "summary": "Spirax Sarco pressure gauges with siphons and fittings for steam and process lines.",
 "specs": {},
-"img": "a/cat/a-pgauge.webp"
+"img": "a/cat/a-pgauge.webp",
+"sub": "Gauges",
+"op": "",
+"nox": "",
+"page": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/pressure-and-temperature-gauges",
+"pdf": ""
 },
 {
 "slug": "a-tgauge",
@@ -1305,6 +1720,11 @@
 "Standard": "EN 13190",
 "Scale range": "-70 to +600 °C"
 },
-"img": "a/cat/a-tgauge.webp"
+"img": "a/cat/a-tgauge.webp",
+"sub": "Gauges",
+"op": "",
+"nox": "",
+"page": "https://www.wika.com/en-ae/55.WIKA",
+"pdf": ""
 }
 ]

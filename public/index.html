@@ -113,6 +113,21 @@ button,input,select,textarea{font:inherit;color:inherit}
 .sel{height:40px;border-radius:var(--pill);border:1px solid var(--line);background:#fff;padding:0 34px 0 16px;font-size:14px;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231d1d1f' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;cursor:pointer}
 .brand-m{display:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 18px}
+.facets{display:flex;flex-direction:column;gap:10px;margin:-6px 0 18px}
+.facets:empty{display:none}
+.seg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.seg button{border:1px solid var(--line);background:#fff;border-radius:var(--pill);padding:7px 14px;font-size:14px;cursor:pointer}
+.seg button:hover{border-color:var(--ink)}
+.seg button span{color:var(--steel);font-size:12px;margin-left:2px}
+.seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.seg button[aria-pressed=true] span{color:#a1a1a6}
+.seg-2 b{font-size:13px;color:var(--muted);font-weight:600;margin-right:4px}
+.seg-2 button{padding:5px 12px;font-size:13px}
+.subl{list-style:none;margin:2px 0 6px 12px;padding:0 0 0 8px;border-left:2px solid var(--paper)}
+.subl li button{font-size:14px;padding:5px 10px}
+.docs{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 18px}
+.doc{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:var(--pill);padding:8px 14px;font-size:14px;font-weight:500;text-decoration:none}
+.doc:hover{border-color:var(--ink)}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:var(--pill);padding:5px 8px 5px 12px;font-size:13px;cursor:pointer}
 .chip:hover{border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
@@ -321,6 +336,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
           </select>
         </div>
       </div>
+      <div class="facets" id="facets"></div>
       <div class="chips" id="chips"></div>
       <div class="grid" id="grid" aria-live="polite"></div>
     </div>
@@ -366,6 +382,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
       <p class="model" id="shModel"></p>
       <p class="sum" id="shSum"></p>
       <dl class="specs" id="shSpecs"></dl>
+      <div class="docs" id="shDocs"></div>
       <div class="act">
         <div class="qty" data-q><button type="button" data-d="-1" aria-label="Fewer">−</button><input type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Quantity" id="shQty"><button type="button" data-d="1" aria-label="More">+</button></div>
         <button class="btn btn-go add" type="button" id="shAdd">Add to order list</button>
@@ -403,7 +420,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
-let C=[],by={},cat='All',brands=new Set(),q='',sort='';
+let C=[],by={},cat='All',brands=new Set(),q='',sort='',sub='',op='';
 let order=store.get('eqOrder',{}); // slug -> qty
 const qtyHTML=(v,id)=>`<div class="qty" data-q><button type="button" data-d="-1" aria-label="Fewer">−</button><input type="number" min="1" max="999" value="${v}" inputmode="numeric" aria-label="Quantity"${id?` id="${id}"`:''}><button type="button" data-d="1" aria-label="More">+</button></div>`;
 const clampQ=v=>Math.max(1,Math.min(999,parseInt(v,10)||1));
@@ -412,12 +429,27 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-q] button'
 /* ---- catalogue ---- */
 const count=arr=>arr.reduce((m,x)=>(m[x]=(m[x]||0)+1,m),{});
 function setup(){
-  const cats=[...new Set(C.map(p=>p.cat))],cc=count(C.map(p=>p.cat));
+  const cats=[...new Set(C.map(p=>p.cat))].sort((a,b)=>a.localeCompare(b)),cc=count(C.map(p=>p.cat));
   $('#cats').innerHTML=['All',...cats].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c==='All'?'All products':c)}</button>`).join('');
-  $('#sideCats').innerHTML=['All',...cats].map(c=>`<li><button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c==='All'?'All products':c)}<span>${c==='All'?C.length:cc[c]}</span></button></li>`).join('');
+  CATS=cats;CC=cc;drawSide();
   $('#footCats').innerHTML=cats.map(c=>`<a href="#shop" data-c="${esc(c)}">${esc(c)}</a>`).join('');
 }
-function brandsFor(){const pool=C.filter(p=>cat==='All'||p.cat===cat);return Object.entries(count(pool.map(p=>p.maker).filter(Boolean))).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
+let CATS=[],CC={};
+const subsOf=c=>Object.entries(count(C.filter(p=>p.cat===c&&p.sub).map(p=>p.sub))).sort((a,b)=>a[0].localeCompare(b[0]));
+function drawSide(){
+  $('#sideCats').innerHTML=['All',...CATS].map(c=>{const on=c===cat,ss=on&&c!=='All'?subsOf(c):[];
+    return `<li><button type="button" data-c="${esc(c)}" aria-pressed="${on&&!sub}">${esc(c==='All'?'All products':c)}<span>${c==='All'?C.length:CC[c]}</span></button>${ss.length>1?`<ul class="subl">${ss.map(([n,k])=>`<li><button type="button" data-sub="${esc(n)}" aria-pressed="${sub===n}">${esc(n)}<span>${k}</span></button></li>`).join('')}</ul>`:''}</li>`}).join('');
+}
+function drawFacets(){
+  const ss=cat!=='All'?subsOf(cat):[];
+  const pool=C.filter(p=>p.cat===cat&&(!sub||p.sub===sub)&&p.op);
+  const ops=Object.entries(count(pool.map(p=>p.op))).sort((a,b)=>a[0].localeCompare(b[0]));
+  $('#facets').innerHTML=(ss.length>1?`<div class="seg" role="group" aria-label="Type"><button type="button" data-sub="" aria-pressed="${!sub}">All ${esc(cat.toLowerCase())}</button>${ss.map(([n,k])=>`<button type="button" data-sub="${esc(n)}" aria-pressed="${sub===n}">${esc(n)} <span>${k}</span></button>`).join('')}</div>`:'')
+    +(ops.length>1?`<div class="seg seg-2" role="group" aria-label="Operation"><b>Operation</b><button type="button" data-op="" aria-pressed="${!op}">Any</button>${ops.map(([n,k])=>`<button type="button" data-op="${esc(n)}" aria-pressed="${op===n}">${esc(n)} <span>${k}</span></button>`).join('')}</div>`:'');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-sub],[data-op]');if(!b)return;
+  if(b.dataset.sub!==undefined){sub=b.dataset.sub;op=''}else op=b.dataset.op;drawSide();drawFacets();drawBrands();draw()});
+function brandsFor(){const pool=C.filter(p=>(cat==='All'||p.cat===cat)&&(!sub||p.sub===sub));return Object.entries(count(pool.map(p=>p.maker).filter(Boolean))).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
 function drawBrands(){
   const list=brandsFor();for(const b of [...brands])if(!list.some(([n])=>n===b))brands.delete(b);
   $('#sideBrands').innerHTML=list.map(([n,k])=>`<label><input type="checkbox" value="${esc(n)}"${brands.has(n)?' checked':''}>${esc(n)}<span>${k}</span></label>`).join('');
@@ -425,12 +457,12 @@ function drawBrands(){
 }
 function draw(){
   const ql=q.toLowerCase().split(/\s+/).filter(Boolean);
-  let L=C.filter(p=>(cat==='All'||p.cat===cat)&&(!brands.size||brands.has(p.maker))&&ql.every(w=>[p.name,p.cat,p.maker,p.model,p.line,p.summary].join(' ').toLowerCase().includes(w)));
+  let L=C.filter(p=>(cat==='All'||p.cat===cat)&&(!sub||p.sub===sub)&&(!op||p.op===op)&&(!brands.size||brands.has(p.maker))&&ql.every(w=>[p.name,p.cat,p.sub,p.op,p.nox,p.maker,p.model,p.line,p.summary].join(' ').toLowerCase().includes(w)));
   if(sort==='name')L=[...L].sort((a,b)=>a.name.localeCompare(b.name));
   if(sort==='maker')L=[...L].sort((a,b)=>a.maker.localeCompare(b.maker)||a.name.localeCompare(b.name));
-  $('#title').firstChild.nodeValue=q?`Results for “${q}”`:(cat==='All'?'All products':cat);
+  $('#title').firstChild.nodeValue=q?`Results for “${q}”`:(sub||(cat==='All'?'All products':cat));
   $('#count').textContent=L.length+(L.length===1?' product':' products');
-  const chips=[...(cat!=='All'?[['c',cat]]:[]),...[...brands].map(b=>['b',b]),...(q?[['q','“'+q+'”']]:[])];
+  const chips=[...(cat!=='All'?[['c',cat]]:[]),...(sub?[['s',sub]]:[]),...(op?[['o',op]]:[]),...[...brands].map(b=>['b',b]),...(q?[['q','“'+q+'”']]:[])];
   $('#chips').innerHTML=chips.map(([t,v])=>`<button class="chip" type="button" data-chip="${t}" data-v="${esc(v)}">${esc(v)} <span aria-hidden="true">✕</span><span class="sr">Remove filter</span></button>`).join('')+(chips.length>1?'<button class="chip" type="button" data-chip="all">Clear all</button>':'');
   $('#grid').innerHTML=L.length?L.map(p=>`<article class="card" data-s="${p.slug}">
     <button class="ci" type="button" data-open aria-label="Details: ${esc(p.name)}"><img src="${p.img}" alt="" loading="lazy" decoding="async"></button>
@@ -438,7 +470,7 @@ function draw(){
     <div class="act">${qtyHTML(order[p.slug]||1)}<button class="btn btn-go add${order[p.slug]?' in':''}" type="button" data-add>${order[p.slug]?'In your list ✓':'Add to order'}</button></div></div></article>`).join('')
     :`<div class="empty" style="grid-column:1/-1"><b>No products match.</b>Try another word, or <a href="#" data-ask>ask us for the part</a> and we'll source it.</div>`;
 }
-function setCat(c){cat=c;$$('[data-c]').forEach(b=>b.matches('button')&&b.setAttribute('aria-pressed',b.dataset.c===c));drawBrands();draw()}
+function setCat(c){cat=c;sub='';op='';$$('#cats [data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));drawSide();drawFacets();drawBrands();draw()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;if(b.matches('a'))e.preventDefault();setCat(b.dataset.c);
   const r=$('#shop').getBoundingClientRect().top-$('.top').offsetHeight;if(r>innerHeight*.35||r<-8)scrollTo({top:r+scrollY-8,behavior:'smooth'})});
 $('#sideBrands').addEventListener('change',e=>{const i=e.target;i.checked?brands.add(i.value):brands.delete(i.value);drawBrands();draw()});
@@ -446,7 +478,7 @@ $('#brandM').addEventListener('change',e=>{brands=new Set(e.target.value?[e.targ
 $('#sort').addEventListener('change',e=>{sort=e.target.value;draw()});
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-chip]');if(!b)return;const t=b.dataset.chip;
   if(t==='c'||t==='all'){if(t==='all'){brands.clear();setQ('')}setCat('All');return}
-  if(t==='b')brands.delete(b.dataset.v);if(t==='q')setQ('');drawBrands();draw()});
+  if(t==='b')brands.delete(b.dataset.v);if(t==='q')setQ('');if(t==='s'){sub='';op=''}if(t==='o')op='';drawSide();drawFacets();drawBrands();draw()});
 let qt;function setQ(v){q=v.trim();$('#q').value=v;$('#findBox').classList.toggle('has',!!v)}
 $('#q').addEventListener('input',e=>{setQ(e.target.value);clearTimeout(qt);qt=setTimeout(draw,120)});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();draw();const t=$('#shop').getBoundingClientRect().top+scrollY-$('.top').offsetHeight-8;if(scrollY<t)scrollTo({top:t,behavior:'smooth'})}});
@@ -471,6 +503,9 @@ function openSheet(s){const p=by[s];if(!p)return;cur=s;
   $('#shImg').src=p.img;$('#shImg').alt=p.name;$('#shCat').textContent=[p.maker,p.cat].filter(Boolean).join(' · ');$('#shName').textContent=p.name;
   $('#shModel').textContent=[p.model,p.line].filter(Boolean).join(' · ');$('#shSum').textContent=p.summary||'';
   $('#shSpecs').innerHTML=Object.entries(p.specs||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+  $('#shDocs').innerHTML=`<a class="doc" href="datasheet.html#${s}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Technical sheet (print or PDF)</a>`
+    +(p.pdf?`<a class="doc" href="${esc(p.pdf)}" target="_blank" rel="noopener">${esc(p.maker||'Maker')} datasheet ↗</a>`:'')
+    +(p.page?`<a class="doc" href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.maker||'Maker')} product page ↗</a>`:'');
   $('#shQty').value=order[s]||1;const a=$('#shAdd');a.textContent=order[s]?'Update order list':'Add to order list';
   if(!sheet.open)sheet.showModal();sheet.scrollTop=0;history.replaceState(null,'','#p/'+s)}
 $('#shAdd').onclick=()=>{add(cur,$('#shQty').value);sheet.close()};
@@ -523,8 +558,8 @@ $('#of').addEventListener('submit',async e=>{e.preventDefault();const err=$('#oE
 /* ---- boot ---- */
 fetch('catalogue.json').then(r=>r.json()).then(d=>{C=d;by=Object.fromEntries(C.map(p=>[p.slug,p]));
   for(const k of Object.keys(order))if(!by[k])delete order[k];saveOrder();
-  setup();drawBrands();draw();
-  const m=location.hash.match(/^#p\/([\w-]+)/);if(m&&by[m[1]])openSheet(m[1]);
+  setup();drawFacets();drawBrands();draw();
+  const hp=()=>{const m=location.hash.match(/^#p\/([\w-]+)/);if(m&&by[m[1]])openSheet(m[1])};hp();addEventListener('hashchange',hp);
 }).catch(()=>{$('#grid').innerHTML='<div class="empty" style="grid-column:1/-1"><b>The catalogue did not load.</b>Please refresh the page, or call +974 7766 5980.</div>'});
 })();
 </script>

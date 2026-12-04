@@ -18,6 +18,9 @@ over = {}
 oj = os.path.join(R, 'raw/catalogue/overrides.json')
 if os.path.exists(oj): over = json.load(open(oj, encoding='utf-8'))
 MAKERS = {'Unical AG': 'Unical', 'KLINGER': 'Klinger', 'GESTRA': 'Gestra'}
+sheets = {}
+dj = os.path.join(R, 'raw/catalogue/datasheets.json')
+if os.path.exists(dj): sheets = json.load(open(dj, encoding='utf-8'))
 out = []
 for r in rows:
     s = r['slug']; o = info.get(s, {}); ov = over.get(s, {})
@@ -30,6 +33,26 @@ for r in rows:
     specs.update(ov.get('specs', {}))
     specs = {(k[0].upper() + k[1:]).replace('_', ' '): v for k, v in specs.items() if v}
     out.append(dict(slug=s, cat=r['cat'], name=name, line=ov.get('line', ''), maker=MAKERS.get(ov.get('maker', o.get('maker', '')), ov.get('maker', o.get('maker', ''))),
-                    model=ov.get('model', o.get('model', '')), summary=ov.get('summary', o.get('summary', '')), specs=specs, img=img))
+                    model=ov.get('model', o.get('model', '')), summary=ov.get('summary', o.get('summary', '')), specs=specs, img=img,
+                    sub=ov.get('sub', ''), op=ov.get('op', ''), nox=ov.get('nox', ''),
+                    page=ov.get('page', o.get('page_url', '') if str(o.get('page_url', '')).startswith('http') else ''),
+                    pdf=ov.get('pdf', sheets.get(s, ''))))
+
+# Riello range (raw/catalogue/riello/riello.json), one product per Riello product page
+FUEL_SUB = {'Gas': 'Gas burners', 'Light oil': 'Light oil burners', 'Heavy oil': 'Heavy oil burners', 'Dual fuel': 'Dual fuel burners'}
+rj = os.path.join(R, 'raw/catalogue/riello/riello.json')
+if os.path.exists(rj):
+    for o in json.load(open(rj, encoding='utf-8')):
+        s = o['slug']; ov = over.get(s, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        specs = {k: v for k, v in (o.get('specs') or {}).items() if v and k not in ov.get('drop', [])}
+        specs.update(ov.get('specs', {}))
+        line = ov.get('line') or ' · '.join(x for x in [o.get('firing_kw', '').replace(' kW', '') + ' kW' if o.get('firing_kw') else '', o.get('operation', '')] if x)
+        out.append(dict(slug=s, cat='Burners', name=ov.get('name') or o['name'], line=line, maker='Riello',
+                        model=ov.get('model') or o.get('series', ''), summary=ov.get('summary') or o.get('summary', ''), specs=specs, img=img,
+                        sub=ov.get('sub') or FUEL_SUB.get(o.get('fuel', ''), 'Other burners'), op=ov.get('op') or o.get('operation', ''),
+                        nox=ov.get('nox') or o.get('low_nox', ''), page=o.get('page_url', ''), pdf=ov.get('pdf') or o.get('datasheet_url', '')))
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'products')

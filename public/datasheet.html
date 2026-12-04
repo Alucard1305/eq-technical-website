@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Technical sheet · EQ Technical</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0d10;--mut:#5b6068;--line:#e3e4e8;--soft:#f5f5f7;--g:#94c23c;--gd:#3f6a0a;--bar:#161617}
+*{box-sizing:border-box}
+body{margin:0;background:#e9eaee;color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.tools{position:sticky;top:0;z-index:5;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:12px 16px;background:var(--bar)}
+.tools a,.tools button{font:600 14px Inter,sans-serif;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;text-decoration:none}
+.tools .pr{background:var(--g);color:var(--ink)}
+.tools .bk{background:#2a2a2d;color:#fff}
+.page{width:210mm;max-width:calc(100% - 32px);min-height:297mm;margin:24px auto;background:#fff;padding:14mm 14mm 12mm;display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(0,0,0,.12)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:10px;border-bottom:3px solid var(--g)}
+.hd img{height:44px;width:auto}
+.hd .t{text-align:right;font-size:12px;color:var(--mut);line-height:1.4}
+.hd .t b{display:block;color:var(--ink);font-size:16px;letter-spacing:.02em;text-transform:uppercase}
+.top{display:grid;grid-template-columns:1fr 1.1fr;gap:22px;margin-top:20px;align-items:start}
+.ph{position:relative;aspect-ratio:1/1;background:var(--soft);border-radius:14px}
+.ph img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain}
+.cat{font-size:12px;font-weight:600;color:var(--gd);text-transform:uppercase;letter-spacing:.06em}
+h1{font-size:26px;line-height:1.15;margin:6px 0 8px;letter-spacing:-.01em}
+.mm{font-size:14px;color:var(--mut);margin:0 0 12px}
+.mm b{color:var(--ink)}
+.sum{margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;font-weight:600;background:#eef5e0;color:var(--gd);border-radius:999px;padding:4px 10px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:26px 0 8px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{width:34%;font-weight:600;background:var(--soft)}
+.links{margin:0;padding-left:18px}
+.links a{color:var(--gd);word-break:break-all}
+.note{font-size:12px;color:var(--mut);margin-top:14px}
+.ft{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
+.ft b{color:var(--ink)}
+.err{text-align:center;padding:80px 20px}
+@media (max-width:640px){.page{padding:20px 16px;min-height:0}.top{grid-template-columns:1fr}.hd img{height:34px}h1{font-size:22px}th{width:42%}}
+@page{size:A4;margin:0}
+@media print{body{background:#fff}.tools{display:none}.page{margin:0;box-shadow:none;max-width:none;width:210mm;min-height:297mm}.ph{-webkit-print-color-adjust:exact;print-color-adjust:exact}th,.tags span,.hd{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="tools"><a class="bk" id="back" href="./#catalogue">← Back to catalogue</a><button class="pr" onclick="print()">Print / Save as PDF</button></div>
+<main class="page" id="pg"><p class="err">Loading…</p></main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function go(){
+  const pg=document.getElementById('pg');
+  const slug=decodeURIComponent(location.hash.slice(1));
+  let C=[];
+  try{C=await (await fetch('catalogue.json',{cache:'no-cache'})).json()}catch(e){}
+  const p=C.find(x=>x.slug===slug);
+  if(!p){pg.innerHTML='<p class="err">Product not found. <a href="./#catalogue">Open the catalogue</a></p>';return}
+  document.title=p.name+' · Technical sheet · EQ Technical';
+  document.getElementById('back').href='./#p/'+encodeURIComponent(p.slug);
+  const rows=Object.entries(p.specs||{}).map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('');
+  const tags=[p.sub,p.op,p.nox].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join('');
+  const links=[p.pdf&&`<li>${esc(p.maker||'Manufacturer')} datasheet: <a href="${esc(p.pdf)}">${esc(p.pdf)}</a></li>`,
+               p.page&&`<li>${esc(p.maker||'Manufacturer')} product page: <a href="${esc(p.page)}">${esc(p.page)}</a></li>`].filter(Boolean).join('');
+  const d=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  pg.innerHTML=`
+  <header class="hd"><img src="a/logo-full.webp" alt="EQ Technical"><div class="t"><b>Technical sheet</b>Ref. ${esc(p.slug.toUpperCase())} · ${d}</div></header>
+  <section class="top">
+    <div class="ph"><img src="${esc(p.img)}" alt="${esc(p.name)}"></div>
+    <div>
+      <div class="cat">${esc(p.cat)}${p.sub?' · '+esc(p.sub):''}</div>
+      <h1>${esc(p.name)}</h1>
+      <p class="mm">${p.maker?'Manufacturer: <b>'+esc(p.maker)+'</b>':''}${p.maker&&p.model?' · ':''}${p.model?'Model: <b>'+esc(p.model)+'</b>':''}</p>
+      ${p.line?`<p class="mm">${esc(p.line)}</p>`:''}
+      ${p.summary?`<p class="sum">${esc(p.summary)}</p>`:''}
+      ${tags?`<div class="tags">${tags}</div>`:''}
+    </div>
+  </section>
+  ${rows?`<h2>Technical data</h2><table>${rows}</table>`:''}
+  ${links?`<h2>Manufacturer documents</h2><ul class="links">${links}</ul>`:''}
+  <p class="note">Data from the manufacturer's published documentation. Exact model, rating and options are confirmed with your quotation.</p>
+  <footer class="ft"><div><b>EQ Technical Maintenance Trading and Contracting W.L.L.</b><br>Office 51, Mamoura Plaza, Doha, Qatar · CR 251720</div><div style="text-align:right">+974 7766 5980<br>info@eq-technical.com</div></footer>`;
+}
+go();addEventListener('hashchange',go);
+</script>
+</body>
+</html>
