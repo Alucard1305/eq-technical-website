@@ -20,7 +20,7 @@ npm run deploy
 
 ## Make the quote form send email
 
-1. **Turnstile**: in the Cloudflare dashboard, Turnstile, either add `eq-technical-website.pages.dev` (and later the real domain) to the existing widget, or add a new widget. Put its **site key** in `public/index.html` in place of `1x00000000000000000000AA`.
+1. **Turnstile**: in the Cloudflare dashboard, Turnstile, either add `eq-technical-website.pages.dev` (and later the real domain) to the existing widget, or add a new widget. Put its **site key** in `public/index.html` (done: `0x4AAAAAAGftTbzt6mLgOnao`).
 2. **Resend**: add and verify the domain mail will be sent from (for example `eq-technical.com`) by adding the DNS records Resend shows. Until then you can send from the already verified `eq-cooling.net`.
 3. **Settings**: Workers & Pages, eq-technical-website, Settings, Variables and Secrets, Production:
    - `RESEND_API_KEY` (Secret)
