@@ -293,5 +293,291 @@
       "Installation": "Outdoor, galvanised and powder-coated casing"
     },
     "summary": "Large DC inverter heat pump with two refrigerant circuits for heating, cooling and DHW in commercial plants. Units of about 115 kW can be cascaded for outputs up to around 800 kW."
+  },
+  {
+    "slug": "d-single",
+    "maker": "Cordivari",
+    "model": "BOLLY 1 ST FB",
+    "page_url": "https://www.cordivari.it/en/prodotto/bolly-1-st-fb/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-gallery-bolly-1-st-w-FB.jpg",
+    "specs": {
+      "Type": "DHW calorifier with 1 fixed heat exchanger",
+      "Capacity": "150–1500 L",
+      "Material": "Mild steel, Polywarm® coated (EN 16421)",
+      "Max pressure (tank)": "10 bar (150–800 L)",
+      "Max temperature (tank)": "90 °C",
+      "Coil": "12 bar / 110 °C",
+      "Insulation": "Polyurethane hard foam or NOFIRE® fleece (B-s2d0)",
+      "Protection": "Magnesium anode",
+      "Warranty": "5 years"
+    },
+    "summary": "Single-coil domestic hot water cylinder with front/back aligned connections for quick installation. Polywarm-coated steel, 150 to 1500 litres, with optional electric immersion heater."
+  },
+  {
+    "slug": "d-double",
+    "maker": "Cordivari",
+    "model": "BOLLY 2 ST FB",
+    "page_url": "https://www.cordivari.it/en/prodotto/bolly-2-st-fb/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-GALLERY-Bolly-2-ST-FB-scaled.jpg",
+    "specs": {
+      "Type": "DHW calorifier with 2 fixed heat exchangers",
+      "Capacity": "150–1500 L",
+      "Material": "Mild steel, Polywarm® coated (EN 16421)",
+      "Insulation": "Polyurethane hard foam or NOFIRE® fleece (B-s2d0)",
+      "Protection": "Magnesium anode",
+      "Warranty": "5 years"
+    },
+    "summary": "Twin-coil hot water cylinder that combines two heat sources, for example a boiler and solar panels. Polywarm-coated steel, 150 to 1500 litres."
+  },
+  {
+    "slug": "d-alt",
+    "maker": "Cordivari",
+    "model": "ECO-COMBI 2",
+    "page_url": "https://www.cordivari.it/en/prodotto/eco-combi-2/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-GALLERY-eco-combi-2-a.jpg",
+    "specs": {
+      "Type": "Multi-energy buffer with stainless 316L corrugated DHW coil and 1 fixed heat exchanger",
+      "Buffer": "4 bar / 99 °C",
+      "DHW coil": "6 bar",
+      "Fixed exchanger": "12 bar / 110 °C",
+      "Application": "Heating storage plus rapid DHW production from boilers, biomass, solar and heat pumps",
+      "Warranty": "5 years"
+    },
+    "summary": "Combined buffer tank that stores heating water from several energy sources and makes hot water instantly through a stainless steel coil. Suited to solar, biomass and heat pump systems."
+  },
+  {
+    "slug": "d-flange",
+    "maker": "Cordivari",
+    "model": "EXTRA 1 PLUS",
+    "page_url": "https://www.cordivari.it/en/prodotto/extra-1-plus/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-GALLERY-extra-1-plus-a.jpg",
+    "specs": {
+      "Type": "DHW calorifier with 1 extractable finned copper heat exchanger",
+      "Capacity": "200–5000 L",
+      "Max pressure (tank)": "8 bar (200–1000 L), 6 bar (1500–5000 L)",
+      "Max temperature (tank)": "90 °C",
+      "Coil": "12 bar / 110 °C",
+      "Material": "Mild steel, Polywarm® coated",
+      "Protection": "Magnesium anode (2 above 1500 L)",
+      "Warranty": "5 years"
+    },
+    "summary": "Large hot water cylinder with a removable flanged copper coil for easy cleaning and replacement. Available from 200 to 5000 litres."
+  },
+  {
+    "slug": "t-storage",
+    "maker": "Cordivari",
+    "model": "VASO STORAGE 1",
+    "page_url": "https://www.cordivari.it/en/prodotto/vaso-storage-1/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-GALLERY-vaso-storage-1-a.jpg",
+    "specs": {
+      "Type": "DHW storage tank with 1 blind flange",
+      "Capacity": "200–5000 L",
+      "Max pressure": "8 bar (200–1000 L), 6 bar (1500–5000 L)",
+      "Max temperature": "90 °C",
+      "Material": "Mild steel, Polywarm® coated",
+      "Second image": "Storage tank galvanized Z SC OR (horizontal cold water tank)"
+    },
+    "summary": "Insulated hot water storage tank for adding volume to a plant, 200 to 5000 litres. Horizontal galvanised tanks are also available for pressurised cold water storage."
+  },
+  {
+    "slug": "t-buffer",
+    "maker": "Cordivari",
+    "model": "PUFFER 1",
+    "page_url": "https://www.cordivari.it/en/prodotto/puffer-1/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-GALLERY-puffer-1-a.jpg",
+    "specs": {
+      "Type": "Heating water buffer tank with 1 fixed heat exchanger",
+      "Capacity": "300–2000 L",
+      "Max pressure (tank)": "4 bar",
+      "Max temperature (tank)": "99 °C",
+      "Coil": "12 bar / 110 °C, 1.0–4.6 m²",
+      "Energy class": "B–C",
+      "Warranty": "5 years"
+    },
+    "summary": "Buffer tank that stores heating water from biomass, heat pumps or solar to smooth out supply and demand. 300 to 2000 litres with one solar coil."
+  },
+  {
+    "slug": "d-tank",
+    "maker": "Unical AG",
+    "model": "BKm",
+    "page_url": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/1658/bkm",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X1658foto1-1X_bkm-bollitore-boiler-unical.jpg",
+    "specs": {
+      "Type": "Pre-assembled solar DHW cylinder",
+      "Capacity": "200, 300, 500 L",
+      "Coils": "Double coil (solar + boiler back-up)",
+      "Lining": "Double glass lining at 860 °C, magnesium anode",
+      "Insulation": "50 mm polyurethane foam",
+      "Supplied with": "Solar circulation group, digital solar controller, flow/return thermometers, solar expansion vessel kit, electric heater connection"
+    },
+    "summary": "Orange twin-coil solar cylinder supplied pre-assembled with pump station, controller and expansion vessel. Cuts installation time for 200 to 500 litre solar hot water systems."
+  },
+  {
+    "slug": "s-unical",
+    "maker": "Unical AG",
+    "model": "L SUN (natural circulation)",
+    "page_url": "https://www.unicalboiler.com/products/solar-heat-system-5508/natural-circulation/2714/l-sun-300",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X1658allegatoDEPLIANT1-1X_gamma-solare_05-2026.pdf (pages 17 and 19)",
+    "specs": {
+      "Type": "Thermosyphon (natural circulation) solar kit",
+      "Tank": "150, 200 or 300 L",
+      "Collectors": "1.90 m² (150), 2.4 m² (200); 300 version with L SUN collectors of 2.6 m²",
+      "Supplied with": "Mounting frames, antifreeze liquid, 1.2 kW electric heater (300 version)"
+    },
+    "summary": "Complete thermosyphon solar water heater with roof-mounted tank and flat collectors, no pump needed. Available in 150, 200 and 300 litre versions."
+  },
+  {
+    "slug": "s-collector",
+    "maker": "Unical AG",
+    "model": "SUNs flat plate collector",
+    "page_url": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/817/suns",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X817foto1-1X_suns-sistema-circolazione-forzata-forced-circulation-system-unical.jpg",
+    "specs": {
+      "Type": "Glazed flat plate solar collector",
+      "Gross area": "2.6 m²",
+      "Absorber": "Full-plate aluminium, highly selective coating",
+      "Use": "Forced circulation solar systems"
+    },
+    "summary": "Glazed flat plate collector with a full aluminium absorber and highly selective coating. Used in forced-circulation systems for hot water and heating support."
+  },
+  {
+    "slug": "s-tanks",
+    "maker": "Unical AG",
+    "model": "BISER",
+    "page_url": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/246/biser",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X246foto1-1X_biser-2-bollitore-boiler-unical.jpg",
+    "specs": {
+      "Type": "Solar DHW storage tank",
+      "Capacity": "200, 300, 500, 800, 1000, 1500, 2000 L",
+      "Coils": "Double coil (solar panel + auxiliary boiler)",
+      "Lining": "Double glass lining at 860 °C"
+    },
+    "summary": "Twin-coil solar storage tanks from 200 to 2000 litres, heated by solar collectors with boiler back-up. Glass-lined for long life in drinking water use."
+  },
+  {
+    "slug": "s-thermo",
+    "maker": "Cordivari",
+    "model": "FAVIGNANA SYSTEM",
+    "page_url": "https://www.cordivari.it/en/prodotto/favignana-system/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2023/09/1280x900-gallery-SOLARE-favignana_.jpg",
+    "specs": {
+      "Type": "Natural circulation (thermosyphon) solar water heater",
+      "Collector": "Evacuated borosilicate double tubes, heat pipe, CPC reflector",
+      "Tank": "150–200 L, mild steel with Polywarm® coating",
+      "Heat exchange": "Direct heat-pipe exchanger",
+      "Impact test": "EN 12976 / ISO 9806",
+      "Protection": "Magnesium anode",
+      "Warranty": "5 years"
+    },
+    "summary": "Thermosyphon solar water heater with evacuated heat-pipe tubes that keep working in cold, cloudy weather. No pump or controller needed; 150 to 200 litre tank."
+  },
+  {
+    "slug": "s-system",
+    "maker": "Cordivari",
+    "model": "Solar thermal system BOLLY 2 XL CVT",
+    "page_url": "https://www.cordivari.it/en/prodotto/solar-thermal-system-bolly-2-xl-cvt/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-gallery-SOLARE-sistema-b2-xl-cvt-scaled.jpg",
+    "specs": {
+      "Type": "Forced circulation solar DHW system",
+      "Collectors": "CVT evacuated tube, Sydney-type heat pipe, PVD selective coating, CPC mirror",
+      "Cylinder": "BOLLY 2 XL, double extra-large fixed coils, carbon steel or 316L stainless",
+      "Standards": "EN 12975 / ISO 9806, EN 12897",
+      "Back-up": "Prepared for electric heater; suits heat pump integration"
+    },
+    "summary": "Pumped solar hot water system pairing evacuated tube collectors with a twin-coil cylinder. Works well alongside a heat pump or boiler for year-round hot water."
+  },
+  {
+    "slug": "w-gas-cond",
+    "maker": "A. O. Smith",
+    "model": "Cyclone Xi BTXL-100",
+    "page_url": "https://www.hotwater.com/products/condensing-top-fired-water-heater-cyclone-xi-power-direct-vent/btxl-100-300/100305456.html",
+    "image_url": "https://www.hotwater.com/on/demandware.static/-/Sites-hotwater-master-catalog/default/dw790eee9c/10001/AOSmith_Cyclone_Xi_75_Gallon.jpg",
+    "specs": {
+      "Type": "Power direct vent condensing commercial gas water heater, modulating burner",
+      "Storage": "75 US gal (approx. 280 L)",
+      "Thermal efficiency": "96%",
+      "Recovery": "115 US gal/h at 100 °F rise (approx. 435 L/h at 56 K)",
+      "Max temperature": "181 °F (83 °C)",
+      "Heat exchanger": "Spiral (helical) condensing coil",
+      "Certification": "ENERGY STAR"
+    },
+    "summary": "Fully condensing commercial gas water heater with a modulating burner and 96% thermal efficiency. Direct-vent design allows flexible installation in plant rooms and kitchens."
+  },
+  {
+    "slug": "w-pilot",
+    "maker": "A. O. Smith",
+    "model": "ProLine High Recovery Conservationist BT-80",
+    "page_url": "https://www.hotwater.com/products/high-recovery-conservationist/bt-80-401/100280066.html",
+    "image_url": "https://www.hotwater.com/on/demandware.static/-/Sites-hotwater-master-catalog/default/dwef153464/10003/Smith_ProLine_High_Recovery_Atmospheric_Vent_BT_80_Gas_Water_Heater.jpg",
+    "specs": {
+      "Type": "Atmospheric vent commercial gas water heater with standing pilot",
+      "Storage": "74 US gal (approx. 280 L)",
+      "Recovery": "73 US gal/h at 100 °F rise (approx. 276 L/h at 56 K)",
+      "Thermal efficiency": "80%",
+      "Ignition": "Standing pilot, push-button piezo ignitor",
+      "Burner": "Green Choice low-NOx",
+      "Tank": "Blue Diamond glass lining"
+    },
+    "summary": "Simple atmospheric gas water heater with a standing pilot flame and no electrical supply needed. Reliable high-recovery hot water for commercial use."
+  },
+  {
+    "slug": "w-gas",
+    "maker": "A. O. Smith",
+    "model": "Master-Fit BTL-199 Ultra Low NOx",
+    "page_url": "https://www.hotwater.com/products/BTL-199-SG200.html",
+    "image_url": "https://www.hotwater.com/on/demandware.static/-/Sites-hotwater-master-catalog/default/dw355cdb40/10001/AOSmith_Master_Fit_BTL_Ultra_Low_NOx.jpg",
+    "specs": {
+      "Type": "Commercial gas water heater, fan-assisted ultra low NOx burner",
+      "Storage": "100 US gal (approx. 380 L)",
+      "Venting": "Category I, standard double-wall B vent",
+      "Emissions": "Complies with SCAQMD Rule 1146.2"
+    },
+    "summary": "Heavy-duty commercial gas water heater with a premix ultra low NOx burner and conventional B-vent flue. Suited to hotels, kitchens and laundries."
+  },
+  {
+    "slug": "w-electric",
+    "maker": "A. O. Smith",
+    "model": "Gold Series DRE-80",
+    "page_url": "https://www.hotwater.com/products/surface-thermostat-gold-series/dre-80-100/100121773.html",
+    "image_url": "https://www.hotwater.com/on/demandware.static/-/Sites-hotwater-master-catalog/default/dw39554fd3/10001/AOSmith_Gold_Series.jpg",
+    "specs": {
+      "Type": "Commercial electric storage water heater",
+      "Storage": "80 US gal (approx. 300 L); range DRE-52/80/120",
+      "Power": "12.3–54 kW depending on element configuration",
+      "Elements": "Incoloy-sheathed, fused, individually thermostat-controlled",
+      "Standard": "ASHRAE/IES 90.1; ASME version DRE-80A"
+    },
+    "summary": "Commercial electric water heater with multiple heavy-duty Incoloy elements for fast recovery. Each element is fused and thermostat-controlled for safe, steady output."
+  },
+  {
+    "slug": "t-coil",
+    "maker": "Cordivari",
+    "model": "EXTRA 1 STEAM (extractable stainless steel tube bundle)",
+    "page_url": "https://www.cordivari.it/en/prodotto/extra-1-steam/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-GALLERY-extra-1-vapore-b.jpg",
+    "specs": {
+      "Type": "Calorifier with 1 extractable stainless steel heat exchanger (tube bundle) for steam",
+      "Capacity": "500–5000 L",
+      "Tank": "8 bar / 90 °C (500–1000 L), 6 bar (1500–5000 L)",
+      "Heat exchanger": "6 bar / 165 °C (steam side)",
+      "Material": "Mild steel, Polywarm® coated tank"
+    },
+    "summary": "Hot water calorifier fitted with a removable stainless steel tube bundle heated by steam. The bundle slides out through the flange for inspection or replacement. Photo is a cutaway showing the coil inside the tank."
+  },
+  {
+    "slug": "t-electric",
+    "maker": "Ariston",
+    "model": "PRO1 ECO",
+    "page_url": "https://www.ariston.com/it-it/prodotti/scaldacqua/elettrici/pro1-eco",
+    "image_url": "https://www.ariston.com/media_18950db73ed56e9313864d19f169f7370147eb9a2.png?width=2000&format=png&optimize=medium",
+    "specs": {
+      "Type": "Wall-mounted electric storage water heater",
+      "Capacity": "50, 80, 100, 120, 150 L",
+      "Energy class": "B (scale A+ to F)",
+      "Lining": "Titanium-enamelled tank, magnesium anode",
+      "Features": "Electronic temperature control with display, ECO EVO function, removable inspection flange, vertical or horizontal (H) mounting",
+      "Origin": "Made in Italy"
+    },
+    "summary": "Italian wall-mounted electric water heater with electronic temperature control and an energy-saving ECO mode. Sizes from 50 to 150 litres, vertical or horizontal."
   }
 ]
