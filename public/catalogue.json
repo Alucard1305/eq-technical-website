@@ -1,0 +1,1310 @@
+[
+{
+"slug": "b-3pass",
+"cat": "Boilers",
+"name": "Industrial 3-pass steam boiler",
+"line": "1,500–10,000 kg/h · 12–15 bar",
+"maker": "ICI Caldaie",
+"model": "EVOSTEAM",
+"summary": "Three-pass industrial steam boiler from 1.5 to 10 t/h at 12 or 15 bar, optimised for low-NOx burners. Can be configured for unattended operation for up to 24 or 72 hours.",
+"specs": {
+"Type": "Industrial three-pass steam boiler",
+"Steam output": "1500–10000 kg/h (13 models)",
+"Nominal power": "1020–6826 kW",
+"Design pressure": "12 or 15 bar",
+"Efficiency": ">90%",
+"Fuel": "Natural gas, LPG, diesel, naphtha; biogas, biomethane, biodiesel, syngas; H2-ready up to 100%",
+"Controls": "GSS electronic control; GSS24/GSS72 unattended operation"
+},
+"img": "a/cat/b-3pass.webp"
+},
+{
+"slug": "b-condensing",
+"cat": "Boilers",
+"name": "Condensing boiler",
+"line": "1,000–3,000 kW · >107% efficiency",
+"maker": "ICI Caldaie",
+"model": "GREENOx BT COND",
+"summary": "Three-pass hot water boiler with a built-in condensing coil at the rear, reaching over 107% efficiency. Covers 1 to 3 MW for large heating plants on gas.",
+"specs": {
+"Type": "Three-pass wet-back condensing boiler with rear BAX condensing coil",
+"Heat output": "1000–3000 kW",
+"Design pressure": "5 bar (higher on request)",
+"Max water temperature": "100 °C",
+"Efficiency": ">107% (on NCV)",
+"Fuel": "Gaseous fuels"
+},
+"img": "a/cat/b-condensing.webp"
+},
+{
+"slug": "b-water",
+"cat": "Boilers",
+"name": "Hot water boiler",
+"line": "3,000–20,000 kW · 6 bar",
+"maker": "ICI Caldaie",
+"model": "TNX",
+"summary": "Large three-pass hot water boiler for district and industrial heating, 3 to 20 MW at 6 bar. Fully automatic, with PLC control and optional economisers.",
+"specs": {
+"Type": "Three-pass wet-back hot water boiler",
+"Nominal power": "3000–20000 kW (TNX 3000–7000 kW, TNX EN 8000–20000 kW)",
+"Design pressure": "6 bar",
+"Operating temperature": "60–100 °C",
+"Max safety temperature": "110 °C",
+"Efficiency": ">92%",
+"Fuel": "Liquid or gaseous fuels"
+},
+"img": "a/cat/b-water.webp"
+},
+{
+"slug": "b-steam",
+"cat": "Boilers",
+"name": "Steam boiler",
+"line": "300–6,000 kg/h · 12 bar",
+"maker": "Unical AG",
+"model": "BAHR'12",
+"summary": "Reversed-flame fire-tube steam boiler producing 300 to 6000 kg/h at 12 bar. Supplied with control panel, safety accessories and feed-pump skid for automatic operation on gas or oil.",
+"specs": {
+"Type": "High-pressure steam boiler, reversed flame, wet back",
+"Steam output": "300–6000 kg/h",
+"Thermal output": "204–4089 kW",
+"Design pressure": "12 bar (higher on request)",
+"Efficiency": "90% (OR), 94% (HP), up to 96% (EC)",
+"Fuel": "Gas, diesel, fuel oil, biogas, biomethane, H2+CH4",
+"Models": "300, 400, 500, 600, 800, 1000, 1250, 1500, 1750, 2000, 2500, 3000, 3500, 4000, 5000, 6000",
+"Standard": "EN 12953-3, PED 2014/68/EU"
+},
+"img": "a/cat/b-steam.webp"
+},
+{
+"slug": "b-steam-2",
+"cat": "Boilers",
+"name": "Three-pass steam boiler",
+"line": "800–4,000 kg/h · 12 bar",
+"maker": "Unical AG",
+"model": "BAHR'12 3G",
+"summary": "Genuine three-pass monobloc steam boiler with a large evaporating chamber for dry, high-quality steam. Covers 800 to 4000 kg/h at 12 bar on gas or oil.",
+"specs": {
+"Type": "High-pressure monobloc steam boiler, genuine three-pass fire tube",
+"Steam output": "800–4000 kg/h",
+"Thermal output": "547–2728 kW",
+"Design pressure": "12 bar (higher on request)",
+"Efficiency": "90% (STD), 94% (HP), up to 96% (EC)",
+"Fuel": "Gas, diesel, fuel oil, biogas, biomethane, H2+CH4",
+"Models": "800, 1000, 1250, 1500, 1750, 2000, 2500, 3000, 3500, 4000"
+},
+"img": "a/cat/b-steam-2.webp"
+},
+{
+"slug": "b-monobloc",
+"cat": "Boilers",
+"name": "Industrial monobloc steam boiler",
+"line": "2,000–25,000 kg/h · 12 bar",
+"maker": "Unical AG",
+"model": "TRYPASS'",
+"summary": "Large industrial monobloc steam boiler with three genuine smoke passes and fully re-edged tube plates. Produces 2 to 25 t/h of steam at 12 bar.",
+"specs": {
+"Type": "High-pressure monobloc steam boiler, genuine three-pass, wet back",
+"Steam output": "2000–25000 kg/h",
+"Thermal output": "1328–16607 kW",
+"Design pressure": "12 bar (higher on request)",
+"Efficiency": "90%, up to 96% (EC version)",
+"Fuel": "Gas, diesel, biogas, biomethane, H2+CH4",
+"Models": "2000, 2500, 3000, 3500, 4000, 5000, 6000, 7000, 8000, 10000, 12000, 15000, 18000, 20000, 25000"
+},
+"img": "a/cat/b-monobloc.webp"
+},
+{
+"slug": "b-water-2",
+"cat": "Boilers",
+"name": "Three-pass hot water boiler",
+"line": "2,200–10,200 kW",
+"maker": "Unical AG",
+"model": "TERNOX 2S",
+"summary": "Three-pass steel hot water boiler for large heating plants, 2.2 to 10.2 MW. Works with forced-draught gas or oil burners and can be fitted with an economiser or condenser.",
+"specs": {
+"Type": "Steel pressurised genuine three-pass hot water boiler",
+"Thermal output": "2200–10200 kW",
+"Max design temperature": "104 °C",
+"Max safety temperature": "110 °C",
+"Fuel": "Natural gas, LPG, light oil, heavy fuel oil, biogas, biomethane, H2+CH4 (forced-draught burner)",
+"Options": "Low NOx version, economiser, condenser"
+},
+"img": "a/cat/b-water-2.webp"
+},
+{
+"slug": "b-container",
+"cat": "Boilers",
+"name": "Containerized steam boiler",
+"line": "1–6 t/h · built in Doha",
+"maker": "EQ Technical",
+"model": "Containerized steam boiler",
+"summary": "Complete steam plant built into a shipping container by EQ Technical in Doha: boiler, burner, feed water and controls, ready to connect.",
+"specs": {
+"Steam output": "1–6 t/h"
+},
+"img": "a/c-3d.webp"
+},
+{
+"slug": "e-modular-8",
+"cat": "Electric steam",
+"name": "Modular electric steam generator",
+"line": "40–320 kg/h · up to 7.5 bar",
+"maker": "Unical AG",
+"model": "StEM",
+"summary": "Fully automatic electric steam generator built from stackable modules, from 40 to 320 kg/h. No combustion, no flue, 99% efficiency and steam within minutes.",
+"specs": {
+"Type": "Instantaneous modular electric steam generator",
+"Steam output": "40–320 kg/h",
+"Electrical output": "30–240 kW",
+"Design pressure": "9.0 bar",
+"Working pressure": "up to 7.5 bar",
+"Temperature": "up to 175 °C",
+"Efficiency": "99%",
+"Models": "40, 80, 160, 240, 320 (stackable modules)"
+},
+"img": "a/cat/e-modular-8.webp"
+},
+{
+"slug": "e-modular-5",
+"cat": "Electric steam",
+"name": "Electric steam generator",
+"line": "20–250 kg/h · 5 bar",
+"maker": "Unical AG",
+"model": "EL7",
+"summary": "Compact electric steam generator in a white cabinet, producing 20 to 250 kg/h at 5 bar. Suited to laundries, kitchens, hospitals and process lines without a flue.",
+"specs": {
+"Type": "Instantaneous electric steam generator",
+"Steam output": "20–250 kg/h",
+"Electrical output": "16–180 kW",
+"Working pressure": "5.0 bar (up to 8.5 bar on request)",
+"Working temperature": "170 °C",
+"Efficiency": "99%",
+"Models": "20, 30, 80, 160, 250"
+},
+"img": "a/cat/e-modular-5.webp"
+},
+{
+"slug": "x-condenser",
+"cat": "Heat exchangers",
+"name": "Steam / water condenser",
+"line": "10 kW – 2 MW",
+"maker": "Wieland Onda",
+"model": "Shell and tube condenser C series",
+"summary": "Italian shell and tube condenser for water-cooled condensing and heat recovery duties. Standard units cover 10 kW to 2 MW.",
+"specs": {
+"Type": "Water-cooled shell and tube condenser",
+"Heat capacity": "10 kW – 2 MW (standard conditions)",
+"Applications": "Refrigerant condensing in air conditioning and refrigeration plants, heat recovery",
+"Origin": "Italy"
+},
+"img": "a/cat/x-condenser.webp"
+},
+{
+"slug": "x-water",
+"cat": "Heat exchangers",
+"name": "Shell-and-tube heat exchanger",
+"line": "Liquids and gases",
+"maker": "Alfa Laval",
+"model": "Aalborg MX shell-and-tube heat exchanger",
+"summary": "Compact shell-and-tube heat exchanger for heating or cooling water and process liquids. Turbulent flow on both sides keeps it efficient and limits fouling.",
+"specs": {
+"Type": "Shell-and-tube heat exchanger, single or two-phase",
+"Media": "Liquids or gases, viscous or non-viscous",
+"Features": "Baffle plates, finned or corrugated tubes for turbulent flow; horizontal or vertical mounting"
+},
+"img": "a/cat/x-water.webp"
+},
+{
+"slug": "x-oilgas",
+"cat": "Heat exchangers",
+"name": "Oil & gas heat exchanger",
+"line": "Up to 100 bar",
+"maker": "Wieland Onda",
+"model": "Special heat exchangers",
+"summary": "Engineered-to-order shell and tube exchangers in exotic alloys for demanding process duties such as oil and gas. Rated up to 100 bar and 250 °C.",
+"specs": {
+"Type": "Custom-designed shell and tube heat exchanger",
+"Materials": "Titanium, cupronickel, superduplex, copper, stainless steel, carbon steel",
+"Pressure": "up to 100 bar",
+"Temperature": "-57 °C to 250 °C",
+"Dimensions": "Diameter up to 2000 mm, length up to 10000 mm",
+"Weight": "up to 20000 kg",
+"Testing": "Third-party certification on request"
+},
+"img": "a/cat/x-oilgas.webp"
+},
+{
+"slug": "x-whr",
+"cat": "Heat exchangers",
+"name": "Waste heat recovery unit",
+"line": "Flue gas condensing",
+"maker": "ICI Caldaie",
+"model": "BAX condensing heat recovery unit",
+"summary": "Stainless steel recuperator fitted after the boiler flue outlet to recover sensible and latent heat from exhaust gases. Raises plant efficiency on gas-fired boilers.",
+"specs": {
+"Type": "Flue gas condensing heat recovery unit",
+"Material": "AISI 316 Ti stainless steel",
+"Fuel": "Boilers on natural gas or LPG only",
+"Condensing": "When system return temperature is below 57 °C",
+"Connection": "Hydraulically in series with the boiler, after the flue gas outlet"
+},
+"img": "a/cat/x-whr.webp"
+},
+{
+"slug": "h-aw-12",
+"cat": "Heat pumps",
+"name": "Air–water heat pump",
+"line": "6.5–12.2 kW · A+++",
+"maker": "Unical AG",
+"model": "HP_QOR",
+"summary": "Compact monobloc heat pump for heating, cooling and hot water, from 6.5 to 12.2 kW. A+++ rated with a COP up to 5.3 and operation down to -25 °C.",
+"specs": {
+"Type": "Monobloc full-inverter air-to-water heat pump",
+"Heating capacity": "6.5–12.2 kW (3 models: 60, 90, 120)",
+"Cooling capacity": "6.5–12.2 kW",
+"COP": "up to 5.30",
+"EER": "up to 5.10",
+"Energy class": "A+++",
+"Flow temperature": "up to 65 °C (60 °C guaranteed down to -15 °C outside)",
+"Refrigerant": "R32",
+"Power supply": "220–240 V / 1 / 50 Hz"
+},
+"img": "a/cat/h-aw-12.webp"
+},
+{
+"slug": "h-aw-18",
+"cat": "Heat pumps",
+"name": "Air–water heat pump",
+"line": "6.1–17.9 kW · A+++",
+"maker": "Unical AG",
+"model": "HP_OWER ONE R",
+"summary": "Seven-model monobloc heat pump range for heating, cooling and hot water from about 6 to 18 kW. Up to seven units can run in cascade.",
+"specs": {
+"Type": "Monobloc full-inverter air-to-water heat pump",
+"Heating capacity": "6.1–17.9 kW nominal (7 models)",
+"COP": "up to 4.85",
+"EER": "up to 5.40",
+"Energy class": "A+++",
+"Cascade": "up to 7 machines",
+"Compressor": "Twin rotary DC inverter"
+},
+"img": "a/cat/h-aw-18.webp"
+},
+{
+"slug": "h-fi-70",
+"cat": "Heat pumps",
+"name": "Full inverter heat pump",
+"line": "50–70 kW",
+"maker": "Unical AG",
+"model": "HP_OWER 500-700RK",
+"summary": "Commercial full-inverter heat pump for heating, cooling and DHW, 50 to 70 kW per unit. Cascades to 490 kW for larger buildings.",
+"specs": {
+"Type": "Full-inverter air-to-water heat pump, outdoor",
+"Power range": "50–70 kW",
+"COP": "up to 4.11",
+"EER": "up to 4.25",
+"Energy class": "A++",
+"Modularity": "up to 490 kW (cascade of up to 7 machines)",
+"Compressor": "DC scroll inverter",
+"Refrigerant": "R32"
+},
+"img": "a/cat/h-fi-70.webp"
+},
+{
+"slug": "h-dc-805",
+"cat": "Heat pumps",
+"name": "DC inverter heat pump",
+"line": "115–805 kW in cascade",
+"maker": "Unical AG",
+"model": "HP_OWER 1150N",
+"summary": "Large DC inverter heat pump with two refrigerant circuits for heating, cooling and DHW in commercial plants. Units of about 115 kW can be cascaded for outputs up to around 800 kW.",
+"specs": {
+"Type": "DC inverter air-to-water heat pump, double refrigerant circuit",
+"Heating capacity": "108–111 kW per unit (up to about 805 kW in cascade of 7)",
+"Cooling capacity": "114–139 kW",
+"COP": "3.9 / 3.0",
+"EER": "3.65 / 2.9",
+"Refrigerant": "R410A",
+"Power supply": "400 V / 3 / 50 Hz",
+"Installation": "Outdoor, galvanised and powder-coated casing"
+},
+"img": "a/cat/h-dc-805.webp"
+},
+{
+"slug": "w-gas-cond",
+"cat": "Water heaters",
+"name": "Gas condensing water heater",
+"line": "280 L · 96% efficiency",
+"maker": "A. O. Smith",
+"model": "Cyclone Xi BTXL-100",
+"summary": "Fully condensing commercial gas water heater with a modulating burner and 96% thermal efficiency. Direct-vent design allows flexible installation in plant rooms and kitchens.",
+"specs": {
+"Type": "Power direct vent condensing commercial gas water heater, modulating burner",
+"Storage": "280 L",
+"Thermal efficiency": "96%",
+"Recovery": "435 L/h at 56 K rise",
+"Max temperature": "83 °C",
+"Heat exchanger": "Spiral (helical) condensing coil",
+"Certification": "ENERGY STAR"
+},
+"img": "a/cat/w-gas-cond.webp"
+},
+{
+"slug": "w-pilot",
+"cat": "Water heaters",
+"name": "Pilot flame water heater",
+"line": "280 L",
+"maker": "A. O. Smith",
+"model": "ProLine High Recovery Conservationist BT-80",
+"summary": "Simple atmospheric gas water heater with a standing pilot flame and no electrical supply needed. Reliable high-recovery hot water for commercial use.",
+"specs": {
+"Type": "Atmospheric vent commercial gas water heater with standing pilot",
+"Storage": "280 L",
+"Recovery": "276 L/h at 56 K rise",
+"Thermal efficiency": "80%",
+"Ignition": "Standing pilot, push-button piezo ignitor",
+"Burner": "Green Choice low-NOx",
+"Tank": "Blue Diamond glass lining"
+},
+"img": "a/cat/w-pilot.webp"
+},
+{
+"slug": "w-gas",
+"cat": "Water heaters",
+"name": "Gas water heater",
+"line": "380 L · ultra low NOx",
+"maker": "A. O. Smith",
+"model": "Master-Fit BTL-199 Ultra Low NOx",
+"summary": "Heavy-duty commercial gas water heater with a premix ultra low NOx burner and conventional B-vent flue. Suited to hotels, kitchens and laundries.",
+"specs": {
+"Type": "Commercial gas water heater, fan-assisted ultra low NOx burner",
+"Storage": "380 L",
+"Venting": "Category I, standard double-wall B vent",
+"Emissions": "Complies with SCAQMD Rule 1146.2"
+},
+"img": "a/cat/w-gas.webp"
+},
+{
+"slug": "w-electric",
+"cat": "Water heaters",
+"name": "Electric water heater",
+"line": "300 L · 12–54 kW",
+"maker": "A. O. Smith",
+"model": "Gold Series DRE-80",
+"summary": "Commercial electric water heater with multiple heavy-duty Incoloy elements for fast recovery. Each element is fused and thermostat-controlled for safe, steady output.",
+"specs": {
+"Type": "Commercial electric storage water heater",
+"Storage": "300 L (range 200–450 L)",
+"Power": "12.3–54 kW depending on element configuration",
+"Elements": "Incoloy-sheathed, fused, individually thermostat-controlled",
+"Standard": "ASHRAE/IES 90.1; ASME version DRE-80A"
+},
+"img": "a/cat/w-electric.webp"
+},
+{
+"slug": "d-single",
+"cat": "Water heaters",
+"name": "Single coil cylinder",
+"line": "150–1,500 L",
+"maker": "Cordivari",
+"model": "BOLLY 1 ST FB",
+"summary": "Single-coil domestic hot water cylinder with front/back aligned connections for quick installation. Polywarm-coated steel, 150 to 1500 litres, with optional electric immersion heater.",
+"specs": {
+"Type": "DHW calorifier with 1 fixed heat exchanger",
+"Capacity": "150–1500 L",
+"Material": "Mild steel, Polywarm® coated (EN 16421)",
+"Max pressure (tank)": "10 bar (150–800 L)",
+"Max temperature (tank)": "90 °C",
+"Coil": "12 bar / 110 °C",
+"Insulation": "Polyurethane hard foam or NOFIRE® fleece (B-s2d0)",
+"Protection": "Magnesium anode",
+"Warranty": "5 years"
+},
+"img": "a/cat/d-single.webp"
+},
+{
+"slug": "d-double",
+"cat": "Water heaters",
+"name": "Double coil cylinder",
+"line": "150–1,500 L",
+"maker": "Cordivari",
+"model": "BOLLY 2 ST FB",
+"summary": "Twin-coil hot water cylinder that combines two heat sources, for example a boiler and solar panels. Polywarm-coated steel, 150 to 1500 litres.",
+"specs": {
+"Type": "DHW calorifier with 2 fixed heat exchangers",
+"Capacity": "150–1500 L",
+"Material": "Mild steel, Polywarm® coated (EN 16421)",
+"Insulation": "Polyurethane hard foam or NOFIRE® fleece (B-s2d0)",
+"Protection": "Magnesium anode",
+"Warranty": "5 years"
+},
+"img": "a/cat/d-double.webp"
+},
+{
+"slug": "d-alt",
+"cat": "Water heaters",
+"name": "Multi-energy cylinder",
+"line": "Buffer + instant hot water",
+"maker": "Cordivari",
+"model": "ECO-COMBI 2",
+"summary": "Combined buffer tank that stores heating water from several energy sources and makes hot water instantly through a stainless steel coil. Suited to solar, biomass and heat pump systems.",
+"specs": {
+"Type": "Multi-energy buffer with stainless 316L corrugated DHW coil and 1 fixed heat exchanger",
+"Buffer": "4 bar / 99 °C",
+"DHW coil": "6 bar",
+"Fixed exchanger": "12 bar / 110 °C",
+"Application": "Heating storage plus rapid DHW production from boilers, biomass, solar and heat pumps",
+"Warranty": "5 years"
+},
+"img": "a/cat/d-alt.webp"
+},
+{
+"slug": "d-flange",
+"cat": "Water heaters",
+"name": "Removable flange cylinder",
+"line": "200–5,000 L",
+"maker": "Cordivari",
+"model": "EXTRA 1 PLUS",
+"summary": "Large hot water cylinder with a removable flanged copper coil for easy cleaning and replacement. Available from 200 to 5000 litres.",
+"specs": {
+"Type": "DHW calorifier with 1 extractable finned copper heat exchanger",
+"Capacity": "200–5000 L",
+"Max pressure (tank)": "8 bar (200–1000 L), 6 bar (1500–5000 L)",
+"Max temperature (tank)": "90 °C",
+"Coil": "12 bar / 110 °C",
+"Material": "Mild steel, Polywarm® coated",
+"Protection": "Magnesium anode (2 above 1500 L)",
+"Warranty": "5 years"
+},
+"img": "a/cat/d-flange.webp"
+},
+{
+"slug": "d-tank",
+"cat": "Water heaters",
+"name": "Solar hot water tank",
+"line": "200–500 L",
+"maker": "Unical AG",
+"model": "BKm",
+"summary": "Orange twin-coil solar cylinder supplied pre-assembled with pump station, controller and expansion vessel. Cuts installation time for 200 to 500 litre solar hot water systems.",
+"specs": {
+"Type": "Pre-assembled solar DHW cylinder",
+"Capacity": "200, 300, 500 L",
+"Coils": "Double coil (solar + boiler back-up)",
+"Lining": "Double glass lining at 860 °C, magnesium anode",
+"Insulation": "50 mm polyurethane foam",
+"Supplied with": "Solar circulation group, digital solar controller, flow/return thermometers, solar expansion vessel kit, electric heater connection"
+},
+"img": "a/cat/d-tank.webp"
+},
+{
+"slug": "s-unical",
+"cat": "Solar",
+"name": "Thermosyphon solar system",
+"line": "150 / 200 / 300 L",
+"maker": "Unical AG",
+"model": "L SUN (natural circulation)",
+"summary": "Complete thermosyphon solar water heater with roof-mounted tank and flat collectors, no pump needed. Available in 150, 200 and 300 litre versions.",
+"specs": {
+"Type": "Thermosyphon (natural circulation) solar kit",
+"Tank": "150, 200 or 300 L",
+"Collectors": "1.90 m² (150), 2.4 m² (200); 300 version with L SUN collectors of 2.6 m²",
+"Supplied with": "Mounting frames, antifreeze liquid, 1.2 kW electric heater (300 version)"
+},
+"img": "a/cat/s-unical.webp"
+},
+{
+"slug": "s-collector",
+"cat": "Solar",
+"name": "Flat plate solar collector",
+"line": "2.6 m²",
+"maker": "Unical AG",
+"model": "SUNs flat plate collector",
+"summary": "Glazed flat plate collector with a full aluminium absorber and highly selective coating. Used in forced-circulation systems for hot water and heating support.",
+"specs": {
+"Type": "Glazed flat plate solar collector",
+"Gross area": "2.6 m²",
+"Absorber": "Full-plate aluminium, highly selective coating",
+"Use": "Forced circulation solar systems"
+},
+"img": "a/cat/s-collector.webp"
+},
+{
+"slug": "s-thermo",
+"cat": "Solar",
+"name": "Evacuated tube solar water heater",
+"line": "150–200 L",
+"maker": "Cordivari",
+"model": "FAVIGNANA SYSTEM",
+"summary": "Thermosyphon solar water heater with evacuated heat-pipe tubes that keep working in cold, cloudy weather. No pump or controller needed; 150 to 200 litre tank.",
+"specs": {
+"Type": "Natural circulation (thermosyphon) solar water heater",
+"Collector": "Evacuated borosilicate double tubes, heat pipe, CPC reflector",
+"Tank": "150–200 L, mild steel with Polywarm® coating",
+"Heat exchange": "Direct heat-pipe exchanger",
+"Impact test": "EN 12976 / ISO 9806",
+"Protection": "Magnesium anode",
+"Warranty": "5 years"
+},
+"img": "a/cat/s-thermo.webp"
+},
+{
+"slug": "s-system",
+"cat": "Solar",
+"name": "Forced circulation solar system",
+"line": "Collectors + cylinder",
+"maker": "Cordivari",
+"model": "Solar thermal system BOLLY 2 XL CVT",
+"summary": "Pumped solar hot water system pairing evacuated tube collectors with a twin-coil cylinder. Works well alongside a heat pump or boiler for year-round hot water.",
+"specs": {
+"Type": "Forced circulation solar DHW system",
+"Collectors": "CVT evacuated tube, Sydney-type heat pipe, PVD selective coating, CPC mirror",
+"Cylinder": "BOLLY 2 XL, double extra-large fixed coils, carbon steel or 316L stainless",
+"Standards": "EN 12975 / ISO 9806, EN 12897",
+"Back-up": "Prepared for electric heater; suits heat pump integration"
+},
+"img": "a/cat/s-system.webp"
+},
+{
+"slug": "s-tanks",
+"cat": "Solar",
+"name": "Solar storage tank",
+"line": "200–2,000 L",
+"maker": "Unical AG",
+"model": "BISER",
+"summary": "Twin-coil solar storage tanks from 200 to 2000 litres, heated by solar collectors with boiler back-up. Glass-lined for long life in drinking water use.",
+"specs": {
+"Type": "Solar DHW storage tank",
+"Capacity": "200, 300, 500, 800, 1000, 1500, 2000 L",
+"Coils": "Double coil (solar panel + auxiliary boiler)",
+"Lining": "Double glass lining at 860 °C"
+},
+"img": "a/cat/s-tanks.webp"
+},
+{
+"slug": "t-storage",
+"cat": "Storage tanks",
+"name": "Storage tank",
+"line": "200–5,000 L",
+"maker": "Cordivari",
+"model": "VASO STORAGE 1",
+"summary": "Insulated hot water storage tank for adding volume to a plant, 200 to 5000 litres. Horizontal galvanised tanks are also available for pressurised cold water storage.",
+"specs": {
+"Type": "DHW storage tank with 1 blind flange",
+"Capacity": "200–5000 L",
+"Max pressure": "8 bar (200–1000 L), 6 bar (1500–5000 L)",
+"Max temperature": "90 °C",
+"Material": "Mild steel, Polywarm® coated"
+},
+"img": "a/cat/t-storage.webp"
+},
+{
+"slug": "t-buffer",
+"cat": "Storage tanks",
+"name": "Buffer tank",
+"line": "300–2,000 L",
+"maker": "Cordivari",
+"model": "PUFFER 1",
+"summary": "Buffer tank that stores heating water from biomass, heat pumps or solar to smooth out supply and demand. 300 to 2000 litres with one solar coil.",
+"specs": {
+"Type": "Heating water buffer tank with 1 fixed heat exchanger",
+"Capacity": "300–2000 L",
+"Max pressure (tank)": "4 bar",
+"Max temperature (tank)": "99 °C",
+"Coil": "12 bar / 110 °C, 1.0–4.6 m²",
+"Energy class": "B–C",
+"Warranty": "5 years"
+},
+"img": "a/cat/t-buffer.webp"
+},
+{
+"slug": "t-coil",
+"cat": "Storage tanks",
+"name": "Steam heating coil calorifier",
+"line": "500–5,000 L",
+"maker": "Cordivari",
+"model": "EXTRA 1 STEAM (extractable stainless steel tube bundle)",
+"summary": "Hot water calorifier fitted with a removable stainless steel tube bundle heated by steam. The bundle slides out through the flange for inspection or replacement. Photo is a cutaway showing the coil inside the tank.",
+"specs": {
+"Type": "Calorifier with 1 extractable stainless steel heat exchanger (tube bundle) for steam",
+"Capacity": "500–5000 L",
+"Tank": "8 bar / 90 °C (500–1000 L), 6 bar (1500–5000 L)",
+"Heat exchanger": "6 bar / 165 °C (steam side)",
+"Material": "Mild steel, Polywarm® coated tank"
+},
+"img": "a/cat/t-coil.webp"
+},
+{
+"slug": "t-electric",
+"cat": "Storage tanks",
+"name": "Wall electric water heater",
+"line": "50–150 L",
+"maker": "Ariston",
+"model": "PRO1 ECO",
+"summary": "Italian wall-mounted electric water heater with electronic temperature control and an energy-saving ECO mode. Sizes from 50 to 150 litres, vertical or horizontal.",
+"specs": {
+"Type": "Wall-mounted electric storage water heater",
+"Capacity": "50, 80, 100, 120, 150 L",
+"Energy class": "B (scale A+ to F)",
+"Lining": "Titanium-enamelled tank, magnesium anode",
+"Features": "Electronic temperature control with display, ECO EVO function, removable inspection flange, vertical or horizontal (H) mounting",
+"Origin": "Made in Italy"
+},
+"img": "a/cat/t-electric.webp"
+},
+{
+"slug": "c-panel",
+"cat": "Control panels",
+"name": "Boiler control panel",
+"line": "PLC with touch screen",
+"maker": "Unical AG",
+"model": "IML W control panel",
+"summary": "Factory-wired boiler control panel with a touch-screen display that runs the burner, pumps and safety chain. Supplied as an option with Unical industrial boilers.",
+"specs": {
+"Type": "Boiler control panel for hot water generators (PLC with touch-screen display)",
+"Used on": "Unical industrial boilers (TERNOX, TRYPASS, BAHR series)"
+},
+"img": "a/cat/c-panel.webp"
+},
+{
+"slug": "c-plc",
+"cat": "Control panels",
+"name": "PLC CPU and I/O",
+"line": "Siemens SIMATIC S7-1200",
+"maker": "Siemens",
+"model": "SIMATIC S7-1200 G2",
+"summary": "Compact Siemens PLC used to automate boiler houses, pumps and burner sequences. Programmed in TIA Portal and paired with a SIMATIC HMI touch panel. Photo shows the CPU mounted on a DIN rail.",
+"specs": {
+"Type": "Compact modular PLC (CPU with I/O modules on DIN rail)",
+"Engineering": "TIA Portal",
+"Pairs with": "SIMATIC HMI Basic / Comfort / Unified panels"
+},
+"img": "a/cat/c-plc.webp"
+},
+{
+"slug": "c-logo",
+"cat": "Control panels",
+"name": "PLC LOGO!",
+"line": "Siemens LOGO! 9",
+"maker": "Siemens",
+"model": "LOGO! 9 logic module with LOGO! TDE",
+"summary": "Small Siemens logic module for simple control tasks such as pump changeover, alarms and timers in plant rooms. Programmed with LOGO! Soft Comfort. Photo is on a dark blue background.",
+"specs": {
+"Type": "Logic module (micro PLC) with text display",
+"Programming": "LOGO! Soft Comfort",
+"Display": "LOGO! TDE text display"
+},
+"img": "a/cat/c-logo.webp"
+},
+{
+"slug": "c-hmi",
+"cat": "Control panels",
+"name": "Touch screen HMI",
+"line": "Siemens SIMATIC HMI",
+"maker": "Siemens",
+"model": "SIMATIC HMI Basic Panels",
+"summary": "Siemens touch-screen operator panels for monitoring and controlling boilers and plant equipment. Shows status, alarms and set points in clear graphics. Photo shows several panel sizes together.",
+"specs": {
+"Type": "Touch-screen operator panels",
+"Range": "Basic Panels family in several screen sizes",
+"Engineering": "WinCC in TIA Portal"
+},
+"img": "a/cat/c-hmi.webp"
+},
+{
+"slug": "r-dual",
+"cat": "Burners",
+"name": "Dual fuel burner",
+"line": "163–1,395 kW",
+"maker": "Riello",
+"model": "RLS 28÷50 (RLS dual fuel series)",
+"summary": "Monobloc burner that fires either natural gas or light oil, so the plant keeps running if one fuel is unavailable. Suits hot water, steam and hot air applications.",
+"specs": {
+"Type": "Dual fuel monobloc burner, natural gas / light oil",
+"Firing range (RLS series)": "163–1395 kW",
+"Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
+},
+"img": "a/cat/r-dual.webp"
+},
+{
+"slug": "r-oil",
+"cat": "Burners",
+"name": "Light oil burner",
+"line": "154–2,700 kW",
+"maker": "Riello",
+"model": "RL 70÷250",
+"summary": "Two-stage light oil burner from Riello's RL range for commercial and industrial boilers. Covers outputs up to 2.7 MW.",
+"specs": {
+"Type": "Light oil monobloc burner, two-stage",
+"Firing range (RL series)": "154–2700 kW",
+"Fuel": "Light oil (diesel)",
+"Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
+},
+"img": "a/cat/r-oil.webp"
+},
+{
+"slug": "r-mod",
+"cat": "Burners",
+"name": "Modulating gas burner",
+"line": "45–2,650 kW",
+"maker": "Riello",
+"model": "RS 70÷250/M",
+"summary": "Fully modulating gas burner that matches its output to the boiler load for steady temperature and lower fuel use. Riello RS/M range up to 2.65 MW.",
+"specs": {
+"Type": "Modulating gas monobloc burner",
+"Firing range (RS/M series)": "45–2650 kW",
+"Fuel": "Natural gas / LPG",
+"Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
+},
+"img": "a/cat/r-mod.webp"
+},
+{
+"slug": "r-stage",
+"cat": "Burners",
+"name": "One / two-stage burner",
+"line": "18–735 kW",
+"maker": "Ecoflam",
+"model": "MAX (light oil)",
+"summary": "Compact Italian light oil burner range in one-stage and two-stage versions from 18 to 735 kW. Quiet, easy to service, and built for boilers with high back pressure.",
+"specs": {
+"Type": "Monobloc light oil burner, one-stage and two-stage models",
+"Output range": "18–735 kW",
+"Fan": "High-efficiency HPV ventilation for high back-pressure boilers",
+"Features": "Hinged flange (MAX 35/45/70), easy-access combustion head",
+"Standards": "EN 267, EMC 2014/30/EU, LVD 2014/35/EU"
+},
+"img": "a/cat/r-stage.webp"
+},
+{
+"slug": "ch-ss",
+"cat": "Chimneys",
+"name": "Stainless steel chimney",
+"line": "Supply and installation",
+"maker": "EQ Technical",
+"model": "Stainless steel chimney",
+"summary": "Stainless steel flue systems supplied and installed by EQ Technical for boiler rooms across Qatar.",
+"specs": {},
+"img": "a/cat/ch-ss.webp"
+},
+{
+"slug": "ch-cont",
+"cat": "Chimneys",
+"name": "Containerized chimney",
+"line": "Supply and installation",
+"maker": "EQ Technical",
+"model": "Containerized chimney",
+"summary": "Chimneys for containerized boiler plants, designed and installed by EQ Technical.",
+"specs": {},
+"img": "a/cat/ch-cont.webp"
+},
+{
+"slug": "ch-ms",
+"cat": "Chimneys",
+"name": "Mild steel chimney",
+"line": "Supply and installation",
+"maker": "EQ Technical",
+"model": "Mild steel chimney",
+"summary": "Mild steel chimneys supplied and installed by EQ Technical.",
+"specs": {},
+"img": "a/cat/ch-ms.webp"
+},
+{
+"slug": "ch-dw",
+"cat": "Chimneys",
+"name": "Double wall chimney",
+"line": "Insulated stainless steel",
+"maker": "Jeremias",
+"model": "DW-ECO 2.0 double-wall stainless steel chimney",
+"summary": "Jeremias DW-ECO 2.0 insulated double-wall stainless steel chimney system with socket/bead connections; images show the inspection T-piece and a 90° elbow.",
+"specs": {
+"Insulation": "25 mm",
+"Outer wall": "stainless steel 1.4301 (304)",
+"Fuels": "oil, gas, solid fuel",
+"Standard": "EN 1856-1, CE"
+},
+"img": "a/cat/ch-dw.webp"
+},
+{
+"slug": "sp-ign-el",
+"cat": "Burner spare parts",
+"name": "Ignition electrodes",
+"line": "For gas and oil burners",
+"maker": "EQ Technical",
+"model": "",
+"summary": "Replacement ignition electrodes for gas and oil burners, supplied to match the burner make and model.",
+"specs": {},
+"img": "a/cat/sp-ign-el.webp"
+},
+{
+"slug": "sp-ion",
+"cat": "Burner spare parts",
+"name": "Ionization electrode",
+"line": "Flame monitoring",
+"maker": "EQ Technical",
+"model": "",
+"summary": "Ionization probes that confirm the flame for gas burner controls. Supplied to suit the burner head.",
+"specs": {},
+"img": "a/cat/sp-ion.webp"
+},
+{
+"slug": "sp-flame-uv",
+"cat": "Burner spare parts",
+"name": "UV flame sensor",
+"line": "Siemens QRA",
+"maker": "Siemens",
+"model": "QRA7 UV flame detector",
+"summary": "Siemens QRA series UV flame detector for supervising gas and oil flames with Siemens burner controls. Image taken from the official Siemens datasheet.",
+"specs": {
+"Detection": "UV flame detection"
+},
+"img": "a/cat/sp-flame-uv.webp"
+},
+{
+"slug": "sp-flame-ir",
+"cat": "Burner spare parts",
+"name": "Photocell flame sensor",
+"line": "Siemens QRB",
+"maker": "Siemens",
+"model": "QRB photoresistive flame detector",
+"summary": "Siemens QRB photocell with 2-wire cable for supervising yellow-burning oil flames, frontal or lateral (90°) illumination.",
+"specs": {
+"Detection": "photoresistive, visible light (yellow oil flames)",
+"Burner controls": "LAL, LOA, LMO, LMV"
+},
+"img": "a/cat/sp-flame-ir.webp"
+},
+{
+"slug": "sp-lme",
+"cat": "Burner spare parts",
+"name": "Burner controller LME / LGB",
+"line": "Siemens",
+"maker": "Siemens",
+"model": "LME / LGB burner controls",
+"summary": "Siemens LME and LGB burner controls for gas burners, supplied as direct replacements.",
+"specs": {},
+"img": "a/cat/sp-lme.webp"
+},
+{
+"slug": "sp-lfl",
+"cat": "Burner spare parts",
+"name": "Burner controller LFL / LAL",
+"line": "Siemens",
+"maker": "Siemens",
+"model": "LFL1 / LAL burner controls",
+"summary": "Siemens LFL1 burner controls for intermittent operation of medium to high capacity gas, oil and dual-fuel burners; LAL is the oil version.",
+"specs": {
+"Fuels": "gas, oil or dual-fuel forced draft burners, medium to high capacity",
+"Flame detection": "QRA2/QRA4/QRA10 UV detectors or ionization probe"
+},
+"img": "a/cat/sp-lfl.webp"
+},
+{
+"slug": "sp-rmg",
+"cat": "Burner spare parts",
+"name": "Burner controller RMG / RMO",
+"line": "Siemens",
+"maker": "Siemens",
+"model": "RMG / RMO burner controls",
+"summary": "Siemens RMG / RMO burner control boxes for gas and oil burners, supplied as direct replacements.",
+"specs": {},
+"img": "a/cat/sp-rmg.webp"
+},
+{
+"slug": "sp-mg",
+"cat": "Burner spare parts",
+"name": "Burner controller MG / RFGO",
+"line": "Riello",
+"maker": "Riello",
+"model": "MG and RFGO control boxes",
+"summary": "Riello MG and RFGO control boxes for Riello burners, supplied as direct replacements.",
+"specs": {},
+"img": "a/cat/sp-mg.webp"
+},
+{
+"slug": "sp-transformer",
+"cat": "Burner spare parts",
+"name": "Ignition transformer",
+"line": "Danfoss EBI4",
+"maker": "Danfoss",
+"model": "EBI4 ignition unit",
+"summary": "Danfoss EBI4 electronic ignition unit (ignition transformer) for fast oil burner ignition, including at low ambient temperatures.",
+"specs": {
+"Efficiency": "about 80% of energy converted to high voltage"
+},
+"img": "a/cat/sp-transformer.webp"
+},
+{
+"slug": "sp-servo",
+"cat": "Burner spare parts",
+"name": "Servomotor LKS / SQN",
+"line": "Siemens",
+"maker": "Siemens",
+"model": "SQN3 / SQN4 actuators (Landis LKS)",
+"summary": "Siemens SQN electromotoric actuators for air dampers and control valves of small to medium oil and gas burners.",
+"specs": {
+"Holding torque": "approx. 0.8 to 3 Nm (SQN3), 6 Nm (SQN4)",
+"Running time": "4.5 to 30 s (SQN3), 120 s (SQN4)"
+},
+"img": "a/cat/sp-servo.webp"
+},
+{
+"slug": "sp-disc",
+"cat": "Burner spare parts",
+"name": "Diffuser discs",
+"line": "Burner combustion heads",
+"maker": "EQ Technical",
+"model": "",
+"summary": "Replacement diffuser (turbulator) discs for burner combustion heads, matched to the burner model.",
+"specs": {},
+"img": "a/cat/sp-disc.webp"
+},
+{
+"slug": "sp-aps",
+"cat": "Burner spare parts",
+"name": "Air pressure switch",
+"line": "Dungs LGW",
+"maker": "Dungs",
+"model": "LGW...A2",
+"summary": "Burner air pressure switch that proves the combustion fan is running before ignition. Adjustable set point, with versions from 0.4 to 150 mbar.",
+"specs": {
+"Type": "Adjustable differential pressure switch for air, flue and exhaust gases",
+"Max operating pressure": "500 mbar",
+"Setting ranges": "0.4–3 mbar up to 30–150 mbar",
+"Variant": "LGW...A2P with test button",
+"Standard": "EN 1854"
+},
+"img": "a/cat/sp-aps.webp"
+},
+{
+"slug": "f-multibloc",
+"cat": "Fuel line parts",
+"name": "Multibloc gas valve",
+"line": "Dungs MB-DLE",
+"maker": "Dungs",
+"model": "GasMultiBloc MB-D(LE) 403–420 B01",
+"summary": "Compact gas train in one body: filter, pressure regulator and two safety shut-off valves for burners. The DLE version opens slowly for a smooth, quiet light-off. Photo shows the MB-D family in several sizes.",
+"specs": {
+"Type": "Combined regulator and double safety shut-off valve (one-stage)",
+"Max operating pressure": "20 kPa / 36 kPa",
+"Connections": "Rp 3/8 – Rp 2",
+"DLE": "Main volume restrictor plus adjustable slow-opening behaviour",
+"B07": "Integrated bypass valve"
+},
+"img": "a/cat/f-multibloc.webp"
+},
+{
+"slug": "f-pump",
+"cat": "Fuel line parts",
+"name": "Oil pump",
+"line": "Danfoss BFP",
+"maker": "Danfoss",
+"model": "BFP Diamond oil pump",
+"summary": "Danfoss Diamond series fuel pump for oil burners in residential and small commercial plants, available as 1-stage and 2-stage.",
+"specs": {
+"Stages": "1- and 2-stage versions",
+"Technology": "Diamond-Like Carbon (DLC) coated parts"
+},
+"img": "a/cat/f-pump.webp"
+},
+{
+"slug": "f-reg",
+"cat": "Fuel line parts",
+"name": "Gas pressure regulator",
+"line": "Dungs FRS",
+"maker": "Dungs",
+"model": "FRS gas pressure regulator",
+"summary": "Spring-loaded regulator that holds a steady gas pressure to the burner whatever the supply pressure. Threaded and flanged sizes from Rp 3/8 to DN 150.",
+"specs": {
+"Type": "Spring-loaded gas pressure regulator with adjustable set-point spring",
+"Outlet pressure": "0.25–20 kPa",
+"Max operating pressure": "50 kPa",
+"Connections": "Rp 3/8 – Rp 2 1/2, DN 40 – DN 150",
+"Approvals": "AGA, CE, EAC, UA, UKCA"
+},
+"img": "a/cat/f-reg.webp"
+},
+{
+"slug": "f-nozzle",
+"cat": "Fuel line parts",
+"name": "Oil nozzles",
+"line": "Danfoss",
+"maker": "Danfoss",
+"model": "Oil nozzles (brass and steel)",
+"summary": "Danfoss oil burner nozzles in brass and steel, made to EN 293 and EN 299, with special series for different markets, media and emission needs.",
+"specs": {
+"Materials": "brass, steel",
+"Standards": "EN 293, EN 299",
+"Testing": "100% electronically tested for capacity and spray pattern"
+},
+"img": "a/cat/f-nozzle.webp"
+},
+{
+"slug": "k-tds",
+"cat": "Boiler spare parts",
+"name": "TDS blowdown controller",
+"line": "Spirax Sarco BCR",
+"maker": "Spirax Sarco",
+"model": "BCR3150 / BCR3250 TDS blowdown controller",
+"summary": "Spirax Sarco TDS blowdown controllers that measure boiler water conductivity and open the blowdown valve to keep total dissolved solids at setpoint.",
+"specs": {
+"Blowdown valves": "BCV DN15 to DN50",
+"Mounting": "DIN rail"
+},
+"img": "a/cat/k-tds.webp"
+},
+{
+"slug": "k-gauge",
+"cat": "Boiler spare parts",
+"name": "Level gauge and gaskets",
+"line": "Klinger reflex",
+"maker": "KLINGER",
+"model": "Reflex level gauge with gauge cocks",
+"summary": "KLINGER reflex and transparent level gauges for boilers and vessels; in a reflex gauge the liquid space shows black and the steam space silver-white.",
+"specs": {
+"Glass": "borosilicate reflex glass"
+},
+"img": "a/cat/k-gauge.webp"
+},
+{
+"slug": "k-lc",
+"cat": "Boiler spare parts",
+"name": "Level controller",
+"line": "Spirax Sarco LCR",
+"maker": "Spirax Sarco",
+"model": "LCR2251 level controller (LC range)",
+"summary": "Spirax Sarco electronic boiler water level controls (LC/LCR/LCS range) used with LP level probes for on/off or modulating level control and alarms.",
+"specs": {
+"Mounting": "DIN rail"
+},
+"img": "a/cat/k-lc.webp"
+},
+{
+"slug": "k-wlc",
+"cat": "Boiler spare parts",
+"name": "Water level controller",
+"line": "Gestra NRS",
+"maker": "GESTRA",
+"model": "NRS 1-54 level switch with NRG level electrode (SPECTORmodul)",
+"summary": "GESTRA SPECTORmodul water level limiters and controllers for steam boilers and pressurised hot water plants, working with NRG conductive level electrodes.",
+"specs": {
+"Mounting": "DIN rail"
+},
+"img": "a/cat/k-wlc.webp"
+},
+{
+"slug": "k-gasket",
+"cat": "Boiler spare parts",
+"name": "Inspection gasket",
+"line": "Manhole and handhole",
+"maker": "EQ Technical",
+"model": "",
+"summary": "Gaskets for boiler manholes and handholes, cut to suit the inspection opening and rated for steam service.",
+"specs": {},
+"img": "a/cat/k-gasket.webp"
+},
+{
+"slug": "k-safety",
+"cat": "Boiler spare parts",
+"name": "Safety / relief valve",
+"line": "Spirax Sarco SV7",
+"maker": "Spirax Sarco",
+"model": "SV7 safety valve",
+"summary": "Spirax Sarco safety valves (SV7, SV60 series) protect boilers and steam systems against overpressure.",
+"specs": {},
+"img": "a/cat/k-safety.webp"
+},
+{
+"slug": "k-psensor",
+"cat": "Boiler spare parts",
+"name": "Pressure switch",
+"line": "Danfoss KP",
+"maker": "Danfoss",
+"model": "KP35 pressure switch",
+"summary": "Danfoss KP pressure switch for boiler and plant pressure limiting and control, with adjustable range and differential, auto or manual reset versions.",
+"specs": {
+"Contact": "SPDT",
+"Max working pressure": "17 bar",
+"Enclosure": "IP55",
+"Ambient temperature": "-40 to 65 °C"
+},
+"img": "a/cat/k-psensor.webp"
+},
+{
+"slug": "k-tsensor",
+"cat": "Boiler spare parts",
+"name": "Temperature sensors",
+"line": "Danfoss MBT · Pt100",
+"maker": "Danfoss",
+"model": "MBT 5250 / 5252 heavy-duty temperature sensors",
+"summary": "Danfoss heavy-duty insertion temperature sensors with Pt100/Pt1000 elements, optional built-in transmitter (MBT 5252).",
+"specs": {
+"Element": "Pt100 or Pt1000",
+"Range": "-50 to 200 °C (MBT 5250)",
+"Insert": "interchangeable measuring insert"
+},
+"img": "a/cat/k-tsensor.webp"
+},
+{
+"slug": "a-pneu",
+"cat": "Piping accessories",
+"name": "Pneumatic control valve",
+"line": "Spirax Sarco",
+"maker": "Spirax Sarco",
+"model": "QL control valve with pneumatic actuator",
+"summary": "Spirax Sarco pneumatically actuated control valve; pneumatic actuators (PN9000, TN2000) operate SPIRA-TROL and QL valves from air pressure.",
+"specs": {},
+"img": "a/cat/a-pneu.webp"
+},
+{
+"slug": "a-blowdown",
+"cat": "Piping accessories",
+"name": "Bottom blowdown valve",
+"line": "DN15–DN65",
+"maker": "Spirax Sarco",
+"model": "BBV boiler bottom blowdown valve",
+"summary": "Spirax Sarco BBV automatic or manually actuated boiler bottom blowdown valves, DN15 to DN65, for removing sludge from the boiler bottom.",
+"specs": {
+"Sizes": "DN15 to DN65",
+"Actuation": "automatic or manual"
+},
+"img": "a/cat/a-blowdown.webp"
+},
+{
+"slug": "a-check",
+"cat": "Piping accessories",
+"name": "Disc check valve (NRV)",
+"line": "Spirax Sarco DCV",
+"maker": "Spirax Sarco",
+"model": "DCV1 disc check valve",
+"summary": "Spirax Sarco compact disc check valve fitted between flanges to prevent reverse flow in steam and water lines.",
+"specs": {
+"Type": "wafer disc check valve"
+},
+"img": "a/cat/a-check.webp"
+},
+{
+"slug": "a-valves",
+"cat": "Piping accessories",
+"name": "Ball, globe and gate valves",
+"line": "Spirax Sarco",
+"maker": "Spirax Sarco",
+"model": "M10S ball valve",
+"summary": "Spirax Sarco M10S three-piece ball valve for isolation on steam, water and process lines.",
+"specs": {
+"Sizes": "DN 1/4\" to 2 1/2\""
+},
+"img": "a/cat/a-valves.webp"
+},
+{
+"slug": "a-exp",
+"cat": "Piping accessories",
+"name": "Expansion vessel",
+"line": "Up to 10 bar",
+"maker": "Cordivari",
+"model": "V PED VT membrane expansion vessel (painted)",
+"summary": "Cordivari membrane expansion vessel for pressurised water systems, separating water and air with an EPDM membrane; vertical and horizontal versions.",
+"specs": {
+"Material": "painted mild steel",
+"Membrane": "EPDM, suitable for drinking water",
+"Max working pressure": "10 bar",
+"Standard": "PED 2014/68/EU, CE"
+},
+"img": "a/cat/a-exp.webp"
+},
+{
+"slug": "a-drv",
+"cat": "Piping accessories",
+"name": "Double regulating valve",
+"line": "DN15–DN300",
+"maker": "Caleffi",
+"model": "Series 130 balancing valve with Venturi flow meter",
+"summary": "Caleffi Series 130 double regulating (balancing) valve with Venturi flow measurement, memory stop and quick-fit pressure test ports.",
+"specs": {
+"Material": "dezincification resistant brass",
+"Max working pressure": "16 bar",
+"Medium temperature": "-20 to 120 °C",
+"Max glycol": "50%",
+"Sizes": "DN15 to DN50 threaded, DN65 to DN300 flanged"
+},
+"img": "a/cat/a-drv.webp"
+},
+{
+"slug": "a-tbv",
+"cat": "Piping accessories",
+"name": "Thermal balancing valve",
+"line": "Caleffi ThermoSetter",
+"maker": "Caleffi",
+"model": "Series 116 ThermoSetter thermal balancing valve",
+"summary": "Caleffi ThermoSetter thermostatic balancing valve that modulates flow to hold a constant temperature in hot water recirculation loops, with thermal disinfection capability.",
+"specs": {
+"Material": "DZR low-lead brass",
+"Max working pressure": "16 bar",
+"Max inlet temperature": "90 °C",
+"Temperature adjustment": "35–65 °C"
+},
+"img": "a/cat/a-tbv.webp"
+},
+{
+"slug": "a-divert",
+"cat": "Piping accessories",
+"name": "Diverting valves, 2 and 3-way",
+"line": "DN15–DN50 · PN16",
+"maker": "Danfoss",
+"model": "VRG 3 three-way valve with AMV 435 actuator",
+"summary": "Danfoss VRG 2-way and 3-way seated valves for mixing or diverting, snap-fitted to AMV(E) 435 motorised actuators.",
+"specs": {
+"Sizes": "DN15 to DN50",
+"Kvs": "0.63 to 40 m3/h",
+"Pressure rating": "PN 16",
+"Max temperature": "130 °C",
+"Actuators": "AMV(E) 435, AMV(E) 438 SU"
+},
+"img": "a/cat/a-divert.webp"
+},
+{
+"slug": "a-trap",
+"cat": "Piping accessories",
+"name": "Steam traps",
+"line": "Spirax Sarco",
+"maker": "Spirax Sarco",
+"model": "FTGS14 ball float steam trap",
+"summary": "Spirax Sarco ball float steam trap for light and heavy condensate loads; second image shows the thermodynamic trap range.",
+"specs": {},
+"img": "a/cat/a-trap.webp"
+},
+{
+"slug": "a-sight",
+"cat": "Piping accessories",
+"name": "Sight glass",
+"line": "Spirax Sarco",
+"maker": "Spirax Sarco",
+"model": "Sight glasses (SGS40 and range)",
+"summary": "Spirax Sarco sight glasses for visual checking of flow and steam trap operation in condensate lines.",
+"specs": {},
+"img": "a/cat/a-sight.webp"
+},
+{
+"slug": "a-pgauge",
+"cat": "Piping accessories",
+"name": "Pressure gauges",
+"line": "Spirax Sarco",
+"maker": "Spirax Sarco",
+"model": "Pressure gauge range",
+"summary": "Spirax Sarco pressure gauges with siphons and fittings for steam and process lines.",
+"specs": {},
+"img": "a/cat/a-pgauge.webp"
+},
+{
+"slug": "a-tgauge",
+"cat": "Piping accessories",
+"name": "Temperature gauge",
+"line": "WIKA bimetal",
+"maker": "WIKA",
+"model": "Model 55 bimetal thermometer",
+"summary": "WIKA model 55 stainless steel bimetal dial thermometer for the process industry.",
+"specs": {
+"Standard": "EN 13190",
+"Scale range": "-70 to +600 °C"
+},
+"img": "a/cat/a-tgauge.webp"
+}
+]

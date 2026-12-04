@@ -240,6 +240,42 @@ input[type=range]:focus-visible{outline:2px solid var(--blue);outline-offset:4px
 .cmp .row span{display:block;font-size:12px;color:var(--ash);margin-top:4px}
 
 /* system: black product tiles */
+.cat-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:36px}
+.cat-seg{display:flex;flex-wrap:wrap;border-radius:22px;max-width:100%}
+.cat-seg button{flex:0 0 auto}
+@media (max-width:760px){.cat-seg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;border-radius:var(--r-input)}}
+.cat-seg::-webkit-scrollbar{display:none}
+.cat-bar .cat-seg{flex:0 1 auto}
+.cat-seg{max-width:100%}
+.cat-find{display:flex;align-items:center;gap:8px;background:var(--graphite);border-radius:var(--r-input);padding:0 14px;height:40px;color:var(--ash)}
+.cat-find input{background:transparent;border:0;outline:0;color:var(--porcelain);font:inherit;font-size:14px;width:200px}
+.cat-count{font-size:14px;color:var(--ash);margin:20px 0 0}
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.card{all:unset;box-sizing:border-box;cursor:pointer;background:#000;border-radius:var(--r-card);padding:20px 20px 22px;display:flex;flex-direction:column;transition:background .3s}
+.card:hover{background:#0b0b0c}
+.card:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.card .ci{aspect-ratio:4/3;position:relative;margin-bottom:16px}
+.card .ci img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;transition:transform .6s var(--ease)}
+.card:hover .ci img{transform:scale(1.05)}
+.card small{font-size:12px;letter-spacing:-.12px;color:var(--ash)}
+.card b{font:600 17px/1.24 var(--text);letter-spacing:-.374px;color:var(--porcelain);margin-top:4px}
+.card span{font-size:14px;line-height:1.29;letter-spacing:-.224px;color:var(--ash);margin-top:6px}
+.card i{font-style:normal;font-size:14px;color:#2997ff;margin-top:auto;padding-top:12px}
+.sheet{border:0;padding:0;background:var(--carbon);color:var(--porcelain);border-radius:var(--r-card);width:min(1000px,calc(100vw - 32px));max-height:calc(100svh - 32px);overflow:auto}
+.sheet::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(12px)}
+.sheet-in{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;padding:40px}
+.sheet-img{background:#000;border-radius:20px;display:grid;place-items:center;padding:24px;min-height:320px}
+.sheet-img img{max-width:100%;max-height:min(440px,60svh);width:auto;height:auto;object-fit:contain}
+.sheet h3{font:600 clamp(26px,3vw,34px)/1.12 var(--display);letter-spacing:.2px;margin:6px 0 4px}
+.sheet .eyebrow{font-size:14px;color:var(--ash);margin:0}
+.sheet-maker{font-size:15px;color:var(--ash);margin:0 0 14px}
+.sheet-sum{font-size:17px;line-height:1.47;letter-spacing:-.374px;margin:0 0 18px}
+.sspecs{margin:0 0 24px;display:grid;grid-template-columns:auto minmax(0,1fr);border-top:1px solid var(--steel)}
+.sspecs dt,.sspecs dd{margin:0;padding:10px 0;border-bottom:1px solid var(--steel);font-size:14px;line-height:1.35}
+.sspecs dt{color:var(--ash);padding-right:20px}
+.sheet-x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:var(--porcelain);cursor:pointer;display:grid;place-items:center;z-index:2}
+@media (max-width:1000px){.cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sheet-in{grid-template-columns:1fr;padding:24px}.sheet-img{min-height:220px}.cat-find{width:100%}.cat-find input{width:100%}.card{padding:14px 14px 16px}}
 .pale-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px}
 .pale{background:#000;color:var(--porcelain);border-radius:var(--r-card);padding:16px 16px 20px;display:flex;flex-direction:column}
 .pale img{height:130px;width:100%;object-fit:contain;margin:8px 0 16px;transition:transform .6s var(--ease)}
@@ -344,11 +380,11 @@ footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16
       <img src="a/logo-mark.webp" alt="EQ Technical" width="118" height="26">
     </a>
     <nav aria-label="Global">
-      <a href="#range">Boilers</a><a href="#containerized">Containerized steam</a><a href="#finder">Electric steam</a><a href="#system">Burners &amp; heat exchangers</a><a href="#service">Service &amp; spare parts</a><a href="#projects">Projects</a><a href="#quote">Contact</a>
+      <a href="#range">Boilers</a><a href="#containerized">Containerized steam</a><a href="#finder">Electric steam</a><a href="#catalogue">Burners &amp; heat exchangers</a><a href="#service">Service &amp; spare parts</a><a href="#projects">Projects</a><a href="#quote">Contact</a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg width="18" height="12" viewBox="0 0 18 12"><path d="M0 1h18M0 11h18" stroke="currentColor" stroke-width="1.4"/></svg></button>
     <div class="mnav" id="mnav" hidden>
-      <a href="#range">Boilers</a><a href="#containerized">Containerized steam</a><a href="#system">Burners &amp; more</a><a href="#service">Service</a><a href="#projects">Projects</a><a href="#quote">Contact</a>
+      <a href="#range">Boilers</a><a href="#containerized">Containerized steam</a><a href="#catalogue">Burners &amp; more</a><a href="#service">Service</a><a href="#projects">Projects</a><a href="#quote">Contact</a>
     </div>
   </div>
 </header>
@@ -358,7 +394,7 @@ footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16
   <div class="bar">
     <p class="label">Boilers</p>
     <div class="links" id="links">
-      <a href="#overview">Overview</a><a href="#range">Range</a><a href="#finder">Finder</a><a href="#containerized">Containerized</a><a href="#compare">Compare</a><a href="#projects">Projects</a>
+      <a href="#overview">Overview</a><a href="#range">Range</a><a href="#finder">Finder</a><a href="#containerized">Containerized</a><a href="#compare">Compare</a><a href="#catalogue">Catalogue</a><a href="#projects">Projects</a>
     </div>
     <a class="btn btn-blue btn-sm" href="#quote">Get a quote</a>
   </div>
@@ -536,13 +572,33 @@ footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16
   </div>
 </section>
 
-<section class="band carbon" id="system">
+<section class="band carbon" id="catalogue">
   <div class="wrap">
-    <h2 class="h-sec rv" style="max-width:18ch">Everything around the boiler.</h2>
-    <p class="lede rv d1">Burners, heat exchangers, chimneys, controls and spare parts from one supplier, so the whole plant room is specified, installed and serviced together.</p>
-    <div class="pale-grid" id="pale"></div>
+    <h2 class="h-sec rv" style="max-width:20ch">The full catalogue.</h2>
+    <p class="lede rv d1">Boilers, burners, heat exchangers, heat pumps, water heaters, solar, controls, chimneys and every spare part in between. Pick a category, open a product for its details, and ask us for a price.</p>
+    <div class="cat-bar rv d2">
+      <div class="seg cat-seg" id="catSeg" role="group" aria-label="Product category"></div>
+      <label class="cat-find"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.6 3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="catQ" type="search" placeholder="Search the catalogue" aria-label="Search the catalogue"></label>
+    </div>
+    <p class="cat-count" id="catCount" aria-live="polite"></p>
+    <div class="cat-grid" id="catGrid"></div>
   </div>
 </section>
+
+<dialog class="sheet" id="sheet" aria-labelledby="shtName">
+  <button class="sheet-x" id="sheetX" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <div class="sheet-in">
+    <div class="sheet-img"><img id="shtImg" alt=""></div>
+    <div class="sheet-txt">
+      <p class="eyebrow" id="shtCat"></p>
+      <h3 id="shtName"></h3>
+      <p class="sheet-maker" id="shtMaker"></p>
+      <p class="sheet-sum" id="shtSum"></p>
+      <dl class="sspecs" id="shtSpecs"></dl>
+      <a class="btn btn-blue" href="#quote" id="shtQuote">Request a quote</a>
+    </div>
+  </div>
+</dialog>
 
 <section class="band" id="service">
   <div class="wrap">
@@ -600,7 +656,7 @@ footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16
   <div class="wrap">
     <div class="cols">
       <div><h4>Boilers</h4><a href="#range">3‑pass industrial</a><a href="#range">Steam boilers</a><a href="#range">Hot water &amp; condensing</a><a href="#containerized">Containerized steam</a><a href="#range">Electric steam generators</a></div>
-      <div><h4>Plant room</h4><a href="#system">Burners</a><a href="#system">Heat exchangers</a><a href="#system">Control panels</a><a href="#system">Chimneys</a></div>
+      <div><h4>Plant room</h4><a href="#catalogue">Burners</a><a href="#catalogue">Heat exchangers</a><a href="#catalogue">Control panels</a><a href="#catalogue">Chimneys</a></div>
       <div><h4>Company</h4><a href="#service">Installation</a><a href="#service">Maintenance</a><a href="#service">Spare parts</a><a href="#projects">Projects</a><a href="#quote">Contact</a></div>
       <div><h4>Doha office</h4><p style="margin:6px 0">EQ Technical Maintenance Trading and Contracting W.L.L.<br>Office 51, Mamoura Plaza, Doha, Qatar</p><a href="tel:+97477665980">+974 7766 5980</a><a href="mailto:info@eq-technical.com">info@eq-technical.com</a></div>
     </div>
@@ -618,16 +674,16 @@ const fmt=n=>Math.round(n).toLocaleString('en-US');
 
 /* ---- data from the catalogue ---- */
 const M=[
- {id:'3pass',name:'Industrial 3‑pass boiler',f:'steam',img:'b-3pass',type:'Steam and hot water',range:'1,020–6,826 kW',unit:'kW',min:1020,max:6826,pressure:'12–15 bar',build:'Fire‑tube, three‑pass',burner:'Riello or Ecoflam, gas, diesel or dual fuel',use:'Hotels, hospitals, industry, process steam',desc:'The workhorse for large plant rooms. A three‑pass fire‑tube design built in Italy for long, efficient runs.'},
+ {id:'3pass',name:'Industrial 3‑pass boiler',f:'steam',img:'cat/b-3pass',type:'Steam and hot water',range:'1,020–6,826 kW',unit:'kW',min:1020,max:6826,pressure:'12–15 bar',build:'Fire‑tube, three‑pass',burner:'Riello or Ecoflam, gas, diesel or dual fuel',use:'Hotels, hospitals, industry, process steam',desc:'The workhorse for large plant rooms. A three‑pass fire‑tube design built in Italy for long, efficient runs.'},
  {id:'3front',name:'High‑output industrial boiler',f:'steam',img:'b-3pass-front',type:'Steam and hot water',range:'1,020–6,826 kW',unit:'kW',min:1020,max:6826,pressure:'12–15 bar',build:'Fire‑tube, three‑pass, with access platform',burner:'Modulating dual fuel',use:'Heavy industry and central plants',desc:'The same three‑pass family in its largest configuration, with walkway, ladder and modulating burner.'},
- {id:'steam',name:'Steam boiler',f:'steam',img:'b-steam-2',type:'Steam',range:'300–6,000 kg/h',unit:'kg/h',min:300,max:6000,pressure:'Selected to project',build:'Fire‑tube steam generator',burner:'Riello or Ecoflam, one‑stage, two‑stage or modulating',use:'Laundries, food plants, hotels, process steam',desc:'Packaged steam from 300 to 6,000 kg/h, supplied with feedwater pumps, level controls and safety valves.'},
- {id:'steam2',name:'Compact steam boiler',f:'steam',img:'b-steam',type:'Steam',range:'300–6,000 kg/h',unit:'kg/h',min:300,max:6000,pressure:'Selected to project',build:'Fire‑tube, compact frame',burner:'Gas, diesel or dual fuel',use:'Smaller plant rooms and replacements',desc:'A shorter footprint for tight plant rooms, with the control panel mounted on the boiler.'},
- {id:'mono',name:'Industrial monobloc',f:'steam',img:'b-monobloc',type:'Steam',range:'Sized to project',unit:null,pressure:'Selected to project',build:'Monobloc, factory‑cased',burner:'Integrated burner',use:'Industrial process steam',desc:'A fully cased monobloc unit that arrives finished and connects quickly on site.'},
- {id:'water',name:'Hot water boiler',f:'water',img:'b-water',type:'Hot water',range:'140–2,900 kW',unit:'kW',min:140,max:2900,pressure:'Selected to project',build:'Fire‑tube hot water',burner:'Riello or Ecoflam, gas or diesel',use:'Hotels, hospitals, residential towers, heating',desc:'Hot water from 140 to 2,900 kW for domestic hot water, heating and process loops.'},
- {id:'cond',name:'Condensing boiler',f:'water',img:'b-condensing',type:'Hot water',range:'Sized to project',unit:null,pressure:'Selected to project',build:'Condensing, high efficiency',burner:'Gas, modulating',use:'Buildings where every unit of fuel counts',desc:'Recovers heat from flue gases for higher efficiency on low‑temperature hot water systems.'},
+ {id:'steam',name:'Steam boiler',f:'steam',img:'cat/b-steam-2',type:'Steam',range:'300–6,000 kg/h',unit:'kg/h',min:300,max:6000,pressure:'Selected to project',build:'Fire‑tube steam generator',burner:'Riello or Ecoflam, one‑stage, two‑stage or modulating',use:'Laundries, food plants, hotels, process steam',desc:'Packaged steam from 300 to 6,000 kg/h, supplied with feedwater pumps, level controls and safety valves.'},
+ {id:'steam2',name:'Compact steam boiler',f:'steam',img:'cat/b-steam',type:'Steam',range:'300–6,000 kg/h',unit:'kg/h',min:300,max:6000,pressure:'Selected to project',build:'Fire‑tube, compact frame',burner:'Gas, diesel or dual fuel',use:'Smaller plant rooms and replacements',desc:'A shorter footprint for tight plant rooms, with the control panel mounted on the boiler.'},
+ {id:'mono',name:'Industrial monobloc',f:'steam',img:'cat/b-monobloc',type:'Steam',range:'Sized to project',unit:null,pressure:'Selected to project',build:'Monobloc, factory‑cased',burner:'Integrated burner',use:'Industrial process steam',desc:'A fully cased monobloc unit that arrives finished and connects quickly on site.'},
+ {id:'water',name:'Hot water boiler',f:'water',img:'cat/b-water-2',type:'Hot water',range:'140–2,900 kW',unit:'kW',min:140,max:2900,pressure:'Selected to project',build:'Fire‑tube hot water',burner:'Riello or Ecoflam, gas or diesel',use:'Hotels, hospitals, residential towers, heating',desc:'Hot water from 140 to 2,900 kW for domestic hot water, heating and process loops.'},
+ {id:'cond',name:'Condensing boiler',f:'water',img:'cat/b-condensing',type:'Hot water',range:'Sized to project',unit:null,pressure:'Selected to project',build:'Condensing, high efficiency',burner:'Gas, modulating',use:'Buildings where every unit of fuel counts',desc:'Recovers heat from flue gases for higher efficiency on low‑temperature hot water systems.'},
  {id:'cont',name:'Containerized steam boiler',f:'steam',img:'c-3d',isNew:1,type:'Steam',range:'1–6 t/h',unit:'kg/h',min:1000,max:6000,pressure:'Selected to project',build:'Complete boiler house in a container',burner:'Riello, Italy',use:'Refineries, outages, backup steam, cleaning',desc:'Boiler, burner, pumps, water treatment and controls in one container. Up to 95% efficient, steam in 3 to 5 minutes.'},
- {id:'el8',name:'Electric steam generator',f:'electric',img:'b-electric-8',type:'Electric steam',range:'40–320 kg/h',unit:'kg/h',min:40,max:320,pressure:'8 bar',build:'Instantaneous, modular',burner:'None, electric',use:'Hospitals, labs, kitchens, humidification',desc:'Modular electric steam at 8 bar. Add modules as demand grows, with no flue and no fuel on site.'},
- {id:'el5',name:'Compact electric steam generator',f:'electric',img:'b-electric-5',type:'Electric steam',range:'20–250 kg/h',unit:'kg/h',min:20,max:250,pressure:'5 bar',build:'Instantaneous, modular',burner:'None, electric',use:'Sterilisers, laundries, food service',desc:'Instantaneous electric steam at 5 bar, in a cabinet that fits where a fired boiler cannot.'}
+ {id:'el8',name:'Electric steam generator',f:'electric',img:'cat/e-modular-8',type:'Electric steam',range:'40–320 kg/h',unit:'kg/h',min:40,max:320,pressure:'8 bar',build:'Instantaneous, modular',burner:'None, electric',use:'Hospitals, labs, kitchens, humidification',desc:'Modular electric steam at 8 bar. Add modules as demand grows, with no flue and no fuel on site.'},
+ {id:'el5',name:'Compact electric steam generator',f:'electric',img:'cat/e-modular-5',type:'Electric steam',range:'20–250 kg/h',unit:'kg/h',min:20,max:250,pressure:'5 bar',build:'Instantaneous, modular',burner:'None, electric',use:'Sterilisers, laundries, food service',desc:'Instantaneous electric steam at 5 bar, in a cabinet that fits where a fired boiler cannot.'}
 ];
 const byId=Object.fromEntries(M.map(m=>[m.id,m]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -661,7 +717,7 @@ const onScroll=()=>{ticking=false;
   const r=sc.getBoundingClientRect(),span=r.height-innerHeight;
   if(span>0){const p=Math.max(0,Math.min(1,-r.top/span));if(!RM)scImg.style.setProperty('--s',(.78+p*.3).toFixed(3));calls.forEach((c,i)=>c.classList.toggle('on',RM||p>.12+i*.16))}
   else calls.forEach(c=>c.classList.add('on'));
-  const secs=['overview','range','finder','containerized','compare','projects'];let cur='';secs.forEach(id=>{const s=document.getElementById(id);if(s&&s.getBoundingClientRect().top<160)cur=id});
+  const secs=['overview','range','finder','containerized','compare','catalogue','projects'];let cur='';secs.forEach(id=>{const s=document.getElementById(id);if(s&&s.getBoundingClientRect().top<160)cur=id});
   $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
 };
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
@@ -735,14 +791,28 @@ const drawCmp=()=>{$('#cmp').innerHTML=[$('#cA').value,$('#cB').value].map(id=>{
 $('#cA').onchange=drawCmp;$('#cB').onchange=drawCmp;drawCmp();
 $('#cmp').addEventListener('click',e=>{const a=e.target.closest('[data-q]');if(a)$('#qModel').value=a.dataset.q});
 
-/* ---- system cards ---- */
-const P=[['p-burner','Burners','Riello and Ecoflam. Dual fuel, gas, light oil and diesel; one‑stage, two‑stage and modulating.'],
- ['p-hex','Heat exchangers','Shell and tube: steam and water condensers, water treatment, oil and gas, waste heat recovery.'],
- ['p-coil','Heating coils','Steam and hot water heating coils for tanks, calorifiers and process heating.'],
- ['p-chimney','Chimneys','Stainless steel, mild steel, double wall and containerized flues.'],
- ['p-panel','Control panels and PLC','Boiler control panels, PLC with HMI, LOGO! controllers and touch screens.'],
- ['p-valves','Piping accessories','Valves, steam traps, expansion tanks, balancing valves, gauges and sight glasses.']];
-$('#pale').innerHTML=P.map(([i,t,d],k)=>`<div class="pale rv ${['','d1','d2'][k%3]}"><img src="a/${i}.webp" alt="" loading="lazy"><b>${t}</b><span>${d}</span><a href="#quote">Ask about it ›</a></div>`).join('');
+/* ---- full catalogue ---- */
+(async()=>{
+  let C=[];try{C=await fetch('catalogue.json').then(r=>r.json())}catch(_){return}
+  const cats=[...new Set(C.map(p=>p.cat))];let fc='All',q='';
+  const seg=$('#catSeg'),grid=$('#catGrid');
+  seg.innerHTML=['All',...cats].map(c=>`<button aria-pressed="${c==='All'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const draw=()=>{const ql=q.toLowerCase();
+    const L=C.filter(p=>(fc==='All'||p.cat===fc)&&(!ql||[p.name,p.cat,p.maker,p.model,p.line].join(' ').toLowerCase().includes(ql)));
+    grid.innerHTML=L.map(p=>`<button class="card" data-s="${p.slug}"><div class="ci"><img src="${p.img}" alt="" loading="lazy"></div><small>${esc(p.cat)}</small><b>${esc(p.name)}</b>${p.line?`<span>${esc(p.line)}</span>`:''}<i>Details ›</i></button>`).join('');
+    $('#catCount').textContent=L.length+(L.length===1?' product':' products');};
+  seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fc=b.dataset.c;$$('#catSeg button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+  $('#catQ').addEventListener('input',e=>{q=e.target.value.trim();draw()});
+  const sh=$('#sheet'),by=Object.fromEntries(C.map(p=>[p.slug,p]));
+  grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;const p=by[b.dataset.s];
+    $('#shtImg').src=p.img;$('#shtImg').alt=p.name;$('#shtCat').textContent=p.cat;$('#shtName').textContent=p.name;
+    $('#shtMaker').textContent=[p.maker,p.model].filter(Boolean).join(' · ');$('#shtSum').textContent=p.summary||'';
+    $('#shtSpecs').innerHTML=Object.entries(p.specs||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+    $('#shtQuote').onclick=()=>{sh.close();$('#qModel').value='other';const m=$('#qMsg');if(!m.value)m.value='I would like a price for: '+p.name+'. ';};
+    sh.showModal()});
+  $('#sheetX').onclick=()=>sh.close();sh.addEventListener('click',e=>{if(e.target===sh)sh.close()});
+  draw();
+})();
 
 /* ---- quote ---- */
 $('#qModel').innerHTML='<option value="">Not sure yet, help me choose</option>'+opts+'<option value="other">Burners, spare parts or service</option>';
