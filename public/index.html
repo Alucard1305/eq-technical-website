@@ -94,13 +94,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stage::before{content:"";position:absolute;left:10%;right:10%;bottom:2%;height:10%;border-radius:50%;background:#000;box-shadow:0 0 60px 30px rgba(255,255,255,.04)}
 .sweep{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.5;-webkit-mask:url(a/b-3pass.webp) center/contain no-repeat;mask:url(a/b-3pass.webp) center/contain no-repeat;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%) 0 0/250% 100% no-repeat;animation:sweep 6s 2s ease-in-out infinite}
 .buy{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin-top:clamp(16px,3vw,32px);opacity:0;animation:up 1s .9s var(--ease) forwards}
-canvas.b3d{position:absolute;left:-8%;right:-8%;top:-12%;bottom:-2%;width:116%!important;height:114%!important;opacity:0;transition:opacity 1.2s var(--ease);cursor:grab;touch-action:pan-y}
-canvas.b3d.grab{cursor:grabbing}
-.stage.has3d canvas.b3d{opacity:1}
-.stage.has3d::before{display:none}
-.stage.has3d img,.stage.has3d .sweep{opacity:0!important;animation:none;transition:opacity .8s}
-.stage .hint{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);font-size:12px;letter-spacing:-.12px;color:var(--ash);opacity:0;transition:opacity 1s 2.4s;pointer-events:none;white-space:nowrap}
-.stage.has3d .hint{opacity:1}
+.stage video.hv{position:absolute;inset:-6% -10%;width:120%!important;height:112%!important;object-fit:cover;opacity:0;transition:opacity 1.4s var(--ease);-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+.stage.hasv video.hv{opacity:1}
+.stage.hasv img,.stage.hasv .sweep{opacity:0!important;animation:none;transition:opacity 1s}
+.stage.hasv::before{display:none}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes lights{to{opacity:1;transform:scale(1);filter:brightness(1)}}
 @keyframes sweep{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
@@ -360,8 +357,8 @@ footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16
   <h1 class="h-display">Steam power. Built in Italy.</h1>
   <div class="stage" id="stage">
     <img src="a/b-3pass.webp" alt="Industrial three-pass steam boiler with burner, control panel and access platform" width="1100" height="750">
+    <video class="hv" muted loop playsinline preload="auto" src="v/hero-boiler.mp4" aria-hidden="true"></video>
     <div class="sweep"></div>
-    <span class="hint">Drag to turn the boiler</span>
   </div>
   <div class="buy">
     <span class="capsule">1,020 to 6,826 kW · 12 to 15 bar · Riello burners</span>
@@ -633,14 +630,19 @@ const cio=new IntersectionObserver(es=>es.forEach(e=>{
 }),{threshold:.6});
 $$('[data-count]').forEach(el=>cio.observe(el));
 
+/* ---- hero video (the file runs forward then back, so it loops without a jump) ---- */
+(()=>{const st=$('#stage'),hv=st.querySelector('video.hv');if(!hv)return;
+  if(RM){hv.remove();return}
+  const go=()=>{st.classList.add('hasv');hv.play().catch(()=>{})};
+  if(hv.readyState>=3)go();else hv.addEventListener('canplay',go,{once:true});
+})();
 /* ---- hero scroll ---- */
-const stageImg=$('#stage img'),heroH=$('.hero .h-display');
+const stageImg=$('#stage .hv')||$('#stage img'),heroH=$('.hero .h-display');
 /* ---- scrolly ---- */
 const sc=$('#scrolly'),scImg=sc.querySelector('img'),calls=$$('.call');
 let ticking=false;
 const onScroll=()=>{ticking=false;
   const y=scrollY;
-  if(y<innerHeight*1.2&&window.B3D)B3D.setScroll(Math.min(1,y/innerHeight));
   if(!RM&&y<innerHeight*1.2){const k=Math.min(1,y/innerHeight);stageImg.style.transform=`translateY(${k*60}px) scale(${1-k*.08})`;heroH.style.opacity=String(1-k*1.2)}
   const r=sc.getBoundingClientRect(),span=r.height-innerHeight;
   if(span>0){const p=Math.max(0,Math.min(1,-r.top/span));if(!RM)scImg.style.setProperty('--s',(.78+p*.3).toFixed(3));calls.forEach((c,i)=>c.classList.toggle('on',RM||p>.12+i*.16))}
@@ -750,12 +752,6 @@ $$('#mnav a').forEach(a=>a.onclick=()=>{$('#mnav').hidden=true});
 
 watch();onScroll();
 }
-</script>
-<script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>
-<script type="module">
-import {mountBoiler} from './js/boiler3d.js';
-const st=document.getElementById('stage');
-try{const b=mountBoiler(st);if(b){st.prepend(b.canvas);window.B3D=b;setTimeout(()=>st.classList.add('has3d'),300)}}catch(e){console.warn('3D boiler unavailable',e)}
 </script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
