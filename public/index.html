@@ -73,9 +73,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .cartbtn.bump{animation:bump .4s var(--ease)}
 @keyframes bump{40%{transform:scale(1.08)}}
 .cats{background:var(--bar-2);border-top:1px solid rgba(255,255,255,.06)}
-.cats-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px;-webkit-overflow-scrolling:touch}
-.cats-in::-webkit-scrollbar{display:none}
-.cats button{flex:none;border:0;background:transparent;color:#d2d2d7;padding:7px 14px;border-radius:var(--pill);font-size:14px;cursor:pointer;white-space:nowrap}
+.cats-in{display:flex;flex-wrap:wrap;gap:4px 2px;padding-block:8px}
+.cats button{flex:none;border:0;background:transparent;color:#d2d2d7;padding:6px 12px;border-radius:var(--pill);font-size:14px;cursor:pointer;white-space:nowrap}
 .cats button:hover{color:#fff;background:rgba(255,255,255,.08)}
 .cats button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:600}
 
@@ -237,6 +236,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
   .logo img{width:124px}
   .find{order:3;flex:1 1 100%;max-width:none}
   .tel{display:none}
+  .cats button{padding:5px 10px;font-size:13px}
   .cartbtn{height:40px;padding:0 14px 0 12px;font-size:14px}
   .intro h1{font-size:26px;margin-bottom:8px}
   .intro p{font-size:15px}
@@ -282,8 +282,8 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
       </button>
     </div>
   </div>
-  <nav class="cats" aria-label="Product categories"><div class="wrap cats-in" id="cats"></div></nav>
 </header>
+<nav class="cats" aria-label="Product categories"><div class="wrap cats-in" id="cats"></div></nav>
 
 <main id="main">
   <section class="intro" aria-labelledby="introH">
