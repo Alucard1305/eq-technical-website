@@ -579,5 +579,112 @@
       "Origin": "Made in Italy"
     },
     "summary": "Italian wall-mounted electric water heater with electronic temperature control and an energy-saving ECO mode. Sizes from 50 to 150 litres, vertical or horizontal."
+  },
+  {
+    "slug": "r-dual",
+    "maker": "Riello",
+    "model": "RLS 28÷50 (RLS dual fuel series)",
+    "page_url": "https://www.riello.com/international/products/burners?range=21AADEAWRF",
+    "image_url": "https://www.riello.com/international/media/_cache/50/50874735e430fb4c593f5cd009b4e4fb.jpg",
+    "specs": {
+      "Type": "Dual fuel monobloc burner, natural gas / light oil",
+      "Firing range (RLS series)": "163–1395 kW",
+      "Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
+    },
+    "summary": "Monobloc burner that fires either natural gas or light oil, so the plant keeps running if one fuel is unavailable. Suits hot water, steam and hot air applications."
+  },
+  {
+    "slug": "r-oil",
+    "maker": "Riello",
+    "model": "RL 70÷250",
+    "page_url": "https://www.riello.com/international/products/burners?range=21ABOEAWRF",
+    "image_url": "https://www.riello.com/international/media/_cache/5d/5d20f3e7515999ded97da30132f99158.jpg",
+    "specs": {
+      "Type": "Light oil monobloc burner, two-stage",
+      "Firing range (RL series)": "154–2700 kW",
+      "Fuel": "Light oil (diesel)",
+      "Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
+    },
+    "summary": "Two-stage light oil burner from Riello's RL range for commercial and industrial boilers. Covers outputs up to 2.7 MW."
+  },
+  {
+    "slug": "r-mod",
+    "maker": "Riello",
+    "model": "RS 70÷250/M",
+    "page_url": "https://www.riello.com/international/products/burners?range=21ABGLAWRF",
+    "image_url": "https://www.riello.com/international/media/_cache/a5/a5e73b9540ad82d2e93868d5f0ec1b68.jpg",
+    "specs": {
+      "Type": "Modulating gas monobloc burner",
+      "Firing range (RS/M series)": "45–2650 kW",
+      "Fuel": "Natural gas / LPG",
+      "Applications": "Low or medium temperature hot water boilers, hot air generators, steam boilers"
+    },
+    "summary": "Fully modulating gas burner that matches its output to the boiler load for steady temperature and lower fuel use. Riello RS/M range up to 2.65 MW."
+  },
+  {
+    "slug": "r-stage",
+    "maker": "Ecoflam",
+    "model": "MAX (light oil)",
+    "page_url": "https://www.ecoflam-burners.com/int/en/range/light-oil/41/max",
+    "image_url": "https://admin.elco-burners.com//system/pictures/pictures/000/000/844/xl/max.jpg",
+    "specs": {
+      "Type": "Monobloc light oil burner, one-stage and two-stage models",
+      "Output range": "18–735 kW",
+      "Fan": "High-efficiency HPV ventilation for high back-pressure boilers",
+      "Features": "Hinged flange (MAX 35/45/70), easy-access combustion head",
+      "Standards": "EN 267, EMC 2014/30/EU, LVD 2014/35/EU"
+    },
+    "summary": "Compact Italian light oil burner range in one-stage and two-stage versions from 18 to 735 kW. Quiet, easy to service, and built for boilers with high back pressure."
+  },
+  {
+    "slug": "c-panel",
+    "maker": "Unical AG",
+    "model": "IML W control panel",
+    "page_url": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X2099foto1-1X_iml_w-quadro-comandi-acqua-calda.jpg",
+    "specs": {
+      "Type": "Boiler control panel for hot water generators (PLC with touch-screen display)",
+      "Used on": "Unical industrial boilers (TERNOX, TRYPASS, BAHR series)"
+    },
+    "summary": "Factory-wired boiler control panel with a touch-screen display that runs the burner, pumps and safety chain. Supplied as an option with Unical industrial boilers."
+  },
+  {
+    "slug": "c-plc",
+    "maker": "Siemens",
+    "model": "SIMATIC S7-1200 G2",
+    "page_url": "https://www.siemens.com/global/en/products/automation/systems/industrial/plc/s7-1200.html",
+    "image_url": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/6JHPD8fYXgvVp0WOoRWbC6/en-US/simatc-s7-1200-g2-product-tc-1200x600.jpg",
+    "specs": {
+      "Type": "Compact modular PLC (CPU with I/O modules on DIN rail)",
+      "Engineering": "TIA Portal",
+      "Pairs with": "SIMATIC HMI Basic / Comfort / Unified panels"
+    },
+    "summary": "Compact Siemens PLC used to automate boiler houses, pumps and burner sequences. Programmed in TIA Portal and paired with a SIMATIC HMI touch panel. Photo shows the CPU mounted on a DIN rail."
+  },
+  {
+    "slug": "c-logo",
+    "maker": "Siemens",
+    "model": "LOGO! 9 logic module with LOGO! TDE",
+    "page_url": "https://www.siemens.com/global/en/products/automation/systems/industrial/plc/logo.html",
+    "image_url": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/3Z0kYUHz0Jei78JIVAw8t8/en-US/LOGO!%209%20Family%20Header.png",
+    "specs": {
+      "Type": "Logic module (micro PLC) with text display",
+      "Programming": "LOGO! Soft Comfort",
+      "Display": "LOGO! TDE text display"
+    },
+    "summary": "Small Siemens logic module for simple control tasks such as pump changeover, alarms and timers in plant rooms. Programmed with LOGO! Soft Comfort. Photo is on a dark blue background."
+  },
+  {
+    "slug": "c-hmi",
+    "maker": "Siemens",
+    "model": "SIMATIC HMI Basic Panels",
+    "page_url": "https://www.siemens.com/global/en/products/automation/simatic-hmi/panels/basic-panels.html",
+    "image_url": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/4btnbHu5xQ7fP5XC8SUnIR/en-US/127608e6-bbd2-4e19-9a59-ff64645f0a42%20-%20p-st80-xx-02156v_original.jpg",
+    "specs": {
+      "Type": "Touch-screen operator panels",
+      "Range": "Basic Panels family in several screen sizes",
+      "Engineering": "WinCC in TIA Portal"
+    },
+    "summary": "Siemens touch-screen operator panels for monitoring and controlling boilers and plant equipment. Shows status, alarms and set points in clear graphics. Photo shows several panel sizes together."
   }
 ]
