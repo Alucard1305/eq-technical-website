@@ -57,6 +57,25 @@ if os.path.exists(rj):
                         model=ov.get('model') or o.get('series', ''), summary=ov.get('summary') or o.get('summary', ''), specs=specs, img=img,
                         sub=ov.get('sub') or ('Process burners' if process else FUEL_SUB.get(o.get('fuel', ''), 'Other burners')), op=ov.get('op') or o.get('operation', ''),
                         nox=ov.get('nox') or o.get('low_nox', '') or 'Standard', page=o.get('page_url', ''), pdf=ov.get('pdf') or o.get('datasheet_url', '')))
+# PHE Thermal plate heat exchangers (raw/catalogue/phe/phe.json)
+PHE_SUB = {'Gasketed plate heat exchanger': 'Gasketed plate heat exchangers', 'Brazed plate heat exchanger': 'Brazed plate heat exchangers'}
+PHE_NAME = {'phe-heater-cbm': 'Flanged brazed heat exchanger Heater CBM', 'phe-thermal-insulation': 'Insulation jacket for plate heat exchangers',
+            'phe-support-feet': 'Support feet for plate heat exchangers', 'phe-spare-parts': 'Plates, gaskets and spare parts', 'phe-mod-36': 'Replacement plates Mod. 36'}
+pj = os.path.join(R, 'raw/catalogue/phe/phe.json')
+if os.path.exists(pj):
+    for o in json.load(open(pj, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        sp = o.get('specs') or {}
+        typ = o.get('type', '')
+        name = ov.get('name') or PHE_NAME.get(s_) or (('Gasketed plate heat exchanger ' if 'Gasketed' in typ else 'Brazed plate heat exchanger ') + o['name'])
+        line = ov.get('line') or ' · '.join(x for x in [sp.get('Connection size', '').split(' (')[0], ('up to %s plates' % sp['Max number of plates']) if sp.get('Max number of plates') else '', sp.get('Max working pressure', '')] if x)
+        out.append(dict(slug=s_, cat='Heat exchangers', name=name, line=line, maker='PHE Thermal', model=o['name'] if o['name'].startswith('Mod') else '',
+                        summary=ov.get('summary') or o.get('summary', ''), specs={k: v for k, v in sp.items() if v}, img=img,
+                        sub=ov.get('sub') or PHE_SUB.get(typ, 'Accessories and spare parts'), op='', nox='', page='', pdf=o.get('datasheet_url', '')))
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):
