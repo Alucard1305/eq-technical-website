@@ -1,0 +1,11 @@
+{
+  "name": "eq-technical-website",
+  "private": true,
+  "scripts": {
+    "pages:dev": "wrangler pages dev public --port 8788",
+    "deploy": "wrangler pages deploy public --project-name eq-technical-website --branch main --commit-dirty=true"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
+  }
+}
