@@ -60,7 +60,7 @@
 "cat": "Boilers",
 "name": "Steam boiler",
 "line": "300–6,000 kg/h · 12 bar",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "BAHR'12",
 "summary": "Reversed-flame fire-tube steam boiler producing 300 to 6000 kg/h at 12 bar. Supplied with control panel, safety accessories and feed-pump skid for automatic operation on gas or oil.",
 "specs": {
@@ -80,7 +80,7 @@
 "cat": "Boilers",
 "name": "Three-pass steam boiler",
 "line": "800–4,000 kg/h · 12 bar",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "BAHR'12 3G",
 "summary": "Genuine three-pass monobloc steam boiler with a large evaporating chamber for dry, high-quality steam. Covers 800 to 4000 kg/h at 12 bar on gas or oil.",
 "specs": {
@@ -99,7 +99,7 @@
 "cat": "Boilers",
 "name": "Industrial monobloc steam boiler",
 "line": "2,000–25,000 kg/h · 12 bar",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "TRYPASS'",
 "summary": "Large industrial monobloc steam boiler with three genuine smoke passes and fully re-edged tube plates. Produces 2 to 25 t/h of steam at 12 bar.",
 "specs": {
@@ -118,7 +118,7 @@
 "cat": "Boilers",
 "name": "Three-pass hot water boiler",
 "line": "2,200–10,200 kW",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "TERNOX 2S",
 "summary": "Three-pass steel hot water boiler for large heating plants, 2.2 to 10.2 MW. Works with forced-draught gas or oil burners and can be fitted with an economiser or condenser.",
 "specs": {
@@ -149,7 +149,7 @@
 "cat": "Electric steam",
 "name": "Modular electric steam generator",
 "line": "40–320 kg/h · up to 7.5 bar",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "StEM",
 "summary": "Fully automatic electric steam generator built from stackable modules, from 40 to 320 kg/h. No combustion, no flue, 99% efficiency and steam within minutes.",
 "specs": {
@@ -169,7 +169,7 @@
 "cat": "Electric steam",
 "name": "Electric steam generator",
 "line": "20–250 kg/h · 5 bar",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "EL7",
 "summary": "Compact electric steam generator in a white cabinet, producing 20 to 250 kg/h at 5 bar. Suited to laundries, kitchens, hospitals and process lines without a flue.",
 "specs": {
@@ -255,7 +255,7 @@
 "cat": "Heat pumps",
 "name": "Air–water heat pump",
 "line": "6.5–12.2 kW · A+++",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "HP_QOR",
 "summary": "Compact monobloc heat pump for heating, cooling and hot water, from 6.5 to 12.2 kW. A+++ rated with a COP up to 5.3 and operation down to -25 °C.",
 "specs": {
@@ -276,7 +276,7 @@
 "cat": "Heat pumps",
 "name": "Air–water heat pump",
 "line": "6.1–17.9 kW · A+++",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "HP_OWER ONE R",
 "summary": "Seven-model monobloc heat pump range for heating, cooling and hot water from about 6 to 18 kW. Up to seven units can run in cascade.",
 "specs": {
@@ -295,7 +295,7 @@
 "cat": "Heat pumps",
 "name": "Full inverter heat pump",
 "line": "50–70 kW",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "HP_OWER 500-700RK",
 "summary": "Commercial full-inverter heat pump for heating, cooling and DHW, 50 to 70 kW per unit. Cascades to 490 kW for larger buildings.",
 "specs": {
@@ -315,7 +315,7 @@
 "cat": "Heat pumps",
 "name": "DC inverter heat pump",
 "line": "115–805 kW in cascade",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "HP_OWER 1150N",
 "summary": "Large DC inverter heat pump with two refrigerant circuits for heating, cooling and DHW in commercial plants. Units of about 115 kW can be cascaded for outputs up to around 800 kW.",
 "specs": {
@@ -483,7 +483,7 @@
 "cat": "Water heaters",
 "name": "Solar hot water tank",
 "line": "200–500 L",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "BKm",
 "summary": "Orange twin-coil solar cylinder supplied pre-assembled with pump station, controller and expansion vessel. Cuts installation time for 200 to 500 litre solar hot water systems.",
 "specs": {
@@ -501,7 +501,7 @@
 "cat": "Solar",
 "name": "Thermosyphon solar system",
 "line": "150 / 200 / 300 L",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "L SUN (natural circulation)",
 "summary": "Complete thermosyphon solar water heater with roof-mounted tank and flat collectors, no pump needed. Available in 150, 200 and 300 litre versions.",
 "specs": {
@@ -517,7 +517,7 @@
 "cat": "Solar",
 "name": "Flat plate solar collector",
 "line": "2.6 m²",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "SUNs flat plate collector",
 "summary": "Glazed flat plate collector with a full aluminium absorber and highly selective coating. Used in forced-circulation systems for hot water and heating support.",
 "specs": {
@@ -569,7 +569,7 @@
 "cat": "Solar",
 "name": "Solar storage tank",
 "line": "200–2,000 L",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "BISER",
 "summary": "Twin-coil solar storage tanks from 200 to 2000 litres, heated by solar collectors with boiler back-up. Glass-lined for long life in drinking water use.",
 "specs": {
@@ -656,7 +656,7 @@
 "cat": "Control panels",
 "name": "Boiler control panel",
 "line": "PLC with touch screen",
-"maker": "Unical AG",
+"maker": "Unical",
 "model": "IML W control panel",
 "summary": "Factory-wired boiler control panel with a touch-screen display that runs the burner, pumps and safety chain. Supplied as an option with Unical industrial boilers.",
 "specs": {
@@ -828,7 +828,7 @@
 "cat": "Burner spare parts",
 "name": "Ignition electrodes",
 "line": "For gas and oil burners",
-"maker": "EQ Technical",
+"maker": "",
 "model": "",
 "summary": "Replacement ignition electrodes for gas and oil burners, supplied to match the burner make and model.",
 "specs": {},
@@ -839,7 +839,7 @@
 "cat": "Burner spare parts",
 "name": "Ionization electrode",
 "line": "Flame monitoring",
-"maker": "EQ Technical",
+"maker": "",
 "model": "",
 "summary": "Ionization probes that confirm the flame for gas burner controls. Supplied to suit the burner head.",
 "specs": {},
@@ -951,7 +951,7 @@
 "cat": "Burner spare parts",
 "name": "Diffuser discs",
 "line": "Burner combustion heads",
-"maker": "EQ Technical",
+"maker": "",
 "model": "",
 "summary": "Replacement diffuser (turbulator) discs for burner combustion heads, matched to the burner model.",
 "specs": {},
@@ -1056,7 +1056,7 @@
 "cat": "Boiler spare parts",
 "name": "Level gauge and gaskets",
 "line": "Klinger reflex",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "Reflex level gauge with gauge cocks",
 "summary": "KLINGER reflex and transparent level gauges for boilers and vessels; in a reflex gauge the liquid space shows black and the steam space silver-white.",
 "specs": {
@@ -1082,7 +1082,7 @@
 "cat": "Boiler spare parts",
 "name": "Water level controller",
 "line": "Gestra NRS",
-"maker": "GESTRA",
+"maker": "Gestra",
 "model": "NRS 1-54 level switch with NRG level electrode (SPECTORmodul)",
 "summary": "GESTRA SPECTORmodul water level limiters and controllers for steam boilers and pressurised hot water plants, working with NRG conductive level electrodes.",
 "specs": {
@@ -1095,7 +1095,7 @@
 "cat": "Boiler spare parts",
 "name": "Inspection gasket",
 "line": "Manhole and handhole",
-"maker": "EQ Technical",
+"maker": "",
 "model": "",
 "summary": "Gaskets for boiler manholes and handholes, cut to suit the inspection opening and rated for steam service.",
 "specs": {},

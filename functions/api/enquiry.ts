@@ -19,7 +19,7 @@ const LIMITS: Record<string, number> = {
 const REQUIRED = ['name', 'email', 'phone'];
 const LABELS: [string, string][] = [
   ['name', 'Name'], ['company', 'Company'], ['email', 'Email'], ['phone', 'Phone'], ['industry', 'Industry'],
-  ['type', 'Project type'], ['location', 'Location'], ['capacity', 'Estimated capacity'], ['product', 'Product'],
+  ['type', 'Project type'], ['location', 'Delivery / location'], ['capacity', 'Estimated capacity'], ['product', 'Product'],
 ];
 
 const json = (status: number, body: object) =>
@@ -62,7 +62,9 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
   const attachments = await Promise.all(files.map(async (f) => ({ filename: f.name, content: toBase64(await f.arrayBuffer()) })));
 
   const quote = v.mode === 'quote';
-  const subject = oneLine(quote
+  const subject = oneLine(v.mode === 'order'
+    ? `Order request from ${v.company || v.name}: ${v.product || 'enquiry'}`
+    : quote
     ? `Boiler quotation request: ${v.product || 'not sure yet'}${v.company ? `, ${v.company}` : ''}`
     : `Website enquiry from ${v.name}`);
   const rows = LABELS.filter(([k]) => v[k]).map(([k, label]) => `<tr><td style="padding:4px 16px 4px 0;color:#6e6e73">${label}</td><td>${esc(v[k])}</td></tr>`).join('');

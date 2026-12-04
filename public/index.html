@@ -4,844 +4,530 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex"><!-- remove at launch, see DEPLOY.md -->
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#161617">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/icon-180.png">
-<meta property="og:title" content="EQ Technical | Italian steam and hot water boilers in Qatar">
-<meta property="og:description" content="Steam and hot water boilers, containerized steam and electric steam generators. Supplied, installed and maintained in Qatar.">
-<meta property="og:image" content="/v/delivery.jpg">
-<title>EQ Technical | Steam and hot water boilers in Qatar</title>
-<meta name="description" content="Italian steam and hot water boilers, containerized steam plants and electric steam generators. Supplied, installed and maintained in Qatar by EQ Technical.">
+<title>EQ Technical | Boilers, burners and spare parts in Qatar</title>
+<meta name="description" content="Order boilers, burners, heat pumps, water heaters, controls and boiler spare parts from EQ Technical in Doha. Italian boilers from ICI Caldaie and Unical, installed and maintained in Qatar for 20 years.">
+<meta property="og:title" content="EQ Technical | Boiler room catalogue, Qatar">
+<meta property="og:description" content="Boilers, burners, controls and spare parts. Browse the catalogue and send your order list to EQ Technical in Doha.">
+<meta property="og:image" content="/a/cat/b-3pass.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a product launch page, restrained and exact
-   IDEA a midnight hardware gallery; each boiler lit on a black plinth, like an Apple product page
-   PICTURE the 3-pass boiler on an obsidian stage, then cinematic clips from real EQ installations
-   COLOUR obsidian #000, carbon #1d1d1f bands, porcelain ink, ash support, Apple blue only on CTAs
-   TYPE SF Pro Display / SF Pro Text with Inter as substitute
-   LAYOUT laptop: centred stage, product cluster on the lower edge; phone: stacked, boiler inside first screen */
+/* Catalogue-first shop in the Elec Qatar / EQ Cooling palette:
+   white and light grey surfaces, near-black bar, one green for actions (#94c23c with dark ink),
+   the logo yellow (#ecde3d) only as a small brand mark. Inter throughout. */
 :root{
-  color-scheme:dark;
-  --obsidian:#000;--graphite:#0e0e0e;--carbon:#1d1d1f;--steel:#333336;--slate:#6e6e73;--ash:#86868b;
-  --porcelain:#f5f5f7;--white:#fff;--blue:#0071e3;--link:#2997ff;--cobalt:#0066cc;--copper:#b64400;--yellow:#ffd500;
-  --gradient-carbon:linear-gradient(#1d1d1f,#000 288px);
-  --display:"SF Pro Display",-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",Roboto,sans-serif;
-  --text:"SF Pro Text",-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",Roboto,sans-serif;
-  --r-card:28px;--r-nav:20px;--r-btn:170px;--r-input:980px;--r-cap:36px;
-  --shadow-subtle:rgb(40,40,40) 0 0 0 1px;--shadow-subtle-2:rgb(110,110,115) 0 0 0 1px;
-  --gut:max(5vw,16px,env(safe-area-inset-left,0px));--gutr:max(5vw,16px,env(safe-area-inset-right,0px));
-  --ease:cubic-bezier(.2,.7,.1,1);
+  color-scheme:light;
+  --ink:#1d1d1f;--muted:#5f5f64;--steel:#86868b;--line:rgba(0,0,0,.1);
+  --paper:#f5f5f7;--white:#fff;--bar:#161617;--bar-2:#1d1d1f;
+  --green:#94c23c;--green-hi:#a6d34f;--green-deep:#3f6a0a;--green-ink:#0b0d10;--yellow:#ecde3d;--slate:#3f5a72;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:16px;--r-sm:10px;--pill:980px;
+  --gut:max(16px,4vw,env(safe-area-inset-left,0px));--maxw:1400px;
+  --ease:cubic-bezier(.22,1,.36,1);
 }
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:120px}
-body{margin:0;background:var(--obsidian);color:var(--porcelain);font:400 17px/1.47 var(--text);letter-spacing:-.374px;overflow-x:clip;-webkit-font-smoothing:antialiased;font-feature-settings:"numr" 0}
-img,video{display:block;max-width:100%;height:auto}
-a{color:var(--link);text-decoration:none}
-a:hover{text-decoration:underline}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:140px}
+body{margin:0;background:var(--white);color:var(--ink);font:400 16px/1.5 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(72px,10vw,144px);padding-left:var(--gut);padding-right:var(--gutr)}
-.carbon{background:var(--gradient-carbon)}
-.h-display{font:600 clamp(44px,7.4vw,80px)/1.05 var(--display);letter-spacing:-1.2px;margin:0;color:var(--porcelain)}
-.h-sec{font:600 clamp(36px,5.4vw,56px)/1.07 var(--display);letter-spacing:-.84px;margin:0 0 16px;color:var(--porcelain)}
-.h-prod{font:600 clamp(24px,3vw,32px)/1.13 var(--display);letter-spacing:.128px;margin:0;color:var(--porcelain)}
-.label{font:600 19px/1.21 var(--display);letter-spacing:.228px;margin:0}
-.lede{font:400 clamp(17px,1.6vw,21px)/1.38 var(--display);letter-spacing:.231px;color:var(--ash);max-width:640px;margin:0}
-.lede b{color:var(--porcelain);font-weight:600}
-.small{font-size:14px;line-height:1.29;letter-spacing:-.224px;color:var(--ash)}
-.new{color:var(--copper);font:600 12px/16px var(--text);letter-spacing:-.12px}
+:focus-visible{outline:2px solid var(--green-deep);outline-offset:2px}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--green);color:var(--green-ink);padding:8px 14px;border-radius:8px}
+.skip:focus{left:8px}
+
 /* buttons */
-.btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;cursor:pointer;border-radius:var(--r-btn);font:400 17px/1.18 var(--text);letter-spacing:-.374px;padding:12px 22px;white-space:nowrap;transition:background .2s,color .2s,box-shadow .2s;text-decoration:none!important}
-.btn-blue{background:var(--blue);color:#fff}
-.btn-blue:hover{background:#0077ed}
-.btn-sm{font-size:12px;line-height:16px;letter-spacing:-.12px;padding:7px 14px}
-.btn-out{background:transparent;color:var(--porcelain);box-shadow:var(--shadow-subtle-2)}
-.btn-out:hover{box-shadow:0 0 0 1px var(--porcelain)}
-.btn:focus-visible,.seg button:focus-visible,.pick:focus-visible,.ctl:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.capsule{display:inline-flex;align-items:center;background:rgba(66,66,69,.72);color:rgba(255,255,255,.8);border-radius:var(--r-cap);padding:10px 18px;font-size:14px;line-height:1.29;letter-spacing:-.224px;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
-.more{font-size:17px;color:var(--link);white-space:nowrap}
-.more::after{content:" ›"}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:var(--pill);padding:11px 20px;font-weight:600;font-size:15px;line-height:1.2;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn-go{background:var(--green);color:var(--green-ink)}
+.btn-go:hover{background:var(--green-hi)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#000}
+.btn-ghost{border-color:var(--line);background:#fff}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn[disabled]{opacity:.5;cursor:default}
 
-/* global nav */
-.gnav{position:relative;z-index:30;height:44px;background:#000;padding-left:var(--gut);padding-right:var(--gutr)}
-.gnav .wrap{height:44px;display:flex;align-items:center;gap:28px}
-.logo{display:flex;align-items:center;height:26px;flex:none}
-.logo img{height:26px;width:auto}
-.gnav nav{display:flex;gap:26px;flex:1;justify-content:center}
-.gnav nav a{color:rgba(255,255,255,.8);font-size:12px;line-height:1.33;letter-spacing:-.12px;text-decoration:none}
-.gnav nav a:hover{color:#fff}
-.burger{display:none;background:none;border:0;padding:8px;color:#ccc;cursor:pointer}
-.mnav{display:none}
-/* strip */
-.strip{background:var(--carbon);text-align:center;padding:14px var(--gutr) 14px var(--gut);font-size:14px;line-height:20px;letter-spacing:-.224px}
-.strip .new{margin-right:6px}
-/* local nav */
-.lnav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;padding:0 var(--gutr) 0 var(--gut);margin-top:10px;pointer-events:none}
-.lnav .bar{pointer-events:auto;max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;height:52px;padding:0 10px 0 20px;background:rgba(14,14,14,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-radius:var(--r-nav);box-shadow:0 0 0 1px #282828}
-.lnav .label{color:var(--porcelain);flex:none}
-.lnav .links{display:flex;gap:22px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-.lnav .links a{flex:none;color:var(--ash);font:500 14px/25px var(--text);letter-spacing:-.224px;white-space:nowrap;text-decoration:none;transition:color .2s}
-.lnav .links a:hover,.lnav .links a.on{color:var(--porcelain)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#000;z-index:40}
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--bar);color:#f5f5f7}
+.top-in{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;flex:none}
+.logo img{width:150px;height:auto}
+.find{flex:1;position:relative;max-width:720px}
+.find input{width:100%;height:44px;border-radius:var(--pill);border:0;background:#fff;color:var(--ink);padding:0 48px 0 44px;font-size:15px}
+.find input::placeholder{color:var(--steel)}
+.find svg{position:absolute;left:15px;top:13px;color:var(--steel)}
+.find .clear{position:absolute;right:6px;top:6px;width:32px;height:32px;border:0;border-radius:50%;background:var(--paper);cursor:pointer;display:none;place-items:center;color:var(--muted)}
+.find.has .clear{display:grid}
+.top-act{display:flex;align-items:center;gap:8px;margin-left:auto;flex:none}
+.tel{color:#d2d2d7;text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px}
+.tel:hover{color:#fff}
+.tel b{display:block;font-weight:600;color:#fff}
+.tel small{display:block;font-size:11px;color:#a1a1a6}
+.cartbtn{position:relative;display:inline-flex;align-items:center;gap:10px;background:var(--green);color:var(--green-ink);border:0;border-radius:var(--pill);height:44px;padding:0 18px 0 14px;font-weight:600;font-size:15px;cursor:pointer}
+.cartbtn:hover{background:var(--green-hi)}
+.cartbtn .n{min-width:22px;height:22px;border-radius:11px;background:var(--green-ink);color:#fff;font-size:12px;display:grid;place-items:center;padding:0 6px}
+.cartbtn.bump{animation:bump .4s var(--ease)}
+@keyframes bump{40%{transform:scale(1.08)}}
+.cats{background:var(--bar-2);border-top:1px solid rgba(255,255,255,.06)}
+.cats-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px;-webkit-overflow-scrolling:touch}
+.cats-in::-webkit-scrollbar{display:none}
+.cats button{flex:none;border:0;background:transparent;color:#d2d2d7;padding:7px 14px;border-radius:var(--pill);font-size:14px;cursor:pointer;white-space:nowrap}
+.cats button:hover{color:#fff;background:rgba(255,255,255,.08)}
+.cats button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:600}
 
-/* hero */
-.hero{position:relative;overflow:hidden;background:#000;margin-top:-62px;padding:110px var(--gutr) clamp(56px,7vw,90px) var(--gut);text-align:center}
-.hero .name{opacity:0;animation:up 1s .2s var(--ease) forwards}
-.hero .h-display{margin:10px auto 0;max-width:12ch;opacity:0;animation:up 1.1s .35s var(--ease) forwards}
-.stage{position:relative;width:min(1000px,100%,max(320px,calc((100svh - 510px)*1.47)));margin:clamp(20px,3vw,36px) auto 0;aspect-ratio:1100/750}
-.stage img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:contain;transform:scale(1.14);opacity:0;filter:brightness(.4);animation:lights 2.2s .1s var(--ease) forwards;will-change:transform}
-.stage::before{content:"";position:absolute;left:10%;right:10%;bottom:2%;height:10%;border-radius:50%;background:#000;box-shadow:0 0 60px 30px rgba(255,255,255,.04)}
-.sweep{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.5;-webkit-mask:url(a/b-3pass.webp) center/contain no-repeat;mask:url(a/b-3pass.webp) center/contain no-repeat;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%) 0 0/250% 100% no-repeat;animation:sweep 6s 2s ease-in-out infinite}
-.buy{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin-top:clamp(16px,3vw,32px);opacity:0;animation:up 1s .9s var(--ease) forwards}
-.stage video.hv{position:absolute;top:-12%;left:-14%;width:136%!important;height:124%!important;max-width:none;object-fit:cover;opacity:0;transition:opacity 1.4s var(--ease);-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
-.stage.hasv video.hv{opacity:1}
-.stage.hasv img,.stage.hasv .sweep{opacity:0!important;animation:none;transition:opacity 1s}
-.stage.hasv::before{display:none}
-.hero .buy{position:relative;z-index:2}
-@media (max-width:600px){.stage video.hv{top:-4%;left:-4%;width:112%!important;height:108%!important}}
-@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@keyframes lights{to{opacity:1;transform:scale(1);filter:brightness(1)}}
-@keyframes sweep{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
+/* intro banner */
+.intro{background:var(--paper)}
+.intro-in{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:32px;padding-block:28px}
+.intro h1{font-size:clamp(28px,3vw,40px);line-height:1.05;letter-spacing:-.035em;font-weight:700;margin:0 0 12px}
+.intro h1 em{font-style:normal;color:var(--green-deep)}
+.intro p{margin:0;color:var(--muted);font-size:17px;max-width:46ch}
+.usp{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.usp li{display:flex;align-items:center;gap:8px;background:#fff;border-radius:var(--pill);padding:7px 14px 7px 10px;font-size:14px;font-weight:500}
+.usp li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+.intro-img{position:relative;height:210px}
+.intro-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 
-/* reveal */
-.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.js .rv.in{opacity:1;transform:none}
-.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}.js .rv.d3{transition-delay:.3s}
+/* shop */
+.shop{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;padding-block:32px 72px}
+.side h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px;font-weight:600}
+.side section{margin-bottom:28px}
+.side ul{list-style:none;margin:0;padding:0}
+.side li button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;gap:8px;width:100%;padding:7px 10px;border-radius:8px;font-size:15px}
+.side li button:hover{background:var(--paper)}
+.side li button[aria-pressed=true]{background:var(--paper);font-weight:600}
+.side li button span{color:var(--steel);font-size:13px}
+.side label{display:flex;align-items:center;gap:10px;padding:5px 10px;font-size:15px;cursor:pointer;border-radius:8px}
+.side label:hover{background:var(--paper)}
+.side label span{margin-left:auto;color:var(--steel);font-size:13px}
+.side input[type=checkbox]{width:18px;height:18px;accent-color:var(--green-deep)}
+.side .help{background:var(--paper);border-radius:var(--r);padding:18px}
+.side .help p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.side .help b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:20px}
+.bar h2{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.025em;margin:0;font-weight:700}
+.bar .count{color:var(--muted);font-size:14px;margin-left:10px;font-weight:400;letter-spacing:0}
+.bar-r{display:flex;gap:8px;align-items:center}
+.sel{height:40px;border-radius:var(--pill);border:1px solid var(--line);background:#fff;padding:0 34px 0 16px;font-size:14px;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231d1d1f' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;cursor:pointer}
+.brand-m{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 18px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:var(--pill);padding:5px 8px 5px 12px;font-size:13px;cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;transition:box-shadow .25s var(--ease),border-color .25s}
+.card:hover{box-shadow:0 10px 30px rgba(0,0,0,.08);border-color:transparent}
+.card .ci{all:unset;cursor:pointer;display:block;position:relative;aspect-ratio:1/1;background:#fff;margin:14px 14px 0}
+.card .ci img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain;transition:transform .5s var(--ease)}
+.card:hover .ci img{transform:scale(1.04)}
+.card .cb{padding:12px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card .mk{font-size:12px;font-weight:600;color:var(--green-deep);text-transform:uppercase;letter-spacing:.04em}
+.card h3{margin:4px 0 2px;font-size:16px;line-height:1.3;font-weight:600;letter-spacing:-.01em}
+.card h3 button{all:unset;cursor:pointer}
+.card h3 button:hover{text-decoration:underline}
+.card .ln{font-size:14px;color:var(--muted);margin:0 0 14px}
+.card .act{margin-top:auto;display:flex;gap:8px;align-items:center}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--pill);height:40px;flex:none}
+.qty button{all:unset;cursor:pointer;width:32px;height:38px;display:grid;place-items:center;font-size:18px;color:var(--muted);border-radius:var(--pill)}
+.qty button:hover{color:var(--ink)}
+.qty input{width:34px;border:0;text-align:center;font-weight:600;font-size:15px;background:transparent;-moz-appearance:textfield;appearance:textfield}
+.qty input::-webkit-inner-spin-button,.qty input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.add{flex:1;height:40px;padding:0 12px;font-size:14px}
+.add.in{background:var(--paper);color:var(--green-deep)}
+.empty{padding:60px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--r)}
+.empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:48px}
-.tile{background:#000;border-radius:var(--r-card);padding:28px 24px;box-shadow:none}
-.stat b{display:block;font:600 clamp(40px,4.6vw,56px)/1 var(--display);letter-spacing:-.84px;color:var(--porcelain);white-space:nowrap}
-.stat span{display:block;margin-top:10px;font-size:14px;line-height:1.43;letter-spacing:-.224px;color:var(--ash)}
-.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:end}
+/* about */
+.about{background:var(--paper);padding-block:64px}
+.about-in{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.03em;line-height:1.08;margin:0 0 14px;font-weight:700}
+.about p{color:var(--muted);margin:0 0 14px;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.svc li{background:#fff;border-radius:var(--r);padding:18px}
+.svc b{display:block;margin-bottom:4px}
+.svc span{font-size:14px;color:var(--muted)}
+.big20{display:flex;align-items:baseline;gap:12px;margin:24px 0 0}
+.big20 b{font-size:64px;line-height:1;letter-spacing:-.05em;color:var(--green-deep)}
+.big20 span{color:var(--muted);max-width:22ch}
+.makers{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.makers span{border:1px solid var(--line);background:#fff;border-radius:var(--pill);padding:6px 14px;font-size:14px;font-weight:500}
 
-/* highlights */
-.hl-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
-.reel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-left:var(--gut);padding-right:var(--gutr);scroll-padding-left:var(--gut)}
-.reel::-webkit-scrollbar{display:none}
-.clip{position:relative;flex:0 0 min(1000px,86vw);aspect-ratio:16/9;border-radius:var(--r-card);overflow:hidden;scroll-snap-align:start;background:#111}
-.clip video{width:100%;height:100%;object-fit:cover;transition:opacity .6s}
-.clip::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.75))}
-.clip p{position:absolute;left:clamp(20px,3vw,40px);bottom:clamp(20px,3vw,36px);right:20px;z-index:1;margin:0;font:600 clamp(21px,2.6vw,32px)/1.13 var(--display);letter-spacing:.128px;color:var(--porcelain);max-width:22ch}
-.clip p small{display:block;margin-top:8px;font:400 14px/1.29 var(--text);letter-spacing:-.224px;color:rgba(245,245,247,.75)}
-.dots{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:24px}
-.pager{display:flex;gap:10px;align-items:center;background:rgba(51,51,54,.72);backdrop-filter:blur(20px);border-radius:var(--r-cap);padding:0 20px;height:56px}
-.pager button{width:8px;height:8px;border:0;padding:0;border-radius:99px;background:rgba(255,255,255,.4);cursor:pointer;position:relative;overflow:hidden;transition:width .4s var(--ease)}
-.pager button.on{width:48px;background:rgba(255,255,255,.3)}
-.pager button.on i{position:absolute;inset:0 auto 0 0;width:0;background:var(--porcelain);border-radius:inherit}
-.ctl{width:56px;height:56px;border-radius:50%;border:0;background:rgba(51,51,54,.72);backdrop-filter:blur(20px);color:var(--porcelain);cursor:pointer;display:grid;place-items:center}
-.ctl:hover{background:rgba(80,80,84,.8)}
-.reel-wrap{position:relative}
-.arrow{position:absolute;top:calc(50% - 28px);z-index:3;height:56px;min-width:56px;border-radius:var(--r-cap);border:0;background:rgba(51,51,54,.72);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:var(--porcelain);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 19px;transition:background .3s,opacity .3s,transform .3s var(--ease)}
-.arrow:hover{background:rgba(80,80,84,.85)}
-.arrow.prev{left:calc(var(--gut) + 16px)}
-.arrow.next{right:calc(var(--gutr) + 16px)}
-.arrow.prev[hidden]{display:flex;opacity:0;pointer-events:none}
-.arrow .peek{font-size:14px;letter-spacing:-.224px;white-space:nowrap;max-width:24ch;overflow:hidden;text-overflow:ellipsis}
-.arrow.next.nudge svg{animation:nudge 1.6s var(--ease) 3}
-@keyframes nudge{0%,100%{transform:none}50%{transform:translateX(5px)}}
-.clip{background-size:cover;background-position:center}
-.clip video:not(.cur){opacity:0}
-@media (max-width:700px){.arrow{top:auto;bottom:auto;height:44px;min-width:44px;padding:0 13px;top:calc(50% - 22px)}.arrow .peek{display:none}}
-
-/* range */
-.range-top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
-.seg{display:inline-flex;gap:4px;padding:4px;background:var(--graphite);border-radius:var(--r-input);box-shadow:var(--shadow-subtle);flex-wrap:wrap}
-.seg button{border:0;background:transparent;color:var(--ash);padding:8px 16px;border-radius:var(--r-input);font-size:14px;letter-spacing:-.224px;cursor:pointer;transition:background .3s,color .3s;white-space:nowrap}
-.seg button[aria-pressed=true]{background:var(--steel);color:var(--porcelain)}
-.showroom{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
-.plinth{position:relative;background:#000;border-radius:var(--r-card);min-height:520px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:48px 32px 88px}
-.plinth img{max-height:400px;width:auto;max-width:100%;object-fit:contain;transition:opacity .45s var(--ease),transform .9s var(--ease)}
-.plinth img.out{opacity:0;transform:scale(.94) translateY(12px)}
-.plinth .cap{position:absolute;left:28px;right:28px;bottom:24px;display:flex;justify-content:space-between;gap:16px;align-items:end;flex-wrap:wrap}
-.specs{background:#000;border-radius:var(--r-card);padding:32px 28px;display:flex;flex-direction:column}
-.specs .new{display:block;min-height:16px;margin-bottom:6px}
-.specs dl{margin:24px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);border-top:1px solid var(--steel)}
-.specs dt,.specs dd{padding:13px 0;border-bottom:1px solid var(--steel);margin:0;font-size:14px;line-height:1.43;letter-spacing:-.224px}
-.specs dt{color:var(--ash);padding-right:20px}
-.specs dd{color:var(--porcelain)}
-.specs .act{margin-top:auto;padding-top:24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}
-.pick{background:#000;border:0;border-radius:var(--r-card);padding:16px 16px 18px;text-align:left;cursor:pointer;color:var(--porcelain);box-shadow:inset 0 0 0 1px transparent;transition:box-shadow .3s,opacity .3s,transform .3s}
-.pick img{height:84px;width:100%;object-fit:contain;margin-bottom:12px;transition:transform .5s var(--ease)}
-.pick:hover img{transform:scale(1.06)}
-.pick b{display:block;font:600 14px/1.29 var(--text);letter-spacing:-.224px}
-.pick span{display:block;font-size:12px;line-height:1.33;color:var(--ash);margin-top:2px}
-.pick[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--slate)}
-.pick.dim{opacity:.35}
-
-/* finder */
-.panel{background:var(--carbon);border-radius:var(--r-card);padding:clamp(28px,4vw,56px)}
-.finder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
-.load{margin-top:28px}
-.load output{display:block;font:600 clamp(48px,6vw,80px)/1 var(--display);letter-spacing:-1.2px;color:var(--porcelain);white-space:nowrap}
-.load output small{font:600 .4em var(--display);color:var(--ash);letter-spacing:0;margin-left:8px}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:18px 0 4px;cursor:pointer}
-input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--porcelain) var(--p,30%),var(--steel) var(--p,30%))}
-input[type=range]::-moz-range-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--porcelain) var(--p,30%),var(--steel) var(--p,30%))}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;margin-top:-12px;border:0}
-input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:0}
-input[type=range]:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:8px}
-.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--ash)}
-.matches{display:grid;gap:12px}
-.match{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:center;background:#000;border-radius:var(--r-card);padding:14px 22px 14px 14px;transition:opacity .4s,transform .4s var(--ease)}
-.match img{width:96px;height:64px;object-fit:contain}
-.match b{display:block;font:600 17px/1.24 var(--text);letter-spacing:-.374px}
-.match span{font-size:14px;color:var(--ash);letter-spacing:-.224px}
-.match .fit{font-size:12px;color:var(--ash);white-space:nowrap;text-align:right}
-.match .bar{grid-column:2/4;height:4px;border-radius:4px;background:var(--steel);position:relative;overflow:hidden}
-.match .bar i{position:absolute;top:0;bottom:0;background:var(--slate);border-radius:4px}
-.match .bar u{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--porcelain)}
-.match.no{opacity:.32}
-.match.yes .fit{color:var(--porcelain)}
-.finder .note{margin-top:16px}
-
-/* container */
-.cin{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;overflow:hidden;padding:clamp(40px,6vw,90px) var(--gutr) clamp(40px,6vw,90px) var(--gut)}
-.cin video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
-.cin::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.15) 40%,#000)}
-.cin .wrap{position:relative;z-index:1;width:100%}
-.cin .lede{color:rgba(245,245,247,.8)}
-.scrolly{position:relative;height:240vh}
-.scrolly .pin{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:80px var(--gutr) 32px var(--gut)}
-.scrolly .box{position:relative;width:min(1000px,100%,calc((100svh - 380px)*1.6))}
-.scrolly img{width:100%;transform:scale(var(--s,.82));transition:transform .1s linear;will-change:transform}
-.calls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;width:min(1000px,100%);margin-top:clamp(12px,3vh,40px)}
-.call{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
-.call.on{opacity:1;transform:none}
-.call b{display:block;font:600 28px/1 var(--display);letter-spacing:.196px;color:var(--porcelain)}
-.call span{display:block;font-size:14px;line-height:1.43;color:var(--ash);margin-top:8px}
-.call::before{content:"";display:block;width:1px;height:28px;background:var(--slate);margin-bottom:12px}
-.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:48px}
-.feat .tile h3{font:600 19px/1.21 var(--display);letter-spacing:.228px;margin:0 0 6px}
-.feat .tile p{margin:0;font-size:14px;line-height:1.43;letter-spacing:-.224px;color:var(--ash)}
-.feat .tile svg{width:32px;height:32px;margin-bottom:22px;color:var(--porcelain)}
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
-.media{border-radius:var(--r-card);overflow:hidden;background:#111;position:relative}
-.media img{width:100%;height:100%;object-fit:cover}
-.uses{columns:2;column-gap:32px;margin:20px 0 0;padding:0;list-style:none}
-.uses li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--steel);font-size:14px;letter-spacing:-.224px;color:var(--porcelain)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chips span{font-size:12px;line-height:16px;letter-spacing:-.12px;padding:7px 14px;border-radius:999px;box-shadow:var(--shadow-subtle-2);color:var(--porcelain);white-space:nowrap}
-
-/* compare */
-.cmp-pickers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}
-.sel{position:relative}
-.sel select{width:100%;-webkit-appearance:none;appearance:none;background:rgba(255,255,255,.04);border:1px solid var(--slate);border-radius:var(--r-input);padding:14px 45px 14px 24px;font-size:17px;letter-spacing:-.374px;color:var(--porcelain);cursor:pointer}
-.sel select:focus{outline:1px solid var(--blue);outline-offset:1px}
-.sel::after{content:"";position:absolute;right:22px;top:50%;width:8px;height:8px;border-right:1.5px solid var(--ash);border-bottom:1.5px solid var(--ash);transform:translateY(-70%) rotate(45deg);pointer-events:none}
-.sel option{background:#1d1d1f}
-.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
-.cmp .col{background:#000;border-radius:var(--r-card);padding:28px 24px;text-align:center}
-.cmp .col img{height:170px;width:100%;object-fit:contain;margin:4px 0 20px;transition:opacity .4s}
-.cmp .row{padding:18px 0;border-top:1px solid var(--steel)}
-.cmp .row b{display:block;font:600 21px/1.19 var(--display);letter-spacing:.231px;color:var(--porcelain)}
-.cmp .row span{display:block;font-size:12px;color:var(--ash);margin-top:4px}
-
-/* system: black product tiles */
-.cat-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:36px}
-.cat-seg{display:flex;flex-wrap:wrap;border-radius:22px;max-width:100%}
-.cat-seg button{flex:0 0 auto}
-@media (max-width:760px){.cat-seg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;border-radius:var(--r-input)}}
-.cat-seg::-webkit-scrollbar{display:none}
-.cat-bar .cat-seg{flex:0 1 auto}
-.cat-seg{max-width:100%}
-.cat-find{display:flex;align-items:center;gap:8px;background:var(--graphite);border-radius:var(--r-input);padding:0 14px;height:40px;color:var(--ash)}
-.cat-find input{background:transparent;border:0;outline:0;color:var(--porcelain);font:inherit;font-size:14px;width:200px}
-.cat-count{font-size:14px;color:var(--ash);margin:20px 0 0}
-.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
-.card{all:unset;box-sizing:border-box;cursor:pointer;background:#000;border-radius:var(--r-card);padding:20px 20px 22px;display:flex;flex-direction:column;transition:background .3s}
-.card:hover{background:#0b0b0c}
-.card:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.card .ci{aspect-ratio:4/3;position:relative;margin-bottom:16px}
-.card .ci img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;transition:transform .6s var(--ease)}
-.card:hover .ci img{transform:scale(1.05)}
-.card small{font-size:12px;letter-spacing:-.12px;color:var(--ash)}
-.card b{font:600 17px/1.24 var(--text);letter-spacing:-.374px;color:var(--porcelain);margin-top:4px}
-.card span{font-size:14px;line-height:1.29;letter-spacing:-.224px;color:var(--ash);margin-top:6px}
-.card i{font-style:normal;font-size:14px;color:#2997ff;margin-top:auto;padding-top:12px}
-.sheet{border:0;padding:0;background:var(--carbon);color:var(--porcelain);border-radius:var(--r-card);width:min(1000px,calc(100vw - 32px));max-height:calc(100svh - 32px);overflow:auto}
-.sheet::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(12px)}
-.sheet-in{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;padding:40px}
-.sheet-img{background:#000;border-radius:20px;display:grid;place-items:center;padding:24px;min-height:320px}
-.sheet-img img{max-width:100%;max-height:min(440px,60svh);width:auto;height:auto;object-fit:contain}
-.sheet h3{font:600 clamp(26px,3vw,34px)/1.12 var(--display);letter-spacing:.2px;margin:6px 0 4px}
-.sheet .eyebrow{font-size:14px;color:var(--ash);margin:0}
-.sheet-maker{font-size:15px;color:var(--ash);margin:0 0 14px}
-.sheet-sum{font-size:17px;line-height:1.47;letter-spacing:-.374px;margin:0 0 18px}
-.sspecs{margin:0 0 24px;display:grid;grid-template-columns:auto minmax(0,1fr);border-top:1px solid var(--steel)}
-.sspecs dt,.sspecs dd{margin:0;padding:10px 0;border-bottom:1px solid var(--steel);font-size:14px;line-height:1.35}
-.sspecs dt{color:var(--ash);padding-right:20px}
-.sheet-x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:var(--porcelain);cursor:pointer;display:grid;place-items:center;z-index:2}
-@media (max-width:1000px){.cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:760px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sheet-in{grid-template-columns:1fr;padding:24px}.sheet-img{min-height:220px}.cat-find{width:100%}.cat-find input{width:100%}.card{padding:14px 14px 16px}}
-.pale-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px}
-.pale{background:#000;color:var(--porcelain);border-radius:var(--r-card);padding:16px 16px 20px;display:flex;flex-direction:column}
-.pale img{height:130px;width:100%;object-fit:contain;margin:8px 0 16px;transition:transform .6s var(--ease)}
-.pale:hover img{transform:scale(1.05)}
-.pale b{font:600 17px/1.24 var(--text);letter-spacing:-.374px}
-.pale span{font-size:14px;line-height:1.29;letter-spacing:-.224px;color:var(--ash);margin-top:4px}
-.pale a{color:var(--link);font-size:14px;margin-top:auto;padding-top:12px}
-
-/* service */
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
-.svc .tile{background:var(--carbon);min-height:260px;display:flex;flex-direction:column}
-.svc .tile b{font:600 28px/1 var(--display);letter-spacing:.196px;margin-bottom:14px}
-.svc .tile p{margin:0;color:var(--ash);font-size:14px;line-height:1.43;letter-spacing:-.224px}
-.svc ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.svc li{font-size:12px;padding:5px 10px;border-radius:999px;background:var(--steel);color:var(--porcelain);white-space:nowrap}
-.badge20{display:flex;gap:20px;align-items:center;margin-top:28px}
-.badge20 b{flex:none;font:600 clamp(64px,9vw,96px)/1 var(--display);letter-spacing:-1.44px}
-
-/* projects */
-.proj{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px;margin-top:40px}
-.proj .media{height:clamp(340px,44vw,600px)}
-.proj .media img{transition:transform 1.4s var(--ease)}
-.proj .media:hover img{transform:scale(1.04)}
-.proj .media p{position:absolute;left:24px;bottom:22px;right:24px;margin:0;z-index:1;font:600 21px/1.19 var(--display);letter-spacing:.231px}
-.proj .media p small{display:block;font:400 14px/1.29 var(--text);color:rgba(245,245,247,.75);margin-top:4px}
-.proj .media::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.8))}
-
-/* quote */
-.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-form .full{grid-column:1/-1}
-.ts{border-radius:14px;overflow:hidden;max-width:420px}.ts:empty{display:none}
-.hero .h-display,.hero .name{position:relative;z-index:2}
-.fld input,.fld select,.fld textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--slate);border-radius:var(--r-input);padding:14px 24px;font-size:17px;letter-spacing:-.374px;color:var(--porcelain)}
-.fld textarea{border-radius:var(--r-card);min-height:120px;resize:vertical}
-.fld input:focus,.fld select:focus,.fld textarea:focus{outline:1px solid var(--blue);outline-offset:1px}
-.fld label{display:block;font-size:12px;color:var(--ash);margin:0 0 6px 24px}
-.fld select{-webkit-appearance:none;appearance:none}
-.ok{grid-column:1/-1;background:#000;border-radius:var(--r-card);padding:24px;box-shadow:var(--shadow-subtle)}
-.contact{margin-top:28px;display:grid;gap:12px}
-.contact a,.contact div{font-size:17px}
 /* footer */
-footer{background:var(--carbon);padding:48px var(--gutr) 40px var(--gut);font-size:12px;line-height:1.33;letter-spacing:-.12px;color:var(--ash)}
-footer .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-bottom:28px;border-bottom:1px solid var(--steel)}
-footer h4{margin:0 0 10px;color:var(--porcelain);font-weight:600;font-size:12px}
-footer a{display:block;color:var(--ash);margin:6px 0}
-footer a:hover{color:var(--porcelain)}
-footer .flogo{width:200px;height:auto;margin-top:28px}
-footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer{background:var(--bar);color:#a1a1a6;font-size:14px;padding-block:44px 32px}
+.f-in{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer h4{color:#f5f5f7;font-size:14px;margin:0 0 10px}
+footer p{margin:0 0 6px}
+footer a{color:#d2d2d7;text-decoration:none;display:block;margin:4px 0}
+footer a:hover{color:#fff}
+.legal{padding-top:20px;font-size:12px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 
-@media(max-width:1000px){
-  .pale-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .gnav nav{display:none}
-  .burger{display:block;margin-left:auto}
-  .mnav:not([hidden]){display:grid;position:absolute;left:12px;right:12px;top:48px;background:#161617;border-radius:var(--r-nav);padding:16px 24px;box-shadow:var(--shadow-subtle);z-index:50}
-  .mnav a{color:var(--porcelain);font:600 24px/1.6 var(--display);text-decoration:none}
+/* dialogs */
+dialog{border:0;padding:0;color:var(--ink);background:#fff}
+dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
+.sheet{border-radius:20px;width:min(1040px,calc(100vw - 24px));max-height:calc(100svh - 24px);overflow:auto}
+.sheet-in{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;padding:36px}
+.sheet-img{background:#fff;border:1px solid var(--line);border-radius:var(--r);display:grid;place-items:center;padding:24px;min-height:340px;position:sticky;top:0;align-self:start}
+.sheet-img img{max-width:100%;max-height:min(460px,60svh);width:auto;height:auto;object-fit:contain}
+.sheet .mk{font-size:13px;font-weight:600;color:var(--green-deep);text-transform:uppercase;letter-spacing:.04em;margin:0}
+.sheet h2{font-size:clamp(24px,2.6vw,32px);line-height:1.12;letter-spacing:-.025em;margin:6px 0 4px}
+.sheet .model{color:var(--muted);margin:0 0 14px;font-size:15px}
+.sheet .sum{font-size:16px;line-height:1.55;margin:0 0 18px}
+.specs{display:grid;grid-template-columns:minmax(120px,.8fr) 1.4fr;margin:0 0 22px;border-top:1px solid var(--line);font-size:14px}
+.specs dt,.specs dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
+.specs dt{color:var(--muted);padding-right:12px}
+.sheet .act{display:flex;gap:10px;flex-wrap:wrap;align-items:center;position:sticky;bottom:0;background:#fff;padding:12px 0 4px}
+.sheet .act .add{flex:0 1 auto;padding:0 24px}
+.x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:var(--paper);cursor:pointer;display:grid;place-items:center;z-index:3}
+.x:hover{background:#e8e8ed}
+
+.drawer{margin:0 0 0 auto;height:100svh;max-height:100svh;width:min(480px,100vw);border-radius:20px 0 0 20px;display:flex;flex-direction:column}
+.drawer:not([open]){display:none}
+.drawer[open]{animation:slide .35s var(--ease)}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:20px 24px 14px;border-bottom:1px solid var(--line)}
+.dh h2{margin:0;font-size:22px;letter-spacing:-.02em}
+.dh .x{position:static}
+.db{flex:1;overflow:auto;padding:8px 24px 24px}
+.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:64px;object-fit:contain}
+.line b{display:block;font-size:15px;font-weight:600;line-height:1.3}
+.line small{color:var(--muted);font-size:13px}
+.line .rm{all:unset;cursor:pointer;color:var(--muted);font-size:13px;text-decoration:underline;margin-top:4px;display:inline-block}
+.line .rm:hover{color:var(--ink)}
+.line .qty{height:36px}
+.line .qty button{height:34px;width:28px}
+.dempty{text-align:center;color:var(--muted);padding:48px 12px}
+.dempty b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+.of{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.of h3{grid-column:1/-1;margin:0;font-size:17px}
+.of .note{grid-column:1/-1;margin:-6px 0 0;color:var(--muted);font-size:14px}
+.fld{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted)}
+.fld.full{grid-column:1/-1}
+.fld input,.fld textarea{border:1px solid var(--line);border-radius:var(--r-sm);padding:11px 12px;font-size:15px;color:var(--ink);background:#fff}
+.fld input:focus,.fld textarea:focus{border-color:var(--ink);outline:0}
+.fld textarea{min-height:84px;resize:vertical}
+.hp{position:absolute;left:-5000px}
+.ts{grid-column:1/-1}
+.err{grid-column:1/-1;color:#b42318;font-size:14px;margin:0;min-height:0}
+.df{border-top:1px solid var(--line);padding:16px 24px calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:space-between}
+.df small{color:var(--muted)}
+.df .btn{flex:1}
+.done{padding:40px 8px;text-align:center}
+.done .tick{width:56px;height:56px;border-radius:50%;background:var(--green);display:grid;place-items:center;margin:0 auto 16px}
+.done h3{margin:0 0 8px;font-size:22px}
+.done p{color:var(--muted);margin:0 0 6px}
+
+.toast{position:fixed;left:50%;bottom:24px;width:max-content;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 16px 12px 18px;border-radius:var(--pill);font-size:14px;display:flex;gap:14px;align-items:center;z-index:60;transition:opacity .25s,transform .25s var(--ease);pointer-events:none;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{all:unset;cursor:pointer;color:var(--green);font-weight:600;white-space:nowrap}
+
+@media (max-width:1000px){
+  .shop{grid-template-columns:1fr;gap:0;padding-top:20px}
+  .side{display:none}
+  .brand-m{display:block}
+  .intro-in{grid-template-columns:1fr;padding-block:24px}
+  .intro-img{display:none}
+  .about-in{grid-template-columns:1fr;gap:28px}
+  .f-in{grid-template-columns:1fr 1fr}
 }
-@media(max-width:820px){
-  .intro,.finder,.showroom,.quote,.proj,.duo{grid-template-columns:minmax(0,1fr)}
-  .feat,.svc{grid-template-columns:minmax(0,1fr)}
-  .plinth{min-height:380px}
-  .plinth img{max-height:260px}
-  .uses{columns:1}
-  footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .scrolly{height:auto}
-  .scrolly .pin{position:relative;height:auto;padding-block:48px}
-  .scrolly img{transform:none!important}
-  .call{opacity:1;transform:none}
-  .calls{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:760px){
+  .top-in{flex-wrap:wrap;height:auto;padding-block:10px;gap:10px}
+  .logo img{width:124px}
+  .find{order:3;flex:1 1 100%;max-width:none}
+  .tel{display:none}
+  .cartbtn{height:40px;padding:0 14px 0 12px;font-size:14px}
+  .intro h1{font-size:26px;margin-bottom:8px}
+  .intro p{font-size:15px}
+  .usp{display:none}
+  .toast{bottom:16px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card .ci{margin:8px 8px 0}
+  .card .cb{padding:8px 10px 12px}
+  .card h3{font-size:14px}
+  .card .ln{font-size:12px;margin-bottom:10px}
+  .card .mk{font-size:11px}
+  .card .act{flex-direction:column;align-items:stretch;gap:6px}
+  .card .qty{height:36px;justify-content:space-between}
+  .card .add{height:36px;font-size:13px}
+  .bar h2{font-size:20px}
+  .sheet-in{grid-template-columns:1fr;padding:20px;gap:18px}
+  .sheet-img{position:static;min-height:220px}
+  .svc{grid-template-columns:1fr}
+  .of{grid-template-columns:1fr}
+  .drawer{width:100vw;border-radius:0}
+  .f-in{grid-template-columns:1fr}
 }
-@media(max-width:600px){
-  .lnav .label{display:none}
-  .lnav .bar{padding-left:16px;gap:12px}
-  .pale-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .pale img{height:96px}
-  .cmp .col{padding:20px 12px}
-  .cmp .col img{height:100px}
-  .cmp .row b{font-size:17px}
-  .cmp-pickers{grid-template-columns:minmax(0,1fr)}
-  form{grid-template-columns:minmax(0,1fr)}
-  .stat b{font-size:36px}
-  .match{grid-template-columns:72px minmax(0,1fr);padding-right:16px}
-  .match img{width:72px}
-  .match .fit{grid-column:2;text-align:left}
-  .pager{padding:0 16px;height:48px}.ctl{width:48px;height:48px}
-  .strip{text-align:left}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
-  .js .rv{opacity:1;transform:none}
-  .sweep{display:none}
-  .scrolly img{transform:none!important}.call{opacity:1;transform:none}
-}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-
 </head>
 <body>
-<header class="gnav">
-  <div class="wrap">
-    <a class="logo" href="#overview" aria-label="EQ Technical home">
-      <img src="a/logo-mark.webp" alt="EQ Technical" width="118" height="26">
-    </a>
-    <nav aria-label="Global">
-      <a href="#range">Boilers</a><a href="#containerized">Containerized steam</a><a href="#finder">Electric steam</a><a href="#catalogue">Burners &amp; heat exchangers</a><a href="#service">Service &amp; spare parts</a><a href="#projects">Projects</a><a href="#quote">Contact</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg width="18" height="12" viewBox="0 0 18 12"><path d="M0 1h18M0 11h18" stroke="currentColor" stroke-width="1.4"/></svg></button>
-    <div class="mnav" id="mnav" hidden>
-      <a href="#range">Boilers</a><a href="#containerized">Containerized steam</a><a href="#catalogue">Burners &amp; more</a><a href="#service">Service</a><a href="#projects">Projects</a><a href="#quote">Contact</a>
+<a class="skip" href="#shop">Skip to the catalogue</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#" aria-label="EQ Technical, home"><img src="a/logo-mark.webp" alt="EQ Technical" width="520" height="116"></a>
+    <div class="find" id="findBox">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <label class="sr" for="q">Search products</label>
+      <input id="q" type="search" placeholder="Search boilers, burners, valves, brands…" autocomplete="off" enterkeyhint="search">
+      <button class="clear" id="qClear" type="button" aria-label="Clear search"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+    <div class="top-act">
+      <a class="tel" href="tel:+97477665980"><small>Call or WhatsApp</small><b>+974 7766 5980</b></a>
+      <button class="cartbtn" id="cartBtn" type="button" aria-haspopup="dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5h11M9 12h11M9 19h11"/><path d="M4 5h.01M4 12h.01M4 19h.01" stroke-width="3" stroke-linecap="round"/></svg>
+        Order list <span class="n" id="cartN">0</span>
+      </button>
     </div>
   </div>
+  <nav class="cats" aria-label="Product categories"><div class="wrap cats-in" id="cats"></div></nav>
 </header>
 
-
-<div class="lnav">
-  <div class="bar">
-    <p class="label">Boilers</p>
-    <div class="links" id="links">
-      <a href="#overview">Overview</a><a href="#range">Range</a><a href="#finder">Finder</a><a href="#containerized">Containerized</a><a href="#compare">Compare</a><a href="#catalogue">Catalogue</a><a href="#projects">Projects</a>
-    </div>
-    <a class="btn btn-blue btn-sm" href="#quote">Get a quote</a>
-  </div>
-</div>
-
-<main>
-<section class="hero" id="overview">
-  <p class="h-prod name">Industrial 3‑pass boiler</p>
-  <h1 class="h-display">Steam power. Built in Italy.</h1>
-  <div class="stage" id="stage">
-    <img src="a/b-3pass.webp" alt="Industrial three-pass steam boiler with burner, control panel and access platform" width="1100" height="750">
-    <video class="hv" muted loop playsinline preload="auto" poster="v/hero-boiler.jpg" src="v/hero-boiler.mp4" aria-hidden="true"></video>
-    <div class="sweep"></div>
-  </div>
-  <div class="buy">
-    <span class="capsule">1,020 to 6,826 kW · 12 to 15 bar · Riello burners</span>
-    <a class="btn btn-blue" href="#quote">Request a quote</a>
-    <a class="btn btn-out" href="#range">Explore the range</a>
-  </div>
-</section>
-
-<section class="band carbon" id="intro">
-  <div class="wrap">
-    <div class="intro">
-      <h2 class="h-sec rv">Steam and hot water boilers. Installed and maintained in Qatar.</h2>
-      <p class="lede rv d1">EQ Technical supplies Italian steam and hot water boilers with Riello and Ecoflam burners, then <b>installs, commissions and services them</b> for hotels, factories and refineries. One team, from the first sizing to the last spare part.</p>
-    </div>
-    <div class="stats">
-      <div class="tile stat rv"><b data-count="6826">6,826</b><span>kW from the largest 3‑pass industrial boiler</span></div>
-      <div class="tile stat rv d1"><b data-count="6000">6,000</b><span>kg/h of steam from a single fire‑tube boiler</span></div>
-      <div class="tile stat rv d2"><b data-count="95" data-suf="%">95%</b><span>thermal efficiency, containerized steam boiler</span></div>
-      <div class="tile stat rv d3"><b data-count="20">20</b><span>years of installation and maintenance in Qatar</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="highlights" style="padding-left:0;padding-right:0">
-  <div class="wrap hl-head" style="padding-left:var(--gut);padding-right:var(--gutr);box-sizing:content-box">
-    <h2 class="h-sec rv" style="margin:0">Get the highlights.</h2>
-    <a class="more rv" href="#projects">See our projects</a>
-  </div>
-  <div class="reel-wrap"><button class="arrow prev" id="prev" aria-label="Previous highlight"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M11.5 3.5 6 9l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" id="next" aria-label="Next highlight"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M6.5 3.5 12 9l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="peek" id="peek"></span></button>
-  <div class="reel" id="reel">
-    <figure class="clip" style="margin:0"><video muted playsinline preload="metadata" poster="v/delivery.jpg" src="v/delivery.mp4"></video><p>Arriving on site at night.<small>Steam boiler delivery, Le Royal Méridien, Lusail</small></p></figure>
-    <figure class="clip" style="margin:0"><video muted playsinline preload="none" poster="v/meridien.jpg" src="v/meridien.mp4"></video><p>Every valve, gauge and panel, commissioned by us.<small>Steam boiler room, Le Royal Méridien, Lusail</small></p></figure>
-    <figure class="clip" style="margin:0"><video muted playsinline preload="none" poster="v/factory.jpg" src="v/factory.mp4"></video><p>Twin boilers. Zero downtime.<small>Food factory, Industrial Area, Doha</small></p></figure>
-    <figure class="clip" style="margin:0"><video muted playsinline preload="none" poster="v/container.jpg" src="v/container.mp4"></video><p>A boiler house that arrives on a truck.<small>Containerized steam boilers, 1 to 6 ton</small></p></figure>
-    <figure class="clip" style="margin:0"><video muted playsinline preload="none" poster="v/italy.jpg" src="v/italy.mp4"></video><p>Pressure parts made in Italy.<small>Boilers and heat exchangers, factory floor</small></p></figure>
-  </div></div>
-  <div class="dots">
-    <div class="pager" id="pager" role="tablist" aria-label="Highlights"></div>
-    <button class="ctl" id="play" aria-label="Pause"><svg width="14" height="14" viewBox="0 0 14 14" id="playico"><path d="M3 1h3v12H3zM8 1h3v12H8z" fill="currentColor"/></svg></button>
-  </div>
-</section>
-
-<section class="band carbon" id="range">
-  <div class="wrap">
-    <div class="range-top">
+<main id="main">
+  <section class="intro" aria-labelledby="introH">
+    <div class="wrap intro-in">
       <div>
-        <h2 class="h-sec rv">Which boiler is right for you?</h2>
-        <p class="lede rv d1">Fire‑tube steam, hot water, condensing and electric. Pick a model to see it on the stage.</p>
+        <h1 id="introH">Everything for the boiler room, <em>from one supplier in Doha.</em></h1>
+        <p>Boilers, burners, heat pumps, water heaters, controls and spare parts. Add what you need to your order list and our engineers will confirm price and delivery.</p>
+        <ul class="usp">
+          <li>20 years in Qatar</li>
+          <li>Italian boilers from ICI Caldaie and Unical</li>
+          <li>Installation and maintenance</li>
+        </ul>
       </div>
-      <div class="seg rv" id="seg" role="group" aria-label="Filter range">
-        <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="steam">Steam</button><button aria-pressed="false" data-f="water">Hot water</button><button aria-pressed="false" data-f="electric">Electric</button>
-      </div>
+      <div class="intro-img"><img src="a/cat/b-3pass.webp" alt="ICI Caldaie three-pass industrial steam boiler" width="1400" height="982" fetchpriority="high"></div>
     </div>
-    <div class="showroom rv">
-      <div class="plinth">
-        <img id="shImg" src="a/b-3pass.webp" alt="">
-        <div class="cap"><div><p class="label" id="shName">Industrial 3‑pass boiler</p><p class="small" id="shType" style="margin:4px 0 0">Steam and hot water</p></div><span class="capsule" id="shRange">1,020–6,826 kW</span></div>
-      </div>
-      <div class="specs">
-        <span class="new" id="shNew"></span>
-        <h3 class="h-prod" id="shTitle">Industrial 3‑pass boiler</h3>
-        <p class="small" id="shDesc" style="margin:10px 0 0;font-size:17px;line-height:1.47;letter-spacing:-.374px"></p>
-        <dl id="shSpecs"></dl>
-        <div class="act"><a class="btn btn-blue btn-sm" href="#quote" id="shQuote">Request a quote</a><a class="more" href="#compare" id="shCmp">Compare</a></div>
-      </div>
-    </div>
-    <div class="picks" id="picks"></div>
-  </div>
-</section>
+  </section>
 
-<section class="band" id="finder">
-  <div class="wrap panel">
-    <div class="finder">
-      <div>
-        <h2 class="h-sec rv">Size your boiler in seconds.</h2>
-        <p class="lede rv d1">Move the slider to your peak demand. The models that cover it light up. Our engineers confirm the final selection.</p>
-        <div class="seg" id="mode" role="group" aria-label="Demand type" style="margin-top:28px">
-          <button aria-pressed="true" data-m="kgh">Steam, kg/h</button><button aria-pressed="false" data-m="kw">Heat output, kW</button>
-        </div>
-        <div class="load">
-          <label for="demand" class="small">Peak demand</label>
-          <output id="dOut" for="demand">800<small>kg/h</small></output>
-          <input type="range" id="demand" min="0" max="1000" value="560" aria-label="Peak demand">
-          <div class="scale"><span id="sMin">20 kg/h</span><span id="sMax">6,000 kg/h</span></div>
-        </div>
-      </div>
-      <div>
-        <div class="matches" id="matches" aria-live="polite"></div>
-        <p class="small note" id="fNote"></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="containerized">
-  <div class="cin">
-    <video autoplay muted loop playsinline poster="v/inside.jpg" src="v/inside.mp4" aria-hidden="true"></video>
-    <div class="wrap">
-      <span class="new" style="color:#ff8a3d">New</span>
-      <p class="h-prod" style="margin-top:6px">Containerized steam boiler</p>
-      <h2 class="h-display" style="max-width:14ch;margin-top:10px">A boiler house in a box.</h2>
-      <p class="lede" style="margin-top:20px">From 1 to 6 ton of steam per hour, built into a shipping container with burner, pumps, water treatment and controls. No boiler room, no boiler house. Ready for refinery utilities, maintenance outages and backup steam.</p>
-      <div class="buy" style="justify-content:flex-start;animation:none;opacity:1"><span class="capsule">1 to 6 t/h · up to 95% efficiency</span><a class="btn btn-blue" href="#quote">Request a quote</a></div>
-    </div>
-  </div>
-  <div class="scrolly" id="scrolly">
-    <div class="pin">
-      <div class="box">
-        <img src="a/c-3d.webp" alt="Cutaway of a containerized steam boiler showing boiler, burner, feedwater tank, water treatment and pumps" width="1250" height="778">
-      </div>
-      <div class="calls">
-          <div class="call c1"><b>3–5 min</b><span>Typical start‑up time from cold</span></div>
-          <div class="call c2"><b>72 h</b><span>Unattended operation without supervision</span></div>
-          <div class="call c3"><b>Up to 95%</b><span>High thermal efficiency, optimised energy use</span></div>
-          <div class="call c4"><b>1–6 t/h</b><span>Modular, scalable capacity when demand grows</span></div>
-      </div>
-    </div>
-  </div>
-  <div class="band" style="background:var(--carbon);padding-top:clamp(48px,6vw,90px)">
-    <div class="wrap">
-      <h2 class="h-sec rv">Engineered to run on its own.</h2>
-      <p class="lede rv d1">Smart protection is built into every unit, so it keeps producing dry, high‑quality steam with minimal manual intervention.</p>
-      <div class="feat">
-        <div class="tile rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="9" width="24" height="16" rx="2"/><path d="M4 14h24M10 9V6h12v3"/></svg><h3>Compact footprint</h3><p>Needs a smaller boiler room, or none at all. No separate boiler house.</p></div>
-        <div class="tile rv d1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></svg><h3>Fast start‑up</h3><p>Typically 3 to 5 minutes to steam, and handles peak load swings well.</p></div>
-        <div class="tile rv d2"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 4l10 4v8c0 6-4.5 10-10 12C10.5 26 6 22 6 16V8z"/><path d="M11 16l4 4 6-7"/></svg><h3>Enhanced safety</h3><p>Smart fault detection, pump cavitation prevention and minimised operational risk.</p></div>
-        <div class="tile rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 22h20M9 22V12m7 10V7m7 15v-8"/></svg><h3>Lower cost to own</h3><p>Lower investment than a traditional installation, with reduced blowdown losses.</p></div>
-        <div class="tile rv d1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 16h4l3-7 5 14 3-7h7"/></svg><h3>Watches itself</h3><p>Pipe dirtiness monitoring for planned maintenance. No thermal deaerator needed, depending on design.</p></div>
-        <div class="tile rv d2"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 10c0-3 3-5 8-5s8 2 8 5v12c0 3-3 5-8 5s-8-2-8-5z"/><path d="M8 16c0 3 3 5 8 5s8-2 8-5"/></svg><h3>Quick to service</h3><p>Easily replaceable turboblock coil keeps downtime short.</p></div>
-      </div>
-      <div class="duo">
-        <div class="tile rv">
-          <p class="label">Built for refinery utilities</p>
-          <p class="small" style="margin-top:8px">Steam keeps heavy products pumpable and lines clear during operation and outages.</p>
-          <ul class="uses">
-            <li>Tank heating coils for HFO, bitumen and crude derivatives</li><li>Steam tracing of process lines, valves and instruments</li><li>Cleaning heat exchangers, pipelines and storage tanks</li><li>Degassing and removing hydrocarbon vapours</li><li>Preparing tanks for inspection</li><li>Backup steam during main boiler shutdowns</li>
-          </ul>
-        </div>
-        <div class="tile rv d1">
-          <p class="label">Class A components inside</p>
-          <p class="small" style="margin-top:8px">Every container is configured to the project specification, using proven European brands.</p>
-          <div class="chips"><span>Riello burner, Italy</span><span>ARI Armaturen valves</span><span>ICP Spain</span><span>ABB</span><span>Eaton</span><span>Siemens</span><span>Phoenix Contact</span><span>Kraus &amp; Naimer</span><span>Grundfos pumps</span><span>Ebara pumps</span><span>Euradrive, Germany</span><span>Danfoss pressure switches</span><span>Seamless steel piping, EU</span></div>
-        </div>
-      </div>
-      <div class="duo">
-        <div class="media rv" style="aspect-ratio:4/3"><img src="a/c-room.webp" alt="Inside a containerized steam boiler: feedwater pump, piping and insulated boiler" loading="lazy"></div>
-        <div class="media rv d1" style="aspect-ratio:4/3"><img src="a/c-panel.webp" alt="Containerized boiler control panel with inverter drive and terminal rails" loading="lazy"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="compare">
-  <div class="wrap panel">
-    <h2 class="h-sec rv" style="max-width:16ch">Compare boilers side by side.</h2>
-    <p class="lede rv d1">Choose two models to see how output, pressure and application line up.</p>
-    <div class="cmp-pickers">
-      <div class="sel"><select id="cA" aria-label="First model"></select></div>
-      <div class="sel"><select id="cB" aria-label="Second model"></select></div>
-    </div>
-    <div class="cmp" id="cmp"></div>
-  </div>
-</section>
-
-<section class="band carbon" id="catalogue">
-  <div class="wrap">
-    <h2 class="h-sec rv" style="max-width:20ch">The full catalogue.</h2>
-    <p class="lede rv d1">Boilers, burners, heat exchangers, heat pumps, water heaters, solar, controls, chimneys and every spare part in between. Pick a category, open a product for its details, and ask us for a price.</p>
-    <div class="cat-bar rv d2">
-      <div class="seg cat-seg" id="catSeg" role="group" aria-label="Product category"></div>
-      <label class="cat-find"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.6 3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="catQ" type="search" placeholder="Search the catalogue" aria-label="Search the catalogue"></label>
-    </div>
-    <p class="cat-count" id="catCount" aria-live="polite"></p>
-    <div class="cat-grid" id="catGrid"></div>
-  </div>
-</section>
-
-<dialog class="sheet" id="sheet" aria-labelledby="shtName">
-  <button class="sheet-x" id="sheetX" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-  <div class="sheet-in">
-    <div class="sheet-img"><img id="shtImg" alt=""></div>
-    <div class="sheet-txt">
-      <p class="eyebrow" id="shtCat"></p>
-      <h3 id="shtName"></h3>
-      <p class="sheet-maker" id="shtMaker"></p>
-      <p class="sheet-sum" id="shtSum"></p>
-      <dl class="sspecs" id="shtSpecs"></dl>
-      <a class="btn btn-blue" href="#quote" id="shtQuote">Request a quote</a>
-    </div>
-  </div>
-</dialog>
-
-<section class="band" id="service">
-  <div class="wrap">
-    <div class="intro">
-      <h2 class="h-sec rv">Installed. Maintained. Stocked in Doha.</h2>
-      <div class="badge20 rv d1"><b>20</b><p class="lede" style="margin:0">years keeping boilers, burners and steam systems running across Qatar.</p></div>
-    </div>
-    <div class="svc">
-      <div class="tile rv"><b>Installation</b><p>Delivery, rigging, piping, chimneys, electrical and commissioning, handed over with your operators trained.</p><ul><li>Steam &amp; hot water boilers</li><li>Burners &amp; chimneys</li><li>Piping &amp; valves</li><li>Control panels &amp; PLC</li></ul></div>
-      <div class="tile rv d1"><b>Maintenance</b><p>Planned service and fast breakdown response for boilers and burners, including combustion tuning and safety checks.</p><ul><li>Riello</li><li>Ecoflam</li><li>Blowdown &amp; TDS</li><li>Water level controls</li></ul></div>
-      <div class="tile rv d2"><b>Spare parts</b><p>Burner, fuel line and boiler parts for the controls and brands you already run.</p><ul><li>LME/LGB controllers</li><li>LFL/LAL controllers</li><li>Ignition electrodes</li><li>Flame sensors</li><li>SQN servomotors</li><li>Gas multibloc</li><li>Oil pumps &amp; nozzles</li><li>Safety valves</li><li>Steam traps</li><li>Level gauges</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="band carbon" id="projects">
-  <div class="wrap">
-    <h2 class="h-sec rv">Running in Qatar today.</h2>
-    <p class="lede rv d1">Selected installations by EQ Technical.</p>
-    <div class="proj">
-      <div class="media rv"><img src="a/j-meridien.webp" alt="Steam boilers with control panels in the plant room of Le Royal Méridien, Lusail" loading="lazy"><p>Le Royal Méridien, Lusail<small>Hospitality · steam boilers, burners and controls</small></p></div>
-      <div class="media rv d1"><img src="a/j-factory.webp" alt="Steam boiler with red Riello-type burner at a food factory in Doha" loading="lazy"><p>Food factory, Industrial Area, Doha<small>Industrial · process steam</small></p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="quote">
-  <div class="wrap quote">
+  <div class="wrap shop" id="shop">
+    <aside class="side" aria-label="Filters">
+      <section><h2>Category</h2><ul id="sideCats"></ul></section>
+      <section><h2>Brand</h2><div id="sideBrands"></div></section>
+      <section class="help"><b>Can't find a part?</b><p>We source spares for most burner and boiler makes. Tell us the model and we'll find it.</p><button class="btn btn-ghost" type="button" id="askPart" style="width:100%">Ask for a part</button></section>
+    </aside>
     <div>
-      <h2 class="h-sec rv">Tell us about your project.</h2>
-      <p class="lede rv d1">Share your steam or hot water demand and our engineers will select, quote and support the right boiler locally.</p>
-      <div class="contact rv d2">
-        <a href="tel:+97477665980">+974 7766 5980</a>
-        <a href="mailto:info@eq-technical.com">info@eq-technical.com</a>
-        <div class="small">Office 51, Mamoura Plaza, Doha, Qatar</div>
+      <div class="bar">
+        <h2 id="title">All products<span class="count" id="count"></span></h2>
+        <div class="bar-r">
+          <label class="sr" for="brandM">Brand</label>
+          <select class="sel brand-m" id="brandM"></select>
+          <label class="sr" for="sort">Sort</label>
+          <select class="sel" id="sort">
+            <option value="">Sort: Featured</option>
+            <option value="name">Name, A to Z</option>
+            <option value="maker">Brand, A to Z</option>
+          </select>
+        </div>
       </div>
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="grid" aria-live="polite"></div>
     </div>
-    <form id="qf" class="rv d1" novalidate>
-      <input type="hidden" name="mode" value="quote"><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-      <div class="fld"><label for="qName">Name</label><input id="qName" name="name" autocomplete="name" required></div>
-      <div class="fld"><label for="qCo">Company</label><input id="qCo" name="company" autocomplete="organization"></div>
-      <div class="fld"><label for="qPhone">Phone</label><input id="qPhone" name="phone" type="tel" autocomplete="tel"></div>
-      <div class="fld"><label for="qMail">Email</label><input id="qMail" name="email" type="email" autocomplete="email"></div>
-      <div class="fld full"><label for="qModel">Product</label><div class="sel"><select id="qModel" name="product"></select></div></div>
-      <div class="fld full"><label for="qMsg">Demand and site details</label><textarea id="qMsg" name="message" placeholder="For example: 2 t/h steam at 10 bar for a laundry, diesel, rooftop plant room"></textarea></div>
-      <div class="full ts cf-turnstile" data-sitekey="0x4AAAAAAGftTbzt6mLgOnao" data-theme="dark" data-size="flexible" data-appearance="interaction-only"></div>
-      <div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn btn-blue" type="submit" id="qBtn">Request a quote</button><span class="small" id="qErr"></span></div>
-      <div class="ok" id="qOk" hidden></div>
-    </form>
   </div>
-</section>
+
+  <section class="about" id="about" aria-labelledby="aboutH">
+    <div class="wrap about-in">
+      <div>
+        <h2 id="aboutH">Supplied, installed and maintained in Qatar.</h2>
+        <p>EQ Technical has kept boilers, burners and steam systems running across Qatar for 20 years. We supply Italian boilers from ICI Caldaie and Unical, build containerized steam plants in Doha, and stock the parts that keep them going.</p>
+        <p>Hotels, hospitals, laundries, food factories and refineries rely on us for new plant rooms, replacements and service contracts.</p>
+        <div class="big20"><b>20</b><span>years of installation and maintenance in Qatar</span></div>
+        <div class="makers" aria-label="Brands we supply"><span>ICI Caldaie</span><span>Unical</span><span>Riello</span><span>Ecoflam</span><span>Siemens</span><span>Spirax Sarco</span><span>Danfoss</span><span>Dungs</span><span>Cordivari</span></div>
+      </div>
+      <ul class="svc">
+        <li><b>Boiler rooms</b><span>Selection, supply and installation of steam and hot water plant.</span></li>
+        <li><b>Containerized boilers</b><span>Complete 1 to 6 t/h steam plants built in a container in Doha.</span></li>
+        <li><b>Maintenance contracts</b><span>Planned servicing, burner tuning and emergency call-outs.</span></li>
+        <li><b>Spare parts</b><span>Burner controls, sensors, valves and gaskets, sourced fast.</span></li>
+      </ul>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div><h4>Boilers</h4><a href="#range">3‑pass industrial</a><a href="#range">Steam boilers</a><a href="#range">Hot water &amp; condensing</a><a href="#containerized">Containerized steam</a><a href="#range">Electric steam generators</a></div>
-      <div><h4>Plant room</h4><a href="#catalogue">Burners</a><a href="#catalogue">Heat exchangers</a><a href="#catalogue">Control panels</a><a href="#catalogue">Chimneys</a></div>
-      <div><h4>Company</h4><a href="#service">Installation</a><a href="#service">Maintenance</a><a href="#service">Spare parts</a><a href="#projects">Projects</a><a href="#quote">Contact</a></div>
-      <div><h4>Doha office</h4><p style="margin:6px 0">EQ Technical Maintenance Trading and Contracting W.L.L.<br>Office 51, Mamoura Plaza, Doha, Qatar</p><a href="tel:+97477665980">+974 7766 5980</a><a href="mailto:info@eq-technical.com">info@eq-technical.com</a></div>
+    <div class="f-in">
+      <div><h4>EQ Technical Maintenance Trading and Contracting W.L.L.</h4><p>Office 51, Mamoura Plaza, Doha, Qatar</p><a href="tel:+97477665980">+974 7766 5980</a><a href="mailto:info@eq-technical.com">info@eq-technical.com</a></div>
+      <div><h4>Catalogue</h4><div id="footCats"></div></div>
+      <div><h4>Company</h4><a href="#about">About EQ Technical</a><a href="#" data-open-cart>Your order list</a><a href="https://wa.me/97477665980">WhatsApp</a></div>
     </div>
-    <img class="flogo" src="a/logo-full.webp" alt="EQ Technical, Maintenance, Trading &amp; Contracting" width="220" height="81">
-    <div class="legal"><span>© 2026 EQ Technical Maintenance Trading and Contracting W.L.L. · CR 251720</span><span>Product data and images from the EQ Technical catalogue R6.</span></div>
+    <div class="legal"><span>© 2026 EQ Technical Maintenance Trading and Contracting W.L.L. · CR 251720</span><span>Product names and images belong to their makers.</span></div>
   </div>
 </footer>
 
+<dialog class="sheet" id="sheet" aria-labelledby="shName">
+  <button class="x" type="button" data-close aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  <div class="sheet-in">
+    <div class="sheet-img"><img id="shImg" alt=""></div>
+    <div>
+      <p class="mk" id="shCat"></p>
+      <h2 id="shName"></h2>
+      <p class="model" id="shModel"></p>
+      <p class="sum" id="shSum"></p>
+      <dl class="specs" id="shSpecs"></dl>
+      <div class="act">
+        <div class="qty" data-q><button type="button" data-d="-1" aria-label="Fewer">−</button><input type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Quantity" id="shQty"><button type="button" data-d="1" aria-label="More">+</button></div>
+        <button class="btn btn-go add" type="button" id="shAdd">Add to order list</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="drawer" id="drawer" aria-labelledby="dH">
+  <div class="dh"><h2 id="dH">Order list</h2><button class="x" type="button" data-close aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
+  <div class="db" id="db">
+    <div id="lines"></div>
+    <form class="of" id="of" novalidate>
+      <h3>Your details</h3>
+      <p class="note">No payment now. We reply with prices, stock and delivery, usually within one working day.</p>
+      <label class="fld">Name<input name="name" id="oName" autocomplete="name" required></label>
+      <label class="fld">Company<input name="company" id="oCo" autocomplete="organization"></label>
+      <label class="fld">Phone<input name="phone" id="oPhone" type="tel" autocomplete="tel" required></label>
+      <label class="fld">Email<input name="email" id="oMail" type="email" autocomplete="email" required></label>
+      <label class="fld full">Delivery location<input name="location" id="oLoc" placeholder="e.g. Industrial Area, Doha"></label>
+      <label class="fld full">Notes<textarea name="message" id="oMsg" placeholder="Model numbers, sizes, deadlines or anything else we should know"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="ts" id="ts"></div>
+      <p class="err" id="oErr" role="alert"></p>
+    </form>
+    <div class="done" id="done" hidden></div>
+  </div>
+  <div class="df" id="df"><small id="dSum"></small><button class="btn btn-go" type="submit" form="of" id="oBtn">Send order request</button></div>
+</dialog>
+
+<div class="toast" id="toast" role="status"><span id="toastT"></span><button type="button" id="toastB">View list</button></div>
+
 <script>
-{
-document.documentElement.classList.add('js');
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const fmt=n=>Math.round(n).toLocaleString('en-US');
+(()=>{'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+let C=[],by={},cat='All',brands=new Set(),q='',sort='';
+let order=store.get('eqOrder',{}); // slug -> qty
+const qtyHTML=(v,id)=>`<div class="qty" data-q><button type="button" data-d="-1" aria-label="Fewer">−</button><input type="number" min="1" max="999" value="${v}" inputmode="numeric" aria-label="Quantity"${id?` id="${id}"`:''}><button type="button" data-d="1" aria-label="More">+</button></div>`;
+const clampQ=v=>Math.max(1,Math.min(999,parseInt(v,10)||1));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-q] button');if(!b)return;const i=b.parentNode.querySelector('input');i.value=clampQ(+i.value+ +b.dataset.d);i.dispatchEvent(new Event('change',{bubbles:true}))});
 
-/* ---- data from the catalogue ---- */
-const M=[
- {id:'3pass',name:'Industrial 3‑pass boiler',f:'steam',img:'cat/b-3pass',type:'Steam and hot water',range:'1,020–6,826 kW',unit:'kW',min:1020,max:6826,pressure:'12–15 bar',build:'Fire‑tube, three‑pass',burner:'Riello or Ecoflam, gas, diesel or dual fuel',use:'Hotels, hospitals, industry, process steam',desc:'The workhorse for large plant rooms. A three‑pass fire‑tube design built in Italy for long, efficient runs.'},
- {id:'3front',name:'High‑output industrial boiler',f:'steam',img:'b-3pass-front',type:'Steam and hot water',range:'1,020–6,826 kW',unit:'kW',min:1020,max:6826,pressure:'12–15 bar',build:'Fire‑tube, three‑pass, with access platform',burner:'Modulating dual fuel',use:'Heavy industry and central plants',desc:'The same three‑pass family in its largest configuration, with walkway, ladder and modulating burner.'},
- {id:'steam',name:'Steam boiler',f:'steam',img:'cat/b-steam-2',type:'Steam',range:'300–6,000 kg/h',unit:'kg/h',min:300,max:6000,pressure:'Selected to project',build:'Fire‑tube steam generator',burner:'Riello or Ecoflam, one‑stage, two‑stage or modulating',use:'Laundries, food plants, hotels, process steam',desc:'Packaged steam from 300 to 6,000 kg/h, supplied with feedwater pumps, level controls and safety valves.'},
- {id:'steam2',name:'Compact steam boiler',f:'steam',img:'cat/b-steam',type:'Steam',range:'300–6,000 kg/h',unit:'kg/h',min:300,max:6000,pressure:'Selected to project',build:'Fire‑tube, compact frame',burner:'Gas, diesel or dual fuel',use:'Smaller plant rooms and replacements',desc:'A shorter footprint for tight plant rooms, with the control panel mounted on the boiler.'},
- {id:'mono',name:'Industrial monobloc',f:'steam',img:'cat/b-monobloc',type:'Steam',range:'Sized to project',unit:null,pressure:'Selected to project',build:'Monobloc, factory‑cased',burner:'Integrated burner',use:'Industrial process steam',desc:'A fully cased monobloc unit that arrives finished and connects quickly on site.'},
- {id:'water',name:'Hot water boiler',f:'water',img:'cat/b-water-2',type:'Hot water',range:'140–2,900 kW',unit:'kW',min:140,max:2900,pressure:'Selected to project',build:'Fire‑tube hot water',burner:'Riello or Ecoflam, gas or diesel',use:'Hotels, hospitals, residential towers, heating',desc:'Hot water from 140 to 2,900 kW for domestic hot water, heating and process loops.'},
- {id:'cond',name:'Condensing boiler',f:'water',img:'cat/b-condensing',type:'Hot water',range:'Sized to project',unit:null,pressure:'Selected to project',build:'Condensing, high efficiency',burner:'Gas, modulating',use:'Buildings where every unit of fuel counts',desc:'Recovers heat from flue gases for higher efficiency on low‑temperature hot water systems.'},
- {id:'cont',name:'Containerized steam boiler',f:'steam',img:'c-3d',isNew:1,type:'Steam',range:'1–6 t/h',unit:'kg/h',min:1000,max:6000,pressure:'Selected to project',build:'Complete boiler house in a container',burner:'Riello, Italy',use:'Refineries, outages, backup steam, cleaning',desc:'Boiler, burner, pumps, water treatment and controls in one container. Up to 95% efficient, steam in 3 to 5 minutes.'},
- {id:'el8',name:'Electric steam generator',f:'electric',img:'cat/e-modular-8',type:'Electric steam',range:'40–320 kg/h',unit:'kg/h',min:40,max:320,pressure:'8 bar',build:'Instantaneous, modular',burner:'None, electric',use:'Hospitals, labs, kitchens, humidification',desc:'Modular electric steam at 8 bar. Add modules as demand grows, with no flue and no fuel on site.'},
- {id:'el5',name:'Compact electric steam generator',f:'electric',img:'cat/e-modular-5',type:'Electric steam',range:'20–250 kg/h',unit:'kg/h',min:20,max:250,pressure:'5 bar',build:'Instantaneous, modular',burner:'None, electric',use:'Sterilisers, laundries, food service',desc:'Instantaneous electric steam at 5 bar, in a cabinet that fits where a fired boiler cannot.'}
-];
-const byId=Object.fromEntries(M.map(m=>[m.id,m]));
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-/* ---- reveals ---- */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-const watch=()=>$$('.rv:not(.in)').forEach(el=>io.observe(el));
-
-/* ---- counters ---- */
-const cio=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;cio.unobserve(e.target);
-  const el=e.target,to=+el.dataset.count,suf=el.dataset.suf||'';if(RM)return;
-  const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1600),v=to*(1-Math.pow(1-k,3));el.textContent=fmt(v)+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);
-}),{threshold:.6});
-$$('[data-count]').forEach(el=>cio.observe(el));
-
-/* ---- hero video (the file runs forward then back, so it loops without a jump) ---- */
-(()=>{const st=$('#stage'),hv=st.querySelector('video.hv');if(!hv)return;
-  if(RM){hv.remove();return}
-  const go=()=>{st.classList.add('hasv');hv.play().catch(()=>{})};
-  if(hv.readyState>=3)go();else hv.addEventListener('canplay',go,{once:true});
-})();
-/* ---- hero scroll ---- */
-const stageImg=$('#stage .hv')||$('#stage img'),heroH=$('.hero .h-display');
-/* ---- scrolly ---- */
-const sc=$('#scrolly'),scImg=sc.querySelector('img'),calls=$$('.call');
-let ticking=false;
-const onScroll=()=>{ticking=false;
-  const y=scrollY;
-  if(!RM&&y<innerHeight*1.2){const k=Math.min(1,y/innerHeight);stageImg.style.transform=`translateY(${k*60}px) scale(${1-k*.08})`;heroH.style.opacity=String(1-k*1.2)}
-  const r=sc.getBoundingClientRect(),span=r.height-innerHeight;
-  if(span>0){const p=Math.max(0,Math.min(1,-r.top/span));if(!RM)scImg.style.setProperty('--s',(.78+p*.3).toFixed(3));calls.forEach((c,i)=>c.classList.toggle('on',RM||p>.12+i*.16))}
-  else calls.forEach(c=>c.classList.add('on'));
-  const secs=['overview','range','finder','containerized','compare','catalogue','projects'];let cur='';secs.forEach(id=>{const s=document.getElementById(id);if(s&&s.getBoundingClientRect().top<160)cur=id});
-  $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
-};
-addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
-addEventListener('resize',onScroll);
-setTimeout(()=>{stageImg.style.animation='none';stageImg.style.opacity=1;stageImg.style.filter='none';stageImg.style.transition='transform .1s linear';onScroll()},2400);
-
-/* ---- highlights reel ---- */
-const reel=$('#reel'),clips=$$('.clip'),vids=clips.map(c=>c.querySelector('video')),pager=$('#pager');
-pager.innerHTML=clips.map((c,i)=>`<button role="tab" aria-label="Highlight ${i+1}"><i></i></button>`).join('');
-const dots=[...pager.children];let cur=0,playing=!RM,inView=false;
-clips.forEach((c,i)=>{c.style.backgroundImage=`url(${vids[i].getAttribute('poster')})`});
-const titles=clips.map(c=>c.querySelector('p').firstChild.textContent.trim());
-const setCur=i=>{cur=i;vids.forEach((v,j)=>v.classList.toggle('cur',j===i));$('#prev').hidden=i===0;$('#peek').textContent=i===clips.length-1?'Back to start':'Next: '+titles[i+1];dots.forEach((d,j)=>{d.classList.toggle('on',j===i);d.setAttribute('aria-selected',j===i);d.querySelector('i').style.width='0'});vids.forEach((v,j)=>{if(j!==i){v.pause();v.currentTime=0}});play()};
-const play=()=>{const v=vids[cur];if(playing&&inView){v.preload='auto';v.play().catch(()=>{})}else v.pause()};
-const go=i=>{i=(i+clips.length)%clips.length;reel.scrollTo({left:clips[i].offsetLeft-reel.offsetLeft-parseFloat(getComputedStyle(reel).paddingLeft),behavior:RM?'auto':'smooth'});setCur(i)};
-dots.forEach((d,i)=>d.onclick=()=>go(i));
-$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){$('#next').classList.add('nudge');o.disconnect()}},{threshold:.6}).observe(reel);
-vids.forEach((v,i)=>{v.addEventListener('timeupdate',()=>{if(i===cur&&v.duration)dots[i].querySelector('i').style.width=(v.currentTime/v.duration*100)+'%'});v.addEventListener('ended',()=>{if(i===cur)go(i+1)})});
-$('#play').onclick=()=>{playing=!playing;$('#play').setAttribute('aria-label',playing?'Pause':'Play');$('#playico').innerHTML=playing?'<path d="M3 1h3v12H3zM8 1h3v12H8z" fill="currentColor"/>':'<path d="M3 1l10 6-10 6z" fill="currentColor"/>';play()};
-if(!playing){$('#play').setAttribute('aria-label','Play');$('#playico').innerHTML='<path d="M3 1l10 6-10 6z" fill="currentColor"/>'}
-new IntersectionObserver(es=>{inView=es[0].isIntersecting;play()},{threshold:.35}).observe(reel);
-let st;reel.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const x=reel.scrollLeft;let best=0,bd=1e9;clips.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-reel.offsetLeft-parseFloat(getComputedStyle(reel).paddingLeft)-x);if(d<bd){bd=d;best=i}});if(best!==cur)setCur(best)},120)},{passive:true});
-reel.tabIndex=0;reel.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
-setCur(0);
-
-/* ---- showroom ---- */
-const picks=$('#picks');let sel='3pass',filt='all';
-picks.innerHTML=M.map(m=>`<button class="pick" data-id="${m.id}" aria-pressed="false"><img src="a/${m.img}.webp" alt="" loading="lazy"><b>${esc(m.name)}</b><span>${esc(m.range)}</span></button>`).join('');
-const show=id=>{
-  const m=byId[id];sel=id;const img=$('#shImg');
-  img.classList.add('out');setTimeout(()=>{img.src='a/'+m.img+'.webp';img.alt=m.name;img.onload=()=>img.classList.remove('out');if(img.complete)img.classList.remove('out')},RM?0:220);
-  $('#shName').textContent=m.name;$('#shTitle').textContent=m.name;$('#shType').textContent=m.type;$('#shRange').textContent=m.range;$('#shDesc').textContent=m.desc;$('#shNew').textContent=m.isNew?'New':'';
-  $('#shSpecs').innerHTML=[['Output',m.range],['Pressure',m.pressure],['Design',m.build],['Burner',m.burner],['Best for',m.use],['Origin','Italy']].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
-  $$('.pick').forEach(p=>p.setAttribute('aria-pressed',p.dataset.id===id));
-  $('#shQuote').onclick=()=>{$('#qModel').value=id};
-  $('#shCmp').onclick=()=>{$('#cA').value=id;drawCmp()};
-};
-picks.addEventListener('click',e=>{const b=e.target.closest('.pick');if(b)show(b.dataset.id)});
-$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filt=b.dataset.f;$$('#seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  const vis=M.filter(m=>filt==='all'||m.f===filt);$$('.pick').forEach(p=>{const on=filt==='all'||byId[p.dataset.id].f===filt;p.hidden=!on});
-  if(!vis.some(m=>m.id===sel))show(vis[0].id)});
-show('3pass');
-
-/* ---- finder ---- */
-const R={kgh:{min:20,max:6000,u:'kg/h'},kw:{min:140,max:6826,u:'kW'}};let mode='kgh';
-const slider=$('#demand');
-const val=()=>{const r=R[mode],k=slider.value/1000;return r.min*Math.pow(r.max/r.min,k)};
-const nice=v=>v<100?Math.round(v/5)*5:v<1000?Math.round(v/10)*10:Math.round(v/50)*50;
-const lg=(v,r)=>Math.log(v/r.min)/Math.log(r.max/r.min)*100;
-const drawF=()=>{
-  const r=R[mode],v=nice(val());slider.style.setProperty('--p',slider.value/10+'%');
-  $('#dOut').innerHTML=fmt(v)+'<small>'+r.u+'</small>';$('#sMin').textContent=fmt(r.min)+' '+r.u;$('#sMax').textContent=fmt(r.max)+' '+r.u;
-  const list=M.filter(m=>m.unit===(mode==='kgh'?'kg/h':'kW')&&!['3front','steam2'].includes(m.id));
-  const fits=list.filter(m=>v>=m.min&&v<=m.max);
-  $('#matches').innerHTML=list.map(m=>{const ok=v>=m.min&&v<=m.max;const a=lg(Math.max(m.min,r.min),r),b=lg(m.max,r);
-    return `<div class="match ${ok?'yes':'no'}"><img src="a/${m.img}.webp" alt=""><div><b>${esc(m.name)}</b><span>${esc(m.range)}${m.pressure.includes('bar')?' · '+esc(m.pressure):''}</span></div><span class="fit">${ok?'Covers your load':v<m.min?'Starts at '+fmt(m.min)+' '+r.u:'Up to '+fmt(m.max)+' '+r.u}</span><div class="bar"><i style="left:${a}%;width:${b-a}%;background:${ok?'var(--porcelain)':'var(--slate)'}"></i><u style="left:calc(${lg(v,r)}% - 1px)"></u></div></div>`}).join('');
-  $('#fNote').textContent=fits.length?`${fits.length} ${fits.length===1?'model covers':'models cover'} ${fmt(v)} ${r.u}. Condensing boilers and the industrial monobloc are sized to each project.`:'Outside the catalogue range. Talk to our engineers about a multi‑boiler plant.';
-};
-slider.addEventListener('input',drawF);
-$('#mode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;$$('#mode button').forEach(x=>x.setAttribute('aria-pressed',x===b));slider.value=mode==='kgh'?560:470;drawF()});
-drawF();
-
-/* ---- compare ---- */
-const opts=M.map(m=>`<option value="${m.id}">${esc(m.name)}</option>`).join('');
-$('#cA').innerHTML=opts;$('#cB').innerHTML=opts;$('#cA').value='steam';$('#cB').value='cont';
-const drawCmp=()=>{$('#cmp').innerHTML=[$('#cA').value,$('#cB').value].map(id=>{const m=byId[id];
-  return `<div class="col">${m.isNew?'<span class="new">New</span>':'<span class="new">&nbsp;</span>'}<img src="a/${m.img}.webp" alt="${esc(m.name)}"><p class="label">${esc(m.name)}</p><p class="small" style="margin:4px 0 16px">${esc(m.type)}</p>
-  ${[['Output',m.range],['Pressure',m.pressure],['Design',m.build],['Burner',m.burner],['Best for',m.use]].map(([k,v])=>`<div class="row"><b>${esc(v)}</b><span>${k}</span></div>`).join('')}
-  <a class="btn btn-blue btn-sm" href="#quote" data-q="${m.id}" style="margin-top:16px">Request a quote</a></div>`}).join('')};
-$('#cA').onchange=drawCmp;$('#cB').onchange=drawCmp;drawCmp();
-$('#cmp').addEventListener('click',e=>{const a=e.target.closest('[data-q]');if(a)$('#qModel').value=a.dataset.q});
-
-/* ---- full catalogue ---- */
-(async()=>{
-  let C=[];try{C=await fetch('catalogue.json').then(r=>r.json())}catch(_){return}
-  const cats=[...new Set(C.map(p=>p.cat))];let fc='All',q='';
-  const seg=$('#catSeg'),grid=$('#catGrid');
-  seg.innerHTML=['All',...cats].map(c=>`<button aria-pressed="${c==='All'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
-  const draw=()=>{const ql=q.toLowerCase();
-    const L=C.filter(p=>(fc==='All'||p.cat===fc)&&(!ql||[p.name,p.cat,p.maker,p.model,p.line].join(' ').toLowerCase().includes(ql)));
-    grid.innerHTML=L.map(p=>`<button class="card" data-s="${p.slug}"><div class="ci"><img src="${p.img}" alt="" loading="lazy"></div><small>${esc(p.cat)}</small><b>${esc(p.name)}</b>${p.line?`<span>${esc(p.line)}</span>`:''}<i>Details ›</i></button>`).join('');
-    $('#catCount').textContent=L.length+(L.length===1?' product':' products');};
-  seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fc=b.dataset.c;$$('#catSeg button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
-  $('#catQ').addEventListener('input',e=>{q=e.target.value.trim();draw()});
-  const sh=$('#sheet'),by=Object.fromEntries(C.map(p=>[p.slug,p]));
-  grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;const p=by[b.dataset.s];
-    $('#shtImg').src=p.img;$('#shtImg').alt=p.name;$('#shtCat').textContent=p.cat;$('#shtName').textContent=p.name;
-    $('#shtMaker').textContent=[p.maker,p.model].filter(Boolean).join(' · ');$('#shtSum').textContent=p.summary||'';
-    $('#shtSpecs').innerHTML=Object.entries(p.specs||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
-    $('#shtQuote').onclick=()=>{sh.close();$('#qModel').value='other';const m=$('#qMsg');if(!m.value)m.value='I would like a price for: '+p.name+'. ';};
-    sh.showModal()});
-  $('#sheetX').onclick=()=>sh.close();sh.addEventListener('click',e=>{if(e.target===sh)sh.close()});
-  draw();
-})();
-
-/* ---- quote ---- */
-$('#qModel').innerHTML='<option value="">Not sure yet, help me choose</option>'+opts+'<option value="other">Burners, spare parts or service</option>';
-const qf=$('#qf');
-qf.addEventListener('submit',async e=>{e.preventDefault();
-  const n=$('#qName').value.trim(),em=$('#qMail').value.trim(),ph=$('#qPhone').value.trim();
-  if(!n||!em||!ph){$('#qErr').textContent='Add your name, email and phone number.';return}
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){$('#qErr').textContent='Check the email address.';return}
-  const tok=()=>(qf.querySelector('[name="cf-turnstile-response"]')||{}).value;
-  for(let i=0;i<40&&window.turnstile&&!tok();i++)await new Promise(r=>setTimeout(r,150));
-  const m=byId[$('#qModel').value];const fd=new FormData(qf);fd.set('product',m?m.name:$('#qModel').selectedOptions[0].textContent);
-  const btn=$('#qBtn');btn.disabled=true;btn.textContent='Sending…';$('#qErr').textContent='';
-  let res=null;try{res=await fetch('/api/enquiry',{method:'POST',body:fd}).then(r=>r.json())}catch(_){}
-  btn.disabled=false;btn.textContent='Request a quote';const ok=$('#qOk');
-  if(res&&res.ok){qf.querySelectorAll('.fld,.full:not(.ok)').forEach(x=>x.hidden=true);ok.hidden=false;
-    ok.innerHTML=`<p class="label" style="margin-bottom:8px">Thank you, ${esc(n)}.</p><p class="small" style="margin:0">Your request${m?' for the '+esc(m.name):''} has reached our engineers. We usually reply within one working day.</p>`;return}
-  if(res&&res.error==='spam-check'){$('#qErr').textContent='The spam check did not pass. Please try again.';window.turnstile&&turnstile.reset();return}
-  if(res&&(res.error==='missing'||res.error==='email')){$('#qErr').textContent='Check the highlighted details and try again.';return}
-  const mail='mailto:info@eq-technical.com?subject='+encodeURIComponent('Boiler quotation request')+'&body='+encodeURIComponent(['Name: '+n,'Company: '+$('#qCo').value,'Phone: '+ph,'Email: '+em,'Product: '+fd.get('product'),'',$('#qMsg').value].join('\n'));
-  ok.hidden=false;ok.innerHTML=`<p class="label" style="margin-bottom:8px">We couldn’t send that just now.</p><p class="small" style="margin:0">Please <a href="${mail}">open it in your email app</a>, email info@eq-technical.com or call +974 7766 5980.</p>`});
-
-/* ---- menu ---- */
-$('#burger').onclick=()=>{const m=$('#mnav');m.hidden=!m.hidden;$('#burger').setAttribute('aria-expanded',!m.hidden)};
-$$('#mnav a').forEach(a=>a.onclick=()=>{$('#mnav').hidden=true});
-
-watch();onScroll();
+/* ---- catalogue ---- */
+const count=arr=>arr.reduce((m,x)=>(m[x]=(m[x]||0)+1,m),{});
+function setup(){
+  const cats=[...new Set(C.map(p=>p.cat))],cc=count(C.map(p=>p.cat));
+  $('#cats').innerHTML=['All',...cats].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c==='All'?'All products':c)}</button>`).join('');
+  $('#sideCats').innerHTML=['All',...cats].map(c=>`<li><button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c==='All'?'All products':c)}<span>${c==='All'?C.length:cc[c]}</span></button></li>`).join('');
+  $('#footCats').innerHTML=cats.map(c=>`<a href="#shop" data-c="${esc(c)}">${esc(c)}</a>`).join('');
 }
-</script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+function brandsFor(){const pool=C.filter(p=>cat==='All'||p.cat===cat);return Object.entries(count(pool.map(p=>p.maker).filter(Boolean))).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
+function drawBrands(){
+  const list=brandsFor();for(const b of [...brands])if(!list.some(([n])=>n===b))brands.delete(b);
+  $('#sideBrands').innerHTML=list.map(([n,k])=>`<label><input type="checkbox" value="${esc(n)}"${brands.has(n)?' checked':''}>${esc(n)}<span>${k}</span></label>`).join('');
+  $('#brandM').innerHTML='<option value="">All brands</option>'+list.map(([n,k])=>`<option value="${esc(n)}"${brands.has(n)&&brands.size===1?' selected':''}>${esc(n)} (${k})</option>`).join('');
+}
+function draw(){
+  const ql=q.toLowerCase().split(/\s+/).filter(Boolean);
+  let L=C.filter(p=>(cat==='All'||p.cat===cat)&&(!brands.size||brands.has(p.maker))&&ql.every(w=>[p.name,p.cat,p.maker,p.model,p.line,p.summary].join(' ').toLowerCase().includes(w)));
+  if(sort==='name')L=[...L].sort((a,b)=>a.name.localeCompare(b.name));
+  if(sort==='maker')L=[...L].sort((a,b)=>a.maker.localeCompare(b.maker)||a.name.localeCompare(b.name));
+  $('#title').firstChild.nodeValue=q?`Results for “${q}”`:(cat==='All'?'All products':cat);
+  $('#count').textContent=L.length+(L.length===1?' product':' products');
+  const chips=[...(cat!=='All'?[['c',cat]]:[]),...[...brands].map(b=>['b',b]),...(q?[['q','“'+q+'”']]:[])];
+  $('#chips').innerHTML=chips.map(([t,v])=>`<button class="chip" type="button" data-chip="${t}" data-v="${esc(v)}">${esc(v)} <span aria-hidden="true">✕</span><span class="sr">Remove filter</span></button>`).join('')+(chips.length>1?'<button class="chip" type="button" data-chip="all">Clear all</button>':'');
+  $('#grid').innerHTML=L.length?L.map(p=>`<article class="card" data-s="${p.slug}">
+    <button class="ci" type="button" data-open aria-label="Details: ${esc(p.name)}"><img src="${p.img}" alt="" loading="lazy" decoding="async"></button>
+    <div class="cb"><span class="mk">${esc(p.maker&&p.maker!=='EQ Technical'?p.maker:p.cat)}</span><h3><button type="button" data-open>${esc(p.name)}</button></h3>${p.line?`<p class="ln">${esc(p.line)}</p>`:'<p class="ln"></p>'}
+    <div class="act">${qtyHTML(order[p.slug]||1)}<button class="btn btn-go add${order[p.slug]?' in':''}" type="button" data-add>${order[p.slug]?'In your list ✓':'Add to order'}</button></div></div></article>`).join('')
+    :`<div class="empty" style="grid-column:1/-1"><b>No products match.</b>Try another word, or <a href="#" data-ask>ask us for the part</a> and we'll source it.</div>`;
+}
+function setCat(c){cat=c;$$('[data-c]').forEach(b=>b.matches('button')&&b.setAttribute('aria-pressed',b.dataset.c===c));drawBrands();draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;if(b.matches('a'))e.preventDefault();setCat(b.dataset.c);
+  const r=$('#shop').getBoundingClientRect().top-$('.top').offsetHeight;if(r>innerHeight*.35||r<-8)scrollTo({top:r+scrollY-8,behavior:'smooth'})});
+$('#sideBrands').addEventListener('change',e=>{const i=e.target;i.checked?brands.add(i.value):brands.delete(i.value);drawBrands();draw()});
+$('#brandM').addEventListener('change',e=>{brands=new Set(e.target.value?[e.target.value]:[]);drawBrands();draw()});
+$('#sort').addEventListener('change',e=>{sort=e.target.value;draw()});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-chip]');if(!b)return;const t=b.dataset.chip;
+  if(t==='c'||t==='all'){if(t==='all'){brands.clear();setQ('')}setCat('All');return}
+  if(t==='b')brands.delete(b.dataset.v);if(t==='q')setQ('');drawBrands();draw()});
+let qt;function setQ(v){q=v.trim();$('#q').value=v;$('#findBox').classList.toggle('has',!!v)}
+$('#q').addEventListener('input',e=>{setQ(e.target.value);clearTimeout(qt);qt=setTimeout(draw,120)});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();draw();const t=$('#shop').getBoundingClientRect().top+scrollY-$('.top').offsetHeight-8;if(scrollY<t)scrollTo({top:t,behavior:'smooth'})}});
+$('#qClear').onclick=()=>{setQ('');draw();$('#q').focus()};
 
+/* ---- order list ---- */
+const total=()=>Object.values(order).reduce((a,b)=>a+b,0);
+function saveOrder(){store.set('eqOrder',order);const n=Object.keys(order).length;$('#cartN').textContent=n;$('#cartBtn').setAttribute('aria-label',`Order list, ${n} product${n===1?'':'s'}`)}
+function add(slug,n){order[slug]=clampQ(n);saveOrder();const b=$('#cartBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');
+  const p=by[slug];toast(`${p.name} × ${order[slug]} in your order list`);syncCard(slug)}
+function syncCard(slug){const c=$(`.card[data-s="${slug}"]`);if(!c)return;const a=c.querySelector('[data-add]');a.classList.toggle('in',!!order[slug]);a.textContent=order[slug]?'In your list ✓':'Add to order';if(order[slug])c.querySelector('[data-q] input').value=order[slug]}
+$('#grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;const s=c.dataset.s;
+  if(e.target.closest('[data-add]')){const v=clampQ(c.querySelector('[data-q] input').value);if(order[s]&&order[s]===v){openCart();return}add(s,v)}
+  else if(e.target.closest('[data-open]'))openSheet(s)});
+$('#grid').addEventListener('change',e=>{const c=e.target.closest('.card');if(!c||!e.target.matches('input'))return;const s=c.dataset.s,v=clampQ(e.target.value);e.target.value=v;if(order[s]){order[s]=v;saveOrder()}});
+let tt;function toast(t){$('#toastT').textContent=t;$('#toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('#toast').classList.remove('on'),3200)}
+$('#toastB').onclick=()=>{$('#toast').classList.remove('on');openCart()};
+
+/* ---- product sheet ---- */
+const sheet=$('#sheet');let cur=null;
+function openSheet(s){const p=by[s];if(!p)return;cur=s;
+  $('#shImg').src=p.img;$('#shImg').alt=p.name;$('#shCat').textContent=[p.maker,p.cat].filter(Boolean).join(' · ');$('#shName').textContent=p.name;
+  $('#shModel').textContent=[p.model,p.line].filter(Boolean).join(' · ');$('#shSum').textContent=p.summary||'';
+  $('#shSpecs').innerHTML=Object.entries(p.specs||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+  $('#shQty').value=order[s]||1;const a=$('#shAdd');a.textContent=order[s]?'Update order list':'Add to order list';
+  if(!sheet.open)sheet.showModal();sheet.scrollTop=0;history.replaceState(null,'','#p/'+s)}
+$('#shAdd').onclick=()=>{add(cur,$('#shQty').value);sheet.close()};
+sheet.addEventListener('close',()=>{if(location.hash.startsWith('#p/'))history.replaceState(null,'',location.pathname+location.search)});
+
+/* ---- drawer ---- */
+const drawer=$('#drawer');
+function lines(){const ks=Object.keys(order).filter(k=>by[k]);
+  $('#lines').innerHTML=ks.length?ks.map(k=>{const p=by[k];return `<div class="line" data-s="${k}"><img src="${p.img}" alt=""><div><b>${esc(p.name)}</b><small>${esc([p.maker,p.model].filter(Boolean).join(' · '))}</small><br><button class="rm" type="button" data-rm>Remove</button></div>${qtyHTML(order[k])}</div>`}).join('')
+    :`<div class="dempty"><b>Your order list is empty.</b>Add products from the catalogue, or describe what you need in the notes below.</div>`;
+  const n=ks.length;$('#dSum').textContent=n?`${n} product${n===1?'':'s'}, ${total()} item${total()===1?'':'s'}`:'';
+  $('#oBtn').textContent=n?'Send order request':'Send enquiry'}
+let tsDone=false;
+function renderTs(){if(tsDone||!window.turnstile)return;tsDone=true;
+  turnstile.render('#ts',{sitekey:'0x4AAAAAAGftTbzt6mLgOnao',theme:'light',size:'flexible',appearance:'interaction-only'})}
+window.onTs=()=>{if(drawer.open)renderTs()};
+function openCart(){lines();$('#of').hidden=false;$('#done').hidden=true;$('#df').hidden=false;$('#oErr').textContent='';if(!drawer.open)drawer.showModal();renderTs()}
+$('#cartBtn').onclick=openCart;$$('[data-open-cart]').forEach(a=>a.onclick=e=>{e.preventDefault();openCart()});
+function askPart(e){e&&e.preventDefault();openCart();const m=$('#oMsg');if(!m.value)m.value='I am looking for: ';m.focus()}
+$('#askPart').onclick=askPart;document.addEventListener('click',e=>{if(e.target.closest('[data-ask]'))askPart(e)});
+$('#lines').addEventListener('click',e=>{const l=e.target.closest('.line');if(!l)return;if(e.target.closest('[data-rm]')){delete order[l.dataset.s];saveOrder();syncCard(l.dataset.s);lines()}});
+$('#lines').addEventListener('change',e=>{const l=e.target.closest('.line');if(!l||!e.target.matches('input'))return;order[l.dataset.s]=clampQ(e.target.value);e.target.value=order[l.dataset.s];saveOrder();syncCard(l.dataset.s);lines()});
+$$('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+[sheet,drawer].forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+
+const det=store.get('eqDetails',{});['oName','oCo','oPhone','oMail','oLoc'].forEach(id=>{if(det[id])$('#'+id).value=det[id];$('#'+id).addEventListener('change',()=>{det[id]=$('#'+id).value;store.set('eqDetails',det)})});
+$('#of').addEventListener('submit',async e=>{e.preventDefault();const err=$('#oErr');
+  const n=$('#oName').value.trim(),em=$('#oMail').value.trim(),ph=$('#oPhone').value.trim();
+  const ks=Object.keys(order).filter(k=>by[k]);
+  if(!ks.length&&!$('#oMsg').value.trim()){err.textContent='Add a product, or tell us what you need in the notes.';return}
+  if(!n||!em||!ph){err.textContent='Add your name, phone number and email.';return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='Check the email address.';return}
+  const list=ks.map((k,i)=>{const p=by[k];return `${i+1}. ${p.name} (${[p.maker,p.model].filter(Boolean).join(', ')}) × ${order[k]}`}).join('\n');
+  const notes=$('#oMsg').value.trim();
+  const fd=new FormData($('#of'));fd.set('mode','order');fd.set('product',ks.length?`Order list: ${ks.length} product${ks.length===1?'':'s'}, ${total()} item${total()===1?'':'s'}`:'General enquiry');
+  fd.set('message',(list?'ORDER LIST\n'+list+'\n\n':'')+(notes?'NOTES\n'+notes:''));
+  const tok=()=>(document.querySelector('#ts [name="cf-turnstile-response"]')||{}).value;
+  for(let i=0;i<40&&window.turnstile&&!tok();i++)await new Promise(r=>setTimeout(r,150));
+  const btn=$('#oBtn');btn.disabled=true;btn.textContent='Sending…';err.textContent='';
+  let res=null;try{res=await fetch('/api/enquiry',{method:'POST',body:fd}).then(r=>r.json())}catch(_){}
+  btn.disabled=false;lines();
+  const done=$('#done');
+  if(res&&res.ok){order={};saveOrder();$$('.card').forEach(c=>syncCard(c.dataset.s));$('#lines').innerHTML='';$('#of').hidden=true;$('#df').hidden=true;done.hidden=false;
+    done.innerHTML=`<div class="tick"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b0d10" stroke-width="2.5" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>Thank you, ${esc(n)}.</h3><p>Your order request has reached EQ Technical. We'll reply with prices and delivery, usually within one working day.</p><p>Need it sooner? Call <a href="tel:+97477665980">+974 7766 5980</a>.</p>`;$('#oMsg').value='';return}
+  if(res&&res.error==='spam-check'){err.textContent='The spam check did not pass. Please try again.';window.turnstile&&turnstile.reset('#ts');return}
+  if(res&&(res.error==='missing'||res.error==='email')){err.textContent='Check your name, phone and email, then try again.';return}
+  const mail='mailto:info@eq-technical.com?subject='+encodeURIComponent('Order request'+($('#oCo').value?' – '+$('#oCo').value:''))+'&body='+encodeURIComponent(['Name: '+n,'Company: '+$('#oCo').value,'Phone: '+ph,'Email: '+em,'Delivery: '+$('#oLoc').value,'',fd.get('message')].join('\n'));
+  err.innerHTML=`We couldn't send that just now. <a href="${mail}">Send it from your email app</a> instead (your list is filled in), or call +974 7766 5980.`});
+
+/* ---- boot ---- */
+fetch('catalogue.json').then(r=>r.json()).then(d=>{C=d;by=Object.fromEntries(C.map(p=>[p.slug,p]));
+  for(const k of Object.keys(order))if(!by[k])delete order[k];saveOrder();
+  setup();drawBrands();draw();
+  const m=location.hash.match(/^#p\/([\w-]+)/);if(m&&by[m[1]])openSheet(m[1]);
+}).catch(()=>{$('#grid').innerHTML='<div class="empty" style="grid-column:1/-1"><b>The catalogue did not load.</b>Please refresh the page, or call +974 7766 5980.</div>'});
+})();
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTs" async defer></script>
 </body>
 </html>

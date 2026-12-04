@@ -17,6 +17,7 @@ if os.path.exists(pj):
 over = {}
 oj = os.path.join(R, 'raw/catalogue/overrides.json')
 if os.path.exists(oj): over = json.load(open(oj, encoding='utf-8'))
+MAKERS = {'Unical AG': 'Unical', 'KLINGER': 'Klinger', 'GESTRA': 'Gestra'}
 out = []
 for r in rows:
     s = r['slug']; o = info.get(s, {}); ov = over.get(s, {})
@@ -28,7 +29,7 @@ for r in rows:
     specs = {k: v for k, v in (o.get('specs') or {}).items() if k not in ov.get('drop', [])}
     specs.update(ov.get('specs', {}))
     specs = {(k[0].upper() + k[1:]).replace('_', ' '): v for k, v in specs.items() if v}
-    out.append(dict(slug=s, cat=r['cat'], name=name, line=ov.get('line', ''), maker=ov.get('maker', o.get('maker', '')),
+    out.append(dict(slug=s, cat=r['cat'], name=name, line=ov.get('line', ''), maker=MAKERS.get(ov.get('maker', o.get('maker', '')), ov.get('maker', o.get('maker', ''))),
                     model=ov.get('model', o.get('model', '')), summary=ov.get('summary', o.get('summary', '')), specs=specs, img=img))
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'products')

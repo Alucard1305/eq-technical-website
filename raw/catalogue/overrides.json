@@ -221,14 +221,14 @@
   "name": "Ignition electrodes",
   "line": "For gas and oil burners",
   "summary": "Replacement ignition electrodes for gas and oil burners, supplied to match the burner make and model.",
-  "maker": "EQ Technical",
+  "maker": "",
   "model": ""
  },
  "sp-ion": {
   "name": "Ionization electrode",
   "line": "Flame monitoring",
   "summary": "Ionization probes that confirm the flame for gas burner controls. Supplied to suit the burner head.",
-  "maker": "EQ Technical",
+  "maker": "",
   "model": ""
  },
  "sp-flame-uv": {
@@ -282,7 +282,7 @@
   "name": "Diffuser discs",
   "line": "Burner combustion heads",
   "summary": "Replacement diffuser (turbulator) discs for burner combustion heads, matched to the burner model.",
-  "maker": "EQ Technical",
+  "maker": "",
   "model": ""
  },
  "sp-aps": {
@@ -325,7 +325,7 @@
   "name": "Inspection gasket",
   "line": "Manhole and handhole",
   "summary": "Gaskets for boiler manholes and handholes, cut to suit the inspection opening and rated for steam service.",
-  "maker": "EQ Technical",
+  "maker": "",
   "model": ""
  },
  "k-safety": {
