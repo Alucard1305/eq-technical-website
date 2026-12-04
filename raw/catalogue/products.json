@@ -686,5 +686,199 @@
       "Engineering": "WinCC in TIA Portal"
     },
     "summary": "Siemens touch-screen operator panels for monitoring and controlling boilers and plant equipment. Shows status, alarms and set points in clear graphics. Photo shows several panel sizes together."
+  },
+  {
+    "slug": "sp-aps",
+    "maker": "Dungs",
+    "model": "LGW...A2",
+    "page_url": "https://www.dungs.com/en-gb/Products/controls/pressure-switches-gas-air/lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases-597060716",
+    "image_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/3ccaddfa15/lgw_a2_p_1c.png",
+    "specs": {
+      "Type": "Adjustable differential pressure switch for air, flue and exhaust gases",
+      "Max operating pressure": "500 mbar",
+      "Setting ranges": "0.4–3 mbar up to 30–150 mbar",
+      "Variant": "LGW...A2P with test button",
+      "Standard": "EN 1854"
+    },
+    "summary": "Burner air pressure switch that proves the combustion fan is running before ignition. Adjustable set point, with versions from 0.4 to 150 mbar."
+  },
+  {
+    "slug": "f-multibloc",
+    "maker": "Dungs",
+    "model": "GasMultiBloc MB-D(LE) 403–420 B01",
+    "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-d-le-403-420-b01-b07-one-stage-mode-195837390035327",
+    "image_url": "https://hub.dungs.com/storyblok/asset/312456/570x570/27a57dba47/kachel-mb-d-alle-560x560.png",
+    "specs": {
+      "Type": "Combined regulator and double safety shut-off valve (one-stage)",
+      "Max operating pressure": "20 kPa / 36 kPa",
+      "Connections": "Rp 3/8 – Rp 2",
+      "DLE": "Main volume restrictor plus adjustable slow-opening behaviour",
+      "B07": "Integrated bypass valve"
+    },
+    "summary": "Compact gas train in one body: filter, pressure regulator and two safety shut-off valves for burners. The DLE version opens slowly for a smooth, quiet light-off. Photo shows the MB-D family in several sizes."
+  },
+  {
+    "slug": "f-reg",
+    "maker": "Dungs",
+    "model": "FRS gas pressure regulator",
+    "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frs-gas-pressure-regulator-597060694",
+    "image_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/32e540270b/frs_1c.png",
+    "specs": {
+      "Type": "Spring-loaded gas pressure regulator with adjustable set-point spring",
+      "Outlet pressure": "0.25–20 kPa",
+      "Max operating pressure": "50 kPa",
+      "Connections": "Rp 3/8 – Rp 2 1/2, DN 40 – DN 150",
+      "Approvals": "AGA, CE, EAC, UA, UKCA"
+    },
+    "summary": "Spring-loaded regulator that holds a steady gas pressure to the burner whatever the supply pressure. Threaded and flanged sizes from Rp 3/8 to DN 150."
+  },
+  {
+    "slug": "sp-flame-uv",
+    "maker": "Siemens",
+    "model": "QRA7 UV flame detector",
+    "page_url": "https://sid.siemens.com/",
+    "image_url": "Extracted from Siemens datasheet CC1N7712 (sid.siemens.com)",
+    "specs": {
+      "detection": "UV flame detection"
+    },
+    "summary": "Siemens QRA series UV flame detector for supervising gas and oil flames with Siemens burner controls. Image taken from the official Siemens datasheet."
+  },
+  {
+    "slug": "f-pump",
+    "maker": "Danfoss",
+    "model": "BFP Diamond oil pump",
+    "page_url": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/fuel-pumps/",
+    "image_url": "https://www.danfoss.com/media/2451/diamond_oil_pump_product_shadow.jpg",
+    "specs": {
+      "stages": "1- and 2-stage versions",
+      "technology": "Diamond-Like Carbon (DLC) coated parts"
+    },
+    "summary": "Danfoss Diamond series fuel pump for oil burners in residential and small commercial plants, available as 1-stage and 2-stage."
+  },
+  {
+    "slug": "f-nozzle",
+    "maker": "Danfoss",
+    "model": "Oil nozzles (brass and steel)",
+    "page_url": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/oil-nozzles/",
+    "image_url": "https://www.danfoss.com/media/1377/hago-oil-nozzles-1120x746.jpg",
+    "specs": {
+      "materials": "brass, steel",
+      "standards": "EN 293, EN 299",
+      "testing": "100% electronically tested for capacity and spray pattern"
+    },
+    "summary": "Danfoss oil burner nozzles in brass and steel, made to EN 293 and EN 299, with special series for different markets, media and emission needs."
+  },
+  {
+    "slug": "sp-transformer",
+    "maker": "Danfoss",
+    "model": "EBI4 ignition unit",
+    "page_url": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/ignition-units/",
+    "image_url": "https://www.danfoss.com/media/1818/danfoss_hero_ebi4.jpg",
+    "specs": {
+      "efficiency": "about 80% of energy converted to high voltage"
+    },
+    "summary": "Danfoss EBI4 electronic ignition unit (ignition transformer) for fast oil burner ignition, including at low ambient temperatures."
+  },
+  {
+    "slug": "k-lc",
+    "maker": "Spirax Sarco",
+    "model": "LCR2251 level controller (LC range)",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/level-controls",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/boilerhouse/lcr2251-boiler-control-1.ashx",
+    "specs": {
+      "mounting": "DIN rail"
+    },
+    "summary": "Spirax Sarco electronic boiler water level controls (LC/LCR/LCS range) used with LP level probes for on/off or modulating level control and alarms."
+  },
+  {
+    "slug": "k-tds",
+    "maker": "Spirax Sarco",
+    "model": "BCR3150 / BCR3250 TDS blowdown controller",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/tds-blowdown-controls",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/boilerhouse/bcr3150-boiler-control-1.ashx",
+    "specs": {
+      "blowdown_valves": "BCV DN15 to DN50",
+      "mounting": "DIN rail"
+    },
+    "summary": "Spirax Sarco TDS blowdown controllers that measure boiler water conductivity and open the blowdown valve to keep total dissolved solids at setpoint."
+  },
+  {
+    "slug": "a-blowdown",
+    "maker": "Spirax Sarco",
+    "model": "BBV boiler bottom blowdown valve",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/bottom-blowdown-systems",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/boilerhouse/bottom_blowdown_valve_bbv_06.ashx",
+    "specs": {
+      "sizes": "DN15 to DN65",
+      "actuation": "automatic or manual"
+    },
+    "summary": "Spirax Sarco BBV automatic or manually actuated boiler bottom blowdown valves, DN15 to DN65, for removing sludge from the boiler bottom."
+  },
+  {
+    "slug": "a-trap",
+    "maker": "Spirax Sarco",
+    "model": "FTGS14 ball float steam trap",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/ball-float-steam-traps",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/steam-traps/ball_float_ftgs14_steam_trap_01.ashx",
+    "specs": {},
+    "summary": "Spirax Sarco ball float steam trap for light and heavy condensate loads; second image shows the thermodynamic trap range."
+  },
+  {
+    "slug": "a-check",
+    "maker": "Spirax Sarco",
+    "model": "DCV1 disc check valve",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/check-valves",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/pipeline-ancillaries/dcv1_disc_check_valve_01.ashx",
+    "specs": {
+      "type": "wafer disc check valve"
+    },
+    "summary": "Spirax Sarco compact disc check valve fitted between flanges to prevent reverse flow in steam and water lines."
+  },
+  {
+    "slug": "a-pgauge",
+    "maker": "Spirax Sarco",
+    "model": "Pressure gauge range",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/pressure-and-temperature-gauges",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/pipeline-ancillaries/pressure_gauges_range.ashx",
+    "specs": {},
+    "summary": "Spirax Sarco pressure gauges with siphons and fittings for steam and process lines."
+  },
+  {
+    "slug": "a-sight",
+    "maker": "Spirax Sarco",
+    "model": "Sight glasses (SGS40 and range)",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/sight-glasses",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/pipeline-ancillaries/sight_glass_01.ashx",
+    "specs": {},
+    "summary": "Spirax Sarco sight glasses for visual checking of flow and steam trap operation in condensate lines."
+  },
+  {
+    "slug": "a-valves",
+    "maker": "Spirax Sarco",
+    "model": "M10S ball valve",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/isolation-valves/ball-valves",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/isolation-valves/ball_valve_m10s.ashx",
+    "specs": {
+      "sizes": "DN 1/4\" to 2 1/2\""
+    },
+    "summary": "Spirax Sarco M10S three-piece ball valve for isolation on steam, water and process lines."
+  },
+  {
+    "slug": "a-pneu",
+    "maker": "Spirax Sarco",
+    "model": "QL control valve with pneumatic actuator",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/pneumatic-actuators",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/control-valves/pneumatic_actuator_ql_control_valve.ashx",
+    "specs": {},
+    "summary": "Spirax Sarco pneumatically actuated control valve; pneumatic actuators (PN9000, TN2000) operate SPIRA-TROL and QL valves from air pressure."
+  },
+  {
+    "slug": "k-safety",
+    "maker": "Spirax Sarco",
+    "model": "SV7 safety valve",
+    "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/safety-valves",
+    "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/control-valves/safety_valve_sv7_01.ashx",
+    "specs": {},
+    "summary": "Spirax Sarco safety valves (SV7, SV60 series) protect boilers and steam systems against overpressure."
   }
 ]
