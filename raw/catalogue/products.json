@@ -880,5 +880,269 @@
     "image_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/global/products/control-valves/safety_valve_sv7_01.ashx",
     "specs": {},
     "summary": "Spirax Sarco safety valves (SV7, SV60 series) protect boilers and steam systems against overpressure."
+  },
+  {
+    "slug": "a-exp",
+    "maker": "Cordivari",
+    "model": "V PED VT membrane expansion vessel (painted)",
+    "page_url": "https://www.cordivari.it/en/prodotto/expansion-vessels-membrane-painted-ped-vt-or-24-lt/",
+    "image_url": "https://www.cordivari.it/wp-content/uploads/2022/10/1280x900-GALLERY-vaso-a-membrana-verniciato-a.jpg",
+    "specs": {
+      "material": "painted mild steel",
+      "membrane": "EPDM, suitable for drinking water",
+      "max_working_pressure": "10 bar",
+      "standard": "PED 2014/68/EU, CE"
+    },
+    "summary": "Cordivari membrane expansion vessel for pressurised water systems, separating water and air with an EPDM membrane; vertical and horizontal versions."
+  },
+  {
+    "slug": "a-drv",
+    "maker": "Caleffi",
+    "model": "Series 130 balancing valve with Venturi flow meter",
+    "page_url": "https://www.caleffi.com/en-int/balancing-valve-for-hydraulic-systems-130-caleffi-130400",
+    "image_url": "https://www.caleffi.com/sites/default/files/media/external-image/130500.png",
+    "specs": {
+      "material": "dezincification resistant brass",
+      "max_working_pressure": "16 bar",
+      "medium_temperature": "-20 to 120 °C",
+      "max_glycol": "50%",
+      "sizes": "DN15 to DN50 threaded, DN65 to DN300 flanged"
+    },
+    "summary": "Caleffi Series 130 double regulating (balancing) valve with Venturi flow measurement, memory stop and quick-fit pressure test ports."
+  },
+  {
+    "slug": "a-tbv",
+    "maker": "Caleffi",
+    "model": "Series 116 ThermoSetter thermal balancing valve",
+    "page_url": "https://www.caleffi.com/en-us/adjustable-thermal-balancing-valve-with-thermal-disinfection-capability-1161-caleffi-116140a",
+    "image_url": "https://www.caleffi.com/sites/default/files/media/external-image/116161A.png",
+    "specs": {
+      "material": "DZR low-lead brass",
+      "max_working_pressure": "230 psi",
+      "max_inlet_temperature": "195 °F",
+      "temperature_adjustment": "95 to 150 °F"
+    },
+    "summary": "Caleffi ThermoSetter thermostatic balancing valve that modulates flow to hold a constant temperature in hot water recirculation loops, with thermal disinfection capability."
+  },
+  {
+    "slug": "a-divert",
+    "maker": "Danfoss",
+    "model": "VRG 3 three-way valve with AMV 435 actuator",
+    "page_url": "https://designcenter.danfoss.com/products/climate-solutions-for-heating/mixing-and-diverting/motorized-valves-and-actuators/rotary-valves/vrg-2-vrg-3",
+    "image_url": "Extracted from Danfoss datasheet AI553251423078en (VRG 2/VRG 3); actuator https://assets.danfoss.com/photos/latest/110810/ID037334190102-0101.jpg",
+    "specs": {
+      "sizes": "DN15 to DN50",
+      "kvs": "0.63 to 40 m3/h",
+      "pressure_rating": "PN 16",
+      "max_temperature": "130 °C",
+      "actuators": "AMV(E) 435, AMV(E) 438 SU"
+    },
+    "summary": "Danfoss VRG 2-way and 3-way seated valves for mixing or diverting, snap-fitted to AMV(E) 435 motorised actuators."
+  },
+  {
+    "slug": "k-psensor",
+    "maker": "Danfoss",
+    "model": "KP35 pressure switch",
+    "page_url": "https://designcenter.danfoss.com/products/sensing-solutions/switches/pressure-switches/kp---kpi/p/060-538666",
+    "image_url": "https://assets.danfoss.com/photos/latest/181960/ID106638639257-0102.jpg",
+    "specs": {
+      "contact": "SPDT",
+      "max_working_pressure": "17 bar",
+      "enclosure": "IP55",
+      "ambient_temperature": "-40 to 65 °C"
+    },
+    "summary": "Danfoss KP pressure switch for boiler and plant pressure limiting and control, with adjustable range and differential, auto or manual reset versions."
+  },
+  {
+    "slug": "k-tsensor",
+    "maker": "Danfoss",
+    "model": "MBT 5250 / 5252 heavy-duty temperature sensors",
+    "page_url": "https://www.danfoss.com/en/products/sen/sensors-and-transmitters/industrial-temperature-sensors/mbt-5250-5252",
+    "image_url": "https://www.danfoss.com/media/yoyno4dp/1120x747-heavy-duty-mbt-3250-mbt-3252-mbt-5250-mbt-5252.jpg",
+    "specs": {
+      "element": "Pt100 or Pt1000",
+      "range": "-50 to 200 °C (MBT 5250)",
+      "insert": "interchangeable measuring insert"
+    },
+    "summary": "Danfoss heavy-duty insertion temperature sensors with Pt100/Pt1000 elements, optional built-in transmitter (MBT 5252)."
+  },
+  {
+    "slug": "a-tgauge",
+    "maker": "WIKA",
+    "model": "Model 55 bimetal thermometer",
+    "page_url": "https://www.wika.com/en-ae/55.WIKA",
+    "image_url": "https://www.wika.com/media/Images/Product_700x700/Temperature/55_en_co.jpg",
+    "specs": {
+      "standard": "EN 13190",
+      "scale_range": "-70 to +600 °C"
+    },
+    "summary": "WIKA model 55 stainless steel bimetal dial thermometer for the process industry."
+  },
+  {
+    "slug": "ch-ss",
+    "maker": "EQ Technical",
+    "model": "Stainless steel chimney",
+    "page_url": "",
+    "image_url": "",
+    "specs": {},
+    "summary": "Stainless steel flue and chimney stacks for boilers and burners. Own EQ Technical photos are used for this item."
+  },
+  {
+    "slug": "ch-cont",
+    "maker": "EQ Technical",
+    "model": "Containerized chimney",
+    "page_url": "",
+    "image_url": "",
+    "specs": {},
+    "summary": "Chimney stack supplied with containerized boiler houses, shipped with the container for quick installation. Own EQ Technical photos are used for this item."
+  },
+  {
+    "slug": "ch-ms",
+    "maker": "EQ Technical",
+    "model": "Mild steel chimney",
+    "page_url": "",
+    "image_url": "",
+    "specs": {},
+    "summary": "Mild steel chimney stacks for industrial boiler plants. Own EQ Technical photos are used for this item."
+  },
+  {
+    "slug": "ch-dw",
+    "maker": "Jeremias",
+    "model": "DW-ECO 2.0 double-wall stainless steel chimney",
+    "page_url": "https://jeremias.de/en/dw-eco",
+    "image_url": "https://jeremias.de/fileadmin/user_upload/common/images/products/elements/3_dw/dw-eco_2.0/dwetn10.jpg",
+    "specs": {
+      "insulation": "25 mm",
+      "outer_wall": "stainless steel 1.4301 (304)",
+      "fuels": "oil, gas, solid fuel",
+      "standard": "EN 1856-1, CE"
+    },
+    "summary": "Jeremias DW-ECO 2.0 insulated double-wall stainless steel chimney system with socket/bead connections; images show the inspection T-piece and a 90° elbow."
+  },
+  {
+    "slug": "k-gauge",
+    "maker": "KLINGER",
+    "model": "Reflex level gauge with gauge cocks",
+    "page_url": "https://www.klinger-international.com/en/product-category/instrumentation/",
+    "image_url": "https://www.klinger-international.com/wp-content/uploads/2024/10/klinger-products_instrumentation_reflex-level-gauge-2.webp",
+    "specs": {
+      "glass": "borosilicate reflex glass"
+    },
+    "summary": "KLINGER reflex and transparent level gauges for boilers and vessels; in a reflex gauge the liquid space shows black and the steam space silver-white."
+  },
+  {
+    "slug": "k-wlc",
+    "maker": "GESTRA",
+    "model": "NRS 1-54 level switch with NRG level electrode (SPECTORmodul)",
+    "page_url": "https://www.gestra.com/global/en-GB/products/boilerhouse/level-controls/spectormodul",
+    "image_url": "https://content.gestra.com/-/media/gestra/global/products/boilerhouse/level-controls/spectormodul-for-level-controls/nrs1-54_spectormodul_01.ashx",
+    "specs": {
+      "mounting": "DIN rail"
+    },
+    "summary": "GESTRA SPECTORmodul water level limiters and controllers for steam boilers and pressurised hot water plants, working with NRG conductive level electrodes."
+  },
+  {
+    "slug": "k-gasket",
+    "maker": "",
+    "model": "Boiler inspection (manhole / handhole) gasket",
+    "page_url": "",
+    "image_url": "",
+    "specs": {},
+    "summary": "Replacement gaskets for boiler manhole and handhole inspection covers."
+  },
+  {
+    "slug": "sp-flame-ir",
+    "maker": "Siemens",
+    "model": "QRB photoresistive flame detector",
+    "page_url": "https://sid.siemens.com/",
+    "image_url": "",
+    "specs": {
+      "datasheet": "CC1N7714en",
+      "detection": "photoresistive, visible light (yellow oil flames)",
+      "burner_controls": "LAL, LOA, LMO, LMV"
+    },
+    "summary": "Siemens QRB photocell with 2-wire cable for supervising yellow-burning oil flames, frontal or lateral (90°) illumination."
+  },
+  {
+    "slug": "sp-lme",
+    "maker": "Siemens",
+    "model": "LME / LGB burner controls",
+    "page_url": "https://sid.siemens.com/",
+    "image_url": "",
+    "specs": {
+      "datasheet": "CC1Q7101en (LME product range overview)"
+    },
+    "summary": "Siemens LME burner controls for gas burners (and LGB predecessors) for start-up, supervision and safety shutdown of forced draft burners."
+  },
+  {
+    "slug": "sp-lfl",
+    "maker": "Siemens",
+    "model": "LFL1 / LAL burner controls",
+    "page_url": "https://sid.siemens.com/",
+    "image_url": "",
+    "specs": {
+      "datasheet": "CC1N7451",
+      "fuels": "gas, oil or dual-fuel forced draft burners, medium to high capacity",
+      "flame_detection": "QRA2/QRA4/QRA10 UV detectors or ionization probe"
+    },
+    "summary": "Siemens LFL1 burner controls for intermittent operation of medium to high capacity gas, oil and dual-fuel burners; LAL is the oil version."
+  },
+  {
+    "slug": "sp-rmg",
+    "maker": "Siemens",
+    "model": "RMG / RMO burner controls",
+    "page_url": "https://sid.siemens.com/",
+    "image_url": "",
+    "specs": {},
+    "summary": "Siemens RMG (gas) and RMO (oil) burner control boxes used on Riello and other small burners."
+  },
+  {
+    "slug": "sp-mg",
+    "maker": "Riello",
+    "model": "MG and RFGO control boxes",
+    "page_url": "https://www.riello.com/international/products/burners",
+    "image_url": "",
+    "specs": {},
+    "summary": "Riello burner control boxes (MG series for oil, RFGO for gas) supplied as genuine spares."
+  },
+  {
+    "slug": "sp-servo",
+    "maker": "Siemens",
+    "model": "SQN3 / SQN4 actuators (Landis LKS)",
+    "page_url": "https://sid.siemens.com/",
+    "image_url": "",
+    "specs": {
+      "datasheet": "CC1N7808en",
+      "holding_torque": "approx. 0.8 to 3 Nm (SQN3), 6 Nm (SQN4)",
+      "running_time": "4.5 to 30 s (SQN3), 120 s (SQN4)"
+    },
+    "summary": "Siemens SQN electromotoric actuators for air dampers and control valves of small to medium oil and gas burners."
+  },
+  {
+    "slug": "sp-ign-el",
+    "maker": "",
+    "model": "Ignition electrodes",
+    "page_url": "",
+    "image_url": "",
+    "specs": {},
+    "summary": "Replacement ignition electrodes for oil and gas burners."
+  },
+  {
+    "slug": "sp-ion",
+    "maker": "",
+    "model": "Ionization electrode",
+    "page_url": "",
+    "image_url": "",
+    "specs": {},
+    "summary": "Ionization probe for gas flame supervision with burner controls."
+  },
+  {
+    "slug": "sp-disc",
+    "maker": "",
+    "model": "Diffuser discs",
+    "page_url": "",
+    "image_url": "",
+    "specs": {},
+    "summary": "Burner head diffuser (stabiliser) discs for oil and gas burners."
   }
 ]
