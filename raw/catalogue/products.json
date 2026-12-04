@@ -1,0 +1,297 @@
+[
+  {
+    "slug": "b-steam",
+    "maker": "Unical AG",
+    "model": "BAHR'12",
+    "page_url": "https://www.unicalboiler.com/products/industrial-369/steam/375/bahr-12",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X375allegatoDEPLIANT1-2X_bahr-12_2026_en.pdf (cover image, page 1)",
+    "specs": {
+      "Type": "High-pressure steam boiler, reversed flame, wet back",
+      "Steam output": "300–6000 kg/h",
+      "Thermal output": "204–4089 kW",
+      "Design pressure": "12 bar (higher on request)",
+      "Efficiency": "90% (OR), 94% (HP), up to 96% (EC)",
+      "Fuel": "Gas, diesel, fuel oil, biogas, biomethane, H2+CH4",
+      "Models": "300, 400, 500, 600, 800, 1000, 1250, 1500, 1750, 2000, 2500, 3000, 3500, 4000, 5000, 6000",
+      "Standard": "EN 12953-3, PED 2014/68/EU"
+    },
+    "summary": "Reversed-flame fire-tube steam boiler producing 300 to 6000 kg/h at 12 bar. Supplied with control panel, safety accessories and feed-pump skid for automatic operation on gas or oil."
+  },
+  {
+    "slug": "b-steam-2",
+    "maker": "Unical AG",
+    "model": "BAHR'12 3G",
+    "page_url": "https://www.unicalboiler.com/products/industrial-369/steam/2092/bahr-12-3g",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X2092allegatoDEPLIANT1-2X_bahr-12-3g_2026_en.pdf (cover image, page 1)",
+    "specs": {
+      "Type": "High-pressure monobloc steam boiler, genuine three-pass fire tube",
+      "Steam output": "800–4000 kg/h",
+      "Thermal output": "547–2728 kW",
+      "Design pressure": "12 bar (higher on request)",
+      "Efficiency": "90% (STD), 94% (HP), up to 96% (EC)",
+      "Fuel": "Gas, diesel, fuel oil, biogas, biomethane, H2+CH4",
+      "Models": "800, 1000, 1250, 1500, 1750, 2000, 2500, 3000, 3500, 4000"
+    },
+    "summary": "Genuine three-pass monobloc steam boiler with a large evaporating chamber for dry, high-quality steam. Covers 800 to 4000 kg/h at 12 bar on gas or oil."
+  },
+  {
+    "slug": "b-monobloc",
+    "maker": "Unical AG",
+    "model": "TRYPASS'",
+    "page_url": "https://www.unicalboiler.com/products/industrial-369/steam/378/trypass-",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X378allegatoDEPLIANT1-2X_trypass_2026_en.pdf (cover image, page 1)",
+    "specs": {
+      "Type": "High-pressure monobloc steam boiler, genuine three-pass, wet back",
+      "Steam output": "2000–25000 kg/h",
+      "Thermal output": "1328–16607 kW",
+      "Design pressure": "12 bar (higher on request)",
+      "Efficiency": "90%, up to 96% (EC version)",
+      "Fuel": "Gas, diesel, biogas, biomethane, H2+CH4",
+      "Models": "2000, 2500, 3000, 3500, 4000, 5000, 6000, 7000, 8000, 10000, 12000, 15000, 18000, 20000, 25000"
+    },
+    "summary": "Large industrial monobloc steam boiler with three genuine smoke passes and fully re-edged tube plates. Produces 2 to 25 t/h of steam at 12 bar."
+  },
+  {
+    "slug": "b-water-2",
+    "maker": "Unical AG",
+    "model": "TERNOX 2S",
+    "page_url": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-2X_ternox-2s_2026_en.pdf (cover image, page 1)",
+    "specs": {
+      "Type": "Steel pressurised genuine three-pass hot water boiler",
+      "Thermal output": "2200–10200 kW",
+      "Max design temperature": "104 °C",
+      "Max safety temperature": "110 °C",
+      "Fuel": "Natural gas, LPG, light oil, heavy fuel oil, biogas, biomethane, H2+CH4 (forced-draught burner)",
+      "Options": "Low NOx version, economiser, condenser"
+    },
+    "summary": "Three-pass steel hot water boiler for large heating plants, 2.2 to 10.2 MW. Works with forced-draught gas or oil burners and can be fitted with an economiser or condenser."
+  },
+  {
+    "slug": "e-modular-8",
+    "maker": "Unical AG",
+    "model": "StEM",
+    "page_url": "https://www.unicalboiler.com/products/industrial-369/steam/5082/stem",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X5082allegatoDEPLIANT1-2X_stem_2026_en.pdf (cover image, page 1)",
+    "specs": {
+      "Type": "Instantaneous modular electric steam generator",
+      "Steam output": "40–320 kg/h",
+      "Electrical output": "30–240 kW",
+      "Design pressure": "9.0 bar",
+      "Working pressure": "up to 7.5 bar",
+      "Temperature": "up to 175 °C",
+      "Efficiency": "99%",
+      "Models": "40, 80, 160, 240, 320 (stackable modules)"
+    },
+    "summary": "Fully automatic electric steam generator built from stackable modules, from 40 to 320 kg/h. No combustion, no flue, 99% efficiency and steam within minutes."
+  },
+  {
+    "slug": "e-modular-5",
+    "maker": "Unical AG",
+    "model": "EL7",
+    "page_url": "https://www.unicalboiler.com/products/industrial-369/steam/2091/el7",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X2091allegatoDEPLIANT1-2X_el7_08-21_en.pdf (cover image, page 1)",
+    "specs": {
+      "Type": "Instantaneous electric steam generator",
+      "Steam output": "20–250 kg/h",
+      "Electrical output": "16–180 kW",
+      "Working pressure": "5.0 bar (up to 8.5 bar on request)",
+      "Working temperature": "170 °C",
+      "Efficiency": "99%",
+      "Models": "20, 30, 80, 160, 250"
+    },
+    "summary": "Compact electric steam generator in a white cabinet, producing 20 to 250 kg/h at 5 bar. Suited to laundries, kitchens, hospitals and process lines without a flue."
+  },
+  {
+    "slug": "b-3pass",
+    "maker": "ICI Caldaie",
+    "model": "EVOSTEAM",
+    "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/evosteam/",
+    "image_url": "https://www.icicaldaie.com/wp-content/uploads/2025/09/001_Evosteam-Render_RGB-scaled.jpg",
+    "specs": {
+      "Type": "Industrial three-pass steam boiler",
+      "Steam output": "1500–10000 kg/h (13 models)",
+      "Nominal power": "1020–6826 kW",
+      "Design pressure": "12 or 15 bar",
+      "Efficiency": ">90% (91% per brochure)",
+      "Fuel": "Natural gas, LPG, diesel, naphtha; biogas, biomethane, biodiesel, syngas; H2-ready up to 100%",
+      "Controls": "GSS electronic control; GSS24/GSS72 unattended operation"
+    },
+    "summary": "Three-pass industrial steam boiler from 1.5 to 10 t/h at 12 or 15 bar, optimised for low-NOx burners. Can be configured for unattended operation for up to 24 or 72 hours."
+  },
+  {
+    "slug": "b-condensing",
+    "maker": "ICI Caldaie",
+    "model": "GREENOx BT COND",
+    "page_url": "https://www.icicaldaie.com/en/product/commercial-solutions/condensing-boilers/greenox-bt-cond/",
+    "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/001_GREENOx-BT-COND_RGB.jpg",
+    "specs": {
+      "Type": "Three-pass wet-back condensing boiler with rear BAX condensing coil",
+      "Heat output": "1000–3000 kW",
+      "Design pressure": "5 bar (higher on request)",
+      "Max water temperature": "100 °C",
+      "Efficiency": ">107% (on NCV)",
+      "Fuel": "Gaseous fuels"
+    },
+    "summary": "Three-pass hot water boiler with a built-in condensing coil at the rear, reaching over 107% efficiency. Covers 1 to 3 MW for large heating plants on gas."
+  },
+  {
+    "slug": "b-water",
+    "maker": "ICI Caldaie",
+    "model": "TNX",
+    "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/hot-water-boilers/tnx/",
+    "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/001_TNX-Render_RGB.jpg",
+    "specs": {
+      "Type": "Three-pass wet-back hot water boiler",
+      "Nominal power": "3000–20000 kW (TNX 3000–7000 kW, TNX EN 8000–20000 kW)",
+      "Design pressure": "6 bar",
+      "Operating temperature": "60–100 °C",
+      "Max safety temperature": "110 °C",
+      "Efficiency": ">92%",
+      "Fuel": "Liquid or gaseous fuels"
+    },
+    "summary": "Large three-pass hot water boiler for district and industrial heating, 3 to 20 MW at 6 bar. Fully automatic, with PLC control and optional economisers."
+  },
+  {
+    "slug": "b-container",
+    "maker": "EQ Technical",
+    "model": "Containerized steam boiler",
+    "page_url": "",
+    "image_url": "",
+    "specs": {
+      "Steam output": "1–6 t/h"
+    },
+    "summary": "Packaged steam boiler house built into a shipping container, delivered ready to connect. Own EQ Technical photos are used for this item."
+  },
+  {
+    "slug": "x-condenser",
+    "maker": "Wieland Onda",
+    "model": "Shell and tube condenser C series",
+    "page_url": "https://www.onda-it.com/eng/products/shell-and-tube-heat-exchangers/shell-and-tube-condenser-c/",
+    "image_url": "https://www.onda-it.com/wp-content/uploads/2022/10/C-cond.jpg",
+    "specs": {
+      "Type": "Water-cooled shell and tube condenser",
+      "Heat capacity": "10 kW – 2 MW (standard conditions)",
+      "Applications": "Refrigerant condensing in air conditioning and refrigeration plants, heat recovery",
+      "Origin": "Italy"
+    },
+    "summary": "Italian shell and tube condenser for water-cooled condensing and heat recovery duties. Standard units cover 10 kW to 2 MW."
+  },
+  {
+    "slug": "x-water",
+    "maker": "Alfa Laval",
+    "model": "Aalborg MX shell-and-tube heat exchanger",
+    "page_url": "https://www.alfalaval.com/products/heat-transfer/tubular-heat-exchangers/shell-and-tube-heat-exchangers/",
+    "image_url": "https://www.alfalaval.com/globalassets/images/industries/marine-and-transportation/marine/alfa-laval-shell-and-tube-heat-exchanger-aalborg-mx-1.png (downscaled from 14650 px, cropped)",
+    "specs": {
+      "Type": "Shell-and-tube heat exchanger, single or two-phase",
+      "Media": "Liquids or gases, viscous or non-viscous",
+      "Features": "Baffle plates, finned or corrugated tubes for turbulent flow; horizontal or vertical mounting"
+    },
+    "summary": "Compact shell-and-tube heat exchanger for heating or cooling water and process liquids. Turbulent flow on both sides keeps it efficient and limits fouling."
+  },
+  {
+    "slug": "x-oilgas",
+    "maker": "Wieland Onda",
+    "model": "Special heat exchangers",
+    "page_url": "https://www.onda-it.com/eng/products/special-heat-exchangers/special-heat-exchangers/",
+    "image_url": "https://www.onda-it.com/wp-content/uploads/2022/11/shell-and-tube-heat-exchanger-evaporator-condenser.jpg",
+    "specs": {
+      "Type": "Custom-designed shell and tube heat exchanger",
+      "Materials": "Titanium, cupronickel, superduplex, copper, stainless steel, carbon steel",
+      "Pressure": "up to 100 bar",
+      "Temperature": "-57 °C to 250 °C",
+      "Dimensions": "Diameter up to 2000 mm, length up to 10000 mm",
+      "Weight": "up to 20000 kg",
+      "Testing": "Third-party certification on request"
+    },
+    "summary": "Engineered-to-order shell and tube exchangers in exotic alloys for demanding process duties such as oil and gas. Rated up to 100 bar and 250 °C."
+  },
+  {
+    "slug": "x-whr",
+    "maker": "ICI Caldaie",
+    "model": "BAX condensing heat recovery unit",
+    "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/boiler-efficiency/bax/",
+    "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/BAX_RGB-copy.jpeg",
+    "specs": {
+      "Type": "Flue gas condensing heat recovery unit",
+      "Material": "AISI 316 Ti stainless steel",
+      "Fuel": "Boilers on natural gas or LPG only",
+      "Condensing": "When system return temperature is below 57 °C",
+      "Connection": "Hydraulically in series with the boiler, after the flue gas outlet"
+    },
+    "summary": "Stainless steel recuperator fitted after the boiler flue outlet to recover sensible and latent heat from exhaust gases. Raises plant efficiency on gas-fired boilers."
+  },
+  {
+    "slug": "h-aw-12",
+    "maker": "Unical AG",
+    "model": "HP_QOR",
+    "page_url": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4979/hp_qor",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X4979allegatoDEPLIANT1-2X_hp_qor_en.pdf (product image, page 1)",
+    "specs": {
+      "Type": "Monobloc full-inverter air-to-water heat pump",
+      "Heating capacity": "6.5–12.2 kW (3 models: 60, 90, 120)",
+      "Cooling capacity": "6.5–12.2 kW",
+      "COP": "up to 5.30",
+      "EER": "up to 5.10",
+      "Energy class": "A+++",
+      "Flow temperature": "up to 65 °C (60 °C guaranteed down to -15 °C outside)",
+      "Refrigerant": "R32",
+      "Power supply": "220–240 V / 1 / 50 Hz"
+    },
+    "summary": "Compact monobloc heat pump for heating, cooling and hot water, from 6.5 to 12.2 kW. A+++ rated with a COP up to 5.3 and operation down to -25 °C."
+  },
+  {
+    "slug": "h-aw-18",
+    "maker": "Unical AG",
+    "model": "HP_OWER ONE R",
+    "page_url": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4028/hp_ower-one-r",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X4028allegatoDEPLIANT1-2X_hp_ower-one-r_eng.pdf (product image, page 1)",
+    "specs": {
+      "Type": "Monobloc full-inverter air-to-water heat pump",
+      "Heating capacity": "6.1–17.9 kW nominal (7 models)",
+      "COP": "up to 4.85",
+      "EER": "up to 5.40",
+      "Energy class": "A+++",
+      "Cascade": "up to 7 machines",
+      "Compressor": "Twin rotary DC inverter"
+    },
+    "summary": "Seven-model monobloc heat pump range for heating, cooling and hot water from about 6 to 18 kW. Up to seven units can run in cascade."
+  },
+  {
+    "slug": "h-fi-70",
+    "maker": "Unical AG",
+    "model": "HP_OWER 500-700RK",
+    "page_url": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4733/hp_ower-500-700rk",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X4733allegatoDEPLIANT1-2X_hp_ower-500-700-rk_scheda_en_04_2024.pdf (cover image)",
+    "specs": {
+      "Type": "Full-inverter air-to-water heat pump, outdoor",
+      "Power range": "50–70 kW",
+      "COP": "up to 4.11",
+      "EER": "up to 4.25",
+      "Energy class": "A++",
+      "Modularity": "up to 490 kW (cascade of up to 7 machines)",
+      "Compressor": "DC scroll inverter",
+      "Refrigerant": "R32"
+    },
+    "summary": "Commercial full-inverter heat pump for heating, cooling and DHW, 50 to 70 kW per unit. Cascades to 490 kW for larger buildings."
+  },
+  {
+    "slug": "h-dc-805",
+    "maker": "Unical AG",
+    "model": "HP_OWER 1150N",
+    "page_url": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4518/hp_ower-1150n",
+    "image_url": "https://www.unicalag.it/upload/blocchi/X4518allegatoDEPLIANT1-2X_hp_ower-1150n_en.pdf (cover image)",
+    "specs": {
+      "Type": "DC inverter air-to-water heat pump, double refrigerant circuit",
+      "Heating capacity": "108–111 kW per unit (up to about 805 kW in cascade of 7)",
+      "Cooling capacity": "114–139 kW",
+      "COP": "3.9 / 3.0",
+      "EER": "3.65 / 2.9",
+      "Refrigerant": "R410A",
+      "Power supply": "400 V / 3 / 50 Hz",
+      "Installation": "Outdoor, galvanised and powder-coated casing"
+    },
+    "summary": "Large DC inverter heat pump with two refrigerant circuits for heating, cooling and DHW in commercial plants. Units of about 115 kW can be cascaded for outputs up to around 800 kW."
+  }
+]
