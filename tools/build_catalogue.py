@@ -47,12 +47,28 @@ if os.path.exists(rj):
         if ov.get('skip'): continue
         img = ov.get('img') or ('a/cat/%s.webp' % s)
         if not os.path.exists(os.path.join(R, 'public', img)): continue
-        specs = {k: v for k, v in (o.get('specs') or {}).items() if v and k not in ov.get('drop', [])}
+        process = 'Process' in (o.get('specs') or {}).get('Riello category', '') or (o.get('specs') or {}).get('Riello group') == 'Ovens'
+        specs = {k: v for k, v in (o.get('specs') or {}).items() if v and k not in ov.get('drop', []) + ['Riello category', 'Riello group']}
+        if o.get('low_nox'): specs['Emissions'] = o['low_nox']
+        if process: specs['Application'] = 'Process heat (ovens, dryers)'
         specs.update(ov.get('specs', {}))
         line = ov.get('line') or ' · '.join(x for x in [o.get('firing_kw', '').replace(' kW', '') + ' kW' if o.get('firing_kw') else '', o.get('operation', '')] if x)
         out.append(dict(slug=s, cat='Burners', name=ov.get('name') or o['name'], line=line, maker='Riello',
                         model=ov.get('model') or o.get('series', ''), summary=ov.get('summary') or o.get('summary', ''), specs=specs, img=img,
-                        sub=ov.get('sub') or FUEL_SUB.get(o.get('fuel', ''), 'Other burners'), op=ov.get('op') or o.get('operation', ''),
-                        nox=ov.get('nox') or o.get('low_nox', ''), page=o.get('page_url', ''), pdf=ov.get('pdf') or o.get('datasheet_url', '')))
+                        sub=ov.get('sub') or ('Process burners' if process else FUEL_SUB.get(o.get('fuel', ''), 'Other burners')), op=ov.get('op') or o.get('operation', ''),
+                        nox=ov.get('nox') or o.get('low_nox', '') or 'Standard', page=o.get('page_url', ''), pdf=ov.get('pdf') or o.get('datasheet_url', '')))
+# numeric firing range for the Output filter (burners only)
+import re
+def kwr(p):
+    for t in [p['specs'].get('Firing range', ''), p['line']] + list(p['specs'].values()):
+        m = re.search(r'([\d.,]+)\s*[–-]\s*([\d.,]+)\s*kW', t or '')
+        if m:
+            f = lambda x: float(x.replace(',', ''))
+            return [f(m.group(1)), f(m.group(2))]
+    return None
+for p in out:
+    if p['cat'] == 'Burners': p['kw'] = kwr(p)
+    if p.get('model') and p['model'].lower() == p['name'].lower(): p['model'] = ''
+    if p.get('op') in ('Two-stage progressive/modulating', 'Two-stage progressive'): p['op'] = 'Progressive / modulating'; p['line'] = p['line'].replace('Two-stage progressive/modulating', 'Progressive / modulating')
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'products')

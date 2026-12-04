@@ -485,5 +485,14 @@
   "name": "Temperature gauge",
   "line": "WIKA bimetal",
   "sub": "Gauges"
+ },
+ "r-riello-40-fsd": {
+  "img": "a/cat/r-riello-40-fs.webp"
+ },
+ "r-gulliver-rgdf": {
+  "img": "a/cat/r-gulliver-rgf.webp"
+ },
+ "r-gulliver-bsdf": {
+  "img": "a/cat/r-gulliver-bsf.webp"
  }
 }

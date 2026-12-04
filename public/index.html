@@ -420,7 +420,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
-let C=[],by={},cat='All',brands=new Set(),q='',sort='',sub='',op='';
+let C=[],by={},cat='All',brands=new Set(),q='',sort='',sub='',op='',nx='',kw='';
 let order=store.get('eqOrder',{}); // slug -> qty
 const qtyHTML=(v,id)=>`<div class="qty" data-q><button type="button" data-d="-1" aria-label="Fewer">−</button><input type="number" min="1" max="999" value="${v}" inputmode="numeric" aria-label="Quantity"${id?` id="${id}"`:''}><button type="button" data-d="1" aria-label="More">+</button></div>`;
 const clampQ=v=>Math.max(1,Math.min(999,parseInt(v,10)||1));
@@ -442,13 +442,18 @@ function drawSide(){
 }
 function drawFacets(){
   const ss=cat!=='All'?subsOf(cat):[];
-  const pool=C.filter(p=>p.cat===cat&&(!sub||p.sub===sub)&&p.op);
-  const ops=Object.entries(count(pool.map(p=>p.op))).sort((a,b)=>a[0].localeCompare(b[0]));
+  const base=C.filter(p=>p.cat===cat&&(!sub||p.sub===sub));
+  const row=(key,label,cur,vals)=>vals.length>1?`<div class="seg seg-2" role="group" aria-label="${label}"><b>${label}</b><button type="button" data-${key}="" aria-pressed="${!cur}">Any</button>${vals.map(([n,k])=>`<button type="button" data-${key}="${esc(n)}" aria-pressed="${cur===n}">${esc(n)} <span>${k}</span></button>`).join('')}</div>`:'';
+  const ops=Object.entries(count(base.filter(p=>p.op&&(!nx||p.nox===nx)&&inKw(p,kw)).map(p=>p.op))).sort((a,b)=>a[0].localeCompare(b[0]));
+  const nxs=Object.entries(count(base.filter(p=>p.nox&&(!op||p.op===op)&&inKw(p,kw)).map(p=>p.nox))).sort((a,b)=>NXO.indexOf(a[0])-NXO.indexOf(b[0]));
+  const kws=KW.map(([n])=>[n,base.filter(p=>p.kw&&(!op||p.op===op)&&(!nx||p.nox===nx)&&inKw(p,n)).length]).filter(x=>x[1]);
   $('#facets').innerHTML=(ss.length>1?`<div class="seg" role="group" aria-label="Type"><button type="button" data-sub="" aria-pressed="${!sub}">All ${esc(cat.toLowerCase())}</button>${ss.map(([n,k])=>`<button type="button" data-sub="${esc(n)}" aria-pressed="${sub===n}">${esc(n)} <span>${k}</span></button>`).join('')}</div>`:'')
-    +(ops.length>1?`<div class="seg seg-2" role="group" aria-label="Operation"><b>Operation</b><button type="button" data-op="" aria-pressed="${!op}">Any</button>${ops.map(([n,k])=>`<button type="button" data-op="${esc(n)}" aria-pressed="${op===n}">${esc(n)} <span>${k}</span></button>`).join('')}</div>`:'');
+    +row('kw','Output',kw,kws.length>1||kw?kws:[])+row('op','Operation',op,ops)+row('nx','Emissions',nx,nxs);
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-sub],[data-op]');if(!b)return;
-  if(b.dataset.sub!==undefined){sub=b.dataset.sub;op=''}else op=b.dataset.op;drawSide();drawFacets();drawBrands();draw()});
+const KW=[['Up to 100 kW',0,100],['100–500 kW',100,500],['500–2,000 kW',500,2000],['2,000–5,000 kW',2000,5000],['Over 5,000 kW',5000,1e9]],NXO=['Standard','Low NOx','Ultra low NOx'];
+function inKw(p,n){if(!n)return true;if(!p.kw)return false;const b=KW.find(x=>x[0]===n);return p.kw[0]<b[2]&&p.kw[1]>b[1]}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-sub],[data-op],[data-nx],[data-kw]');if(!b)return;const d=b.dataset;
+  if(d.sub!==undefined){sub=d.sub;op=nx=kw=''}else if(d.op!==undefined)op=d.op;else if(d.nx!==undefined)nx=d.nx;else kw=d.kw;drawSide();drawFacets();drawBrands();draw()});
 function brandsFor(){const pool=C.filter(p=>(cat==='All'||p.cat===cat)&&(!sub||p.sub===sub));return Object.entries(count(pool.map(p=>p.maker).filter(Boolean))).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
 function drawBrands(){
   const list=brandsFor();for(const b of [...brands])if(!list.some(([n])=>n===b))brands.delete(b);
@@ -457,12 +462,12 @@ function drawBrands(){
 }
 function draw(){
   const ql=q.toLowerCase().split(/\s+/).filter(Boolean);
-  let L=C.filter(p=>(cat==='All'||p.cat===cat)&&(!sub||p.sub===sub)&&(!op||p.op===op)&&(!brands.size||brands.has(p.maker))&&ql.every(w=>[p.name,p.cat,p.sub,p.op,p.nox,p.maker,p.model,p.line,p.summary].join(' ').toLowerCase().includes(w)));
+  let L=C.filter(p=>(cat==='All'||p.cat===cat)&&(!sub||p.sub===sub)&&(!op||p.op===op)&&(!nx||p.nox===nx)&&inKw(p,kw)&&(!brands.size||brands.has(p.maker))&&ql.every(w=>[p.name,p.cat,p.sub,p.op,p.nox,p.maker,p.model,p.line,p.summary].join(' ').toLowerCase().includes(w)));
   if(sort==='name')L=[...L].sort((a,b)=>a.name.localeCompare(b.name));
   if(sort==='maker')L=[...L].sort((a,b)=>a.maker.localeCompare(b.maker)||a.name.localeCompare(b.name));
   $('#title').firstChild.nodeValue=q?`Results for “${q}”`:(sub||(cat==='All'?'All products':cat));
   $('#count').textContent=L.length+(L.length===1?' product':' products');
-  const chips=[...(cat!=='All'?[['c',cat]]:[]),...(sub?[['s',sub]]:[]),...(op?[['o',op]]:[]),...[...brands].map(b=>['b',b]),...(q?[['q','“'+q+'”']]:[])];
+  const chips=[...(cat!=='All'?[['c',cat]]:[]),...(sub?[['s',sub]]:[]),...(kw?[['k',kw]]:[]),...(op?[['o',op]]:[]),...(nx?[['n',nx]]:[]),...[...brands].map(b=>['b',b]),...(q?[['q','“'+q+'”']]:[])];
   $('#chips').innerHTML=chips.map(([t,v])=>`<button class="chip" type="button" data-chip="${t}" data-v="${esc(v)}">${esc(v)} <span aria-hidden="true">✕</span><span class="sr">Remove filter</span></button>`).join('')+(chips.length>1?'<button class="chip" type="button" data-chip="all">Clear all</button>':'');
   $('#grid').innerHTML=L.length?L.map(p=>`<article class="card" data-s="${p.slug}">
     <button class="ci" type="button" data-open aria-label="Details: ${esc(p.name)}"><img src="${p.img}" alt="" loading="lazy" decoding="async"></button>
@@ -470,7 +475,7 @@ function draw(){
     <div class="act">${qtyHTML(order[p.slug]||1)}<button class="btn btn-go add${order[p.slug]?' in':''}" type="button" data-add>${order[p.slug]?'In your list ✓':'Add to order'}</button></div></div></article>`).join('')
     :`<div class="empty" style="grid-column:1/-1"><b>No products match.</b>Try another word, or <a href="#" data-ask>ask us for the part</a> and we'll source it.</div>`;
 }
-function setCat(c){cat=c;sub='';op='';$$('#cats [data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));drawSide();drawFacets();drawBrands();draw()}
+function setCat(c){cat=c;sub=op=nx=kw='';$$('#cats [data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));drawSide();drawFacets();drawBrands();draw()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;if(b.matches('a'))e.preventDefault();setCat(b.dataset.c);
   const r=$('#shop').getBoundingClientRect().top-$('.top').offsetHeight;if(r>innerHeight*.35||r<-8)scrollTo({top:r+scrollY-8,behavior:'smooth'})});
 $('#sideBrands').addEventListener('change',e=>{const i=e.target;i.checked?brands.add(i.value):brands.delete(i.value);drawBrands();draw()});
@@ -478,7 +483,7 @@ $('#brandM').addEventListener('change',e=>{brands=new Set(e.target.value?[e.targ
 $('#sort').addEventListener('change',e=>{sort=e.target.value;draw()});
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-chip]');if(!b)return;const t=b.dataset.chip;
   if(t==='c'||t==='all'){if(t==='all'){brands.clear();setQ('')}setCat('All');return}
-  if(t==='b')brands.delete(b.dataset.v);if(t==='q')setQ('');if(t==='s'){sub='';op=''}if(t==='o')op='';drawSide();drawFacets();drawBrands();draw()});
+  if(t==='b')brands.delete(b.dataset.v);if(t==='q')setQ('');if(t==='s'){sub=op=nx=kw=''}if(t==='o')op='';if(t==='n')nx='';if(t==='k')kw='';drawSide();drawFacets();drawBrands();draw()});
 let qt;function setQ(v){q=v.trim();$('#q').value=v;$('#findBox').classList.toggle('has',!!v)}
 $('#q').addEventListener('input',e=>{setQ(e.target.value);clearTimeout(qt);qt=setTimeout(draw,120)});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();draw();const t=$('#shop').getBoundingClientRect().top+scrollY-$('.top').offsetHeight-8;if(scrollY<t)scrollTo({top:t,behavior:'smooth'})}});

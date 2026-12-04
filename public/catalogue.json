@@ -21,7 +21,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/evosteam/",
-"pdf": ""
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2025/09/Depliant-Evosteam_EN_Web-1.pdf"
 },
 {
 "slug": "b-condensing",
@@ -44,7 +44,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/commercial-solutions/condensing-boilers/greenox-bt-cond/",
-"pdf": ""
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/greenox_bt_con_en.pdf"
 },
 {
 "slug": "b-water",
@@ -68,7 +68,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/hot-water-boilers/tnx/",
-"pdf": ""
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-TNX_2024_EN_Web.pdf"
 },
 {
 "slug": "b-steam",
@@ -93,7 +93,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/375/bahr-12",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X375allegatoDEPLIANT1-2X_bahr-12_2026_en.pdf"
 },
 {
 "slug": "b-steam-2",
@@ -117,7 +117,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/2092/bahr-12-3g",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X2092allegatoDEPLIANT1-2X_bahr-12-3g_2026_en.pdf"
 },
 {
 "slug": "b-monobloc",
@@ -141,7 +141,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/378/trypass-",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X378allegatoDEPLIANT1-2X_trypass_2026_en.pdf"
 },
 {
 "slug": "b-water-2",
@@ -164,7 +164,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-2X_ternox-2s_2026_en.pdf"
 },
 {
 "slug": "b-container",
@@ -172,7 +172,7 @@
 "name": "Containerized steam boiler",
 "line": "1–6 t/h · built in Doha",
 "maker": "EQ Technical",
-"model": "Containerized steam boiler",
+"model": "",
 "summary": "Complete steam plant built into a shipping container by EQ Technical in Doha: boiler, burner, feed water and controls, ready to connect.",
 "specs": {
 "Steam output": "1–6 t/h"
@@ -207,7 +207,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/5082/stem",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X5082allegatoDEPLIANT1-2X_stem_2026_en.pdf"
 },
 {
 "slug": "e-modular-5",
@@ -231,7 +231,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/2091/el7",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X2091allegatoDEPLIANT1-2X_el7_08-21_en.pdf"
 },
 {
 "slug": "x-condenser",
@@ -252,7 +252,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.onda-it.com/eng/products/shell-and-tube-heat-exchangers/shell-and-tube-condenser-c/",
-"pdf": ""
+"pdf": "https://www.onda-it.com/wp-content/uploads/2022/10/Water-Condenser-C.pdf"
 },
 {
 "slug": "x-water",
@@ -318,7 +318,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/boiler-efficiency/bax/",
-"pdf": ""
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/BAX_EN.pdf"
 },
 {
 "slug": "h-aw-12",
@@ -344,7 +344,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4979/hp_qor",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X4979allegatoDEPLIANT1-2X_hp_qor_en.pdf"
 },
 {
 "slug": "h-aw-18",
@@ -368,7 +368,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4028/hp_ower-one-r",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X4028allegatoDEPLIANT1-2X_hp_ower-one-r_eng.pdf"
 },
 {
 "slug": "h-fi-70",
@@ -393,7 +393,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4733/hp_ower-500-700rk",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X4733allegatoDEPLIANT1-2X_hp_ower-500-700-rk_scheda_en_04_2024.pdf"
 },
 {
 "slug": "h-dc-805",
@@ -418,7 +418,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4518/hp_ower-1150n",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X4518allegatoDEPLIANT1-2X_hp_ower-1150n_en.pdf"
 },
 {
 "slug": "w-gas-cond",
@@ -535,7 +535,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/bolly-1-st-fb/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-BOLLY-1-ST-FB-7-2026.pdf"
 },
 {
 "slug": "d-double",
@@ -558,7 +558,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/bolly-2-st-fb/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-BOLLY-2-ST-FB-7-2026.pdf"
 },
 {
 "slug": "d-alt",
@@ -581,7 +581,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/eco-combi-2/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-ECO-COMBI-2-7-2026.pdf"
 },
 {
 "slug": "d-flange",
@@ -606,7 +606,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/extra-1-plus/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXTRA-1-PLUS-WR-7-2026.pdf"
 },
 {
 "slug": "d-tank",
@@ -629,7 +629,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/1658/bkm",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X1658allegatoDEPLIANT1-1X_gamma-solare_05-2026.pdf"
 },
 {
 "slug": "s-unical",
@@ -650,7 +650,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/natural-circulation/2714/l-sun-300",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X2714allegatoDEPLIANT1-1X_gamma-solare-05-2024.pdf"
 },
 {
 "slug": "s-collector",
@@ -671,7 +671,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/817/suns",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X817allegatoDEPLIANT1-1X_gamma-solare-05-2024.pdf"
 },
 {
 "slug": "s-thermo",
@@ -695,7 +695,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/favignana-system/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_TEC-Scheda-Favignana-system_R15-2025.pdf"
 },
 {
 "slug": "s-system",
@@ -717,7 +717,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/solar-thermal-system-bolly-2-xl-cvt/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_TEC-Scheda-BOLLY-2-XL-CVT-system_R15-2025.pdf"
 },
 {
 "slug": "s-tanks",
@@ -738,7 +738,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/246/biser",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X246allegatoDEPLIANT1-2X_0786_1_solar_the_range_gb.pdf"
 },
 {
 "slug": "t-storage",
@@ -760,7 +760,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/vaso-storage-1/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-VASO-STORAGE-1-WB-7-2026.pdf"
 },
 {
 "slug": "t-buffer",
@@ -784,7 +784,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/puffer-1/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-PUFFER-1-7-2026.pdf"
 },
 {
 "slug": "t-coil",
@@ -806,7 +806,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/extra-1-steam/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXTRA-1-STEAM-WX-7-2026.pdf"
 },
 {
 "slug": "t-electric",
@@ -848,7 +848,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
-"pdf": ""
+"pdf": "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-2X_ternox-2s_2026_en.pdf"
 },
 {
 "slug": "c-plc",
@@ -925,10 +925,14 @@
 },
 "img": "a/cat/r-dual.webp",
 "sub": "Dual fuel burners",
-"op": "Two-stage progressive",
+"op": "Progressive / modulating",
 "nox": "",
 "page": "https://www.riello.com/international/products/burners?range=21AADEAWRF",
-"pdf": ""
+"pdf": "https://www.riello.com/international/products/burners?range=21AADEAWRF&action=download&id=21AADEAWRF-0e514cce3139457f99ec4f6a220f475a",
+"kw": [
+163.0,
+1395.0
+]
 },
 {
 "slug": "r-oil",
@@ -949,7 +953,11 @@
 "op": "Two-stage",
 "nox": "",
 "page": "https://www.riello.com/international/products/burners?range=21ABOEAWRF",
-"pdf": ""
+"pdf": "https://www.riello.com/international/products/burners?range=21ABOEAWRF&action=download&id=21ABOEAWRF-66855e88fa5745be033b8e26ff33f7be",
+"kw": [
+154.0,
+2700.0
+]
 },
 {
 "slug": "r-mod",
@@ -970,7 +978,11 @@
 "op": "Modulating",
 "nox": "",
 "page": "https://www.riello.com/international/products/burners?range=21ABGLAWRF",
-"pdf": ""
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGLAWRF&action=download&id=21ABGLAWRF-84fb03528eea882506e9cab8bdf53b9b",
+"kw": [
+45.0,
+2650.0
+]
 },
 {
 "slug": "r-stage",
@@ -992,7 +1004,11 @@
 "op": "One-stage / two-stage",
 "nox": "",
 "page": "https://www.ecoflam-burners.com/int/en/range/light-oil/41/max",
-"pdf": ""
+"pdf": "",
+"kw": [
+18.0,
+735.0
+]
 },
 {
 "slug": "ch-ss",
@@ -1000,7 +1016,7 @@
 "name": "Stainless steel chimney",
 "line": "Supply and installation",
 "maker": "EQ Technical",
-"model": "Stainless steel chimney",
+"model": "",
 "summary": "Stainless steel flue systems supplied and installed by EQ Technical for boiler rooms across Qatar.",
 "specs": {},
 "img": "a/cat/ch-ss.webp",
@@ -1016,7 +1032,7 @@
 "name": "Containerized chimney",
 "line": "Supply and installation",
 "maker": "EQ Technical",
-"model": "Containerized chimney",
+"model": "",
 "summary": "Chimneys for containerized boiler plants, designed and installed by EQ Technical.",
 "specs": {},
 "img": "a/cat/ch-cont.webp",
@@ -1032,7 +1048,7 @@
 "name": "Mild steel chimney",
 "line": "Supply and installation",
 "maker": "EQ Technical",
-"model": "Mild steel chimney",
+"model": "",
 "summary": "Mild steel chimneys supplied and installed by EQ Technical.",
 "specs": {},
 "img": "a/cat/ch-ms.webp",
@@ -1061,7 +1077,7 @@
 "op": "",
 "nox": "",
 "page": "https://jeremias.de/en/dw-eco",
-"pdf": ""
+"pdf": "https://jeremias.de/fileadmin/user_upload/en_data/downloads/broschueren_flyer/Jeremias_ENG_dw-eco2.0.pdf"
 },
 {
 "slug": "sp-ign-el",
@@ -1272,7 +1288,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.dungs.com/en-gb/Products/controls/pressure-switches-gas-air/lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases-597060716",
-"pdf": ""
+"pdf": "https://hub.dungs.com/storyblok/asset/312456/5d2ca53b6a/lgw-a2_datasheet_en_214749.pdf?_hash=PhwEnBJeGYdO6uwOroaWRUPsOyaYdxMjKdu5FMfpLFw"
 },
 {
 "slug": "f-multibloc",
@@ -1294,7 +1310,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-d-le-403-420-b01-b07-one-stage-mode-195837390035327",
-"pdf": ""
+"pdf": "https://hub.dungs.com/storyblok/asset/312456/28e015ab4f/mb-dle-405-412-b01_datasheet_en_214762.pdf?_hash=NlzAvUYVst84NFPh7Tu_XXO1UUJv2xp-A9gZIVCoSDw"
 },
 {
 "slug": "f-pump",
@@ -1335,7 +1351,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frs-gas-pressure-regulator-597060694",
-"pdf": ""
+"pdf": "https://hub.dungs.com/storyblok/asset/312456/44608831ef/frs_datasheet_en_214743.pdf?_hash=PyKNuSq7Hf9DwlL-PpoSfqEkN0XucnixwDJ7iWoCBW8"
 },
 {
 "slug": "f-nozzle",
@@ -1501,7 +1517,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.danfoss.com/en/products/sen/sensors-and-transmitters/industrial-temperature-sensors/mbt-5250-5252",
-"pdf": ""
+"pdf": "https://assets.danfoss.com/documents/latest/156977/AD201386424938en-020204.pdf"
 },
 {
 "slug": "a-pneu",
@@ -1593,7 +1609,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/expansion-vessels-membrane-painted-ped-vt-or-24-lt/",
-"pdf": ""
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXPANSION-VESSELS-MEMBRANE-PAINTED-PED-VTHOR-7-2026.pdf"
 },
 {
 "slug": "a-drv",
@@ -1725,6 +1741,3039 @@
 "op": "",
 "nox": "",
 "page": "https://www.wika.com/en-ae/55.WIKA",
-"pdf": ""
+"pdf": "https://www.wika.com/media/Data-sheets/Temperature/Dial-thermometers/ds_tm5501_en_co.pdf"
+},
+{
+"slug": "r-rs-310-610-ev-ulx",
+"cat": "Burners",
+"name": "RS 310÷610/EV ULX",
+"line": "370–4,600 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV ULX",
+"summary": "Modulating gas burner family in Riello's RS/EV ULX line, 2 models covering roughly 370–4,600 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Output RS 310": "370–3,700 kW",
+"Output RS 510": "570–4,600 kW",
+"Firing range": "370–4,600 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50, 3/400/50",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rs-310-610-ev-ulx.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCGQIWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGQIWRF&action=download&id=21BCGQIWRF-c638d15d820b603038e7685e0a53efd3",
+"kw": [
+370.0,
+4600.0
+]
+},
+{
+"slug": "r-rs-310-610-e-ulx",
+"cat": "Burners",
+"name": "RS 310÷610/E ULX",
+"line": "370–4,600 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E ULX",
+"summary": "Modulating gas burner family in Riello's RS/E ULX line, 4 models covering roughly 370–4,600 kW.",
+"specs": {
+"Output RS 310": "370–3,700 kW",
+"Output RS 510": "570–4,600 kW",
+"Firing range": "370–4,600 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50, 3/400/50",
+"O2 trim": "Versions with O2 control available",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rs-310-610-e-ulx.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCGOIWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGOIWRF&action=download&id=21BCGOIWRF-899a6d2c80ee7743d4263235ba718c8b",
+"kw": [
+370.0,
+4600.0
+]
+},
+{
+"slug": "r-rs-68-200-ev-ulx",
+"cat": "Burners",
+"name": "RS 68÷200/EV ULX",
+"line": "150–2,400 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV ULX",
+"summary": "Modulating gas burner family in Riello's RS/EV ULX line, 8 models covering roughly 150–2,400 kW. An inverter-driven fan trims electrical use at part load. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 68": "150–1,050 kW",
+"Output RS 120": "200–1,400 kW",
+"Output RS 160": "290–1,950 kW",
+"Output RS 200": "375–2,400 kW",
+"Firing range": "150–2,400 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50, 3/400/50",
+"Burner control": "Siemens LMV, Riello REC37",
+"O2 trim": "Versions with O2 control available",
+"NOx": "class 4",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rs-68-200-ev-ulx.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21ABGQIWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGQIWRF&action=download&id=21ABGQIWRF-698960fa00dac8979e20b0b385966150",
+"kw": [
+150.0,
+2400.0
+]
+},
+{
+"slug": "r-rs-410-610-e-fgr",
+"cat": "Burners",
+"name": "RS 410÷610/E FGR",
+"line": "Modulating",
+"maker": "Riello",
+"model": "RS/E FGR",
+"summary": "Modulating gas burner family in Riello's RS/E FGR line, 3 models. Ready for flue gas recirculation to push NOx down further.",
+"specs": {
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rs-410-610-e-fgr.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCGOHWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGOHWRF&action=download&id=21BCGOHWRF-e59cab45c1dc9aebd44b1cef792e9f2c",
+"kw": null
+},
+{
+"slug": "r-rs-410-610-ev-fgr",
+"cat": "Burners",
+"name": "RS 410÷610/EV FGR",
+"line": "Modulating",
+"maker": "Riello",
+"model": "RS/EV FGR",
+"summary": "Modulating gas burner family in Riello's RS/EV FGR line, 3 models. Ready for flue gas recirculation to push NOx down further. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rs-410-610-ev-fgr.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCGQHWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGQHWRF&action=download&id=21BCGQHWRF-8c7812e6fdfb64721e7f32e972698b05",
+"kw": null
+},
+{
+"slug": "r-rs-810-e-fgr",
+"cat": "Burners",
+"name": "RS 810/E FGR",
+"line": "Modulating",
+"maker": "Riello",
+"model": "RS/E FGR",
+"summary": "Modulating gas burner family in Riello's RS/E FGR line, 1 model. Ready for flue gas recirculation to push NOx down further.",
+"specs": {
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rs-810-e-fgr.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BDGOHWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BDGOHWRF&action=download&id=21BDGOHWRF-281b8667c49955504a923bd48100f355",
+"kw": null
+},
+{
+"slug": "r-rs-1000-1200-ev-fgr",
+"cat": "Burners",
+"name": "RS 1000÷1200/EV FGR",
+"line": "Modulating",
+"maker": "Riello",
+"model": "RS/EV FGR",
+"summary": "Modulating gas burner family in Riello's RS/EV FGR line, 2 models. Ready for flue gas recirculation to push NOx down further. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rs-1000-1200-ev-fgr.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BFGQHWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BFGQHWRF&action=download&id=21BFGQHWRF-0716d93b9d553de04fbdc02779344bc5",
+"kw": null
+},
+{
+"slug": "r-rx-180-360-s-pv-uln",
+"cat": "Burners",
+"name": "RX 180÷360 S/PV ULN",
+"line": "3–36 kW · Modulating",
+"maker": "Riello",
+"model": "RX S/PV ULN",
+"summary": "Modulating gas burner family in Riello's RX S/PV ULN line, 3 models, part of a series Riello rates at 3–36 kW. A premix combustion head keeps the flame compact and NOx very low. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "3–36 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50",
+"NOx": "≤ 3 mg/Nm3",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rx-180-360-s-pv-uln.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11AIPQHWRF",
+"pdf": "",
+"kw": [
+3.0,
+36.0
+]
+},
+{
+"slug": "r-rx-500-1000-s-pv-uln",
+"cat": "Burners",
+"name": "RX 500÷1000 S/PV ULN",
+"line": "Modulating",
+"maker": "Riello",
+"model": "RX S/PV ULN",
+"summary": "Modulating gas burner family in Riello's RX S/PV ULN line, 4 models. A premix combustion head keeps the flame compact and NOx very low. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Riello page states 8 to 18 kW, which does not fit the model sizes; not used",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50-60, 3/400/50-60",
+"NOx": "≤ 3 mg/Nm3",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rx-500-1000-s-pv-uln.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21AAPQHWRF",
+"pdf": "",
+"kw": null
+},
+{
+"slug": "r-rx-1500-s-e-uln",
+"cat": "Burners",
+"name": "RX 1500 S/E ULN",
+"line": "Modulating",
+"maker": "Riello",
+"model": "RX S/E ULN",
+"summary": "Modulating gas burner family in Riello's RX S/E ULN line, 1 model. A premix combustion head keeps the flame compact and NOx very low.",
+"specs": {
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50-60",
+"NOx": "≤ 3 mg/Nm3",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rx-1500-s-e-uln.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21ABPOHWRF",
+"pdf": "",
+"kw": null
+},
+{
+"slug": "r-rx-1800-3000-s-e-uln",
+"cat": "Burners",
+"name": "RX 1800÷3000 S/E ULN",
+"line": "Modulating",
+"maker": "Riello",
+"model": "RX S/E ULN",
+"summary": "Modulating gas burner family in Riello's RX S/E ULN line, 3 models. A premix combustion head keeps the flame compact and NOx very low.",
+"specs": {
+"Firing range note": "Riello page states 3 to 321 kW, which looks like a typo; not used",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50-60",
+"NOx": "≤ 3 mg/Nm3",
+"Emissions": "Ultra low NOx"
+},
+"img": "a/cat/r-rx-1800-3000-s-e-uln.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Ultra low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCPOHWRF",
+"pdf": "",
+"kw": null
+},
+{
+"slug": "r-gulliver-bs",
+"cat": "Burners",
+"name": "GULLIVER BS",
+"line": "16–91 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage gas burner family in Riello's GULLIVER BS line, 2 models covering roughly 16–91 kW.",
+"specs": {
+"Output BS 1": "16–52 kW",
+"Output BS 2": "35–91 kW",
+"Firing range": "16–91 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-gulliver-bs.webp",
+"sub": "Gas burners",
+"op": "One-stage",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11ACGABWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACGABWRF&action=download&id=11ACGABWRF-d1c2d497ef53d36810df9e8cc867411d",
+"kw": [
+16.0,
+91.0
+]
+},
+{
+"slug": "r-gulliver-bsd",
+"cat": "Burners",
+"name": "GULLIVER BSD",
+"line": "16–250 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's GULLIVER BSD line, 2 models, part of a series Riello rates at 16–250 kW.",
+"specs": {
+"Output BS 1": "16–52 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "16–250 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-gulliver-bsd.webp",
+"sub": "Gas burners",
+"op": "Two-stage",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11ACGEBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACGEBWRF&action=download&id=11ACGEBWRF-738f352a4c465d7390d4e7e1232bf3d7",
+"kw": [
+16.0,
+250.0
+]
+},
+{
+"slug": "r-rs-45-55-m-blu",
+"cat": "Burners",
+"name": "RS 45÷55/M BLU",
+"line": "90–680 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M BLU",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M BLU line, 2 models covering roughly 90–680 kW.",
+"specs": {
+"Output RS 45": "90–570 kW",
+"Output RS 55": "100–680 kW",
+"Firing range": "90–680 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "1/230/50, 3/230-400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-45-55-m-blu.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21AAGLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAGLBWRF&action=download&id=21AAGLBWRF-f1b742045f808120fce5c3d02cf09785",
+"kw": [
+90.0,
+680.0
+]
+},
+{
+"slug": "r-rs-68-200-m-blu",
+"cat": "Burners",
+"name": "RS 68÷200/M BLU",
+"line": "150–1,860 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M BLU",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M BLU line, 3 models covering roughly 150–1,860 kW.",
+"specs": {
+"Output RS 68": "150–860 kW",
+"Output RS 120": "300–1,300 kW",
+"Output RS 160": "300–1,860 kW",
+"Firing range": "150–1,860 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/220-380/60, 3/230-400/50, 3/230/50, 3/380/60",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-68-200-m-blu.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21ABGLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGLBWRF&action=download&id=21ABGLBWRF-2390eaa9e4cd95ba2400d55f280a27d8",
+"kw": [
+150.0,
+1860.0
+]
+},
+{
+"slug": "r-rs-310-810-m-blu",
+"cat": "Burners",
+"name": "RS 310÷810/M BLU",
+"line": "1,200–6,250 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M BLU",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M BLU line, 5 models, part of a series Riello rates at 1,200–6,250 kW.",
+"specs": {
+"Output RS 310": "400–3,630 kW",
+"Output RS 410": "500–4,450 kW",
+"Output RS 510": "680–5,250 kW",
+"Output RS 610": "1,000–6,250 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "1,200–6,250 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230/50, 3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-310-810-m-blu.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCGLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGLBWRF&action=download&id=21BCGLBWRF-dc272a30d265e04843bbf90fd4f3fa61",
+"kw": [
+1200.0,
+6250.0
+]
+},
+{
+"slug": "r-rs-810-m-blu",
+"cat": "Burners",
+"name": "RS 810/M BLU",
+"line": "1,200–6,250 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M BLU",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M BLU line, 1 model, part of a series Riello rates at 1,200–6,250 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "1,200–6,250 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-810-m-blu.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BDGLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BDGLBWRF&action=download&id=21BDGLBWRF-762c7821375343a62033a33f60c3fc21",
+"kw": [
+1200.0,
+6250.0
+]
+},
+{
+"slug": "r-rs-1000-1200-m-blu",
+"cat": "Burners",
+"name": "RS 1000÷1200/M BLU",
+"line": "1,100–11,100 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M BLU",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M BLU line, 2 models covering roughly 1,100–11,100 kW.",
+"specs": {
+"Output RS 1000": "1,100–10,100 kW",
+"Output RS 1200": "1,500–11,100 kW",
+"Firing range": "1,100–11,100 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/400/50",
+"NOx": "< 80 mg/kWh",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-1000-1200-m-blu.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BFGLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BFGLBWRF&action=download&id=21BFGLBWRF-4f0ccf2de7f4179a3693cfcc2ad18fdc",
+"kw": [
+1100.0,
+11100.0
+]
+},
+{
+"slug": "r-gulliver-bs-m",
+"cat": "Burners",
+"name": "GULLIVER BS/M",
+"line": "16–250 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's GULLIVER BS/M line, 4 models covering roughly 16–250 kW.",
+"specs": {
+"Output BS 1": "16–52 kW",
+"Output BS 2": "26–91 kW",
+"Output BS 3": "48–195 kW",
+"Output BS 4": "68–250 kW",
+"Firing range": "16–250 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "1/230/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-gulliver-bs-m.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11ACGLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACGLBWRF&action=download&id=11ACGLBWRF-992423499489c369df026c80da17e4ad",
+"kw": [
+16.0,
+250.0
+]
+},
+{
+"slug": "r-rs-25-35-m-blu",
+"cat": "Burners",
+"name": "RS 25÷35/M BLU",
+"line": "70–440 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M BLU",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M BLU line, 2 models covering roughly 70–440 kW.",
+"specs": {
+"Output RS 25": "70–340 kW",
+"Output RS 35": "82–440 kW",
+"Firing range": "70–440 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-25-35-m-blu.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11AIGLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIGLBWRF&action=download&id=11AIGLBWRF-38bb1faa9b5537cc895e128344fe3e5a",
+"kw": [
+70.0,
+440.0
+]
+},
+{
+"slug": "r-rs-45-55-e-blu",
+"cat": "Burners",
+"name": "RS 45÷55/E BLU",
+"line": "90–680 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E BLU",
+"summary": "Modulating gas burner family in Riello's RS/E BLU line, 2 models covering roughly 90–680 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 45": "90–570 kW",
+"Output RS 55": "100–680 kW",
+"Firing range": "90–680 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50, 3/230-400/50",
+"Burner control": "Siemens LMV",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-45-55-e-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21AAGOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAGOBWRF&action=download&id=21AAGOBWRF-07f6c1f9881a7f309402c5abd3bc1737",
+"kw": [
+90.0,
+680.0
+]
+},
+{
+"slug": "r-rs-68-200-e",
+"cat": "Burners",
+"name": "RS 68÷200/E",
+"line": "150–2,400 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E",
+"summary": "Modulating gas burner family in Riello's RS/E line, 4 models covering roughly 150–2,400 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 68": "150–860 kW",
+"Output RS 120": "300–1,300 kW",
+"Output RS 160": "300–1,860 kW",
+"Output RS 200": "570–2,400 kW",
+"Firing range": "150–2,400 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50",
+"Burner control": "Siemens LMV",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-68-200-e.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21ABGOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGOBWRF&action=download&id=21ABGOBWRF-71a80fc89ff17d84c4bdea2d4fa4ad39",
+"kw": [
+150.0,
+2400.0
+]
+},
+{
+"slug": "r-rs-68-200-ev-blu",
+"cat": "Burners",
+"name": "RS 68÷200/EV BLU",
+"line": "150–2,400 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV BLU",
+"summary": "Modulating gas burner family in Riello's RS/EV BLU line, 8 models covering roughly 150–2,400 kW. An inverter-driven fan trims electrical use at part load. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 68": "150–860 kW",
+"Output RS 120": "300–1,300 kW",
+"Output RS 160": "300–1,860 kW",
+"Output RS 200": "570–2,400 kW",
+"Firing range": "150–2,400 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50",
+"Burner control": "Siemens LMV",
+"O2 trim": "Versions with O2 control available",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-68-200-ev-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21ABGQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGQBWRF&action=download&id=21ABGQBWRF-1049c50c9efc4d9b33eaeabee1d5bdba",
+"kw": [
+150.0,
+2400.0
+]
+},
+{
+"slug": "r-rs-310-610-e-blu",
+"cat": "Burners",
+"name": "RS 310÷610/E BLU",
+"line": "1,200–8,010 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E BLU",
+"summary": "Modulating gas burner family in Riello's RS/E BLU line, 9 models, part of a series Riello rates at 1,200–8,010 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 310": "400–3,630 kW",
+"Output RS 410": "500–4,450 kW",
+"Output RS 510": "680–5,250 kW",
+"Output RS 610": "1,000–6,250 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "1,200–8,010 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Burner control": "Siemens LMV",
+"O2 trim": "Versions with O2 control available",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-310-610-e-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCGOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGOBWRF&action=download&id=21BCGOBWRF-e048adad7ef7c7efdab8a4b2ce0c8d4b",
+"kw": [
+1200.0,
+8010.0
+]
+},
+{
+"slug": "r-rs-310-610-ev-blu",
+"cat": "Burners",
+"name": "RS 310÷610/EV BLU",
+"line": "1,200–8,010 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV BLU",
+"summary": "Modulating gas burner family in Riello's RS/EV BLU line, 9 models, part of a series Riello rates at 1,200–8,010 kW. An inverter-driven fan trims electrical use at part load. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 310": "400–3,630 kW",
+"Output RS 410": "500–4,450 kW",
+"Output RS 510": "680–5,250 kW",
+"Output RS 610": "1,000–6,250 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "1,200–8,010 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Burner control": "Siemens LMV",
+"O2 trim": "Versions with O2 control available",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-310-610-ev-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCGQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGQBWRF&action=download&id=21BCGQBWRF-834bd5d716e30c8b4ac883e4f561c9b9",
+"kw": [
+1200.0,
+8010.0
+]
+},
+{
+"slug": "r-rs-810-e-blu",
+"cat": "Burners",
+"name": "RS 810/E BLU",
+"line": "1,200–8,010 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E BLU",
+"summary": "Modulating gas burner family in Riello's RS/E BLU line, 1 model, part of a series Riello rates at 1,200–8,010 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "1,200–8,010 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Burner control": "Siemens LMV",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-810-e-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BDGOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BDGOBWRF&action=download&id=21BDGOBWRF-abc80b19c4b070b8568894673b0da144",
+"kw": [
+1200.0,
+8010.0
+]
+},
+{
+"slug": "r-rs-810-ev-blu",
+"cat": "Burners",
+"name": "RS 810/EV BLU",
+"line": "1,200–8,010 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV BLU",
+"summary": "Modulating gas burner family in Riello's RS/EV BLU line, 2 models, part of a series Riello rates at 1,200–8,010 kW. An inverter-driven fan trims electrical use at part load. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "1,200–8,010 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Burner control": "Siemens LMV",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-810-ev-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BDGQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BDGQBWRF&action=download&id=21BDGQBWRF-d0443e2caffb10a689521333fea6d66f",
+"kw": [
+1200.0,
+8010.0
+]
+},
+{
+"slug": "r-rs-1000-1200-e-blu",
+"cat": "Burners",
+"name": "RS 1000÷1200/E BLU",
+"line": "1,100–11,100 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E BLU",
+"summary": "Modulating gas burner family in Riello's RS/E BLU line, 2 models covering roughly 1,100–11,100 kW.",
+"specs": {
+"Output RS 1000": "1,100–10,100 kW",
+"Output RS 1200": "1,500–11,100 kW",
+"Firing range": "1,100–11,100 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-1000-1200-e-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BFGOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BFGOBWRF&action=download&id=21BFGOBWRF-cb0029485d710cf6f883e216fd1c8dd6",
+"kw": [
+1100.0,
+11100.0
+]
+},
+{
+"slug": "r-rs-1000-1200-ev-blu",
+"cat": "Burners",
+"name": "RS 1000÷1200/EV BLU",
+"line": "4,000–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV BLU",
+"summary": "Modulating gas burner family in Riello's RS/EV BLU line, 4 models, part of a series Riello rates at 4,000–19,500 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Output RS 1000": "1,100–10,100 kW",
+"Output RS 1200": "1,500–11,100 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "4,000–19,500 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-1000-1200-ev-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BFGQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BFGQBWRF&action=download&id=21BFGQBWRF-f13d0b42723c4e435942876c4a34478e",
+"kw": [
+4000.0,
+19500.0
+]
+},
+{
+"slug": "r-rs-1300-2000-e-blu",
+"cat": "Burners",
+"name": "RS 1300÷2000/E BLU",
+"line": "4,000–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E BLU",
+"summary": "Modulating gas burner family in Riello's RS/E BLU line, 3 models, part of a series Riello rates at 4,000–19,500 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "4,000–19,500 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-1300-2000-e-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BGGOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BGGOBWRF&action=download&id=21BGGOBWRF-1dfcce98187da07303c9169c7292d5db",
+"kw": [
+4000.0,
+19500.0
+]
+},
+{
+"slug": "r-rs-1300-2000-ev-blu",
+"cat": "Burners",
+"name": "RS 1300÷2000/EV BLU",
+"line": "4,000–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV BLU",
+"summary": "Modulating gas burner family in Riello's RS/EV BLU line, 3 models, part of a series Riello rates at 4,000–19,500 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "4,000–19,500 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-1300-2000-ev-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BGGQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BGGQBWRF&action=download&id=21BGGQBWRF-fb4bc567d6c6c98af8acba299938b20f",
+"kw": [
+4000.0,
+19500.0
+]
+},
+{
+"slug": "r-rs-25-35-e-blu",
+"cat": "Burners",
+"name": "RS 25÷35/E BLU",
+"line": "45–440 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E BLU",
+"summary": "Modulating gas burner family in Riello's RS/E BLU line, 2 models covering roughly 45–440 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 25": "45–340 kW",
+"Output RS 35": "70–440 kW",
+"Firing range": "45–440 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Burner control": "Siemens LMV",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rs-25-35-e-blu.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11AIGOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIGOBWRF&action=download&id=11AIGOBWRF-2f12ad6c10242b2706d8828971cb67b6",
+"kw": [
+45.0,
+440.0
+]
+},
+{
+"slug": "r-rx-18-36-s-pv-f",
+"cat": "Burners",
+"name": "RX 18÷36 S/PV F",
+"line": "3–36 kW · Modulating",
+"maker": "Riello",
+"model": "RX S/PV F",
+"summary": "Modulating gas burner family in Riello's RX S/PV F line, 2 models, part of a series Riello rates at 3–36 kW. A premix combustion head keeps the flame compact and NOx very low. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "3–36 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rx-18-36-s-pv-f.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11AIPSBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIPSBWRF&action=download&id=11AIPSBWRF-60740a0a833b88c1c6355c7b3db36b8e",
+"kw": [
+3.0,
+36.0
+]
+},
+{
+"slug": "r-rx-28-15-s-pv-f",
+"cat": "Burners",
+"name": "RX 28÷15 S/PV F",
+"line": "6–145 kW · Modulating",
+"maker": "Riello",
+"model": "RX S/PV F",
+"summary": "Modulating gas burner family in Riello's RX S/PV F line, 4 models, part of a series Riello rates at 6–145 kW. A premix combustion head keeps the flame compact and NOx very low. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "6–145 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/230/50, 1/230/50-60",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rx-28-15-s-pv-f.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=11AJPSBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AJPSBWRF&action=download&id=11AJPSBWRF-89380e97ff2e82beccaaaa6344da27a4",
+"kw": [
+6.0,
+145.0
+]
+},
+{
+"slug": "r-gas",
+"cat": "Burners",
+"name": "GAS",
+"line": "130–1,050 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage gas burner family in Riello's GAS line, 4 models covering roughly 130–1,050 kW.",
+"specs": {
+"Output GAS 3": "130–350 kW",
+"Output GAS 4": "185–465 kW",
+"Output GAS 5": "325–660 kW",
+"Output GAS 6": "525–1,050 kW",
+"Firing range": "130–1,050 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/200/50-60, 1/220/60, 1/230/50, 1/240/50"
+},
+"img": "a/cat/r-gas.webp",
+"sub": "Gas burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BHGAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BHGAAWRF&action=download&id=21BHGAAWRF-880efe855490b1d290b69fdcca516680",
+"kw": [
+130.0,
+1050.0
+]
+},
+{
+"slug": "r-riello-40-gs",
+"cat": "Burners",
+"name": "RIELLO 40 GS",
+"line": "11–220 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage gas burner family in Riello's RIELLO 40 GS line, 4 models covering roughly 11–220 kW.",
+"specs": {
+"Output GS 3": "11–35 kW",
+"Output GS 5": "18–58 kW",
+"Output GS 10": "42–116 kW",
+"Output GS 20": "81–220 kW",
+"Firing range": "11–220 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/220/60, 1/230/50"
+},
+"img": "a/cat/r-riello-40-gs.webp",
+"sub": "Gas burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AAGAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AAGAAWRF&action=download&id=11AAGAAWRF-5474788b3f361af7348cbc52b18fddde",
+"kw": [
+11.0,
+220.0
+]
+},
+{
+"slug": "r-gulliver-rs",
+"cat": "Burners",
+"name": "GULLIVER RS",
+"line": "160–330 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage gas burner family in Riello's GULLIVER RS line, 1 model covering roughly 160–330 kW.",
+"specs": {
+"Output RS 5": "160–330 kW",
+"Firing range": "160–330 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-gulliver-rs.webp",
+"sub": "Gas burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11ACGAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACGAAWRF&action=download&id=11ACGAAWRF-ce0810da843fb4f16d8bda6fcd9ec8a1",
+"kw": [
+160.0,
+330.0
+]
+},
+{
+"slug": "r-rs-34-44-1",
+"cat": "Burners",
+"name": "RS 34÷44/1",
+"line": "70–550 kW · One-stage",
+"maker": "Riello",
+"model": "RS/1",
+"summary": "One-stage gas burner family in Riello's RS/1 line, 2 models covering roughly 70–550 kW.",
+"specs": {
+"Output RS 34": "70–390 kW",
+"Output RS 44": "101–550 kW",
+"Firing range": "70–550 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50-60"
+},
+"img": "a/cat/r-rs-34-44-1.webp",
+"sub": "Gas burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AIGAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIGAAWRF&action=download&id=11AIGAAWRF-0910c572bfae743344b3b82b8c389480",
+"kw": [
+70.0,
+550.0
+]
+},
+{
+"slug": "r-rs-28-64",
+"cat": "Burners",
+"name": "RS 28÷64",
+"line": "80–580 kW · Two-stage",
+"maker": "Riello",
+"model": "RS",
+"summary": "Two-stage gas burner family in Riello's RS line, 2 models covering roughly 80–580 kW.",
+"specs": {
+"Output RS 50": "80–550 kW",
+"Output RS 64": "85–580 kW",
+"Firing range": "80–580 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "3/220-380/60, 3/230-400/50"
+},
+"img": "a/cat/r-rs-28-64.webp",
+"sub": "Gas burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21AAGHAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAGHAWRF&action=download&id=21AAGHAWRF-2fa13ac37aa6799229455f1aab33a72f",
+"kw": [
+80.0,
+580.0
+]
+},
+{
+"slug": "r-gas-2",
+"cat": "Burners",
+"name": "GAS/2",
+"line": "130–3,200 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's GAS/2 line, part of a series Riello rates at 130–3,200 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "130–3,200 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage"
+},
+"img": "a/cat/r-gas-2.webp",
+"sub": "Gas burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BHGEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BHGEAWRF&action=download&id=21BHGEAWRF-71eea1fa6f7922bfdc9d7e6e1c082e69",
+"kw": [
+130.0,
+3200.0
+]
+},
+{
+"slug": "r-riello-40-gsd",
+"cat": "Burners",
+"name": "RIELLO 40 GSD",
+"line": "29–220 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's RIELLO 40 GSD line, 2 models covering roughly 29–220 kW.",
+"specs": {
+"Output GS 10": "29–106 kW",
+"Output GS 20": "58–220 kW",
+"Firing range": "29–220 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-riello-40-gsd.webp",
+"sub": "Gas burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AAGEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AAGEAWRF&action=download&id=11AAGEAWRF-c8cd88a2475fc02248041d81cc52dfdc",
+"kw": [
+29.0,
+220.0
+]
+},
+{
+"slug": "r-gulliver-rsd",
+"cat": "Burners",
+"name": "GULLIVER RSD",
+"line": "160–345 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's GULLIVER RSD line, 1 model covering roughly 160–345 kW.",
+"specs": {
+"Output RS 5": "160–345 kW",
+"Firing range": "160–345 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-gulliver-rsd.webp",
+"sub": "Gas burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11ACGEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACGEAWRF&action=download&id=11ACGEAWRF-c385d20c9835493cd262528ce4112442",
+"kw": [
+160.0,
+345.0
+]
+},
+{
+"slug": "r-rs",
+"cat": "Burners",
+"name": "RS",
+"line": "44–2,290 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's RS line, 2 models, part of a series Riello rates at 44–2,290 kW.",
+"specs": {
+"Output RS 34": "45–390 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "44–2,290 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50-60, 3/230-400/50-60"
+},
+"img": "a/cat/r-rs.webp",
+"sub": "Gas burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AIGHAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIGHAWRF&action=download&id=11AIGHAWRF-b7abd821493020a04b8c2622d7011f26",
+"kw": [
+44.0,
+2290.0
+]
+},
+{
+"slug": "r-rs-70-190",
+"cat": "Burners",
+"name": "RS 70÷190",
+"line": "44–2,290 kW · Two-stage",
+"maker": "Riello",
+"model": "RS",
+"summary": "Two-stage gas burner family in Riello's RS line, 2 models, part of a series Riello rates at 44–2,290 kW.",
+"specs": {
+"Output RS 190": "192–814 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "44–2,290 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "3/220/60, 3/380/60, 3/400/50"
+},
+"img": "a/cat/r-rs-70-190.webp",
+"sub": "Gas burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABGHAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGHAWRF&action=download&id=21ABGHAWRF-8a5a4943e8f83123dafc9c9dce972578",
+"kw": [
+44.0,
+2290.0
+]
+},
+{
+"slug": "r-rs-28-64-m",
+"cat": "Burners",
+"name": "RS 28÷64/M",
+"line": "45–2,650 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M line, 2 models, part of a series Riello rates at 45–2,650 kW.",
+"specs": {
+"Output RS 50": "80–550 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "45–2,650 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/220-380/60, 3/230-400/50"
+},
+"img": "a/cat/r-rs-28-64-m.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21AAGLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAGLAWRF&action=download&id=21AAGLAWRF-2d474bf9759260a0b01d54deb6d5c659",
+"kw": [
+45.0,
+2650.0
+]
+},
+{
+"slug": "r-rs-70-250-m",
+"cat": "Burners",
+"name": "RS 70÷250/M",
+"line": "45–2,650 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M line, 6 models, part of a series Riello rates at 45–2,650 kW.",
+"specs": {
+"Output RS 70": "80–630 kW",
+"Output RS 130": "150–850 kW",
+"Output RS 190": "150–930 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "45–2,650 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/220-380/60, 3/220/60, 3/230-380/60, 3/230-400/50"
+},
+"img": "a/cat/r-rs-70-250-m.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABGLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGLAWRF&action=download&id=21ABGLAWRF-84fb03528eea882506e9cab8bdf53b9b",
+"kw": [
+45.0,
+2650.0
+]
+},
+{
+"slug": "r-rs-310-610-m-mz",
+"cat": "Burners",
+"name": "RS 310÷610/M MZ",
+"line": "600–6,300 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M MZ",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M MZ line, 4 models covering roughly 600–6,300 kW.",
+"specs": {
+"Output RS 310": "600–3,900 kW",
+"Output RS 410": "800–4,900 kW",
+"Output RS 510": "802–5,250 kW",
+"Output RS 610": "820–6,300 kW",
+"Firing range": "600–6,300 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230/50, 3/400/50"
+},
+"img": "a/cat/r-rs-310-610-m-mz.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BCGLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGLAWRF&action=download&id=21BCGLAWRF-f9ba8be43b56b1b40ec7d0d9adec1df3",
+"kw": [
+600.0,
+6300.0
+]
+},
+{
+"slug": "r-rs-1000-1200-m-c01",
+"cat": "Burners",
+"name": "RS 1000÷1200/M C01",
+"line": "Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M C01",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M C01 line, 2 models.",
+"specs": {
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rs-1000-1200-m-c01.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BFGLAWRF",
+"pdf": "",
+"kw": null
+},
+{
+"slug": "r-gas-p-m",
+"cat": "Burners",
+"name": "GAS P/M",
+"line": "80–4,885 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's GAS P/M line, 6 models covering roughly 80–4,885 kW.",
+"specs": {
+"Output GAS 3": "80–350 kW",
+"Output GAS 4": "120–470 kW",
+"Output GAS 7": "400–1,760 kW",
+"Output GAS 8": "640–2,210 kW",
+"Output GAS 9": "870–3,488 kW",
+"Output GAS 10": "1,140–4,885 kW",
+"Firing range": "80–4,885 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "1/230/50, 3/220-380/60, 3/230-400/50, 3/380/60"
+},
+"img": "a/cat/r-gas-p-m.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BHGLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BHGLAWRF&action=download&id=21BHGLAWRF-1dd5b0306b54d3dc470a257410ef7380",
+"kw": [
+80.0,
+4885.0
+]
+},
+{
+"slug": "r-rs-34-44-m",
+"cat": "Burners",
+"name": "RS 34÷44/M",
+"line": "45–2,650 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RS/M",
+"summary": "Two-stage progressive/modulating gas burner family in Riello's RS/M line, 2 models, part of a series Riello rates at 45–2,650 kW.",
+"specs": {
+"Output RS 34": "45–390 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "45–2,650 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "1/230/50-60, 3/230-400/50-60"
+},
+"img": "a/cat/r-rs-34-44-m.webp",
+"sub": "Gas burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AIGLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIGLAWRF&action=download&id=11AIGLAWRF-5746ee57e60d3867a64905f9a53c2f86",
+"kw": [
+45.0,
+2650.0
+]
+},
+{
+"slug": "r-riello-40-gs-m",
+"cat": "Burners",
+"name": "RIELLO 40 GS/M",
+"line": "22–194 kW · Modulating",
+"maker": "Riello",
+"model": "",
+"summary": "Modulating gas burner family in Riello's RIELLO 40 GS/M line, 2 models covering roughly 22–194 kW.",
+"specs": {
+"Output GS 10": "22–105 kW",
+"Output GS 20": "43–194 kW",
+"Firing range": "22–194 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/220/60, 1/230/50"
+},
+"img": "a/cat/r-riello-40-gs-m.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AAGLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AAGLAWRF&action=download&id=11AAGLAWRF-10facb9879be4ff86a50654abcf63f01",
+"kw": [
+22.0,
+194.0
+]
+},
+{
+"slug": "r-rs-50-64-e",
+"cat": "Burners",
+"name": "RS 50÷64/E",
+"line": "44–850 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E",
+"summary": "Modulating gas burner family in Riello's RS/E line, 2 models, part of a series Riello rates at 44–850 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "44–850 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/230-400/50"
+},
+"img": "a/cat/r-rs-50-64-e.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21AAGOAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAGOAWRF&action=download&id=21AAGOAWRF-9a58986a9159e5ae319d1c035e4539ed",
+"kw": [
+44.0,
+850.0
+]
+},
+{
+"slug": "r-rs-70-250-e",
+"cat": "Burners",
+"name": "RS 70÷250/E",
+"line": "135–2,290 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E",
+"summary": "Modulating gas burner family in Riello's RS/E line, 5 models covering roughly 135–2,290 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 70": "150–850 kW",
+"Output RS 100": "135–814 kW",
+"Output RS 130": "150–1,163 kW",
+"Output RS 190": "160–1,512 kW",
+"Output RS 250": "470–2,290 kW",
+"Firing range": "135–2,290 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/380/60, 3/400/50",
+"Burner control": "Riello REC37"
+},
+"img": "a/cat/r-rs-70-250-e.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABGOAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGOAWRF&action=download&id=21ABGOAWRF-f3a98cd4ed39888e8ec8078e4b4f5b4e",
+"kw": [
+135.0,
+2290.0
+]
+},
+{
+"slug": "r-rs-70-250-ev",
+"cat": "Burners",
+"name": "RS 70÷250/EV",
+"line": "44–2,650 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV",
+"summary": "Modulating gas burner family in Riello's RS/EV line, 2 models, part of a series Riello rates at 44–2,650 kW. An inverter-driven fan trims electrical use at part load. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "44–2,650 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50",
+"Burner control": "Riello REC37"
+},
+"img": "a/cat/r-rs-70-250-ev.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABGQAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABGQAWRF&action=download&id=21ABGQAWRF-9cfa96726f36163223b21cdefd96ed42",
+"kw": [
+44.0,
+2650.0
+]
+},
+{
+"slug": "r-rs-310-610-e-mz",
+"cat": "Burners",
+"name": "RS 310÷610/E MZ",
+"line": "600–6,300 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E MZ",
+"summary": "Modulating gas burner family in Riello's RS/E MZ line, 4 models covering roughly 600–6,300 kW.",
+"specs": {
+"Output RS 310": "600–3,900 kW",
+"Output RS 410": "800–4,900 kW",
+"Output RS 510": "802–5,250 kW",
+"Output RS 610": "820–6,300 kW",
+"Firing range": "600–6,300 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rs-310-610-e-mz.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BCGOAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGOAWRF&action=download&id=21BCGOAWRF-730fbbd63d3c87ba6ed3fcbd433f6432",
+"kw": [
+600.0,
+6300.0
+]
+},
+{
+"slug": "r-rs-310-610-ev-mz",
+"cat": "Burners",
+"name": "RS 310÷610/EV MZ",
+"line": "600–6,300 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV MZ",
+"summary": "Modulating gas burner family in Riello's RS/EV MZ line, 4 models covering roughly 600–6,300 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Output RS 310": "600–3,900 kW",
+"Output RS 410": "800–4,900 kW",
+"Output RS 510": "802–5,250 kW",
+"Output RS 610": "820–6,300 kW",
+"Firing range": "600–6,300 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rs-310-610-ev-mz.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BCGQAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCGQAWRF&action=download&id=21BCGQAWRF-0ea76e007e678a87720cd7b59dc4970d",
+"kw": [
+600.0,
+6300.0
+]
+},
+{
+"slug": "r-rs-1000-1200-e-c01",
+"cat": "Burners",
+"name": "RS 1000÷1200/E C01",
+"line": "4,000–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E C01",
+"summary": "Modulating gas burner family in Riello's RS/E C01 line, 2 models, part of a series Riello rates at 4,000–19,500 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "4,000–19,500 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rs-1000-1200-e-c01.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BFGOAWRF",
+"pdf": "",
+"kw": [
+4000.0,
+19500.0
+]
+},
+{
+"slug": "r-rs-1000-1200-ev-c01",
+"cat": "Burners",
+"name": "RS 1000÷1200/EV C01",
+"line": "4,000–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV C01",
+"summary": "Modulating gas burner family in Riello's RS/EV C01 line, 2 models, part of a series Riello rates at 4,000–19,500 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "4,000–19,500 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rs-1000-1200-ev-c01.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BFGQAWRF",
+"pdf": "",
+"kw": [
+4000.0,
+19500.0
+]
+},
+{
+"slug": "r-rs-1300-2000-e-c01",
+"cat": "Burners",
+"name": "RS 1300÷2000/E C01",
+"line": "4,000–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E C01",
+"summary": "Modulating gas burner family in Riello's RS/E C01 line, 3 models, part of a series Riello rates at 4,000–19,500 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "4,000–19,500 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rs-1300-2000-e-c01.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BGGOAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BGGOAWRF&action=download&id=21BGGOAWRF-15c0af14b7cbdb427ca8639ca9f3aa7d",
+"kw": [
+4000.0,
+19500.0
+]
+},
+{
+"slug": "r-rs-1300-2000-ev-c01",
+"cat": "Burners",
+"name": "RS 1300÷2000/EV C01",
+"line": "4,000–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RS/EV C01",
+"summary": "Modulating gas burner family in Riello's RS/EV C01 line, 3 models, part of a series Riello rates at 4,000–19,500 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "4,000–19,500 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rs-1300-2000-ev-c01.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BGGQAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BGGQAWRF&action=download&id=21BGGQAWRF-d5c4ec5ba76a9ade43f66cd3f1b4394e",
+"kw": [
+4000.0,
+19500.0
+]
+},
+{
+"slug": "r-rs-34-44-e",
+"cat": "Burners",
+"name": "RS 34÷44/E",
+"line": "70–550 kW · Modulating",
+"maker": "Riello",
+"model": "RS/E",
+"summary": "Modulating gas burner family in Riello's RS/E line, 2 models covering roughly 70–550 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RS 34": "70–390 kW",
+"Output RS 44": "101–550 kW",
+"Firing range": "70–550 kW",
+"Fuel": "Gas",
+"Operation": "Modulating",
+"Electrical supply (burner)": "1/220-230/50-60, 3/220-400/50-60",
+"Burner control": "Riello REC37"
+},
+"img": "a/cat/r-rs-34-44-e.webp",
+"sub": "Gas burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AIGOAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIGOAWRF&action=download&id=11AIGOAWRF-cf89433d7f79c0111007673c74047167",
+"kw": [
+70.0,
+550.0
+]
+},
+{
+"slug": "r-gulliver-bgk",
+"cat": "Burners",
+"name": "GULLIVER BGK",
+"line": "17.8–73 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage light oil burner family in Riello's GULLIVER BGK line, 3 models covering roughly 17.8–73 kW.",
+"specs": {
+"Output BGK 1": "17.8–35.6 kW",
+"Output BGK 2": "32–59.3 kW",
+"Output BGK 3": "45–73 kW",
+"Firing range": "17.8–73 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-gulliver-bgk.webp",
+"sub": "Light oil burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11ACOABWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACOABWRF&action=download&id=11ACOABWRF-b21f9d658caf9219bd630f25a45ccfa5",
+"kw": [
+17.8,
+73.0
+]
+},
+{
+"slug": "r-rl-25-1-blu",
+"cat": "Burners",
+"name": "RL 25/1 BLU",
+"line": "115–260 kW · One-stage",
+"maker": "Riello",
+"model": "RL/1 BLU",
+"summary": "One-stage light oil burner family in Riello's RL/1 BLU line, 1 model covering roughly 115–260 kW.",
+"specs": {
+"Output RL 25": "115–260 kW",
+"Firing range": "115–260 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-rl-25-1-blu.webp",
+"sub": "Light oil burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AIOABWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIOABWRF&action=download&id=11AIOABWRF-8295a885169a288b6744aa5936e35147",
+"kw": [
+115.0,
+260.0
+]
+},
+{
+"slug": "r-gulliver-bgd",
+"cat": "Burners",
+"name": "GULLIVER BGD",
+"line": "53.8–149.5 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage light oil burner family in Riello's GULLIVER BGD line, 2 models covering roughly 53.8–149.5 kW.",
+"specs": {
+"Output BG 6.1": "53.8–104 kW",
+"Output BG 7.1": "77.7–149.5 kW",
+"Firing range": "53.8–149.5 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-gulliver-bgd.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11ACOEBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACOEBWRF&action=download&id=11ACOEBWRF-4d2499b15db96b192c14a2b7ec191203",
+"kw": [
+53.8,
+149.5
+]
+},
+{
+"slug": "r-rl-22-42-blu",
+"cat": "Burners",
+"name": "RL 22÷42 BLU",
+"line": "89–356 kW · Two-stage",
+"maker": "Riello",
+"model": "RL BLU",
+"summary": "Two-stage light oil burner family in Riello's RL BLU line, 3 models, part of a series Riello rates at 89–356 kW.",
+"specs": {
+"Output RL 22": "89–261 kW",
+"Output RL 42": "166–356 kW",
+"Firing range note": "Covers only the models whose output the English datasheet lists",
+"Firing range": "89–356 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50, 3/230-400/50"
+},
+"img": "a/cat/r-rl-22-42-blu.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21AAOEBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAOEBWRF&action=download&id=21AAOEBWRF-77d46192e8daa2aed553e02a9ec7bb35",
+"kw": [
+89.0,
+356.0
+]
+},
+{
+"slug": "r-rl-m-blu",
+"cat": "Burners",
+"name": "RL/M BLU",
+"line": "360–1,023 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage progressive/modulating light oil burner family in Riello's RL/M BLU line, 2 models, part of a series Riello rates at 360–1,023 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "360–1,023 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230-400/50"
+},
+"img": "a/cat/r-rl-m-blu.webp",
+"sub": "Light oil burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABOLBWRF",
+"pdf": "",
+"kw": [
+360.0,
+1023.0
+]
+},
+{
+"slug": "r-riello-40-g",
+"cat": "Burners",
+"name": "RIELLO 40 G",
+"line": "23.8–213 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage light oil burner family in Riello's RIELLO 40 G line, 7 models covering roughly 23.8–213 kW.",
+"specs": {
+"Output G 3": "23.8–35.5 kW",
+"Output G 5": "28–60 kW",
+"Output G 7": "29–69 kW",
+"Output G 10": "54–120 kW",
+"Output G 20": "95–213 kW",
+"Firing range": "23.8–213 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/220/50, 1/220/60, 1/230/50"
+},
+"img": "a/cat/r-riello-40-g.webp",
+"sub": "Light oil burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AAOAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AAOAAWRF&action=download&id=11AAOAAWRF-d7eeafe88609997e7e381caf2f55aeb4",
+"kw": [
+23.8,
+213.0
+]
+},
+{
+"slug": "r-gulliver-rg",
+"cat": "Burners",
+"name": "GULLIVER RG",
+"line": "16.6–309.5 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage light oil burner family in Riello's GULLIVER RG line, 10 models, part of a series Riello rates at 16.6–309.5 kW.",
+"specs": {
+"Output RG 0.1": "22.5–35.6 kW",
+"Output RG 1": "32–60 kW",
+"Output RG 2": "47–119 kW",
+"Output RG 3": "83–178 kW",
+"Output RG 4": "118.5–237 kW",
+"Output RG 5": "160–309.5 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "16.6–309.5 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-gulliver-rg.webp",
+"sub": "Light oil burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11ACOAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACOAAWRF&action=download&id=11ACOAAWRF-b432dc40adcf426fb7c07c87eb1c30b8",
+"kw": [
+16.6,
+309.5
+]
+},
+{
+"slug": "r-rl-34-1",
+"cat": "Burners",
+"name": "RL 34/1",
+"line": "107–398 kW · One-stage",
+"maker": "Riello",
+"model": "RL/1",
+"summary": "One-stage light oil burner family in Riello's RL/1 line, 1 model covering roughly 107–398 kW.",
+"specs": {
+"Output RL 34": "107–398 kW",
+"Firing range": "107–398 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50-60"
+},
+"img": "a/cat/r-rl-34-1.webp",
+"sub": "Light oil burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AIOAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIOAAWRF&action=download&id=11AIOAAWRF-578c2d6cfcc2601689bae557ef748855",
+"kw": [
+107.0,
+398.0
+]
+},
+{
+"slug": "r-press-gv",
+"cat": "Burners",
+"name": "PRESS GV",
+"line": "140–356 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage light oil burner family in Riello's PRESS GV line, 1 model, part of a series Riello rates at 140–356 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "140–356 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/220/60, 1/230/50"
+},
+"img": "a/cat/r-press-gv.webp",
+"sub": "Light oil burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIOAAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BIOAAWRF&action=download&id=21BIOAAWRF-3c2078245e44067592f491d9c3a6bb9e",
+"kw": [
+140.0,
+356.0
+]
+},
+{
+"slug": "r-rl-70-250",
+"cat": "Burners",
+"name": "RL 70÷250",
+"line": "255–2,443 kW · Two-stage",
+"maker": "Riello",
+"model": "RL",
+"summary": "Two-stage light oil burner family in Riello's RL line, 4 models covering roughly 255–2,443 kW.",
+"specs": {
+"Output RL 70": "255–830 kW",
+"Output RL 100": "356–1,186 kW",
+"Output RL 130": "486–1,540 kW",
+"Output RL 190": "759–2,443 kW",
+"Firing range": "255–2,443 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220/60, 3/220-380/60, 3/220/60, 3/230-400/50"
+},
+"img": "a/cat/r-rl-70-250.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABOEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABOEAWRF&action=download&id=21ABOEAWRF-66855e88fa5745be033b8e26ff33f7be",
+"kw": [
+255.0,
+2443.0
+]
+},
+{
+"slug": "r-rl-70-190",
+"cat": "Burners",
+"name": "RL 70÷190",
+"line": "Two-stage",
+"maker": "Riello",
+"model": "RL",
+"summary": "Two-stage light oil burner family in Riello's RL line, 1 model.",
+"specs": {
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220/60, 3/220-380/60"
+},
+"img": "a/cat/r-rl-70-190.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABOEANRF",
+"pdf": "",
+"kw": null
+},
+{
+"slug": "r-press-g",
+"cat": "Burners",
+"name": "PRESS G",
+"line": "130–1,660 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage light oil burner family in Riello's PRESS G line, 4 models covering roughly 130–1,660 kW.",
+"specs": {
+"Output P 1": "130–534 kW",
+"Output P 2": "214–712 kW",
+"Output P 3": "273–1,168 kW",
+"Output P 4": "415–1,660 kW",
+"Firing range": "130–1,660 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220/60, 1/230/50, 3/220-380/60, 3/230-400/50"
+},
+"img": "a/cat/r-press-g.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIOEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BIOEAWRF&action=download&id=21BIOEAWRF-950b6a2f5215c775c50fe285c873615a",
+"kw": [
+130.0,
+1660.0
+]
+},
+{
+"slug": "r-riello-40-gd",
+"cat": "Burners",
+"name": "RIELLO 40 GD",
+"line": "44–240 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage light oil burner family in Riello's RIELLO 40 GD line, 2 models covering roughly 44–240 kW.",
+"specs": {
+"Output G 10": "44–120 kW",
+"Output G 20": "71–240 kW",
+"Firing range": "44–240 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220/60, 1/230/50"
+},
+"img": "a/cat/r-riello-40-gd.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AAOEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AAOEAWRF&action=download&id=11AAOEAWRF-2e068e61a52993bdff192f3e04228a6a",
+"kw": [
+44.0,
+240.0
+]
+},
+{
+"slug": "r-gulliver-rgd",
+"cat": "Burners",
+"name": "GULLIVER RGD",
+"line": "14–296 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage light oil burner family in Riello's GULLIVER RGD line, 5 models, part of a series Riello rates at 14–296 kW.",
+"specs": {
+"Output RG 2": "42–118 kW",
+"Output RG 3": "65–178 kW",
+"Output RG 4": "106–237 kW",
+"Output RG 5": "95–296 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "14–296 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50"
+},
+"img": "a/cat/r-gulliver-rgd.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11ACOEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11ACOEAWRF&action=download&id=11ACOEAWRF-2cbbded1fb8b05daba81ac4de0b1acb4",
+"kw": [
+14.0,
+296.0
+]
+},
+{
+"slug": "r-rl-34-44",
+"cat": "Burners",
+"name": "RL 34÷44",
+"line": "97–485 kW · Two-stage",
+"maker": "Riello",
+"model": "RL",
+"summary": "Two-stage light oil burner family in Riello's RL line, 2 models covering roughly 97–485 kW.",
+"specs": {
+"Output RL 34": "97–395 kW",
+"Output RL 44": "155–485 kW",
+"Firing range": "97–485 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220-230/50-60, 3/220-400/50-60"
+},
+"img": "a/cat/r-rl-34-44.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=11AIOEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=11AIOEAWRF&action=download&id=11AIOEAWRF-9b2ad36bf5c5117847b30e63bc1d4acb",
+"kw": [
+97.0,
+485.0
+]
+},
+{
+"slug": "r-rl-28-50",
+"cat": "Burners",
+"name": "RL 28÷50",
+"line": "148–830 kW · Two-stage",
+"maker": "Riello",
+"model": "RL",
+"summary": "Two-stage light oil burner family in Riello's RL line, 2 models covering roughly 148–830 kW.",
+"specs": {
+"Output RL 50": "148–593 kW",
+"Output RL 64": "206–830 kW",
+"Firing range": "148–830 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220/60, 3/230-400/50"
+},
+"img": "a/cat/r-rl-28-50.webp",
+"sub": "Light oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21AAOEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAOEAWRF&action=download&id=21AAOEAWRF-b108490d0e208cb69ad5973dacac5180",
+"kw": [
+148.0,
+830.0
+]
+},
+{
+"slug": "r-rl-28-50-m",
+"cat": "Burners",
+"name": "RL 28÷50/M",
+"line": "90–593 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RL/M",
+"summary": "Two-stage progressive/modulating light oil burner family in Riello's RL/M line, 3 models covering roughly 90–593 kW.",
+"specs": {
+"Output RL 28": "90–332 kW",
+"Output RL 38": "101–450 kW",
+"Output RL 50": "130–593 kW",
+"Firing range": "90–593 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "1/220-230/60, 1/230/50, 3/230-400/50"
+},
+"img": "a/cat/r-rl-28-50-m.webp",
+"sub": "Light oil burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21AAOLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AAOLAWRF&action=download&id=21AAOLAWRF-4d89590b5029446656af98d3f9bdc255",
+"kw": [
+90.0,
+593.0
+]
+},
+{
+"slug": "r-rl-70-190-m",
+"cat": "Burners",
+"name": "RL 70÷190/M",
+"line": "261–2,431 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RL/M",
+"summary": "Two-stage progressive/modulating light oil burner family in Riello's RL/M line, 4 models covering roughly 261–2,431 kW.",
+"specs": {
+"Output RL 70": "261–1,043 kW",
+"Output RL 100": "332–1,482 kW",
+"Output RL 130": "498–1,779 kW",
+"Output RL 190": "534–2,431 kW",
+"Firing range": "261–2,431 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50, 3/460/60"
+},
+"img": "a/cat/r-rl-70-190-m.webp",
+"sub": "Light oil burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABOLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABOLAWRF&action=download&id=21ABOLAWRF-e23a998bc37596ba40fc28e63968cbea",
+"kw": [
+261.0,
+2431.0
+]
+},
+{
+"slug": "r-press-p-g",
+"cat": "Burners",
+"name": "PRESS P/G",
+"line": "890–5,340 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage progressive/modulating light oil burner family in Riello's PRESS P/G line, 2 models covering roughly 890–5,340 kW.",
+"specs": {
+"Output P 300": "890–3,560 kW",
+"Output P 450": "1,190–5,340 kW",
+"Firing range": "890–5,340 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-press-p-g.webp",
+"sub": "Light oil burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIOLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BIOLAWRF&action=download&id=21BIOLAWRF-9e3912aadc2c08313478b44d9fd3d7bf",
+"kw": [
+890.0,
+5340.0
+]
+},
+{
+"slug": "r-press-n",
+"cat": "Burners",
+"name": "PRESS N",
+"line": "171–1,140 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage heavy oil burner family in Riello's PRESS N line, part of a series Riello rates at 171–1,140 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "171–1,140 kW",
+"Fuel": "Heavy oil",
+"Operation": "Two-stage"
+},
+"img": "a/cat/r-press-n.webp",
+"sub": "Heavy oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIHEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BIHEAWRF&action=download&id=21BIHEAWRF-50efc809f1c12e51e51e06715e64f910",
+"kw": [
+171.0,
+1140.0
+]
+},
+{
+"slug": "r-press-n-eco",
+"cat": "Burners",
+"name": "PRESS N/ECO",
+"line": "171–1,140 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage heavy oil burner family in Riello's PRESS N/ECO line, part of a series Riello rates at 171–1,140 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "171–1,140 kW",
+"Fuel": "Heavy oil",
+"Operation": "Two-stage"
+},
+"img": "a/cat/r-press-n-eco.webp",
+"sub": "Heavy oil burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIHFAWRF",
+"pdf": "",
+"kw": [
+171.0,
+1140.0
+]
+},
+{
+"slug": "r-press-t-n",
+"cat": "Burners",
+"name": "PRESS T/N",
+"line": "800–5,130 kW · Three-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Three-stage heavy oil burner family in Riello's PRESS T/N line, part of a series Riello rates at 800–5,130 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "800–5,130 kW",
+"Fuel": "Heavy oil",
+"Operation": "Three-stage"
+},
+"img": "a/cat/r-press-t-n.webp",
+"sub": "Heavy oil burners",
+"op": "Three-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIHIAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BIHIAWRF&action=download&id=21BIHIAWRF-71edc0e024c91069c4e4b21271f10725",
+"kw": [
+800.0,
+5130.0
+]
+},
+{
+"slug": "r-press-t-g",
+"cat": "Burners",
+"name": "PRESS T/G",
+"line": "380–5,340 kW · Three-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Three-stage heavy oil burner family in Riello's PRESS T/G line, 4 models covering roughly 380–5,340 kW.",
+"specs": {
+"Output P 140": "380–1,660 kW",
+"Output P 200": "557–2,372 kW",
+"Output P 300": "712–3,560 kW",
+"Output P 450": "890–5,340 kW",
+"Firing range": "380–5,340 kW",
+"Fuel": "Heavy oil",
+"Operation": "Three-stage",
+"Electrical supply (burner)": "3/220-380/60, 3/230-400/50, 3/230/50, 3/380/60"
+},
+"img": "a/cat/r-press-t-g.webp",
+"sub": "Heavy oil burners",
+"op": "Three-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIOIAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BIOIAWRF&action=download&id=21BIOIAWRF-d5e81af3c8210e1cbd442af16678a309",
+"kw": [
+380.0,
+5340.0
+]
+},
+{
+"slug": "r-press-p-n",
+"cat": "Burners",
+"name": "PRESS P/N",
+"line": "400–3,420 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage progressive/modulating heavy oil burner family in Riello's PRESS P/N line, 3 models covering roughly 400–3,420 kW.",
+"specs": {
+"Output P 140": "400–1,600 kW",
+"Output P 200": "570–2,280 kW",
+"Output P 300": "683–3,420 kW",
+"Firing range": "400–3,420 kW",
+"Fuel": "Heavy oil",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50"
+},
+"img": "a/cat/r-press-p-n.webp",
+"sub": "Heavy oil burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BIHLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BIHLAWRF&action=download&id=21BIHLAWRF-8ca18fec73161c55acec965dd924af66",
+"kw": [
+400.0,
+3420.0
+]
+},
+{
+"slug": "r-rls-68-200-e-mx",
+"cat": "Burners",
+"name": "RLS 68÷200/E MX",
+"line": "195–2,322 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/E MX",
+"summary": "Modulating dual fuel burner family in Riello's RLS/E MX line, 4 models covering roughly 195–2,322 kW. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RLS 68": "195–871 kW",
+"Output RLS 120": "290–1,224 kW",
+"Output RLS 160": "421–1,845 kW",
+"Output RLS 200": "401–2,322 kW",
+"Firing range": "195–2,322 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50",
+"Burner control": "Siemens LMV",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rls-68-200-e-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21ABDOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABDOBWRF&action=download&id=21ABDOBWRF-4ce9fbb211eeefec5e166877b8c994d5",
+"kw": [
+195.0,
+2322.0
+]
+},
+{
+"slug": "r-rls-68-200-ev-mx",
+"cat": "Burners",
+"name": "RLS 68÷200/EV MX",
+"line": "195–2,322 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/EV MX",
+"summary": "Modulating dual fuel burner family in Riello's RLS/EV MX line, 4 models covering roughly 195–2,322 kW. An inverter-driven fan trims electrical use at part load. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Output RLS 68": "195–871 kW",
+"Output RLS 120": "290–1,224 kW",
+"Output RLS 160": "421–1,845 kW",
+"Output RLS 200": "401–2,322 kW",
+"Firing range": "195–2,322 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Burner control": "Siemens LMV",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rls-68-200-ev-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21ABDQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABDQBWRF&action=download&id=21ABDQBWRF-a35206bdfc67ee75be5422e6662bd9e8",
+"kw": [
+195.0,
+2322.0
+]
+},
+{
+"slug": "r-rls-310-610-e-mx",
+"cat": "Burners",
+"name": "RLS 310÷610/E MX",
+"line": "600–6,155 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/E MX",
+"summary": "Modulating dual fuel burner family in Riello's RLS/E MX line, 8 models covering roughly 600–6,155 kW.",
+"specs": {
+"Output RLS 310": "600–3,600 kW",
+"Output RLS 410": "640–4,200 kW",
+"Output RLS 510": "680–5,170 kW",
+"Output RLS 610": "1,000–6,155 kW",
+"Firing range": "600–6,155 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"O2 trim": "Versions with O2 control available",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rls-310-610-e-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCDOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCDOBWRF&action=download&id=21BCDOBWRF-0c4276932973c6622d58fe1f0ca71bca",
+"kw": [
+600.0,
+6155.0
+]
+},
+{
+"slug": "r-rls-310-610-ev-mx",
+"cat": "Burners",
+"name": "RLS 310÷610/EV MX",
+"line": "350–2,322 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/EV MX",
+"summary": "Modulating dual fuel burner family in Riello's RLS/EV MX line, 4 models, part of a series Riello rates at 350–2,322 kW. An inverter-driven fan trims electrical use at part load. A digital burner manager drives separate air and fuel servomotors.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "350–2,322 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Burner control": "Siemens LMV",
+"O2 trim": "Versions with O2 control available",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rls-310-610-ev-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BCDQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCDQBWRF&action=download&id=21BCDQBWRF-8959db596aaef5a6f7237a2e7fc8444d",
+"kw": [
+350.0,
+2322.0
+]
+},
+{
+"slug": "r-rls-1000-1200-e-mx",
+"cat": "Burners",
+"name": "RLS 1000÷1200/E MX",
+"line": "1,200–11,500 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/E MX",
+"summary": "Modulating dual fuel burner family in Riello's RLS/E MX line, 2 models covering roughly 1,200–11,500 kW.",
+"specs": {
+"Output RLS 1000": "1,200–10,600 kW",
+"Output RLS 1200": "1,500–11,500 kW",
+"Firing range": "1,200–11,500 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rls-1000-1200-e-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BFDOBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BFDOBWRF&action=download&id=21BFDOBWRF-e2dce4085cbc38e1e13b015c481931a7",
+"kw": [
+1200.0,
+11500.0
+]
+},
+{
+"slug": "r-rls-1000-1200-ev-mx",
+"cat": "Burners",
+"name": "RLS 1000÷1200/EV MX",
+"line": "1,200–11,500 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/EV MX",
+"summary": "Modulating dual fuel burner family in Riello's RLS/EV MX line, 2 models covering roughly 1,200–11,500 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Output RLS 1000": "1,200–10,600 kW",
+"Output RLS 1200": "1,500–11,500 kW",
+"Firing range": "1,200–11,500 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50",
+"Emissions": "Low NOx"
+},
+"img": "a/cat/r-rls-1000-1200-ev-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Low NOx",
+"page": "https://www.riello.com/international/products/burners?range=21BFDQBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BFDQBWRF&action=download&id=21BFDQBWRF-9e2fd4bb487661c5fb1f997f69cdc616",
+"kw": [
+1200.0,
+11500.0
+]
+},
+{
+"slug": "r-rls-28-50",
+"cat": "Burners",
+"name": "RLS 28÷50",
+"line": "100–581 kW · Two-stage",
+"maker": "Riello",
+"model": "RLS",
+"summary": "Two-stage dual fuel burner family in Riello's RLS line, 3 models covering roughly 100–581 kW.",
+"specs": {
+"Output RLS 28": "100–325 kW",
+"Output RLS 38": "116–442 kW",
+"Output RLS 50": "145–581 kW",
+"Firing range": "100–581 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220/60, 1/230/50, 3/220-380/60, 3/230-400/50"
+},
+"img": "a/cat/r-rls-28-50.webp",
+"sub": "Dual fuel burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21AADEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21AADEAWRF&action=download&id=21AADEAWRF-0e514cce3139457f99ec4f6a220f475a",
+"kw": [
+100.0,
+581.0
+]
+},
+{
+"slug": "r-rls-70-130",
+"cat": "Burners",
+"name": "RLS 70÷130",
+"line": "232–1,395 kW · Two-stage",
+"maker": "Riello",
+"model": "RLS",
+"summary": "Two-stage dual fuel burner family in Riello's RLS line, 3 models covering roughly 232–1,395 kW.",
+"specs": {
+"Output RLS 70": "232–814 kW",
+"Output RLS 100": "349–1,163 kW",
+"Output RLS 130": "465–1,395 kW",
+"Firing range": "232–1,395 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "3/220/60, 3/230-400/50"
+},
+"img": "a/cat/r-rls-70-130.webp",
+"sub": "Dual fuel burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABDEAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABDEAWRF&action=download&id=21ABDEAWRF-8fde2180a9a0148c06d66ae10ec7bd36",
+"kw": [
+232.0,
+1395.0
+]
+},
+{
+"slug": "r-rls-68-160-m-mx",
+"cat": "Burners",
+"name": "RLS 68÷160/M MX",
+"line": "200–1,840 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RLS/M MX",
+"summary": "Two-stage progressive/modulating dual fuel burner family in Riello's RLS/M MX line, 3 models covering roughly 200–1,840 kW.",
+"specs": {
+"Output RLS 68": "200–860 kW",
+"Output RLS 120": "300–1,200 kW",
+"Output RLS 160": "300–1,840 kW",
+"Firing range": "200–1,840 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50"
+},
+"img": "a/cat/r-rls-68-160-m-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABDLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABDLBWRF&action=download&id=21ABDLBWRF-5754e21de045d4f6d470d72ffa1a025e",
+"kw": [
+200.0,
+1840.0
+]
+},
+{
+"slug": "r-rls-310-610-m-mx",
+"cat": "Burners",
+"name": "RLS 310÷610/M MX",
+"line": "600–6,155 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RLS/M MX",
+"summary": "Two-stage progressive/modulating dual fuel burner family in Riello's RLS/M MX line, 4 models covering roughly 600–6,155 kW.",
+"specs": {
+"Output RLS 310": "600–3,600 kW",
+"Output RLS 410": "640–4,200 kW",
+"Output RLS 510": "680–5,170 kW",
+"Output RLS 610": "1,000–6,155 kW",
+"Firing range": "600–6,155 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rls-310-610-m-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BCDLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BCDLBWRF&action=download&id=21BCDLBWRF-f3ed4642bd350c5507673b18d4fc0c37",
+"kw": [
+600.0,
+6155.0
+]
+},
+{
+"slug": "r-rls-1000-1200-m-mx",
+"cat": "Burners",
+"name": "RLS 1000÷1200/M MX",
+"line": "1,200–10,600 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RLS/M MX",
+"summary": "Two-stage progressive/modulating dual fuel burner family in Riello's RLS/M MX line, 1 model covering roughly 1,200–10,600 kW.",
+"specs": {
+"Output RLS 1000": "1,200–10,600 kW",
+"Firing range": "1,200–10,600 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/400/50",
+"NOx": "< 80 mg/kWh"
+},
+"img": "a/cat/r-rls-1000-1200-m-mx.webp",
+"sub": "Dual fuel burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BFDLBWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BFDLBWRF&action=download&id=21BFDLBWRF-73a39fd2d51b14b1f9d5fde1bc50531d",
+"kw": [
+1200.0,
+10600.0
+]
+},
+{
+"slug": "r-enne-emme",
+"cat": "Burners",
+"name": "ENNE/EMME",
+"line": "407–3,488 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage progressive/modulating dual fuel burner family in Riello's ENNE/EMME line, 3 models covering roughly 407–3,488 kW.",
+"specs": {
+"Output EMME 1400": "407–1,628 kW",
+"Output EMME 2000": "581–2,325 kW",
+"Output EMME 3000": "872–3,488 kW",
+"Firing range": "407–3,488 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50"
+},
+"img": "a/cat/r-enne-emme.webp",
+"sub": "Dual fuel burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BJBLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BJBLAWRF&action=download&id=21BJBLAWRF-a3b982d7e54721607dbfdc05203152f0",
+"kw": [
+407.0,
+3488.0
+]
+},
+{
+"slug": "r-gi-emme-1400-4500",
+"cat": "Burners",
+"name": "GI/EMME 1400÷4500",
+"line": "581–4,650 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "GI/EMME",
+"summary": "Two-stage progressive/modulating dual fuel burner family in Riello's GI/EMME line, 3 models covering roughly 581–4,650 kW.",
+"specs": {
+"Output EMME 2000": "581–2,325 kW",
+"Output EMME 3000": "872–3,488 kW",
+"Output EMME 4500": "1,163–4,650 kW",
+"Firing range": "581–4,650 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/230-400/50, 3/400/50"
+},
+"img": "a/cat/r-gi-emme-1400-4500.webp",
+"sub": "Dual fuel burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BJDLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BJDLAWRF&action=download&id=21BJDLAWRF-078cdfb78ccbc9f9d032c25e8e3cd5a1",
+"kw": [
+581.0,
+4650.0
+]
+},
+{
+"slug": "r-rls-190-250-m",
+"cat": "Burners",
+"name": "RLS 190÷250/M",
+"line": "550–2,460 kW · Progressive / modulating",
+"maker": "Riello",
+"model": "RLS/M",
+"summary": "Two-stage progressive/modulating dual fuel burner family in Riello's RLS/M line, 2 models covering roughly 550–2,460 kW.",
+"specs": {
+"Output RLS 190": "550–2,150 kW",
+"Output RLS 250": "550–2,460 kW",
+"Firing range": "550–2,460 kW",
+"Fuel": "Dual fuel",
+"Operation": "Two-stage progressive/modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rls-190-250-m.webp",
+"sub": "Dual fuel burners",
+"op": "Progressive / modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21ABDLAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21ABDLAWRF&action=download&id=21ABDLAWRF-7dd6377b7d5887b4cce83d9bfdd5ed09",
+"kw": [
+550.0,
+2460.0
+]
+},
+{
+"slug": "r-rls-1300-2000-e-c11",
+"cat": "Burners",
+"name": "RLS 1300÷2000/E C11",
+"line": "7,500–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/E C11",
+"summary": "Modulating dual fuel burner family in Riello's RLS/E C11 line, 3 models, part of a series Riello rates at 7,500–19,500 kW.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "7,500–19,500 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rls-1300-2000-e-c11.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BGDOAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BGDOAWRF&action=download&id=21BGDOAWRF-a3abf83a4b640fcb0ac061e3c6c30409",
+"kw": [
+7500.0,
+19500.0
+]
+},
+{
+"slug": "r-rls-1300-2000-ev-c11",
+"cat": "Burners",
+"name": "RLS 1300÷2000/EV C11",
+"line": "7,500–19,500 kW · Modulating",
+"maker": "Riello",
+"model": "RLS/EV C11",
+"summary": "Modulating dual fuel burner family in Riello's RLS/EV C11 line, 3 models, part of a series Riello rates at 7,500–19,500 kW. An inverter-driven fan trims electrical use at part load.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "7,500–19,500 kW",
+"Fuel": "Dual fuel",
+"Operation": "Modulating",
+"Electrical supply (burner)": "3/400/50"
+},
+"img": "a/cat/r-rls-1300-2000-ev-c11.webp",
+"sub": "Dual fuel burners",
+"op": "Modulating",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/burners?range=21BGDQAWRF",
+"pdf": "https://www.riello.com/international/products/burners?range=21BGDQAWRF&action=download&id=21BGDQAWRF-4cc4e5c49ec9983a03231cb277ec8cbd",
+"kw": [
+7500.0,
+19500.0
+]
+},
+{
+"slug": "r-riello-40-fs",
+"cat": "Burners",
+"name": "RIELLO 40 FS",
+"line": "11–220 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage gas burner family in Riello's RIELLO 40 FS line, 8 models, part of a series Riello rates at 11–220 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Firing range note": "Range Riello states for the whole series on this page",
+"Firing range": "11–220 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/230/50",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-riello-40-fs.webp",
+"sub": "Process burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11AAGBAWRF",
+"pdf": "",
+"kw": [
+11.0,
+220.0
+]
+},
+{
+"slug": "r-riello-40-fsd",
+"cat": "Burners",
+"name": "RIELLO 40 FSD",
+"line": "12–220 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's RIELLO 40 FSD line, 2 models covering roughly 12–220 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Output FS 5": "12–58 kW",
+"Output FS 20": "58–220 kW",
+"Firing range": "12–220 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/230/50",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-riello-40-fs.webp",
+"sub": "Process burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11AAGGAWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11AAGGAWRF&action=download&id=11AAGGAWRF-72b3dabd22d11af84a53bbaf6d06f4b4",
+"kw": [
+12.0,
+220.0
+]
+},
+{
+"slug": "r-gulliver-rsf",
+"cat": "Burners",
+"name": "GULLIVER RSF",
+"line": "160–330 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage gas burner family in Riello's GULLIVER RSF line, 1 model covering roughly 160–330 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Output RS 5": "160–330 kW",
+"Firing range": "160–330 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-gulliver-rsf.webp",
+"sub": "Process burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11ACGBAWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11ACGBAWRF&action=download&id=11ACGBAWRF-7b4ce7209e073128cd5df94596def9e6",
+"kw": [
+160.0,
+330.0
+]
+},
+{
+"slug": "r-gulliver-bsf",
+"cat": "Burners",
+"name": "GULLIVER BSF",
+"line": "16–246 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage gas burner family in Riello's GULLIVER BSF line, 4 models, part of a series Riello rates at 16–246 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Output BS 1": "16–52 kW",
+"Output BS 3": "35–91 kW",
+"Firing range note": "Range Riello states for the whole series on this page; per-model outputs listed where the English datasheet gives them",
+"Firing range": "16–246 kW",
+"Fuel": "Gas",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-gulliver-bsf.webp",
+"sub": "Process burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11ACGBBWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11ACGBBWRF&action=download&id=11ACGBBWRF-5e4cadfd09af5424790fb482bec6d46b",
+"kw": [
+16.0,
+246.0
+]
+},
+{
+"slug": "r-gulliver-rsdf",
+"cat": "Burners",
+"name": "GULLIVER RSDF",
+"line": "Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's GULLIVER RSDF line, 1 model. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-gulliver-rsdf.webp",
+"sub": "Process burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11ACGGAWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11ACGGAWRF&action=download&id=11ACGGAWRF-77a156dc4682e3780d1063d4573b5978",
+"kw": null
+},
+{
+"slug": "r-gulliver-bsdf",
+"cat": "Burners",
+"name": "GULLIVER BSDF",
+"line": "65–246 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage gas burner family in Riello's GULLIVER BSDF line, 2 models covering roughly 65–246 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Output BS 3": "65–189 kW",
+"Output BS 4": "110–246 kW",
+"Firing range": "65–246 kW",
+"Fuel": "Gas",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-gulliver-bsf.webp",
+"sub": "Process burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11ACGGBWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11ACGGBWRF&action=download&id=11ACGGBWRF-96ee523bd09296b8ae193f813369dd01",
+"kw": [
+65.0,
+246.0
+]
+},
+{
+"slug": "r-riello-40-f",
+"cat": "Burners",
+"name": "RIELLO 40 F",
+"line": "30–202 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage light oil burner family in Riello's RIELLO 40 F line, 3 models covering roughly 30–202 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Output F 5": "30–60 kW",
+"Output F 10": "54–107 kW",
+"Output F 20": "95–202 kW",
+"Firing range": "30–202 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/220/60, 1/230/50",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-riello-40-f.webp",
+"sub": "Process burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11AAOBAWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11AAOBAWRF&action=download&id=11AAOBAWRF-5da8927650c83a8ab5d6d77681cf0417",
+"kw": [
+30.0,
+202.0
+]
+},
+{
+"slug": "r-gulliver-rgf",
+"cat": "Burners",
+"name": "GULLIVER RGF",
+"line": "32–237 kW · One-stage",
+"maker": "Riello",
+"model": "",
+"summary": "One-stage light oil burner family in Riello's GULLIVER RGF line, 4 models covering roughly 32–237 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Output RG 1": "32–60 kW",
+"Output RG 2": "47–119 kW",
+"Output RG 3": "83–178 kW",
+"Output RG 4": "118.5–237 kW",
+"Firing range": "32–237 kW",
+"Fuel": "Light oil",
+"Operation": "One-stage",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-gulliver-rgf.webp",
+"sub": "Process burners",
+"op": "One-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11ACOBAWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11ACOBAWRF&action=download&id=11ACOBAWRF-c2a91d17170454acc22b2e57e0997744",
+"kw": [
+32.0,
+237.0
+]
+},
+{
+"slug": "r-gulliver-rgdf",
+"cat": "Burners",
+"name": "GULLIVER RGDF",
+"line": "95–296 kW · Two-stage",
+"maker": "Riello",
+"model": "",
+"summary": "Two-stage light oil burner family in Riello's GULLIVER RGDF line, 1 model covering roughly 95–296 kW. Built for process heat such as ovens and dryers rather than boilers.",
+"specs": {
+"Output RG 5": "95–296 kW",
+"Firing range": "95–296 kW",
+"Fuel": "Light oil",
+"Operation": "Two-stage",
+"Electrical supply (burner)": "1/220-230/50-60",
+"Application": "Process heat (ovens, dryers)"
+},
+"img": "a/cat/r-gulliver-rgf.webp",
+"sub": "Process burners",
+"op": "Two-stage",
+"nox": "Standard",
+"page": "https://www.riello.com/international/products/process-burners?range=11ACOGAWRF",
+"pdf": "https://www.riello.com/international/products/process-burners?range=11ACOGAWRF&action=download&id=11ACOGAWRF-be2bca9fcc0960f58c7067814756e316",
+"kw": [
+95.0,
+296.0
+]
 }
 ]
