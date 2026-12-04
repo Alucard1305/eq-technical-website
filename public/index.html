@@ -94,6 +94,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stage::before{content:"";position:absolute;left:10%;right:10%;bottom:2%;height:10%;border-radius:50%;background:#000;box-shadow:0 0 60px 30px rgba(255,255,255,.04)}
 .sweep{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.5;-webkit-mask:url(a/b-3pass.webp) center/contain no-repeat;mask:url(a/b-3pass.webp) center/contain no-repeat;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%) 0 0/250% 100% no-repeat;animation:sweep 6s 2s ease-in-out infinite}
 .buy{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin-top:clamp(16px,3vw,32px);opacity:0;animation:up 1s .9s var(--ease) forwards}
+canvas.b3d{position:absolute;left:-8%;right:-8%;top:-12%;bottom:-2%;width:116%!important;height:114%!important;opacity:0;transition:opacity 1.2s var(--ease);cursor:grab;touch-action:pan-y}
+canvas.b3d.grab{cursor:grabbing}
+.stage.has3d canvas.b3d{opacity:1}
+.stage.has3d::before{display:none}
+.stage.has3d img,.stage.has3d .sweep{opacity:0!important;animation:none;transition:opacity .8s}
+.stage .hint{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);font-size:12px;letter-spacing:-.12px;color:var(--ash);opacity:0;transition:opacity 1s 2.4s;pointer-events:none;white-space:nowrap}
+.stage.has3d .hint{opacity:1}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes lights{to{opacity:1;transform:scale(1);filter:brightness(1)}}
 @keyframes sweep{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
@@ -253,6 +260,8 @@ input[type=range]:focus-visible{outline:2px solid var(--blue);outline-offset:4px
 .quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 form .full{grid-column:1/-1}
+.ts{border-radius:14px;overflow:hidden;max-width:420px}.ts:empty{display:none}
+.hero .h-display,.hero .name{position:relative;z-index:2}
 .fld input,.fld select,.fld textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--slate);border-radius:var(--r-input);padding:14px 24px;font-size:17px;letter-spacing:-.374px;color:var(--porcelain)}
 .fld textarea{border-radius:var(--r-card);min-height:120px;resize:vertical}
 .fld input:focus,.fld select:focus,.fld textarea:focus{outline:1px solid var(--blue);outline-offset:1px}
@@ -352,6 +361,7 @@ footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16
   <div class="stage" id="stage">
     <img src="a/b-3pass.webp" alt="Industrial three-pass steam boiler with burner, control panel and access platform" width="1100" height="750">
     <div class="sweep"></div>
+    <span class="hint">Drag to turn the boiler</span>
   </div>
   <div class="buy">
     <span class="capsule">1,020 to 6,826 kW · 12 to 15 bar · Riello burners</span>
@@ -567,7 +577,7 @@ footer .legal{padding-top:20px;display:flex;justify-content:space-between;gap:16
       <div class="fld"><label for="qMail">Email</label><input id="qMail" name="email" type="email" autocomplete="email"></div>
       <div class="fld full"><label for="qModel">Product</label><div class="sel"><select id="qModel" name="product"></select></div></div>
       <div class="fld full"><label for="qMsg">Demand and site details</label><textarea id="qMsg" name="message" placeholder="For example: 2 t/h steam at 10 bar for a laundry, diesel, rooftop plant room"></textarea></div>
-      <div class="full cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="dark"></div>
+      <div class="full ts cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="dark" data-size="flexible" data-appearance="interaction-only"></div>
       <div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn btn-blue" type="submit" id="qBtn">Request a quote</button><span class="small" id="qErr"></span></div>
       <div class="ok" id="qOk" hidden></div>
     </form>
@@ -630,6 +640,7 @@ const sc=$('#scrolly'),scImg=sc.querySelector('img'),calls=$$('.call');
 let ticking=false;
 const onScroll=()=>{ticking=false;
   const y=scrollY;
+  if(y<innerHeight*1.2&&window.B3D)B3D.setScroll(Math.min(1,y/innerHeight));
   if(!RM&&y<innerHeight*1.2){const k=Math.min(1,y/innerHeight);stageImg.style.transform=`translateY(${k*60}px) scale(${1-k*.08})`;heroH.style.opacity=String(1-k*1.2)}
   const r=sc.getBoundingClientRect(),span=r.height-innerHeight;
   if(span>0){const p=Math.max(0,Math.min(1,-r.top/span));if(!RM)scImg.style.setProperty('--s',(.78+p*.3).toFixed(3));calls.forEach((c,i)=>c.classList.toggle('on',RM||p>.12+i*.16))}
@@ -720,6 +731,8 @@ qf.addEventListener('submit',async e=>{e.preventDefault();
   const n=$('#qName').value.trim(),em=$('#qMail').value.trim(),ph=$('#qPhone').value.trim();
   if(!n||!em||!ph){$('#qErr').textContent='Add your name, email and phone number.';return}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){$('#qErr').textContent='Check the email address.';return}
+  const tok=()=>(qf.querySelector('[name="cf-turnstile-response"]')||{}).value;
+  for(let i=0;i<40&&window.turnstile&&!tok();i++)await new Promise(r=>setTimeout(r,150));
   const m=byId[$('#qModel').value];const fd=new FormData(qf);fd.set('product',m?m.name:$('#qModel').selectedOptions[0].textContent);
   const btn=$('#qBtn');btn.disabled=true;btn.textContent='Sending…';$('#qErr').textContent='';
   let res=null;try{res=await fetch('/api/enquiry',{method:'POST',body:fd}).then(r=>r.json())}catch(_){}
@@ -737,6 +750,12 @@ $$('#mnav a').forEach(a=>a.onclick=()=>{$('#mnav').hidden=true});
 
 watch();onScroll();
 }
+</script>
+<script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>
+<script type="module">
+import {mountBoiler} from './js/boiler3d.js';
+const st=document.getElementById('stage');
+try{const b=mountBoiler(st);if(b){st.prepend(b.canvas);window.B3D=b;setTimeout(()=>st.classList.add('has3d'),300)}}catch(e){console.warn('3D boiler unavailable',e)}
 </script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
