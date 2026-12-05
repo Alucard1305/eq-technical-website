@@ -1,0 +1,511 @@
+[
+ {
+  "slug": "coterm-gtf",
+  "name": "GTF",
+  "model": "GTF",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "Gas water heater with a sealed combustion chamber and fan-assisted atmospheric burner, for natural gas or LPG. Glass ceramic lined tank and over 90 % efficiency.",
+  "specs": {
+   "Draught": "Forced draught, sealed chamber",
+   "Ignition": "Electronic, flame ionisation",
+   "Capacity": "300–500 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Gas category": "II2H3+",
+   "Flue types": "C13, C23, C53 (EN 483)",
+   "Efficiency": "> 90 %"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/gtf-220-300-400-500-800-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/GTF-GTF-P.png"
+ },
+ {
+  "slug": "coterm-gtf-sol",
+  "name": "GTF Sol",
+  "model": "GTF Sol",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "Sealed-chamber, fan-assisted gas water heater like the GTF, with an added coil for solar or other heat sources. Glass ceramic lined tank.",
+  "specs": {
+   "Draught": "Forced draught, sealed chamber",
+   "Ignition": "Electronic, flame ionisation",
+   "Capacity": "300–500 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Gas category": "II2H3+",
+   "Flue types": "C13, C23, C53 (EN 483)",
+   "Efficiency": "> 90 %"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/gtf-sol-220-300-400-500-800-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/GTF-sol.png"
+ },
+ {
+  "slug": "coterm-bg",
+  "name": "BG OVO",
+  "model": "BG",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "Natural-draught gas water heater with a pilot flame and stainless steel burner, for natural gas or LPG. Glass ceramic lined tank protected by two sacrificial anodes.",
+  "specs": {
+   "Draught": "Natural draught",
+   "Ignition": "Pilot flame",
+   "Capacity": "150–2000 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Fuel": "Natural gas and LPG (convertible injectors)",
+   "Cathodic protection": "2 sacrificial anodes (permanent anode optional)",
+   "Options": "Stainless steel tank on request",
+   "Applications": "Large DHW users (sports centres, hospitals, hotels, care homes, gyms) and small businesses"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/bg-150-200-300-400-500-800-1000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/BG.png"
+ },
+ {
+  "slug": "coterm-btg",
+  "name": "BTG OVO",
+  "model": "BTG",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "Pilot-flame natural-draught gas water heater from the BG family with an added finned copper coil. The coil links it to solar panels, boilers, fireplaces, heat pumps or stoves.",
+  "specs": {
+   "Draught": "Natural draught",
+   "Ignition": "Pilot flame",
+   "Version": "Thermo (with heat exchanger coil)",
+   "Capacity": "300–2000 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Heat exchanger": "Finned, tinned copper",
+   "Fuel": "Natural gas and LPG (convertible injectors)",
+   "Cathodic protection": "2 sacrificial anodes"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/btg-150-200-300-400-500-600-800-1000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/BTG.png"
+ },
+ {
+  "slug": "coterm-bg-e",
+  "name": "BG-E OVO",
+  "model": "BG-E",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "Natural-draught gas water heater with electronic ignition and flame ionisation control, for natural gas or LPG. Stainless steel burner and glass ceramic lined tank.",
+  "specs": {
+   "Draught": "Natural draught",
+   "Ignition": "Electronic, flame ionisation",
+   "Capacity": "150–2000 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Fuel": "Natural gas and LPG (convertible injectors)",
+   "Cathodic protection": "2 sacrificial anodes (permanent anode optional)",
+   "Options": "Stainless steel tank on request"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/bg-e-150-200-300-400-500-600-800-1000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/BGE-1.png"
+ },
+ {
+  "slug": "coterm-btg-e",
+  "name": "BTG-E OVO",
+  "model": "BTG-E",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "Electronic-ignition natural-draught gas water heater with a finned copper coil for a second heat source such as solar, a boiler or a heat pump. Glass ceramic lined tank.",
+  "specs": {
+   "Draught": "Natural draught",
+   "Ignition": "Electronic, flame ionisation",
+   "Version": "Thermo (with heat exchanger coil)",
+   "Capacity": "300–2000 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Heat exchanger": "Finned, tinned copper",
+   "Fuel": "Natural gas and LPG (convertible injectors)"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/btg-e-150-200-300-400-500-600-800-1000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/BTGE.png"
+ },
+ {
+  "slug": "coterm-bgp",
+  "name": "BGP",
+  "model": "BGP",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "High-output pilot-flame gas water heater for large hot water users and small businesses. Runs on natural gas or LPG.",
+  "specs": {
+   "Draught": "Natural draught",
+   "Ignition": "Pilot flame",
+   "Capacity": "300–2000 l",
+   "Tank": "Glass ceramic (300–900 l); galvanised (1500–2000 l)",
+   "Fuel": "Natural gas and LPG (convertible injectors)"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/bgp-300-400-500-900-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/BGP.png"
+ },
+ {
+  "slug": "coterm-bgp-e",
+  "name": "BGP-E",
+  "model": "BGP-E",
+  "category": "Industrial Gas Fired Water Heaters",
+  "summary": "High-output natural-draught gas water heater with electronic ignition for large hot water demands. Runs on natural gas or LPG.",
+  "specs": {
+   "Draught": "Natural draught",
+   "Ignition": "Electronic, flame ionisation",
+   "Capacity": "300–2000 l",
+   "Tank": "Glass ceramic (300–900 l); galvanised (1500–2000 l)",
+   "Fuel": "Natural gas and LPG (convertible injectors)"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/bgp-e-300-400-500-900-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/BGPE-300-400-500.png"
+ },
+ {
+  "slug": "coterm-be",
+  "name": "BE",
+  "model": "BE",
+  "category": "Industrial Electric Water Heaters",
+  "summary": "Electric storage water heater for large and small hot water users, from sports centres to homes. Glass ceramic lined tank, copper heating elements and over 90 % efficiency.",
+  "specs": {
+   "Voltage": "220 V – 380 V",
+   "Capacity": "150–1000 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Heating element": "Copper (stainless steel on request)",
+   "Efficiency": "> 90 %",
+   "Options": "Custom power ratings; stainless steel tank"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-electric-water-heaters/be-150-270-300-1000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/BE-scaldacqua-scaldabagni-industriali-nuova-coterm.png"
+ },
+ {
+  "slug": "coterm-be-1500-2000",
+  "name": "BE 1500-2000",
+  "model": "BE",
+  "category": "Industrial Electric Water Heaters",
+  "summary": "Large-capacity electric storage water heater with a galvanised tank for big hot water systems. Copper heating elements with temperature and safety thermostats.",
+  "specs": {
+   "Voltage": "220 V – 380 V",
+   "Capacity": "1500–2000 l",
+   "Tank": "Galvanised steel",
+   "Heating element": "Copper (stainless steel on request)",
+   "Efficiency": "> 90 %"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-electric-water-heaters/be-1500-2000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/BE-1500-2000-scaldacqua-scaldabagni-industriali-nuova-coterm.png"
+ },
+ {
+  "slug": "coterm-bte",
+  "name": "BTE",
+  "model": "BTE",
+  "category": "Industrial Electric Water Heaters",
+  "summary": "Electric storage water heater with a finned copper coil so a second heat source (solar, boiler, heat pump) can share the load. Glass ceramic lined tank.",
+  "specs": {
+   "Voltage": "220 V – 380 V",
+   "Version": "Thermo (with heat exchanger coil)",
+   "Capacity": "150–1000 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Heat exchanger": "Finned, tinned copper",
+   "Efficiency": "> 90 %"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-electric-water-heaters/bte-150-200-300-1000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/BTE-scaldacqua-scaldabagni-industriali-nuova-coterm.png"
+ },
+ {
+  "slug": "coterm-bte-1500-2000",
+  "name": "BTE 1500-2000",
+  "model": "BTE",
+  "category": "Industrial Electric Water Heaters",
+  "summary": "Large galvanised electric water heater with a finned copper coil for a second heat source. Sized for big DHW installations.",
+  "specs": {
+   "Voltage": "220 V – 380 V",
+   "Version": "Thermo (with heat exchanger coil)",
+   "Capacity": "1500–2000 l",
+   "Tank": "Galvanised steel",
+   "Heat exchanger": "Finned, tinned copper",
+   "Efficiency": "> 90 %"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-electric-water-heaters/bte-1500-2000-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/BTE-1500-2000-scaldacqua-scaldabagni-industriali-nuova-coterm.png"
+ },
+ {
+  "slug": "coterm-ev-eo",
+  "name": "EV-EO",
+  "model": "EV-EO",
+  "category": "Residential Electric Water Heaters",
+  "summary": "Medium-size electric water heaters in vertical (EV) and horizontal (EO) versions. The horizontal model fits false ceilings and low spaces.",
+  "specs": {
+   "Voltage": "220 V",
+   "Capacity": "50–140 l",
+   "Versions": "EV vertical, EO horizontal",
+   "Tank": "Glass ceramic (double coat)",
+   "Insulation": "Polyurethane"
+  },
+  "page_url": "https://www.coterm.it/en/residential-electric-water-heaters/ev-eo-50-80-100-120-140-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/EO-EV.png"
+ },
+ {
+  "slug": "coterm-tev-teo",
+  "name": "TEV-TEO",
+  "model": "TEV-TEO",
+  "category": "Residential Electric Water Heaters",
+  "summary": "Dual-source (Mistotermo) water heater with an electric element plus an enamelled steel coil linked to central heating or solar. Vertical and horizontal versions.",
+  "specs": {
+   "Voltage": "220 V",
+   "Capacity": "50–140 l",
+   "Versions": "TEV vertical, TEO horizontal",
+   "Heat exchanger": "Porcelain-enamelled steel",
+   "Tank": "Glass ceramic (double coat)",
+   "Insulation": "Polyurethane"
+  },
+  "page_url": "https://www.coterm.it/en/residential-electric-water-heaters/tev-teo-50-80-100-120-140-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/TEO-TEV.png"
+ },
+ {
+  "slug": "coterm-esp-est",
+  "name": "ESP-EST (Baby)",
+  "model": "ESP-EST",
+  "category": "Residential Electric Water Heaters",
+  "summary": "Small electric water heaters for flats, service rooms, sites and campers. Can also boost water from a central system at the point of use.",
+  "specs": {
+   "Voltage": "220 V",
+   "Capacity": "10, 15, 30 l",
+   "Tank": "Glass ceramic (double coat)",
+   "Insulation": "Polyurethane"
+  },
+  "page_url": "https://www.coterm.it/en/residential-electric-water-heaters/esp-est-10-15-30-lt/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/04/ESP-EST.png"
+ },
+ {
+  "slug": "coterm-wood-fired",
+  "name": "Wood Fired Series",
+  "model": "Wood Fired",
+  "category": "Residential Wood Fired / Wood Fired Electric Water Heaters",
+  "summary": "Wood-burning domestic water heaters with large loading doors and long burn times. Versions with an added electric element are available.",
+  "specs": {
+   "Fuel": "Wood (electric element versions available)",
+   "Tank": "Glass ceramic (double coat)",
+   "Cathodic protection": "Magnesium alloy anode",
+   "Options": "Stainless steel tank on request"
+  },
+  "page_url": "https://www.coterm.it/en/residential-wood-fired-wood-fired-electric-water-heaters/wood-fired-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2026/05/serie-legna-2026.jpg"
+ },
+ {
+  "slug": "coterm-cn",
+  "name": "Condensing water heater CN – CNT – CNTR",
+  "model": "CN / CNT / CNTR",
+  "category": "Industrial Water Heaters – Modular Premixed Condensation",
+  "summary": "Stainless steel condensing gas water heater with a modulating premix low-NOx burner, heating water up to 80 °C. CNT and CNTR add flanges for extra heat exchangers or a heating circuit.",
+  "specs": {
+   "Capacity": "300–2000 l",
+   "Efficiency": "106 %",
+   "ErP class": "A (load profile XXL)",
+   "NOx": "25 ppm (class 6)",
+   "Max water temperature": "80 °C",
+   "Tank": "Stainless steel",
+   "Burner": "Modulating premix",
+   "Models (Ecodesign data)": "Onda CP 34.5, 45, 60",
+   "Versions": "CN; CNT (side flange for coil or electric element); CNTR (extra flange for space-heating exchanger)"
+  },
+  "page_url": "https://www.coterm.it/en/condensing-water-heater-cn/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2024/06/Scaldacqua-CN.jpg"
+ },
+ {
+  "slug": "coterm-sp",
+  "name": "SP Series",
+  "model": "SP",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Domestic hot water cylinder with one fixed coil, enamelled to DIN 4753 and protected by a magnesium anode. Electronic anode standard on the 1500/2000 l models.",
+  "specs": {
+   "Heating coils": "1 fixed",
+   "Tank": "Carbon steel, porcelain enamel at 860 °C (DIN 4753)",
+   "Capacity": "up to 2000 l",
+   "Insulation": "Injected CFC-free PU (≤ 500 l); 100 mm soft PU (800–2000 l)"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/sp-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_SP_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ },
+ {
+  "slug": "coterm-sps",
+  "name": "SPS Series",
+  "model": "SPS",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Twin-coil domestic hot water cylinder suited to solar thermal systems. Enamelled carbon steel tank with magnesium anode.",
+  "specs": {
+   "Heating coils": "2 fixed",
+   "Tank": "Carbon steel, porcelain enamel at 860 °C (DIN 4753)",
+   "Capacity": "up to 2000 l",
+   "Insulation": "Injected CFC-free PU (≤ 500 l); 100 mm soft PU (800–2000 l)"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/sps-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_SPS_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ },
+ {
+  "slug": "coterm-bfp",
+  "name": "BFP Series",
+  "model": "BFP",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Enamelled hot water cylinder with one to three flanges for removable copper coil exchangers or electric elements.",
+  "specs": {
+   "Flanges": "1, 2 or 3 for removable exchangers",
+   "Tank": "Carbon steel, porcelain enamel at 860 °C (DIN 4753)",
+   "Capacity": "up to 2000 l",
+   "Insulation": "50 mm rigid PU (≤ 500 l); 100 mm soft PU (800–2000 l)"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/bfp-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_BFP_vetroporcellanati_Nuova_Coterm_Italy-1.jpg"
+ },
+ {
+  "slug": "coterm-kombi",
+  "name": "KOMBI Series",
+  "model": "KOMBI",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Combination tank that stores heating water from alternative sources with an enamelled DHW cylinder inside. Available with none, one or two coils.",
+  "specs": {
+   "Heating coils": "0, 1 or 2",
+   "Inner DHW tank": "Porcelain enamel at 860 °C (DIN 4753)",
+   "Insulation": "100 mm flexible PU, PVC finish"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/kombi-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_KOMBI_vetroporcellanati_Nuova_Coterm_Italy-1.jpg"
+ },
+ {
+  "slug": "coterm-wwm",
+  "name": "WWM Series",
+  "model": "WWM",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Hot water cylinder with an oversized fixed coil for faster heat-up. Enamelled carbon steel with magnesium anode.",
+  "specs": {
+   "Heating coils": "1 fixed, oversized",
+   "Tank": "Carbon steel, porcelain enamel at 860 °C (DIN 4753)",
+   "Insulation": "Rigid CFC-free PU, PVC finish"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/wwm-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_WWM_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ },
+ {
+  "slug": "coterm-spo",
+  "name": "SPO Series",
+  "model": "SPO",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Low-height hot water cylinder for spaces with limited headroom, with one fixed coil for solar systems.",
+  "specs": {
+   "Heating coils": "1 fixed",
+   "Tank": "Carbon steel, porcelain enamel at 860 °C (DIN 4753)",
+   "Insulation": "Rigid CFC-free PU, PVC finish"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/spo-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_SPO_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ },
+ {
+  "slug": "coterm-bslo",
+  "name": "BSLO Series",
+  "model": "BSLO",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Jacketed solar hot water tank built for outdoor installation, with UV-resistant ABS-covered insulation.",
+  "specs": {
+   "Application": "Solar heating, outdoor installation",
+   "Tank": "Porcelain-enamelled steel (DIN 4753)",
+   "Max DHW pressure": "6 bar",
+   "Max jacket pressure": "1.5 bar"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/bslo-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_BSLO_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ },
+ {
+  "slug": "coterm-bslc",
+  "name": "BSLC Series",
+  "model": "BSLC",
+  "category": "Domestic Storage Hot Water Boilers",
+  "summary": "Jacketed solar hot water tank for outdoor installation, sister model to the BSLO. Enamelled steel with magnesium anode.",
+  "specs": {
+   "Application": "Solar heating, outdoor installation",
+   "Tank": "Porcelain-enamelled steel (DIN 4753)",
+   "Max DHW pressure": "6 bar",
+   "Max jacket pressure": "1.5 bar"
+  },
+  "page_url": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/bslc-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_BSLC_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ },
+ {
+  "slug": "coterm-spdc",
+  "name": "SPDC Series",
+  "model": "SPDC",
+  "category": "Industrial Storage Hot Water Boilers",
+  "summary": "Storage tank designed for heat pumps, heating domestic water through a separate 316L stainless steel coil. Extra connections accept stoves, solar or electric heaters.",
+  "specs": {
+   "Heating coils": "1, AISI 316L stainless steel, from 3 m²",
+   "Application": "Heat pump systems"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/spdc-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_SPDC_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ },
+ {
+  "slug": "coterm-ps-psr-psr2",
+  "name": "PS - PSR - PSR2 Series",
+  "model": "PS / PSR / PSR2",
+  "category": "Industrial Storage Hot Water Boilers",
+  "summary": "Buffer tanks for heating water from boilers, wood heaters or cookers, with front connections for linking extra tanks. PSR and PSR2 add one or two solar coils.",
+  "specs": {
+   "Heating coils": "PS none; PSR 1; PSR2 2",
+   "Insulation": "50/75/100 mm soft PU, PVC finish",
+   "Tank": "Untreated inside, rust-proof painted outside"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/ps-psr-psr2-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_PS_PSR_PSR2_vetroporcellanati_Nuova_Coterm_Italy-1.jpg"
+ },
+ {
+  "slug": "coterm-sirio",
+  "name": "SIRIO B - SIRIO S - SIRIO SS Series",
+  "model": "SIRIO B / S / SS",
+  "category": "Industrial Storage Hot Water Boilers",
+  "summary": "Stratified combi storage tank with a removable AISI 316 stainless coil for instant domestic hot water. Available with none, one or two coils for other heat sources.",
+  "specs": {
+   "Heating coils": "B none; S 1; SS 2",
+   "DHW coil": "Removable AISI 316, up to 8.5 m²",
+   "Insulation": "100 mm soft PU, PVC finish"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/sirio-b-sirio-s-sirio-ss-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_SIRIO_B_SIRIO_S_SIRIO_SS_vetroporcellanati_Nuova_Coterm_Italy-1.jpg"
+ },
+ {
+  "slug": "coterm-vega",
+  "name": "VEGA B - VEGA S - VEGA SS Series",
+  "model": "VEGA B / S / SS",
+  "category": "Industrial Storage Hot Water Boilers",
+  "summary": "Combi storage tank with an extractable finned copper coil for instant, legionella-safe hot water. Available with none, one or two fixed coils.",
+  "specs": {
+   "Heating coils": "B none; S 1; SS 2",
+   "DHW coil": "Extractable finned copper",
+   "Insulation": "100 mm flexible PU, PVC finish"
+  },
+  "page_url": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/vega-b-vega-s-vega-ss-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_VEGA_B_VEGA_S_VEGA_SS_vetroporcellanati_Nuova_Coterm_Italy-1.jpg"
+ },
+ {
+  "slug": "coterm-rg",
+  "name": "RG Series",
+  "model": "RG",
+  "category": "Chilled Storage Water Boilers",
+  "summary": "Chilled water buffer tank for air-conditioning systems that cuts compressor cycling. Insulated against condensation, with an aluminium finish option for outdoor use.",
+  "specs": {
+   "Heating coils": "None",
+   "Application": "Chilled water storage",
+   "Insulation": "30 mm rigid PU (≤ 1000 l); 20 mm closed-cell PE (1500–2000 l)",
+   "Capacity": "up to 2000 l"
+  },
+  "page_url": "https://www.coterm.it/en/rg-series/",
+  "datasheet_url": "",
+  "image_url": "https://www.coterm.it/wp-content/uploads/2017/05/serbatoi_RG_vetroporcellanati_Nuova_Coterm_Italy.jpg"
+ }
+]

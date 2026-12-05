@@ -516,5 +516,56 @@
  },
  "r-gulliver-bsdf": {
   "img": "a/cat/r-gulliver-bsf.webp"
+ },
+ "ici-storage-tank": {
+  "name": "Thermal oil storage tank"
+ },
+ "coterm-wood-fired": {
+  "name": "Wood-fired water heater"
+ },
+ "kls-special-application": {
+  "name": "Special valves for custom applications"
+ },
+ "kls-ab-cocks": {
+  "name": "AB gauge cocks"
+ },
+ "kls-liquid-level-gauges": {
+  "name": "Liquid level gauges (reflex and transparent)"
+ },
+ "kls-gauge-glasses": {
+  "name": "Gauge glasses"
+ },
+ "kls-magnetic-level-gauges": {
+  "name": "Magnetic level gauges"
+ },
+ "kls-rk-needle-valve-nvk-hp": {
+  "name": "High-pressure needle valve NVK-HP"
+ },
+ "kls-rk-needle-valve-nvfk-hp": {
+  "name": "Small needle valve NVFK-HP"
+ },
+ "kls-automation-solutions": {
+  "name": "Actuated ball valves (automation solutions)"
+ },
+ "kls-duoball-valve": {
+  "name": "INTEC Duoball double block ball valve"
+ },
+ "kls-air-header": {
+  "name": "INTEC air header"
+ },
+ "kls-spring-closing-unit": {
+  "name": "INTEC 40KS spring closing unit"
+ },
+ "kls-top-entry-ball-valve": {
+  "name": "Top entry ball valve INTEC K211-STD-SE-TT"
+ },
+ "kls-intec-k220-s-fs-de": {
+  "name": "Pressure relief ball valve INTEC K220-S-FS-DE"
+ },
+ "kls-intec-k811-s-std": {
+  "name": "INTEC ball valve up to 1,500 bar"
+ },
+ "kls-intec-k410-s": {
+  "name": "Manifold ball valve INTEC K410-S"
  }
 }

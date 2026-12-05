@@ -10,3 +10,5 @@ Catalogue-first shop for EQ Technical (boilers, burners, spare parts): visitors 
 - PHE Thermal plate heat exchangers: `raw/catalogue/phe/phe.json` (from the Wayback copy of phethermal.biz) merged into Heat exchangers.
 - Product images: where the maker photo is on plain white, use the original with its background flattened to white (no cutout, so nothing gets eaten); cutouts only for photos on coloured or gradient backgrounds.
 - `public/datasheet.html#<slug>` is the printable EQ Technical technical sheet for any product (linked from the product sheet).
+- ICI Caldaie, Coterm and KLINGER Schöneberg: `raw/catalogue/{ici,coterm,klinger}/*.json` plus source photos in `img/`, merged by the build (category maps at the top of that block; ICI_SKIP lists ICI models already in the main list). Extra photos `<slug>-2/-3` go to `public/a/cat/g/` and become the product's gallery. Small maker photos were upscaled with Real-ESRGAN (realesr-general-x4v3) and saved at 2x; level gauges are rotated upright.
+- Product galleries: `imgs` in overrides.json (or the g/ extras above) adds thumbnails under the main photo on the product sheet.

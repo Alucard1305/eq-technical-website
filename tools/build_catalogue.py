@@ -76,6 +76,65 @@ if os.path.exists(pj):
                         summary=ov.get('summary') or o.get('summary', ''), specs={k: v for k, v in sp.items() if v}, img=img,
                         sub=ov.get('sub') or PHE_SUB.get(typ, 'Accessories and spare parts'), op='', nox='', page='', pdf=o.get('datasheet_url', '')))
 
+
+# ICI Caldaie, Coterm and KLINGER Schöneberg ranges (raw/catalogue/{ici,coterm,klinger}/*.json, gathered from the makers' sites)
+def gallery(slug):
+    g = sorted(f for f in os.listdir(os.path.join(R, 'public/a/cat/g')) if re.fullmatch(re.escape(slug) + r'-[23]\.webp', f))
+    return ['a/cat/g/' + f for f in g]
+ICI_SKIP = {'ici-evosteam', 'ici-greenox-bt-cond', 'ici-tnx', 'ici-bax'}  # already in the catalogue as b-3pass, b-condensing, b-water, x-whr
+ICI_CAT = {'Industrial Steam Boilers': ('Boilers', 'Steam boilers', 'Steam boiler'), 'Industrial Hot Water Boilers': ('Boilers', 'Hot water boilers', 'Hot water boiler'),
+           'Superheated Water Boilers': ('Boilers', 'Superheated water boilers', 'Superheated water boiler'),
+           'Waste Heat Recovery Boilers': ('Boilers', 'Waste heat recovery boilers', 'Waste heat recovery boiler'),
+           'Thermal Oil Boilers': ('Boilers', 'Thermal oil heaters', 'Thermal oil heater'), 'Condensing Boilers': ('Boilers', 'Condensing boilers', 'Condensing boiler'),
+           'Non-Condensing Boilers': ('Boilers', 'Hot water boilers', 'Hot water boiler'), 'Modulating Burners': ('Burners', 'Gas burners', 'Modulating gas burner')}
+ICI_ANC = {'ici-evx': ('Boilers', 'Steam boilers', 'Indirect steam generator'), 'ici-ecxv': ('Boiler room equipment', 'Economisers', 'Vertical economiser'),
+           'ici-eco-g': ('Boiler room equipment', 'Economisers', 'Economiser for steam boilers'), 'ici-cov': ('Boiler room equipment', 'Distribution headers', 'Distribution header'),
+           'ici-veo': ('Boiler room equipment', 'Expansion and storage vessels', 'Thermal oil expansion vessel'), 'ici-vea': ('Boiler room equipment', 'Expansion and storage vessels', 'Superheated water expansion vessel'),
+           'ici-vex': ('Boiler room equipment', 'Expansion and storage vessels', 'Steam accumulator'), 'ici-storage-tank': ('Boiler room equipment', 'Expansion and storage vessels', 'Thermal oil storage tank'),
+           'ici-bdv': ('Boiler room equipment', 'Blowdown and condensate', 'Blowdown vessel'), 'ici-vrc': ('Boiler room equipment', 'Blowdown and condensate', 'Condensate collection tank'),
+           'ici-deg': ('Boiler room equipment', 'Deaerators and water treatment', 'Atmospheric deaerator'), 'ici-deg-p': ('Boiler room equipment', 'Deaerators and water treatment', 'Pressurised deaerator'),
+           'ici-add': ('Boiler room equipment', 'Deaerators and water treatment', 'Feed water treatment unit')}
+COT_CAT = {'Industrial Gas Fired Water Heaters': ('Water heaters', 'Gas water heaters', 'Gas water heater'), 'Industrial Electric Water Heaters': ('Water heaters', 'Electric water heaters', 'Electric water heater'),
+           'Residential Electric Water Heaters': ('Water heaters', 'Electric water heaters', 'Electric water heater'),
+           'Residential Wood Fired / Wood Fired Electric Water Heaters': ('Water heaters', 'Wood-fired water heaters', 'Wood-fired water heater'),
+           'Industrial Water Heaters – Modular Premixed Condensation': ('Water heaters', 'Condensing water heaters', ''),
+           'Domestic Storage Hot Water Boilers': ('Water heaters', 'Indirect cylinders', 'Hot water cylinder'), 'Industrial Storage Hot Water Boilers': ('Storage tanks', 'Storage tanks', 'Storage tank'),
+           'Chilled Storage Water Boilers': ('Storage tanks', 'Chilled water tanks', 'Chilled water tank')}
+COT_SUB = {'coterm-bslo': ('Water heaters', 'Solar cylinders', 'Solar cylinder'), 'coterm-bslc': ('Water heaters', 'Solar cylinders', 'Solar cylinder')}
+KLS_CAT = {'Ball Valves': ('Valves', 'Ball valves', 'Ball valve'), 'Innovation': ('Valves', 'Ball valves', ''), 'Ball Valves Accessories': ('Valves', 'Valve accessories', ''),
+           'Automation solutions': ('Valves', 'Actuated valves', ''), 'Special Applications': ('Valves', 'Special valves', ''), 'AB-Cocks': ('Valves', 'Gauge cocks', ''),
+           'Measuring Instruments / Gauge Glasses': ('Boiler spare parts', 'Level control', '')}
+def ext_line(sp, keys):
+    return ' · '.join(sp[k].replace(' ÷ ', '–').replace('÷', '–') for k in keys if sp.get(k))[:90]
+for mk, maker in (('ici', 'ICI Caldaie'), ('coterm', 'Coterm'), ('klinger', 'KLINGER Schöneberg')):
+    jp = os.path.join(R, 'raw/catalogue/%s/%s.json' % (mk, mk))
+    if not os.path.exists(jp): continue
+    for o in json.load(open(jp, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip') or s_ in ICI_SKIP: continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        sp = {k: v for k, v in (o.get('specs') or {}).items() if v and k not in ('Additional brochure',) + tuple(ov.get('drop', []))}
+        nm = o['name'].replace('KLINGER ', '').strip()
+        if mk == 'ici':
+            cat, sub, noun = ICI_ANC.get(s_) or ICI_CAT[o['category']]
+            line = ext_line(sp, ['Steam production', 'Nominal power', 'Design pressure'])
+        elif mk == 'coterm':
+            cat, sub, noun = COT_SUB.get(s_) or COT_CAT[o['category']]
+            line = ext_line(sp, ['Capacity', 'Fuel', 'Voltage'])
+        else:
+            cat, sub, noun = KLS_CAT.get(o['category']) or ('Valves', 'Piston valves', 'Piston valve')
+            if 'needle' in s_: sub, noun = 'Needle valves', ''
+            if o['category'] == 'Ball Valves' and ('ball' in nm.lower()): noun = ''
+            line = ext_line(sp, ['Nominal size', 'Nominal size (ANSI)'])
+        name = ov.get('name') or (noun + ' ' + nm if noun and noun.lower() not in nm.lower() else nm)
+        p = dict(slug=s_, cat=cat, name=name, line=ov.get('line') or line, maker=maker, model=o.get('model', '') if o.get('model', '') != nm else '',
+                 summary=ov.get('summary') or o.get('summary', ''), specs=sp, img=img, sub=ov.get('sub') or sub, op='', nox='',
+                 page=o.get('page_url', ''), pdf=ov.get('pdf') or o.get('datasheet_url', ''))
+        if s_ == 'ici-neox': p.update(op='Modulating', nox='Low NOx (class 3)', line='Modulating · Low NOx class 3')
+        if gallery(s_): p['imgs'] = gallery(s_)
+        out.append(p)
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):
