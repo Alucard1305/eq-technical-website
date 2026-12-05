@@ -151,5 +151,12 @@ for p in out:
 for p in out:
     ov = over.get(p['slug'], {})
     if ov.get('imgs'): p['imgs'] = ov['imgs']
+# Country of origin for European brands (shown as "Italian product" etc.; non-European brands get none)
+ORIGIN = {'Riello': 'Italian', 'ICI Caldaie': 'Italian', 'Coterm': 'Italian', 'PHE Thermal': 'Italian', 'Unical': 'Italian', 'Cordivari': 'Italian',
+          'Wieland Onda': 'Italian', 'Caleffi': 'Italian', 'Ariston': 'Italian', 'Ecoflam': 'Italian',
+          'KLINGER Schöneberg': 'German', 'Siemens': 'German', 'Dungs': 'German', 'Jeremias': 'German', 'Gestra': 'German', 'WIKA': 'German',
+          'Klinger': 'Austrian', 'Danfoss': 'Danish', 'Alfa Laval': 'Swedish', 'Spirax Sarco': 'British'}
+for p in out:
+    if ORIGIN.get(p['maker']): p['origin'] = ORIGIN[p['maker']] + ' product'
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'products')

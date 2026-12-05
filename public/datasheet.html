@@ -61,7 +61,7 @@ async function go(){
   document.title=p.name+' · Technical sheet · EQ Technical';
   document.getElementById('back').href='./#p/'+encodeURIComponent(p.slug);
   const rows=Object.entries(p.specs||{}).map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('');
-  const tags=[p.sub,p.op,p.nox].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join('');
+  const tags=[p.origin,p.sub,p.op,p.nox].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join('');
   const links=[p.pdf&&`<li>${esc(p.maker||'Manufacturer')} datasheet: <a href="${esc(p.pdf)}">${esc(p.pdf)}</a></li>`,
                p.page&&`<li>${esc(p.maker||'Manufacturer')} product page: <a href="${esc(p.page)}">${esc(p.page)}</a></li>`].filter(Boolean).join('');
   const d=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});

@@ -138,6 +138,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .card .ci img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain;transition:transform .5s var(--ease)}
 .card:hover .ci img{transform:scale(1.04)}
 .card .cb{padding:12px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card .mkr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.org{display:inline-block;font-size:11px;font-weight:600;line-height:1.4;color:var(--green-deep);background:#eef5e0;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.sheet .org{font-size:12px;margin:2px 0 6px}
 .card .mk{font-size:12px;font-weight:600;color:var(--green-deep);text-transform:uppercase;letter-spacing:.04em}
 .card h3{margin:4px 0 2px;font-size:16px;line-height:1.3;font-weight:600;letter-spacing:-.01em}
 .card h3 button{all:unset;cursor:pointer}
@@ -386,6 +389,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
     <div class="gal"><a class="sheet-img" id="shZoom" target="_blank" rel="noopener" title="Open full size"><img id="shImg" alt=""></a><div class="thumbs" id="shThumbs"></div></div>
     <div>
       <p class="mk" id="shCat"></p>
+      <span class="org" id="shOrg" hidden></span>
       <h2 id="shName"></h2>
       <p class="model" id="shModel"></p>
       <p class="sum" id="shSum"></p>
@@ -479,7 +483,7 @@ function draw(){
   $('#chips').innerHTML=chips.map(([t,v])=>`<button class="chip" type="button" data-chip="${t}" data-v="${esc(v)}">${esc(v)} <span aria-hidden="true">✕</span><span class="sr">Remove filter</span></button>`).join('')+(chips.length>1?'<button class="chip" type="button" data-chip="all">Clear all</button>':'');
   $('#grid').innerHTML=L.length?L.map(p=>`<article class="card" data-s="${p.slug}">
     <button class="ci" type="button" data-open aria-label="Details: ${esc(p.name)}"><img src="${p.img}" alt="" loading="lazy" decoding="async"></button>
-    <div class="cb"><span class="mk">${esc(p.maker&&p.maker!=='EQ Technical'?p.maker:p.cat)}</span><h3><button type="button" data-open>${esc(p.name)}</button></h3>${p.line?`<p class="ln">${esc(p.line)}</p>`:'<p class="ln"></p>'}
+    <div class="cb"><div class="mkr"><span class="mk">${esc(p.maker&&p.maker!=='EQ Technical'?p.maker:p.cat)}</span>${p.origin?`<span class="org">${esc(p.origin)}</span>`:''}</div><h3><button type="button" data-open>${esc(p.name)}</button></h3>${p.line?`<p class="ln">${esc(p.line)}</p>`:'<p class="ln"></p>'}
     <div class="act">${qtyHTML(order[p.slug]||1)}<button class="btn btn-go add${order[p.slug]?' in':''}" type="button" data-add>${order[p.slug]?'In your list ✓':'Add to order'}</button></div></div></article>`).join('')
     :`<div class="empty" style="grid-column:1/-1"><b>No products match.</b>Try another word, or <a href="#" data-ask>ask us for the part</a> and we'll source it.</div>`;
 }
@@ -515,7 +519,7 @@ const sheet=$('#sheet');let cur=null;
 function openSheet(s){const p=by[s];if(!p)return;cur=s;
   const G=[p.img,...(p.imgs||[])];const show=i=>{$('#shImg').src=G[i];$('#shZoom').href=G[i];$$('#shThumbs button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
   $('#shThumbs').innerHTML=G.length>1?G.map((g,i)=>`<button type="button" data-g="${i}" aria-label="Photo ${i+1} of ${G.length}"><img src="${esc(g)}" alt="" loading="lazy"></button>`).join(''):'';
-  $('#shThumbs').onclick=e=>{const b=e.target.closest('[data-g]');if(b)show(+b.dataset.g)};show(0);$('#shImg').alt=p.name;$('#shCat').textContent=[p.maker,p.cat].filter(Boolean).join(' · ');$('#shName').textContent=p.name;
+  $('#shThumbs').onclick=e=>{const b=e.target.closest('[data-g]');if(b)show(+b.dataset.g)};show(0);$('#shImg').alt=p.name;$('#shCat').textContent=[p.maker,p.cat].filter(Boolean).join(' · ');$('#shOrg').textContent=p.origin||'';$('#shOrg').hidden=!p.origin;$('#shName').textContent=p.name;
   $('#shModel').textContent=[p.model,p.line].filter(Boolean).join(' · ');$('#shSum').textContent=p.summary||'';
   $('#shSpecs').innerHTML=Object.entries(p.specs||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
   $('#shDocs').innerHTML=`<a class="doc" href="datasheet.html#${s}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Technical sheet (print or PDF)</a>`

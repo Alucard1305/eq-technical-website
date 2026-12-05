@@ -21,7 +21,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/evosteam/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2025/09/Depliant-Evosteam_EN_Web-1.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2025/09/Depliant-Evosteam_EN_Web-1.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "b-condensing",
@@ -44,7 +45,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/commercial-solutions/condensing-boilers/greenox-bt-cond/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/greenox_bt_con_en.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/greenox_bt_con_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "b-water",
@@ -68,7 +70,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/hot-water-boilers/tnx/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-TNX_2024_EN_Web.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-TNX_2024_EN_Web.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "b-steam",
@@ -93,7 +96,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/375/bahr-12",
-"pdf": "https://www.unicalag.it/upload/blocchi/X375allegatoDEPLIANT1-2X_bahr-12_2026_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X375allegatoDEPLIANT1-2X_bahr-12_2026_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "b-steam-2",
@@ -117,7 +121,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/2092/bahr-12-3g",
-"pdf": "https://www.unicalag.it/upload/blocchi/X2092allegatoDEPLIANT1-2X_bahr-12-3g_2026_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X2092allegatoDEPLIANT1-2X_bahr-12-3g_2026_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "b-monobloc",
@@ -141,7 +146,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/378/trypass-",
-"pdf": "https://www.unicalag.it/upload/blocchi/X378allegatoDEPLIANT1-2X_trypass_2026_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X378allegatoDEPLIANT1-2X_trypass_2026_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "b-water-2",
@@ -164,7 +170,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
-"pdf": "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-2X_ternox-2s_2026_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-2X_ternox-2s_2026_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "b-container",
@@ -216,7 +223,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/5082/stem",
-"pdf": "https://www.unicalag.it/upload/blocchi/X5082allegatoDEPLIANT1-2X_stem_2026_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X5082allegatoDEPLIANT1-2X_stem_2026_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "e-modular-5",
@@ -240,7 +248,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/steam/2091/el7",
-"pdf": "https://www.unicalag.it/upload/blocchi/X2091allegatoDEPLIANT1-2X_el7_08-21_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X2091allegatoDEPLIANT1-2X_el7_08-21_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "x-condenser",
@@ -265,7 +274,8 @@
 "imgs": [
 "a/cat/g/x-condenser-plant.webp",
 "a/cat/x-condenser.webp"
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "x-water",
@@ -288,7 +298,8 @@
 "pdf": "",
 "imgs": [
 "a/cat/x-water.webp"
-]
+],
+"origin": "Swedish product"
 },
 {
 "slug": "x-oilgas",
@@ -315,7 +326,8 @@
 "pdf": "",
 "imgs": [
 "a/cat/x-oilgas.webp"
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "x-whr",
@@ -337,7 +349,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/boiler-efficiency/bax/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/BAX_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/BAX_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "h-aw-12",
@@ -363,7 +376,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4979/hp_qor",
-"pdf": "https://www.unicalag.it/upload/blocchi/X4979allegatoDEPLIANT1-2X_hp_qor_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X4979allegatoDEPLIANT1-2X_hp_qor_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "h-aw-18",
@@ -387,7 +401,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4028/hp_ower-one-r",
-"pdf": "https://www.unicalag.it/upload/blocchi/X4028allegatoDEPLIANT1-2X_hp_ower-one-r_eng.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X4028allegatoDEPLIANT1-2X_hp_ower-one-r_eng.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "h-fi-70",
@@ -412,7 +427,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4733/hp_ower-500-700rk",
-"pdf": "https://www.unicalag.it/upload/blocchi/X4733allegatoDEPLIANT1-2X_hp_ower-500-700-rk_scheda_en_04_2024.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X4733allegatoDEPLIANT1-2X_hp_ower-500-700-rk_scheda_en_04_2024.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "h-dc-805",
@@ -437,7 +453,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/heat-pumps-5509/air-water-heat-pumps/4518/hp_ower-1150n",
-"pdf": "https://www.unicalag.it/upload/blocchi/X4518allegatoDEPLIANT1-2X_hp_ower-1150n_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X4518allegatoDEPLIANT1-2X_hp_ower-1150n_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "w-gas-cond",
@@ -554,7 +571,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/bolly-1-st-fb/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-BOLLY-1-ST-FB-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-BOLLY-1-ST-FB-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "d-double",
@@ -577,7 +595,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/bolly-2-st-fb/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-BOLLY-2-ST-FB-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-BOLLY-2-ST-FB-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "d-alt",
@@ -600,7 +619,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/eco-combi-2/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-ECO-COMBI-2-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-ECO-COMBI-2-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "d-flange",
@@ -625,7 +645,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/extra-1-plus/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXTRA-1-PLUS-WR-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXTRA-1-PLUS-WR-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "d-tank",
@@ -648,7 +669,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/1658/bkm",
-"pdf": "https://www.unicalag.it/upload/blocchi/X1658allegatoDEPLIANT1-1X_gamma-solare_05-2026.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X1658allegatoDEPLIANT1-1X_gamma-solare_05-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "s-unical",
@@ -669,7 +691,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/natural-circulation/2714/l-sun-300",
-"pdf": "https://www.unicalag.it/upload/blocchi/X2714allegatoDEPLIANT1-1X_gamma-solare-05-2024.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X2714allegatoDEPLIANT1-1X_gamma-solare-05-2024.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "s-collector",
@@ -690,7 +713,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/817/suns",
-"pdf": "https://www.unicalag.it/upload/blocchi/X817allegatoDEPLIANT1-1X_gamma-solare-05-2024.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X817allegatoDEPLIANT1-1X_gamma-solare-05-2024.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "s-thermo",
@@ -714,7 +738,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/favignana-system/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_TEC-Scheda-Favignana-system_R15-2025.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_TEC-Scheda-Favignana-system_R15-2025.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "s-system",
@@ -736,7 +761,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/solar-thermal-system-bolly-2-xl-cvt/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_TEC-Scheda-BOLLY-2-XL-CVT-system_R15-2025.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_TEC-Scheda-BOLLY-2-XL-CVT-system_R15-2025.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "s-tanks",
@@ -757,7 +783,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/solar-heat-system-5508/forced-ciculation/246/biser",
-"pdf": "https://www.unicalag.it/upload/blocchi/X246allegatoDEPLIANT1-2X_0786_1_solar_the_range_gb.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X246allegatoDEPLIANT1-2X_0786_1_solar_the_range_gb.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "t-storage",
@@ -779,7 +806,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/vaso-storage-1/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-VASO-STORAGE-1-WB-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-VASO-STORAGE-1-WB-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "t-buffer",
@@ -803,7 +831,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/puffer-1/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-PUFFER-1-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-PUFFER-1-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "t-coil",
@@ -825,7 +854,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/extra-1-steam/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXTRA-1-STEAM-WX-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXTRA-1-STEAM-WX-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "t-electric",
@@ -848,7 +878,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.ariston.com/it-it/prodotti/scaldacqua/elettrici/pro1-eco",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "c-panel",
@@ -867,7 +898,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.unicalboiler.com/products/industrial-369/hot-water/2089/ternox-2s",
-"pdf": "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-2X_ternox-2s_2026_en.pdf"
+"pdf": "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-2X_ternox-2s_2026_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "c-plc",
@@ -887,7 +919,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.siemens.com/global/en/products/automation/systems/industrial/plc/s7-1200.html",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "c-logo",
@@ -907,7 +940,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.siemens.com/global/en/products/automation/systems/industrial/plc/logo.html",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "c-hmi",
@@ -927,7 +961,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.siemens.com/global/en/products/automation/simatic-hmi/panels/basic-panels.html",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "r-dual",
@@ -951,7 +986,8 @@
 "kw": [
 163.0,
 1395.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-oil",
@@ -976,7 +1012,8 @@
 "kw": [
 154.0,
 2700.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-mod",
@@ -1001,7 +1038,8 @@
 "kw": [
 45.0,
 2650.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-stage",
@@ -1027,7 +1065,8 @@
 "kw": [
 18.0,
 735.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "ch-ss",
@@ -1096,7 +1135,8 @@
 "op": "",
 "nox": "",
 "page": "https://jeremias.de/en/dw-eco",
-"pdf": "https://jeremias.de/fileadmin/user_upload/en_data/downloads/broschueren_flyer/Jeremias_ENG_dw-eco2.0.pdf"
+"pdf": "https://jeremias.de/fileadmin/user_upload/en_data/downloads/broschueren_flyer/Jeremias_ENG_dw-eco2.0.pdf",
+"origin": "German product"
 },
 {
 "slug": "sp-ign-el",
@@ -1146,7 +1186,8 @@
 "op": "",
 "nox": "",
 "page": "https://sid.siemens.com/",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "sp-flame-ir",
@@ -1165,7 +1206,8 @@
 "op": "",
 "nox": "",
 "page": "https://sid.siemens.com/",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "sp-lme",
@@ -1181,7 +1223,8 @@
 "op": "",
 "nox": "",
 "page": "https://sid.siemens.com/",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "sp-lfl",
@@ -1200,7 +1243,8 @@
 "op": "",
 "nox": "",
 "page": "https://sid.siemens.com/",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "sp-rmg",
@@ -1216,7 +1260,8 @@
 "op": "",
 "nox": "",
 "page": "https://sid.siemens.com/",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "sp-mg",
@@ -1232,7 +1277,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.riello.com/international/products/burners",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "sp-transformer",
@@ -1250,7 +1296,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/ignition-units/",
-"pdf": ""
+"pdf": "",
+"origin": "Danish product"
 },
 {
 "slug": "sp-servo",
@@ -1269,7 +1316,8 @@
 "op": "",
 "nox": "",
 "page": "https://sid.siemens.com/",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "sp-disc",
@@ -1307,7 +1355,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.dungs.com/en-gb/Products/controls/pressure-switches-gas-air/lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases-597060716",
-"pdf": "https://hub.dungs.com/storyblok/asset/312456/5d2ca53b6a/lgw-a2_datasheet_en_214749.pdf?_hash=PhwEnBJeGYdO6uwOroaWRUPsOyaYdxMjKdu5FMfpLFw"
+"pdf": "https://hub.dungs.com/storyblok/asset/312456/5d2ca53b6a/lgw-a2_datasheet_en_214749.pdf?_hash=PhwEnBJeGYdO6uwOroaWRUPsOyaYdxMjKdu5FMfpLFw",
+"origin": "German product"
 },
 {
 "slug": "f-multibloc",
@@ -1329,7 +1378,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-d-le-403-420-b01-b07-one-stage-mode-195837390035327",
-"pdf": "https://hub.dungs.com/storyblok/asset/312456/28e015ab4f/mb-dle-405-412-b01_datasheet_en_214762.pdf?_hash=NlzAvUYVst84NFPh7Tu_XXO1UUJv2xp-A9gZIVCoSDw"
+"pdf": "https://hub.dungs.com/storyblok/asset/312456/28e015ab4f/mb-dle-405-412-b01_datasheet_en_214762.pdf?_hash=NlzAvUYVst84NFPh7Tu_XXO1UUJv2xp-A9gZIVCoSDw",
+"origin": "German product"
 },
 {
 "slug": "f-pump",
@@ -1348,7 +1398,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/fuel-pumps/",
-"pdf": ""
+"pdf": "",
+"origin": "Danish product"
 },
 {
 "slug": "f-reg",
@@ -1370,7 +1421,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frs-gas-pressure-regulator-597060694",
-"pdf": "https://hub.dungs.com/storyblok/asset/312456/44608831ef/frs_datasheet_en_214743.pdf?_hash=PyKNuSq7Hf9DwlL-PpoSfqEkN0XucnixwDJ7iWoCBW8"
+"pdf": "https://hub.dungs.com/storyblok/asset/312456/44608831ef/frs_datasheet_en_214743.pdf?_hash=PyKNuSq7Hf9DwlL-PpoSfqEkN0XucnixwDJ7iWoCBW8",
+"origin": "German product"
 },
 {
 "slug": "f-nozzle",
@@ -1390,7 +1442,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/oil-nozzles/",
-"pdf": ""
+"pdf": "",
+"origin": "Danish product"
 },
 {
 "slug": "k-tds",
@@ -1409,7 +1462,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/tds-blowdown-controls",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "k-gauge",
@@ -1427,7 +1481,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-international.com/en/product-category/instrumentation/",
-"pdf": ""
+"pdf": "",
+"origin": "Austrian product"
 },
 {
 "slug": "k-lc",
@@ -1445,7 +1500,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/level-controls",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "k-wlc",
@@ -1463,7 +1519,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.gestra.com/global/en-GB/products/boilerhouse/level-controls/spectormodul",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "k-gasket",
@@ -1495,7 +1552,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/safety-valves",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "k-psensor",
@@ -1516,7 +1574,8 @@
 "op": "",
 "nox": "",
 "page": "https://designcenter.danfoss.com/products/sensing-solutions/switches/pressure-switches/kp---kpi/p/060-538666",
-"pdf": ""
+"pdf": "",
+"origin": "Danish product"
 },
 {
 "slug": "k-tsensor",
@@ -1536,7 +1595,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.danfoss.com/en/products/sen/sensors-and-transmitters/industrial-temperature-sensors/mbt-5250-5252",
-"pdf": "https://assets.danfoss.com/documents/latest/156977/AD201386424938en-020204.pdf"
+"pdf": "https://assets.danfoss.com/documents/latest/156977/AD201386424938en-020204.pdf",
+"origin": "Danish product"
 },
 {
 "slug": "a-pneu",
@@ -1552,7 +1612,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/pneumatic-actuators",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "a-blowdown",
@@ -1571,7 +1632,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/bottom-blowdown-systems",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "a-check",
@@ -1589,7 +1651,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/check-valves",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "a-valves",
@@ -1607,7 +1670,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/isolation-valves/ball-valves",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "a-exp",
@@ -1628,7 +1692,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.cordivari.it/en/prodotto/expansion-vessels-membrane-painted-ped-vt-or-24-lt/",
-"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXPANSION-VESSELS-MEMBRANE-PAINTED-PED-VTHOR-7-2026.pdf"
+"pdf": "https://www.cordivari.it/wp-content/uploads/2023/10/EN-Cordivari_Technical-Sheet-EXPANSION-VESSELS-MEMBRANE-PAINTED-PED-VTHOR-7-2026.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "a-drv",
@@ -1650,7 +1715,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.caleffi.com/en-int/balancing-valve-for-hydraulic-systems-130-caleffi-130400",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "a-tbv",
@@ -1671,7 +1737,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.caleffi.com/en-us/adjustable-thermal-balancing-valve-with-thermal-disinfection-capability-1161-caleffi-116140a",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "a-divert",
@@ -1693,7 +1760,8 @@
 "op": "",
 "nox": "",
 "page": "https://designcenter.danfoss.com/products/climate-solutions-for-heating/mixing-and-diverting/motorized-valves-and-actuators/rotary-valves/vrg-2-vrg-3",
-"pdf": ""
+"pdf": "",
+"origin": "Danish product"
 },
 {
 "slug": "a-trap",
@@ -1709,7 +1777,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/ball-float-steam-traps",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "a-sight",
@@ -1725,7 +1794,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/sight-glasses",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "a-pgauge",
@@ -1741,7 +1811,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/pressure-and-temperature-gauges",
-"pdf": ""
+"pdf": "",
+"origin": "British product"
 },
 {
 "slug": "a-tgauge",
@@ -1760,7 +1831,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.wika.com/en-ae/55.WIKA",
-"pdf": "https://www.wika.com/media/Data-sheets/Temperature/Dial-thermometers/ds_tm5501_en_co.pdf"
+"pdf": "https://www.wika.com/media/Data-sheets/Temperature/Dial-thermometers/ds_tm5501_en_co.pdf",
+"origin": "German product"
 },
 {
 "slug": "r-rs-310-610-ev-ulx",
@@ -1788,7 +1860,8 @@
 "kw": [
 370.0,
 4600.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-310-610-e-ulx",
@@ -1817,7 +1890,8 @@
 "kw": [
 370.0,
 4600.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-68-200-ev-ulx",
@@ -1850,7 +1924,8 @@
 "kw": [
 150.0,
 2400.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-410-610-e-fgr",
@@ -1872,7 +1947,8 @@
 "nox": "Ultra low NOx",
 "page": "https://www.riello.com/international/products/burners?range=21BCGOHWRF",
 "pdf": "https://www.riello.com/international/products/burners?range=21BCGOHWRF&action=download&id=21BCGOHWRF-e59cab45c1dc9aebd44b1cef792e9f2c",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-410-610-ev-fgr",
@@ -1894,7 +1970,8 @@
 "nox": "Ultra low NOx",
 "page": "https://www.riello.com/international/products/burners?range=21BCGQHWRF",
 "pdf": "https://www.riello.com/international/products/burners?range=21BCGQHWRF&action=download&id=21BCGQHWRF-8c7812e6fdfb64721e7f32e972698b05",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-810-e-fgr",
@@ -1916,7 +1993,8 @@
 "nox": "Ultra low NOx",
 "page": "https://www.riello.com/international/products/burners?range=21BDGOHWRF",
 "pdf": "https://www.riello.com/international/products/burners?range=21BDGOHWRF&action=download&id=21BDGOHWRF-281b8667c49955504a923bd48100f355",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1000-1200-ev-fgr",
@@ -1938,7 +2016,8 @@
 "nox": "Ultra low NOx",
 "page": "https://www.riello.com/international/products/burners?range=21BFGQHWRF",
 "pdf": "https://www.riello.com/international/products/burners?range=21BFGQHWRF&action=download&id=21BFGQHWRF-0716d93b9d553de04fbdc02779344bc5",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-rx-180-360-s-pv-uln",
@@ -1966,7 +2045,8 @@
 "kw": [
 3.0,
 36.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rx-500-1000-s-pv-uln",
@@ -1990,7 +2070,8 @@
 "nox": "Ultra low NOx",
 "page": "https://www.riello.com/international/products/burners?range=21AAPQHWRF",
 "pdf": "",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-rx-1500-s-e-uln",
@@ -2013,7 +2094,8 @@
 "nox": "Ultra low NOx",
 "page": "https://www.riello.com/international/products/burners?range=21ABPOHWRF",
 "pdf": "",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-rx-1800-3000-s-e-uln",
@@ -2037,7 +2119,8 @@
 "nox": "Ultra low NOx",
 "page": "https://www.riello.com/international/products/burners?range=21BCPOHWRF",
 "pdf": "",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-bs",
@@ -2065,7 +2148,8 @@
 "kw": [
 16.0,
 91.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-bsd",
@@ -2093,7 +2177,8 @@
 "kw": [
 16.0,
 250.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-45-55-m-blu",
@@ -2121,7 +2206,8 @@
 "kw": [
 90.0,
 680.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-68-200-m-blu",
@@ -2150,7 +2236,8 @@
 "kw": [
 150.0,
 1860.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-310-810-m-blu",
@@ -2181,7 +2268,8 @@
 "kw": [
 1200.0,
 6250.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-810-m-blu",
@@ -2208,7 +2296,8 @@
 "kw": [
 1200.0,
 6250.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1000-1200-m-blu",
@@ -2237,7 +2326,8 @@
 "kw": [
 1100.0,
 11100.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-bs-m",
@@ -2267,7 +2357,8 @@
 "kw": [
 16.0,
 250.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-25-35-m-blu",
@@ -2295,7 +2386,8 @@
 "kw": [
 70.0,
 440.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-45-55-e-blu",
@@ -2324,7 +2416,8 @@
 "kw": [
 90.0,
 680.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-68-200-e",
@@ -2355,7 +2448,8 @@
 "kw": [
 150.0,
 2400.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-68-200-ev-blu",
@@ -2387,7 +2481,8 @@
 "kw": [
 150.0,
 2400.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-310-610-e-blu",
@@ -2420,7 +2515,8 @@
 "kw": [
 1200.0,
 8010.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-310-610-ev-blu",
@@ -2453,7 +2549,8 @@
 "kw": [
 1200.0,
 8010.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-810-e-blu",
@@ -2481,7 +2578,8 @@
 "kw": [
 1200.0,
 8010.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-810-ev-blu",
@@ -2509,7 +2607,8 @@
 "kw": [
 1200.0,
 8010.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1000-1200-e-blu",
@@ -2537,7 +2636,8 @@
 "kw": [
 1100.0,
 11100.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1000-1200-ev-blu",
@@ -2566,7 +2666,8 @@
 "kw": [
 4000.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1300-2000-e-blu",
@@ -2593,7 +2694,8 @@
 "kw": [
 4000.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1300-2000-ev-blu",
@@ -2620,7 +2722,8 @@
 "kw": [
 4000.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-25-35-e-blu",
@@ -2649,7 +2752,8 @@
 "kw": [
 45.0,
 440.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rx-18-36-s-pv-f",
@@ -2676,7 +2780,8 @@
 "kw": [
 3.0,
 36.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rx-28-15-s-pv-f",
@@ -2703,7 +2808,8 @@
 "kw": [
 6.0,
 145.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gas",
@@ -2732,7 +2838,8 @@
 "kw": [
 130.0,
 1050.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-gs",
@@ -2761,7 +2868,8 @@
 "kw": [
 11.0,
 220.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rs",
@@ -2787,7 +2895,8 @@
 "kw": [
 160.0,
 330.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-34-44-1",
@@ -2814,7 +2923,8 @@
 "kw": [
 70.0,
 550.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-28-64",
@@ -2841,7 +2951,8 @@
 "kw": [
 80.0,
 580.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gas-2",
@@ -2866,7 +2977,8 @@
 "kw": [
 130.0,
 3200.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-gsd",
@@ -2893,7 +3005,8 @@
 "kw": [
 29.0,
 220.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rsd",
@@ -2919,7 +3032,8 @@
 "kw": [
 160.0,
 345.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs",
@@ -2946,7 +3060,8 @@
 "kw": [
 44.0,
 2290.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-70-190",
@@ -2973,7 +3088,8 @@
 "kw": [
 44.0,
 2290.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-28-64-m",
@@ -3000,7 +3116,8 @@
 "kw": [
 45.0,
 2650.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-70-250-m",
@@ -3029,7 +3146,8 @@
 "kw": [
 45.0,
 2650.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-310-610-m-mz",
@@ -3058,7 +3176,8 @@
 "kw": [
 600.0,
 6300.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1000-1200-m-c01",
@@ -3079,7 +3198,8 @@
 "nox": "Standard",
 "page": "https://www.riello.com/international/products/burners?range=21BFGLAWRF",
 "pdf": "",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-gas-p-m",
@@ -3110,7 +3230,8 @@
 "kw": [
 80.0,
 4885.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-34-44-m",
@@ -3137,7 +3258,8 @@
 "kw": [
 45.0,
 2650.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-gs-m",
@@ -3164,7 +3286,8 @@
 "kw": [
 22.0,
 194.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-50-64-e",
@@ -3190,7 +3313,8 @@
 "kw": [
 44.0,
 850.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-70-250-e",
@@ -3221,7 +3345,8 @@
 "kw": [
 135.0,
 2290.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-70-250-ev",
@@ -3248,7 +3373,8 @@
 "kw": [
 44.0,
 2650.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-310-610-e-mz",
@@ -3277,7 +3403,8 @@
 "kw": [
 600.0,
 6300.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-310-610-ev-mz",
@@ -3306,7 +3433,8 @@
 "kw": [
 600.0,
 6300.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1000-1200-e-c01",
@@ -3332,7 +3460,8 @@
 "kw": [
 4000.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1000-1200-ev-c01",
@@ -3358,7 +3487,8 @@
 "kw": [
 4000.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1300-2000-e-c01",
@@ -3384,7 +3514,8 @@
 "kw": [
 4000.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-1300-2000-ev-c01",
@@ -3410,7 +3541,8 @@
 "kw": [
 4000.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rs-34-44-e",
@@ -3438,7 +3570,8 @@
 "kw": [
 70.0,
 550.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-bgk",
@@ -3466,7 +3599,8 @@
 "kw": [
 17.8,
 73.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-25-1-blu",
@@ -3492,7 +3626,8 @@
 "kw": [
 115.0,
 260.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-bgd",
@@ -3519,7 +3654,8 @@
 "kw": [
 53.8,
 149.5
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-22-42-blu",
@@ -3547,7 +3683,8 @@
 "kw": [
 89.0,
 356.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-m-blu",
@@ -3573,7 +3710,8 @@
 "kw": [
 360.0,
 1023.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-g",
@@ -3603,7 +3741,8 @@
 "kw": [
 23.8,
 213.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rg",
@@ -3635,7 +3774,8 @@
 "kw": [
 16.6,
 309.5
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-34-1",
@@ -3661,7 +3801,8 @@
 "kw": [
 107.0,
 398.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-press-gv",
@@ -3687,7 +3828,8 @@
 "kw": [
 140.0,
 356.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-70-250",
@@ -3716,7 +3858,8 @@
 "kw": [
 255.0,
 2443.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-70-190",
@@ -3737,7 +3880,8 @@
 "nox": "Standard",
 "page": "https://www.riello.com/international/products/burners?range=21ABOEANRF",
 "pdf": "",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-press-g",
@@ -3766,7 +3910,8 @@
 "kw": [
 130.0,
 1660.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-gd",
@@ -3793,7 +3938,8 @@
 "kw": [
 44.0,
 240.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rgd",
@@ -3823,7 +3969,8 @@
 "kw": [
 14.0,
 296.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-34-44",
@@ -3850,7 +3997,8 @@
 "kw": [
 97.0,
 485.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-28-50",
@@ -3877,7 +4025,8 @@
 "kw": [
 148.0,
 830.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-28-50-m",
@@ -3905,7 +4054,8 @@
 "kw": [
 90.0,
 593.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rl-70-190-m",
@@ -3934,7 +4084,8 @@
 "kw": [
 261.0,
 2431.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-press-p-g",
@@ -3961,7 +4112,8 @@
 "kw": [
 890.0,
 5340.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-press-n",
@@ -3986,7 +4138,8 @@
 "kw": [
 171.0,
 1140.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-press-n-eco",
@@ -4011,7 +4164,8 @@
 "kw": [
 171.0,
 1140.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-press-t-n",
@@ -4036,7 +4190,8 @@
 "kw": [
 800.0,
 5130.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-press-t-g",
@@ -4065,7 +4220,8 @@
 "kw": [
 380.0,
 5340.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-press-p-n",
@@ -4093,7 +4249,8 @@
 "kw": [
 400.0,
 3420.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-68-200-e-mx",
@@ -4124,7 +4281,8 @@
 "kw": [
 195.0,
 2322.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-68-200-ev-mx",
@@ -4155,7 +4313,8 @@
 "kw": [
 195.0,
 2322.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-310-610-e-mx",
@@ -4186,7 +4345,8 @@
 "kw": [
 600.0,
 6155.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-310-610-ev-mx",
@@ -4215,7 +4375,8 @@
 "kw": [
 350.0,
 2322.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-1000-1200-e-mx",
@@ -4243,7 +4404,8 @@
 "kw": [
 1200.0,
 11500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-1000-1200-ev-mx",
@@ -4271,7 +4433,8 @@
 "kw": [
 1200.0,
 11500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-28-50",
@@ -4299,7 +4462,8 @@
 "kw": [
 100.0,
 581.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-70-130",
@@ -4327,7 +4491,8 @@
 "kw": [
 232.0,
 1395.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-68-160-m-mx",
@@ -4355,7 +4520,8 @@
 "kw": [
 200.0,
 1840.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-310-610-m-mx",
@@ -4384,7 +4550,8 @@
 "kw": [
 600.0,
 6155.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-1000-1200-m-mx",
@@ -4411,7 +4578,8 @@
 "kw": [
 1200.0,
 10600.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-enne-emme",
@@ -4439,7 +4607,8 @@
 "kw": [
 407.0,
 3488.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gi-emme-1400-4500",
@@ -4467,7 +4636,8 @@
 "kw": [
 581.0,
 4650.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-190-250-m",
@@ -4494,7 +4664,8 @@
 "kw": [
 550.0,
 2460.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-1300-2000-e-c11",
@@ -4520,7 +4691,8 @@
 "kw": [
 7500.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-rls-1300-2000-ev-c11",
@@ -4546,7 +4718,8 @@
 "kw": [
 7500.0,
 19500.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-fs",
@@ -4573,7 +4746,8 @@
 "kw": [
 11.0,
 220.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-fsd",
@@ -4601,7 +4775,8 @@
 "kw": [
 12.0,
 220.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rsf",
@@ -4628,7 +4803,8 @@
 "kw": [
 160.0,
 330.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-bsf",
@@ -4657,7 +4833,8 @@
 "kw": [
 16.0,
 246.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rsdf",
@@ -4679,7 +4856,8 @@
 "nox": "Standard",
 "page": "https://www.riello.com/international/products/process-burners?range=11ACGGAWRF",
 "pdf": "https://www.riello.com/international/products/process-burners?range=11ACGGAWRF&action=download&id=11ACGGAWRF-77a156dc4682e3780d1063d4573b5978",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-bsdf",
@@ -4707,7 +4885,8 @@
 "kw": [
 65.0,
 246.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-riello-40-f",
@@ -4736,7 +4915,8 @@
 "kw": [
 30.0,
 202.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rgf",
@@ -4766,7 +4946,8 @@
 "kw": [
 32.0,
 237.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "r-gulliver-rgdf",
@@ -4793,7 +4974,8 @@
 "kw": [
 95.0,
 296.0
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-02",
@@ -4824,7 +5006,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-03",
@@ -4855,7 +5038,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-04",
@@ -4886,7 +5070,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-08",
@@ -4917,7 +5102,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-12",
@@ -4944,7 +5130,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-13",
@@ -4975,7 +5162,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-14",
@@ -5006,7 +5194,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-15",
@@ -5035,7 +5224,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-19",
@@ -5064,7 +5254,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-23",
@@ -5095,7 +5286,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-24",
@@ -5126,7 +5318,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-25",
@@ -5157,7 +5350,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-35",
@@ -5188,7 +5382,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-41",
@@ -5217,7 +5412,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-42",
@@ -5246,7 +5442,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-55",
@@ -5277,7 +5474,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf"
+"pdf": "https://772bdab0-b7ed-48f8-97b9-e165fea91836.filesusr.com/ugd/58f7dd_9036e537a3344e26b1de19f91bc0f103.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "phe-mod-36",
@@ -5300,7 +5498,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-heater-cbm",
@@ -5324,7 +5523,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-thermal-insulation",
@@ -5345,7 +5545,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-support-feet",
@@ -5363,7 +5564,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "phe-spare-parts",
@@ -5382,7 +5584,8 @@
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "ici-whs",
@@ -5402,7 +5605,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/whs/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-whc",
@@ -5422,7 +5626,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/whc/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-who",
@@ -5442,7 +5647,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/who/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-neox",
@@ -5461,7 +5667,8 @@
 "nox": "Low NOx (class 3)",
 "page": "https://www.icicaldaie.com/en/product/industrial-burners/modulating-burners/neox/",
 "pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/neox_en.pdf",
-"kw": null
+"kw": null,
+"origin": "Italian product"
 },
 {
 "slug": "ici-isg",
@@ -5482,7 +5689,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/indirect-clean-steam-boiler/isg/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/isg_en.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/isg_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-trevapor",
@@ -5504,7 +5712,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/trevapor/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-Trevapor_2024_EN_Web_AB.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-Trevapor_2024_EN_Web_AB.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-whb",
@@ -5524,7 +5733,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/whb/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/wh_en.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/wh_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-flash",
@@ -5545,7 +5755,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/instantaneous-steam-boiler/flash/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/flash_en.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/flash_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-ecovapor",
@@ -5567,7 +5778,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/ecovapor/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-Ecovapor_2024_EN_Web-9.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-Ecovapor_2024_EN_Web-9.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-sixen-n",
@@ -5589,7 +5801,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/sixen-n/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/12/Depliant-Sixen_2024_EN_Web-3.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/12/Depliant-Sixen_2024_EN_Web-3.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-rex",
@@ -5611,7 +5824,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/commercial-solutions/non-condensing-boilers/rex/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/03/Depliant-REX_2024_EN_Web-4.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/03/Depliant-REX_2024_EN_Web-4.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-greenox-e",
@@ -5633,7 +5847,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/commercial-solutions/non-condensing-boilers/greenox-e/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/greenox_en.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/greenox_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-gx",
@@ -5656,7 +5871,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/gx/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-GX_2024_EN_Web-3.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-GX_2024_EN_Web-3.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-opx",
@@ -5678,7 +5894,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/thermal-oil-boilers/opx/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant_OPX_EN_Web-4.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant_OPX_EN_Web-4.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-tnox",
@@ -5699,7 +5916,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/hot-water-boilers/tnox/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/12/Depliant-TNOX_2024_EN_Web.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/12/Depliant-TNOX_2024_EN_Web.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-fx-n",
@@ -5722,7 +5940,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/instantaneous-steam-boiler/fx-n/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-FX_2024_EN_Web.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-FX_2024_EN_Web.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-bnx",
@@ -5744,7 +5963,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/low-pressure-steam-boiler/bnx/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-BNX_EN_Web.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-BNX_EN_Web.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-asgx-en",
@@ -5766,7 +5986,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/superheated-water-boilers/asgx-en/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-ASX-EN_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-ASX-EN_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-monolite-gt",
@@ -5787,7 +6008,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/commercial-solutions/condensing-boilers/monolite-gt/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/03/monolite_gt_en.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/03/monolite_gt_en.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-asx-en",
@@ -5808,7 +6030,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/product/industrial-boilers/superheated-water-boilers/asx-en/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-ASX-EN_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-ASX-EN_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-evx",
@@ -5827,7 +6050,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/evx/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/EVX_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/EVX_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-ecxv",
@@ -5845,7 +6069,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/boiler-efficiency/ecxv/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/ECXV.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/ECXV.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-eco-g",
@@ -5863,7 +6088,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/eco-g/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-cov",
@@ -5881,7 +6107,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/all-boilers/cov/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/COV_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/COV_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-veo",
@@ -5900,7 +6127,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/thermal-oil-boilers/veo/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VEO_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VEO_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-add",
@@ -5918,7 +6146,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/add/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/ADD_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/ADD_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-bdv",
@@ -5936,7 +6165,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/bdv/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/BDV_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/BDV_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-storage-tank",
@@ -5954,7 +6184,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/thermal-oil-boilers/storage-tank/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/STORAGE_TANK_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/STORAGE_TANK_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-vex",
@@ -5973,7 +6204,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/vex/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VEX_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VEX_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-vrc",
@@ -5991,7 +6223,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/vrc/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VRC_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VRC_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-vea",
@@ -6010,7 +6243,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/hot-water-boilers/vea/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2026/03/VEA_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2026/03/VEA_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-deg",
@@ -6028,7 +6262,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/deg/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2026/10/Depliant-DEG_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2026/10/Depliant-DEG_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "ici-deg-p",
@@ -6046,7 +6281,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/deg-p/",
-"pdf": "https://www.icicaldaie.com/wp-content/uploads/2025/03/DEG-P_EN.pdf"
+"pdf": "https://www.icicaldaie.com/wp-content/uploads/2025/03/DEG-P_EN.pdf",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-gtf",
@@ -6070,7 +6306,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/gtf-220-300-400-500-800-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-gtf-sol",
@@ -6094,7 +6331,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/gtf-sol-220-300-400-500-800-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bg",
@@ -6119,7 +6357,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/bg-150-200-300-400-500-800-1000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-btg",
@@ -6144,7 +6383,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/btg-150-200-300-400-500-600-800-1000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bg-e",
@@ -6168,7 +6408,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/bg-e-150-200-300-400-500-600-800-1000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-btg-e",
@@ -6192,7 +6433,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-gas-fired-water-heaters/btg-e-150-200-300-400-500-600-800-1000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bgp",
@@ -6217,7 +6459,8 @@
 "pdf": "",
 "imgs": [
 "a/cat/g/coterm-bgp-2.webp"
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bgp-e",
@@ -6242,7 +6485,8 @@
 "pdf": "",
 "imgs": [
 "a/cat/g/coterm-bgp-e-2.webp"
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "coterm-be",
@@ -6265,7 +6509,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-electric-water-heaters/be-150-270-300-1000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-be-1500-2000",
@@ -6287,7 +6532,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-electric-water-heaters/be-1500-2000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bte",
@@ -6310,7 +6556,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-electric-water-heaters/bte-150-200-300-1000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bte-1500-2000",
@@ -6333,7 +6580,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-electric-water-heaters/bte-1500-2000-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-ev-eo",
@@ -6355,7 +6603,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/residential-electric-water-heaters/ev-eo-50-80-100-120-140-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-tev-teo",
@@ -6378,7 +6627,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/residential-electric-water-heaters/tev-teo-50-80-100-120-140-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-esp-est",
@@ -6399,7 +6649,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/residential-electric-water-heaters/esp-est-10-15-30-lt/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-wood-fired",
@@ -6423,7 +6674,8 @@
 "pdf": "",
 "imgs": [
 "a/cat/g/coterm-wood-fired-2.webp"
-]
+],
+"origin": "Italian product"
 },
 {
 "slug": "coterm-cn",
@@ -6449,7 +6701,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/condensing-water-heater-cn/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-sp",
@@ -6470,7 +6723,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/sp-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-sps",
@@ -6491,7 +6745,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/sps-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bfp",
@@ -6512,7 +6767,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/bfp-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-kombi",
@@ -6532,7 +6788,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/kombi-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-wwm",
@@ -6552,7 +6809,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/wwm-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-spo",
@@ -6572,7 +6830,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/spo-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bslo",
@@ -6593,7 +6852,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/bslo-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-bslc",
@@ -6614,7 +6874,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/domestic-storage-hot-water-boilers/bslc-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-spdc",
@@ -6633,7 +6894,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/spdc-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-ps-psr-psr2",
@@ -6653,7 +6915,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/ps-psr-psr2-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-sirio",
@@ -6673,7 +6936,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/sirio-b-sirio-s-sirio-ss-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-vega",
@@ -6693,7 +6957,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/industrial-storage-hot-water-boilers/vega-b-vega-s-vega-ss-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "coterm-rg",
@@ -6714,7 +6979,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.coterm.it/en/rg-series/",
-"pdf": ""
+"pdf": "",
+"origin": "Italian product"
 },
 {
 "slug": "kls-intec-k110",
@@ -6735,7 +7001,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k100/intec-k110",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K110-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K110-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k120",
@@ -6756,7 +7023,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k100/intec-k120",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K120-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K120-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k130",
@@ -6777,7 +7045,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k100/intec-k130",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K130-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K130-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k140",
@@ -6798,7 +7067,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k100/intec-k140",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K140-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K140-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k150",
@@ -6819,7 +7089,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k100/intec-k150",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K150-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K100/INTEC%20K150-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k200",
@@ -6844,7 +7115,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-soft-seated/intec-k200",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K200-DN15-100-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K200-DN15-100-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k220",
@@ -6869,7 +7141,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-soft-seated/intec-k220",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K220-DN15-100-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K220-DN15-100-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k210",
@@ -6894,7 +7167,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-soft-seated/intec-k210",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K210-DN80-250-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K210-DN80-250-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k224",
@@ -6919,7 +7193,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-soft-seated/intec-k224",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K224-DN15-100-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K224-DN15-100-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k214",
@@ -6944,7 +7219,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-soft-seated/intec-k214",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K214-DN80-250-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K214-DN80-250-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k221",
@@ -6969,7 +7245,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-metal-seated/intec-k221",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K221%20DN%2015-100-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K221%20DN%2015-100-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k211",
@@ -6994,7 +7271,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-metal-seated/intec-k211",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K211-DN80-300-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K211-DN80-300-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k230",
@@ -7019,7 +7297,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-free-outlet/intec-k230",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K230-DN80-250-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K230-DN80-250-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k231",
@@ -7044,7 +7323,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-free-outlet/intec-k231",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K231-DN80-300-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K231-DN80-300-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k234",
@@ -7068,7 +7348,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-free-outlet/intec-k234",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K234-DN80-250-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200/INTEC%20K234-DN80-250-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k220-s-de",
@@ -7093,7 +7374,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k220-s-de-cavity-relief/intec-k220-s-de",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k224-s-de",
@@ -7118,7 +7400,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k220-s-de-cavity-relief/intec-k224-s-de",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k221-s-de",
@@ -7143,7 +7426,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k220-s-de-cavity-relief/intec-k221-s-de",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k200-s",
@@ -7168,7 +7452,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-duoball/intec-k200-s",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k224-s",
@@ -7193,7 +7478,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-duoball/intec-k224-s",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k221-s",
@@ -7217,7 +7503,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-duoball/intec-k221-s",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k210-s",
@@ -7242,7 +7529,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-duoball/intec-k210-s",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k214-s",
@@ -7267,7 +7555,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-duoball/intec-k214-s",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k211-s",
@@ -7292,7 +7581,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-duoball/intec-k211-s",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k200-k",
@@ -7314,7 +7604,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-k/intec-k200-k",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200-K/INTEC%20K200-K-DN15-80-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K200-K/INTEC%20K200-K-DN15-80-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k221-k",
@@ -7336,7 +7627,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-k/intec-k221-k",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k224-k",
@@ -7358,7 +7650,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k200-k/intec-k224-k",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k204-s-d",
@@ -7379,7 +7672,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k204-s-d/intec-k204-s-d",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K204-S-D/INTEC%20K204-S-D-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K204-S-D/INTEC%20K204-S-D-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k410",
@@ -7404,7 +7698,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k400/intec-k410",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/INTEC%20K410-DN15-100-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/INTEC%20K410-DN15-100-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k411",
@@ -7429,7 +7724,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k400/intec-k411",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/INTEC%20K411-DN15-100-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/INTEC%20K411-DN15-100-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k414",
@@ -7454,7 +7750,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k400/intec-k414",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/INTEC%20K414-DN15-100-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/INTEC%20K414-DN15-100-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k410-s",
@@ -7475,7 +7772,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k400/intec-k410-s",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/Data%20sheet%20INTEC%20K410-S-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K400/Data%20sheet%20INTEC%20K410-S-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k500",
@@ -7496,7 +7794,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k500/intec-k500",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K500/INTEC%20K500-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K500/INTEC%20K500-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k521",
@@ -7517,7 +7816,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k500/intec-k521",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k524",
@@ -7538,7 +7838,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k500/intec-k524",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k531",
@@ -7558,7 +7859,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k500/intec-k531",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k610-3",
@@ -7579,7 +7881,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k600/intec-k610-3",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K610-3-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K610-3-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k620-2",
@@ -7600,7 +7903,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k600/intec-k620-2",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K620-2-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K620-2-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k620-3",
@@ -7621,7 +7925,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k600/intec-k620-3",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K620-3-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K620-3-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k620-4-2",
@@ -7642,7 +7947,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k600/intec-k620-4-2",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K620-4-2-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K620-4-2-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k640-2",
@@ -7663,7 +7969,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k600/intec-k640-2",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K640-2-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K600/INTEC%20K640-2-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k730",
@@ -7684,7 +7991,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k700/intec-k730",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k740",
@@ -7705,7 +8013,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k700/intec-k740",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730ff-740ff-Adapter-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730ff-740ff-Adapter-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k731",
@@ -7726,7 +8035,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k700/intec-k731",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730ff-740ff-Adapter-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730ff-740ff-Adapter-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k741",
@@ -7747,7 +8057,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k700/intec-k741",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730ff-740ff-Adapter-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K700/INTEC%20K730ff-740ff-Adapter-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k811",
@@ -7769,7 +8080,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/intec-k811/intec-k811",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K800/INTEC%20K811-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/INTEC%20K800/INTEC%20K811-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-type-300-p",
@@ -7790,7 +8102,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/type-300-p/type-300-p",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Typ%20300/TYP%20300P-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Typ%20300/TYP%20300P-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-type-300-p-type-43",
@@ -7811,7 +8124,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/type-300-p/type-300-p-type-43",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Typ%20300/TYP%20300P_TYP43-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Typ%20300/TYP%20300P_TYP43-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-1t-m",
@@ -7832,7 +8146,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-1t-m",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH1TM-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH1TM-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-2t-m-nc",
@@ -7853,7 +8168,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-2t-m-nc",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TM-NC-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TM-NC-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-2t-e",
@@ -7874,7 +8190,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-2t-e",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TE-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TE-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-2t-k",
@@ -7895,7 +8212,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-2t-k",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TK-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TK-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-2t-k-hp",
@@ -7916,7 +8234,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-2t-k-hp",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TK-HP-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH2TK-HP-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-3t-m-nc",
@@ -7938,7 +8257,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-3t-m-nc",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TM-NC-casting-lever-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TM-NC-casting-lever-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-3t-s-nc",
@@ -7960,7 +8280,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-3t-s-nc",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TS-NC-casting-lever-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TS-NC-casting-lever-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-3t-sv-nc",
@@ -7982,7 +8303,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-3t-sv-nc",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TSV-NC-casting-lever-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TSV-NC-casting-lever-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-3t-f-nc",
@@ -8004,7 +8326,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-3t-f-nc",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TF-NC-casting-lever-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3TF-NC-casting-lever-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-proball-kh-3w-m",
@@ -8025,7 +8348,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-proball/rk-proball-kh-3w-m",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3WM-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Proball/RK-Proball%20KH3WM-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-chemoball-ci-kh2f-ci",
@@ -8046,7 +8370,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/chemoball-ci/chemoball-ci-kh2f-ci",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Chemoball-CI/Chemoball%20CI-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Chemoball-CI/Chemoball%20CI-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-ball-o-top-v-2000",
@@ -8067,7 +8392,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/rk-ball-o-top/rk-ball-o-top-v-2000",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Ballotop/RK-Ballotop-V2000-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/RK-Ballotop/RK-Ballotop-V2000-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-khe-fk",
@@ -8089,7 +8415,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-khe/klinger-ballostar-khe-fk",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHE/Ballostar-KHE-FK-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHE/Ballostar-KHE-FK-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-khe-cl",
@@ -8111,7 +8438,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-khe/klinger-ballostar-khe-cl",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHE/Ballostar-KHE-CL-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHE/Ballostar-KHE-CL-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-khi",
@@ -8133,7 +8461,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-khi/klinger-ballostar-khi",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHI/Ballostar-KHI-full-bore-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHI/Ballostar-KHI-full-bore-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-khsvi",
@@ -8154,7 +8483,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-khi/klinger-ballostar-khsvi",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHI/Ballostar-KHSVI-full-bore-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHI/Ballostar-KHSVI-full-bore-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-kha-f",
@@ -8176,7 +8506,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-kha/klinger-ballostar-kha-f",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHA/Ballostar-KHA-2022-Pressure-Temperature-Ranges.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHA/Ballostar-KHA-2022-Pressure-Temperature-Ranges.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-kha-s",
@@ -8198,7 +8529,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-kha/klinger-ballostar-kha-s",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHA/Ballostar-KHA-2022-Pressure-Temperature-Ranges.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHA/Ballostar-KHA-2022-Pressure-Temperature-Ranges.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-kha-g",
@@ -8220,7 +8552,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-kha/klinger-ballostar-kha-g",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHA/Ballostar-KHA-2022-Pressure-Temperature-Ranges.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ballostar-KHA/Ballostar-KHA-2022-Pressure-Temperature-Ranges.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ballostar-kha-sl",
@@ -8242,7 +8575,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ball-valves/ballostar-kha/klinger-ballostar-kha-sl",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-spring-closing-unit",
@@ -8261,7 +8595,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/accessories/spring-closing-unit",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Zubehoer/Data%20INTEC40KS-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Zubehoer/Data%20INTEC40KS-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-air-header",
@@ -8279,7 +8614,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/accessories/air-header",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Zubehoer/Data%20INTEC-air-header-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Zubehoer/Data%20INTEC-air-header-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-duoball-valve",
@@ -8297,7 +8633,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/innovation/duoball-valve",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Sonderapplikationen/Duoball%20INTEC%20K200-S-FS_eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Sonderapplikationen/Duoball%20INTEC%20K200-S-FS_eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-top-entry-ball-valve",
@@ -8316,7 +8653,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/innovation/top-entry-ball-valve",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Sonderapplikationen/Top%20Entry%20Ball%20valve%20INTEC%20K211-STD-SE-TT_eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Sonderapplikationen/Top%20Entry%20Ball%20valve%20INTEC%20K211-STD-SE-TT_eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k220-s-fs-de",
@@ -8335,7 +8673,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/innovation/intec-k220-s-fs-de",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Sonderapplikationen/Ball%20valve%20INTEC%20K220-S-FS-DE_eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Sonderapplikationen/Ball%20valve%20INTEC%20K220-S-FS-DE_eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-intec-k811-s-std",
@@ -8354,7 +8693,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/innovation/intec-k811-s-std",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-special-application",
@@ -8372,7 +8712,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/special-application",
-"pdf": ""
+"pdf": "",
+"origin": "German product"
 },
 {
 "slug": "kls-automation-solutions",
@@ -8395,7 +8736,8 @@
 "imgs": [
 "a/cat/g/kls-automation-solutions-2.webp",
 "a/cat/g/kls-automation-solutions-3.webp"
-]
+],
+"origin": "German product"
 },
 {
 "slug": "kls-piston-valve-kvn-dn15-50",
@@ -8419,7 +8761,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/klinger-kvn/piston-valve-kvn-dn15-50",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN15-50-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN15-50-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-piston-valve-kvn-dn65-150",
@@ -8440,7 +8783,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/klinger-kvn/piston-valve-kvn-dn65-150",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN65-150-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN65-150-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-piston-valve-kvn-dn65-200",
@@ -8462,7 +8806,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/klinger-kvn/piston-valve-kvn-dn65-200",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN65-200-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN65-200-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-piston-valve-kvmn",
@@ -8484,7 +8829,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/klinger-kvn/piston-valve-kvmn",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVMN-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVMN-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-piston-valve-kvsn-socket-weld",
@@ -8505,7 +8851,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/klinger-kvn/piston-valve-kvsn-socket-weld",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN%20pressure-temperature-range-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN%20pressure-temperature-range-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-piston-valve-kvsn-butt-weld",
@@ -8526,7 +8873,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/klinger-kvn/piston-valve-kvsn-butt-weld",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN%20pressure-temperature-range-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN%20pressure-temperature-range-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-piston-valve-kvn-1-2-8-ansi",
@@ -8547,7 +8895,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/klinger-kvn/piston-valve-kvn-1-2-8-ansi",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN1~2up2inch-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/KLINGER-KVN-DN1~2up2inch-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-needle-valve-nvk-hp",
@@ -8568,7 +8917,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/rk-needle-valve/rk-needle-valve-nvk-hp",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/RK-Needle%20valve%20NVK-HP-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/RK-Needle%20valve%20NVK-HP-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-rk-needle-valve-nvfk-hp",
@@ -8589,7 +8939,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/shut-off-valves/rk-needle-valve/rk-needle-valve-nvfk-hp",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/RK-Needle%20valve%20NVFK-HP-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Ventile/RK-Needle%20valve%20NVFK-HP-eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-ab-cocks",
@@ -8607,7 +8958,8 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/ab-cocks",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/AB-Hahn/Product%20catalog%20AB%20cocks_eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/AB-Hahn/Product%20catalog%20AB%20cocks_eng.pdf",
+"origin": "German product"
 },
 {
 "slug": "kls-liquid-level-gauges",
@@ -8629,7 +8981,8 @@
 "imgs": [
 "a/cat/g/kls-liquid-level-gauges-2.webp",
 "a/cat/g/kls-liquid-level-gauges-3.webp"
-]
+],
+"origin": "German product"
 },
 {
 "slug": "kls-gauge-glasses",
@@ -8651,7 +9004,8 @@
 "imgs": [
 "a/cat/g/kls-gauge-glasses-2.webp",
 "a/cat/g/kls-gauge-glasses-3.webp"
-]
+],
+"origin": "German product"
 },
 {
 "slug": "kls-magnetic-level-gauges",
@@ -8670,6 +9024,7 @@
 "op": "",
 "nox": "",
 "page": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-magnetic-level-gauges",
-"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Product%20catalog%20Magnet%20level%20gauges-eng.pdf"
+"pdf": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Product%20catalog%20Magnet%20level%20gauges-eng.pdf",
+"origin": "German product"
 }
 ]
