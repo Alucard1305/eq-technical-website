@@ -89,5 +89,8 @@ for p in out:
     if p['cat'] == 'Burners': p['kw'] = kwr(p)
     if p.get('model') and p['model'].lower() == p['name'].lower(): p['model'] = ''
     if p.get('op') in ('Two-stage progressive/modulating', 'Two-stage progressive'): p['op'] = 'Progressive / modulating'; p['line'] = p['line'].replace('Two-stage progressive/modulating', 'Progressive / modulating')
+for p in out:
+    ov = over.get(p['slug'], {})
+    if ov.get('imgs'): p['imgs'] = ov['imgs']
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'products')

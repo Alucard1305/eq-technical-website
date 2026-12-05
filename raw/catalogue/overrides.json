@@ -39,10 +39,19 @@
  },
  "b-container": {
   "name": "Containerized steam boiler",
-  "line": "1–6 t/h · built in Doha",
-  "summary": "Complete steam plant built into a shipping container by EQ Technical in Doha: boiler, burner, feed water and controls, ready to connect.",
-  "img": "a/cat/b-container.webp",
-  "sub": "Steam boilers"
+  "line": "1–6 t/h · Assembled in Qatar",
+  "summary": "Complete steam plant assembled in Qatar by EQ Technical inside a shipping container: boiler, burner, feed water and controls, ready to connect.",
+  "img": "a/cat/g/b-container-1.webp",
+  "sub": "Steam boilers",
+  "imgs": [
+   "a/cat/g/b-container-2.webp",
+   "a/cat/g/b-container-3.webp",
+   "a/cat/g/b-container-4.webp",
+   "a/cat/b-container.webp",
+   "a/cat/g/b-container-page-4.webp",
+   "a/cat/g/b-container-page-5.webp",
+   "a/cat/g/b-container-page-6.webp"
+  ]
  },
  "e-modular-8": {
   "name": "Modular electric steam generator",
@@ -57,17 +66,30 @@
  "x-condenser": {
   "name": "Steam / water condenser",
   "line": "10 kW – 2 MW",
-  "sub": "Shell and tube"
+  "sub": "Shell and tube",
+  "img": "a/cat/g/x-condenser-1.webp",
+  "imgs": [
+   "a/cat/g/x-condenser-plant.webp",
+   "a/cat/x-condenser.webp"
+  ]
  },
  "x-water": {
-  "name": "Shell-and-tube heat exchanger",
+  "name": "Water treatment heat exchanger",
   "line": "Liquids and gases",
-  "sub": "Shell and tube"
+  "sub": "Shell and tube",
+  "img": "a/cat/g/x-water-1.webp",
+  "imgs": [
+   "a/cat/x-water.webp"
+  ]
  },
  "x-oilgas": {
   "name": "Oil & gas heat exchanger",
   "line": "Up to 100 bar",
-  "sub": "Shell and tube"
+  "sub": "Shell and tube",
+  "img": "a/cat/g/x-oilgas-1.webp",
+  "imgs": [
+   "a/cat/x-oilgas.webp"
+  ]
  },
  "x-whr": {
   "name": "Waste heat recovery unit",

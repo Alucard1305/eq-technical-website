@@ -92,6 +92,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* shop */
 .shop{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;padding-block:32px 72px}
+.side{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:4px}
 .side h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px;font-weight:600}
 .side section{margin-bottom:28px}
 .side ul{list-style:none;margin:0;padding:0}
@@ -182,7 +183,14 @@ dialog{border:0;padding:0;color:var(--ink);background:#fff}
 dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
 .sheet{border-radius:20px;width:min(1040px,calc(100vw - 24px));max-height:calc(100svh - 24px);overflow:auto}
 .sheet-in{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;padding:36px}
-.sheet-img{background:#fff;border:1px solid var(--line);border-radius:var(--r);display:grid;place-items:center;padding:24px;min-height:340px;position:sticky;top:0;align-self:start}
+.gal{position:sticky;top:0;align-self:start}
+.sheet-img{background:#fff;border:1px solid var(--line);border-radius:var(--r);display:grid;place-items:center;padding:24px;min-height:340px;cursor:zoom-in}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.thumbs:empty{display:none}
+.thumbs button{all:unset;box-sizing:border-box;cursor:pointer;width:68px;height:68px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:4px;display:grid;place-items:center}
+.thumbs button[aria-pressed=true]{border:2px solid var(--green-deep)}
+.thumbs button:focus-visible{outline:2px solid var(--green-deep);outline-offset:2px}
+.thumbs img{max-width:100%;max-height:100%;object-fit:contain}
 .sheet-img img{max-width:100%;max-height:min(460px,60svh);width:auto;height:auto;object-fit:contain}
 .sheet .mk{font-size:13px;font-weight:600;color:var(--green-deep);text-transform:uppercase;letter-spacing:.04em;margin:0}
 .sheet h2{font-size:clamp(24px,2.6vw,32px);line-height:1.12;letter-spacing:-.025em;margin:6px 0 4px}
@@ -268,7 +276,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
   .card .add{height:36px;font-size:13px}
   .bar h2{font-size:20px}
   .sheet-in{grid-template-columns:1fr;padding:20px;gap:18px}
-  .sheet-img{position:static;min-height:220px}
+  .gal{position:static}.sheet-img{min-height:220px}
   .svc{grid-template-columns:1fr}
   .of{grid-template-columns:1fr}
   .drawer{width:100vw;border-radius:0}
@@ -346,14 +354,14 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
     <div class="wrap about-in">
       <div>
         <h2 id="aboutH">Supplied, installed and maintained in Qatar.</h2>
-        <p>EQ Technical has kept boilers, burners and steam systems running across Qatar for 20 years. We supply boilers from Italy, build containerized steam plants in Doha, and stock the parts that keep them going.</p>
+        <p>EQ Technical has kept boilers, burners and steam systems running across Qatar for 20 years. We supply boilers from Italy, assemble containerized steam plants in Qatar, and stock the parts that keep them going.</p>
         <p>Hotels, hospitals, laundries, food factories and refineries rely on us for new plant rooms, replacements and service contracts.</p>
         <div class="big20"><b>20</b><span>years of installation and maintenance in Qatar</span></div>
         <div class="makers" aria-label="Brands we supply"><span>ICI Caldaie</span><span>Unical</span><span>Riello</span><span>Ecoflam</span><span>Siemens</span><span>Spirax Sarco</span><span>Danfoss</span><span>Dungs</span><span>Cordivari</span></div>
       </div>
       <ul class="svc">
         <li><b>Boiler rooms</b><span>Selection, supply and installation of steam and hot water plant.</span></li>
-        <li><b>Containerized boilers</b><span>Complete 1 to 6 t/h steam plants built in a container in Doha.</span></li>
+        <li><b>Containerized boilers</b><span>Complete 1 to 6 t/h steam plants assembled in Qatar inside a container.</span></li>
         <li><b>Maintenance contracts</b><span>Planned servicing, burner tuning and emergency call-outs.</span></li>
         <li><b>Spare parts</b><span>Burner controls, sensors, valves and gaskets, sourced fast.</span></li>
       </ul>
@@ -375,7 +383,7 @@ dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(6px)}
 <dialog class="sheet" id="sheet" aria-labelledby="shName">
   <button class="x" type="button" data-close aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8"/></svg></button>
   <div class="sheet-in">
-    <div class="sheet-img"><img id="shImg" alt=""></div>
+    <div class="gal"><a class="sheet-img" id="shZoom" target="_blank" rel="noopener" title="Open full size"><img id="shImg" alt=""></a><div class="thumbs" id="shThumbs"></div></div>
     <div>
       <p class="mk" id="shCat"></p>
       <h2 id="shName"></h2>
@@ -505,7 +513,9 @@ $('#toastB').onclick=()=>{$('#toast').classList.remove('on');openCart()};
 /* ---- product sheet ---- */
 const sheet=$('#sheet');let cur=null;
 function openSheet(s){const p=by[s];if(!p)return;cur=s;
-  $('#shImg').src=p.img;$('#shImg').alt=p.name;$('#shCat').textContent=[p.maker,p.cat].filter(Boolean).join(' · ');$('#shName').textContent=p.name;
+  const G=[p.img,...(p.imgs||[])];const show=i=>{$('#shImg').src=G[i];$('#shZoom').href=G[i];$$('#shThumbs button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
+  $('#shThumbs').innerHTML=G.length>1?G.map((g,i)=>`<button type="button" data-g="${i}" aria-label="Photo ${i+1} of ${G.length}"><img src="${esc(g)}" alt="" loading="lazy"></button>`).join(''):'';
+  $('#shThumbs').onclick=e=>{const b=e.target.closest('[data-g]');if(b)show(+b.dataset.g)};show(0);$('#shImg').alt=p.name;$('#shCat').textContent=[p.maker,p.cat].filter(Boolean).join(' · ');$('#shName').textContent=p.name;
   $('#shModel').textContent=[p.model,p.line].filter(Boolean).join(' · ');$('#shSum').textContent=p.summary||'';
   $('#shSpecs').innerHTML=Object.entries(p.specs||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
   $('#shDocs').innerHTML=`<a class="doc" href="datasheet.html#${s}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Technical sheet (print or PDF)</a>`

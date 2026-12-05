@@ -170,19 +170,28 @@
 "slug": "b-container",
 "cat": "Boilers",
 "name": "Containerized steam boiler",
-"line": "1–6 t/h · built in Doha",
+"line": "1–6 t/h · Assembled in Qatar",
 "maker": "EQ Technical",
 "model": "",
-"summary": "Complete steam plant built into a shipping container by EQ Technical in Doha: boiler, burner, feed water and controls, ready to connect.",
+"summary": "Complete steam plant assembled in Qatar by EQ Technical inside a shipping container: boiler, burner, feed water and controls, ready to connect.",
 "specs": {
 "Steam output": "1–6 t/h"
 },
-"img": "a/cat/b-container.webp",
+"img": "a/cat/g/b-container-1.webp",
 "sub": "Steam boilers",
 "op": "",
 "nox": "",
 "page": "",
-"pdf": ""
+"pdf": "",
+"imgs": [
+"a/cat/g/b-container-2.webp",
+"a/cat/g/b-container-3.webp",
+"a/cat/g/b-container-4.webp",
+"a/cat/b-container.webp",
+"a/cat/g/b-container-page-4.webp",
+"a/cat/g/b-container-page-5.webp",
+"a/cat/g/b-container-page-6.webp"
+]
 },
 {
 "slug": "e-modular-8",
@@ -247,17 +256,21 @@
 "Applications": "Refrigerant condensing in air conditioning and refrigeration plants, heat recovery",
 "Origin": "Italy"
 },
-"img": "a/cat/x-condenser.webp",
+"img": "a/cat/g/x-condenser-1.webp",
 "sub": "Shell and tube",
 "op": "",
 "nox": "",
 "page": "https://www.onda-it.com/eng/products/shell-and-tube-heat-exchangers/shell-and-tube-condenser-c/",
-"pdf": "https://www.onda-it.com/wp-content/uploads/2022/10/Water-Condenser-C.pdf"
+"pdf": "https://www.onda-it.com/wp-content/uploads/2022/10/Water-Condenser-C.pdf",
+"imgs": [
+"a/cat/g/x-condenser-plant.webp",
+"a/cat/x-condenser.webp"
+]
 },
 {
 "slug": "x-water",
 "cat": "Heat exchangers",
-"name": "Shell-and-tube heat exchanger",
+"name": "Water treatment heat exchanger",
 "line": "Liquids and gases",
 "maker": "Alfa Laval",
 "model": "Aalborg MX shell-and-tube heat exchanger",
@@ -267,12 +280,15 @@
 "Media": "Liquids or gases, viscous or non-viscous",
 "Features": "Baffle plates, finned or corrugated tubes for turbulent flow; horizontal or vertical mounting"
 },
-"img": "a/cat/x-water.webp",
+"img": "a/cat/g/x-water-1.webp",
 "sub": "Shell and tube",
 "op": "",
 "nox": "",
 "page": "https://www.alfalaval.com/products/heat-transfer/tubular-heat-exchangers/shell-and-tube-heat-exchangers/",
-"pdf": ""
+"pdf": "",
+"imgs": [
+"a/cat/x-water.webp"
+]
 },
 {
 "slug": "x-oilgas",
@@ -291,12 +307,15 @@
 "Weight": "up to 20000 kg",
 "Testing": "Third-party certification on request"
 },
-"img": "a/cat/x-oilgas.webp",
+"img": "a/cat/g/x-oilgas-1.webp",
 "sub": "Shell and tube",
 "op": "",
 "nox": "",
 "page": "https://www.onda-it.com/eng/products/special-heat-exchangers/special-heat-exchangers/",
-"pdf": ""
+"pdf": "",
+"imgs": [
+"a/cat/x-oilgas.webp"
+]
 },
 {
 "slug": "x-whr",
