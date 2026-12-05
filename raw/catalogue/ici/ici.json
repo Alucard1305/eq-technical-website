@@ -1,0 +1,566 @@
+[
+ {
+  "slug": "ici-whs",
+  "name": "WHS",
+  "model": "WHS",
+  "category": "Waste Heat Recovery Boilers",
+  "summary": "Monobloc fire-tube waste heat recovery boiler that turns hot exhaust gases into superheated water, for indoor or outdoor installation. Supplied with regulation and safety accessories and a certified control panel.",
+  "specs": {
+   "Type": "Super-heated water boiler with fire tubes",
+   "Nominal power": "233 ÷ 17000 kW",
+   "Design pressure": "4,9 ÷ 12 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/whs/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2025/09/WHC-WHS.jpg"
+ },
+ {
+  "slug": "ici-whc",
+  "name": "WHC",
+  "model": "WHC",
+  "category": "Waste Heat Recovery Boilers",
+  "summary": "Monobloc fire-tube waste heat recovery boiler producing hot water from hot exhaust gases. Comes complete with safety and regulation accessories and a certified control panel for automatic operation.",
+  "specs": {
+   "Type": "Hot water boiler with fire tubes",
+   "Nominal power": "3000 ÷ 25000 kW",
+   "Design pressure": "6 ÷ 25 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/whc/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2025/09/WHC-WHS.jpg"
+ },
+ {
+  "slug": "ici-who",
+  "name": "WHO",
+  "model": "WHO",
+  "category": "Waste Heat Recovery Boilers",
+  "summary": "Monobloc waste heat recovery heater with finned tubes that heats thermal oil using hot exhaust gases. Delivered with regulation and safety accessories and a certified control panel.",
+  "specs": {
+   "Type": "Thermal oil heater with water finned pipes",
+   "Nominal power": "116 ÷ 9300 kW",
+   "Design pressure": "10 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/who/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2025/09/WHO.jpg"
+ },
+ {
+  "slug": "ici-neox",
+  "name": "NEOX",
+  "model": "NEOX",
+  "category": "Modulating Burners",
+  "summary": "Modulating natural-gas burner that matches its output to the load of the boiler it serves. Built for low NOx and CO emissions (class 3).",
+  "specs": {
+   "Type": "Modulating Gas Burner"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-burners/modulating-burners/neox/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/neox_en.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/Bruciatore-NEOX_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-greenox-bt-cond",
+  "name": "GREENOx BT COND",
+  "model": "GREENOx BT COND",
+  "category": "Condensing Boilers",
+  "summary": "Three-pass wet-back condensing boiler with a BAX condensing coil fitted at the rear, producing hot water up to 100 °C. Runs on gaseous fuels with efficiency above 107 %.",
+  "specs": {
+   "Type": "Condensing boiler with condenser",
+   "Nominal power": "1000 ÷ 3000 kW",
+   "Design pressure": "5 bar",
+   "Efficiency": "> 107,0 %"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/commercial-solutions/condensing-boilers/greenox-bt-cond/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/greenox_bt_con_en.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/001_GREENOx-BT-COND_RGB.jpg"
+ },
+ {
+  "slug": "ici-isg",
+  "name": "ISG",
+  "model": "ISG",
+  "category": "Industrial Steam Boilers",
+  "summary": "Indirect clean-steam generator that uses plant (technological) steam through a U-tube bundle to make clean steam. Factory-assembled and tested, with stainless steel wetted parts.",
+  "specs": {
+   "Type": "Indirect clean steam boiler",
+   "Steam production": "160 ÷ 2750 kg/h",
+   "Nominal power": "115 ÷ 2054 kW",
+   "Design pressure": "6 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/indirect-clean-steam-boiler/isg/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/isg_en.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/09/001_ISG_RGB.jpg"
+ },
+ {
+  "slug": "ici-trevapor",
+  "name": "TReVAPOR",
+  "model": "TReVAPOR",
+  "category": "Industrial Steam Boilers",
+  "summary": "Three-pass fire-tube steam boiler range built for high efficiency and low emissions. PED-certified as an assembly and customisable with a wide set of options.",
+  "specs": {
+   "Type": "Three-pass steam boilers",
+   "Steam production": "1200 ÷ 6500 kg/h",
+   "Nominal power": "818 ÷ 4770 kW",
+   "Design pressure": "12 bar",
+   "Efficiency": "90,5 %",
+   "Additional brochure": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-Trevapor-P_2024_EN_Web_AB.pdf"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/trevapor/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-Trevapor_2024_EN_Web_AB.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/001_Trevapor-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-whb",
+  "name": "WHB",
+  "model": "WHB",
+  "category": "Waste Heat Recovery Boilers",
+  "summary": "Waste heat recovery boiler range that recovers energy from hot flue gases with no supplementary firing. Monobloc, fully automatic and designed around each project.",
+  "specs": {
+   "Type": "Waste heat recovery boiler",
+   "Nominal power": "100 ÷ 20000 kW",
+   "Design pressure": "from 1 to 25 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/heat-recovery-boilers/whb/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/wh_en.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/09/001_WHB-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-flash",
+  "name": "FLASH",
+  "model": "FLASH",
+  "category": "Industrial Steam Boilers",
+  "summary": "Electric instantaneous steam generator for small and medium dry-steam needs such as laundries, ironing presses and steam guns. Compact and simple to install.",
+  "specs": {
+   "Type": "Electrically powered instant steam boiler",
+   "Steam production": "20,3 ÷ 244,2 kg/h",
+   "Nominal power": "15 ÷ 180 kW",
+   "Design pressure": "4,5 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/instantaneous-steam-boiler/flash/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/flash_en.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Flash.jpg"
+ },
+ {
+  "slug": "ici-ecovapor",
+  "name": "ECOVAPOR",
+  "model": "ECOVAPOR",
+  "category": "Industrial Steam Boilers",
+  "summary": "Complete steam production system combining advanced combustion, heat transfer and heat recovery for a low running cost. Efficiency above 95 %.",
+  "specs": {
+   "Type": "Complete steam production system",
+   "Steam production": "1000 ÷ 3000 kg/h",
+   "Nominal power": "681 ÷ 2044 kW",
+   "Design pressure": "12 bar",
+   "Efficiency": "> 95,0 %"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/ecovapor/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-Ecovapor_2024_EN_Web-9.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Ecovapor_principale_2024.jpg"
+ },
+ {
+  "slug": "ici-sixen-n",
+  "name": "SIXEN N",
+  "model": "SIXEN N",
+  "category": "Industrial Steam Boilers",
+  "summary": "Monobloc reverse-flame wet-back fire-tube steam boiler suited to many industrial processes, from food and beverage to manufacturing. Also offered as the packaged SIXEN STX system.",
+  "specs": {
+   "Type": "High-pressure reverse flame steam boiler",
+   "Steam production": "350 to 5000 kg / h",
+   "Nominal power": "238 ÷ 3407 kW",
+   "Design pressure": "12 or 15 bar",
+   "Efficiency": "> 90.0%"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/sixen-n/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/12/Depliant-Sixen_2024_EN_Web-3.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/12/001_Sixen-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-rex",
+  "name": "REX",
+  "model": "REX",
+  "category": "Non-Condensing Boilers",
+  "summary": "Reverse-flame hot water boiler with a closed cylindrical furnace, for forced-draught oil or gas burners. Works in systems at 60–100 °C, with single (REX), F and DUAL versions.",
+  "specs": {
+   "Type": "Reverse flame boiler",
+   "Nominal power": "90 ÷ 3500 kW",
+   "Design pressure": "5 bar",
+   "Efficiency": "from 92.0% to > 95.0%",
+   "Available models": "REX (70 ÷ 1300 kW); REX F (70 ÷ 1300 kW); REX (1400 ÷ 3500 kW); REX F (1400 ÷ 3500 kW); REX DUAL (140 ÷ 1700 kW); REX DUAL F (140 ÷ 1700 kW)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/commercial-solutions/non-condensing-boilers/rex/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/Depliant-REX_2024_EN_Web-4.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/001_REX_RGB.jpg"
+ },
+ {
+  "slug": "ici-greenox-e",
+  "name": "GREENOx.e",
+  "model": "GREENOx.e",
+  "category": "Non-Condensing Boilers",
+  "summary": "Three-pass wet-back hot water boiler with low furnace load for low NOx emissions. Works with forced-draught oil or gas burners in 60–100 °C systems.",
+  "specs": {
+   "Type": "Three pass, low NOx emission boiler",
+   "Nominal power": "420 ÷ 3000 kW",
+   "Design pressure": "5 bar",
+   "Efficiency": "> 95,0 %",
+   "Available models": "GREENOX.e (420 ÷ 700 kW); GREENOX.e (800 ÷ 3000 kW)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/commercial-solutions/non-condensing-boilers/greenox-e/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/greenox_en.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/001_GREENOx-E_RGB.jpg"
+ },
+ {
+  "slug": "ici-gx",
+  "name": "GX",
+  "model": "GX",
+  "category": "Industrial Steam Boilers",
+  "summary": "Genuine three-pass monobloc high-pressure steam boiler with corrugated furnace, sized for low thermal load and long life. Also available with superheater (GX S) or waste heat section (GX C).",
+  "specs": {
+   "Type": "High pressure steam boiler genuine three pass",
+   "Steam production": "1700 ÷ 32000 kg/h",
+   "Nominal power": "1163 ÷ 17442 kW",
+   "Design pressure": "12 or 15 bar",
+   "Efficiency": "90,0 %",
+   "Available models": "GX (1163 ÷ 17442 kW); GX S (1700 ÷ 25000 kg/h); GX C (1,700–25,000 kg/h)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/gx/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-GX_2024_EN_Web-3.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/001_GX-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-tnx",
+  "name": "TNX",
+  "model": "TNX",
+  "category": "Industrial Hot Water Boilers",
+  "summary": "Three-pass wet-back hot water boiler for large heating systems from 3 to 20 MW. Runs on oil or gas, with automatic operation at 60–100 °C.",
+  "specs": {
+   "Type": "Three-pass boiler",
+   "Nominal power": "3000 ÷ 20000 kW",
+   "Design pressure": "6 bar",
+   "Efficiency": "> 92,0 %",
+   "Available models": "TNX (3000 ÷ 7000 kW); TNX EN (8000 ÷ 20000 kW)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/hot-water-boilers/tnx/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-TNX_2024_EN_Web.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/001_TNX-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-opx",
+  "name": "OPX",
+  "model": "OPX",
+  "category": "Thermal Oil Boilers",
+  "summary": "Three-pass thermal oil heater with low thermal load and high oil velocity to avoid oil cracking. Rear flue outlet and good protection against overheating if circulation stops.",
+  "specs": {
+   "Type": "Thermal oil heat boiler",
+   "Nominal power": "116 ÷ 9302 kW",
+   "Design pressure": "10 bar",
+   "Efficiency": "> 86,0 %",
+   "Available models": "OPX (116 ÷ 9302 kW); OPX REC (1163 ÷ 9302 kW)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/thermal-oil-boilers/opx/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant_OPX_EN_Web-4.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/OPX_principale_2024.jpg"
+ },
+ {
+  "slug": "ici-tnox",
+  "name": "TNOX",
+  "model": "TNOX",
+  "category": "Industrial Hot Water Boilers",
+  "summary": "Three-pass wet-back hot water boiler with a low combustion chamber load (1–1.2 MW/m³) for large heating plants. Automatic operation on oil or gas at 60–100 °C.",
+  "specs": {
+   "Type": "Three-pass boiler",
+   "Nominal power": "2500 ÷ 25000 kW",
+   "Design pressure": "6 bar",
+   "Available models": "TNOX (2500 ÷ 6000 kW); TNOX EN (7000 ÷ 17000 kW); TNOX.e (2500 ÷ 6000 kW); TNOX.e EN (7000 ÷ 17000 kW); TNOX BT COND (3000 ÷ 7000 kW); TNOX S (1200 ÷ 14000 kW)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/hot-water-boilers/tnox/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/12/Depliant-TNOX_2024_EN_Web.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/12/001_TNOX-BT-Cond-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-fx-n",
+  "name": "FX N",
+  "model": "FX N",
+  "category": "Industrial Steam Boilers",
+  "summary": "Instantaneous reverse-flame fire-tube steam boiler with low water content and small footprint. Fully automatic, for small and medium steam installations.",
+  "specs": {
+   "Type": "Instantaneous fire tube steam boiler",
+   "Steam production": "50 ÷ 300 kg/h",
+   "Nominal power": "31,7 ÷ 209,2 kW",
+   "Design pressure": "5 bar",
+   "Efficiency": "> 91,0 %",
+   "Available models": "FX N (31,7 ÷ 104,6 kW); FX Dual (63,4 ÷ 209,2 kW)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/instantaneous-steam-boiler/fx-n/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-FX_2024_EN_Web.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/001_FX_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-bnx",
+  "name": "BNX",
+  "model": "BNX",
+  "category": "Industrial Steam Boilers",
+  "summary": "Low-pressure reverse-flame wet-back steam boiler for oil or gas, built for high-quality steam at low pressure and high peak loads. Compact for small boiler rooms, with a modern alarm-capable controller.",
+  "specs": {
+   "Type": "Low-pressure reverse flame steam boiler",
+   "Steam production": "100 ÷ 3000 kg/h",
+   "Nominal power": "69,8 ÷ 2035 kW",
+   "Design pressure": "0,98 or 0,5 bar",
+   "Efficiency": "> 91,0 %"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/low-pressure-steam-boiler/bnx/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-BNX_EN_Web.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/001_BNX_RGB.jpg"
+ },
+ {
+  "slug": "ici-evosteam",
+  "name": "EVOSTEAM",
+  "model": "EVOSTEAM",
+  "category": "Industrial Steam Boilers",
+  "summary": "Three-pass industrial steam boiler in 13 models from 1,500 to 10,000 kg/h. Designed for high efficiency, low-emission burners and both conventional and alternative fuels.",
+  "specs": {
+   "Type": "Industrial 3-pass steam boiler",
+   "Steam production": "1500 ÷ 10000 kg/h",
+   "Nominal power": "1020 ÷ 6826 kW",
+   "Design pressure": "12 or 15 bar",
+   "Efficiency": ">90 %",
+   "Available models": "Evosteam (1020 ÷ 6826 kW); Evosteam P (1701 ÷ 7823 kW)",
+   "Additional brochure": "https://www.icicaldaie.com/wp-content/uploads/2025/09/Depliant-Evosteam-P_EN_Web.pdf"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/steam-boilers/evosteam/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2025/09/Depliant-Evosteam_EN_Web-1.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2025/09/001_Evosteam-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-asgx-en",
+  "name": "ASGX EN",
+  "model": "ASGX EN",
+  "category": "Superheated Water Boilers",
+  "summary": "Three-pass wet-back superheated water boiler for heating or process systems above 110 °C. Steel construction with automatic submerged-arc welding, for oil or gas firing.",
+  "specs": {
+   "Type": "Superheated water boiler with three flue gas passes",
+   "Nominal power": "3000 ÷ 17000 kW",
+   "Design pressure": "12 bar",
+   "Efficiency": "> 90.0%",
+   "Available models": "ASGX EN 3000-7000 (3000 ÷ 7000 kW); ASGX EN 8000-17000 (8000 ÷ 17000 kW)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/superheated-water-boilers/asgx-en/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-ASX-EN_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/001_ASGX-EN-Render_RGB.jpg"
+ },
+ {
+  "slug": "ici-monolite-gt",
+  "name": "MONOLITE GT",
+  "model": "MONOLITE GT",
+  "category": "Condensing Boilers",
+  "summary": "Floor-standing condensing boiler in AISI 316 Ti stainless steel with a premix modulating low-NOx gas burner. Produces hot water up to 110 °C at over 107 % efficiency.",
+  "specs": {
+   "Type": "Floor standing condensing boilers",
+   "Nominal power": "180 ÷ 850 kW",
+   "Design pressure": "5 bar",
+   "Efficiency": "> 107,0 %"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/commercial-solutions/condensing-boilers/monolite-gt/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/monolite_gt_en.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/001_Monolite-GT_RGB.jpg"
+ },
+ {
+  "slug": "ici-asx-en",
+  "name": "ASX EN",
+  "model": "ASX EN",
+  "category": "Superheated Water Boilers",
+  "summary": "Monobloc reverse-flame wet-back fire-tube superheated water boiler for oil or gas. Supplied with regulation and safety accessories for automatic operation.",
+  "specs": {
+   "Type": "Super-heated water boiler with reverse flame",
+   "Nominal power": "470 ÷ 3500 kW",
+   "Design pressure": "5 or 12 bar",
+   "Efficiency": "> 90.0%"
+  },
+  "page_url": "https://www.icicaldaie.com/en/product/industrial-boilers/superheated-water-boilers/asx-en/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Depliant-ASX-EN_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/ASX_EN-Render_scaled.jpg"
+ },
+ {
+  "slug": "ici-evx",
+  "name": "EVX",
+  "model": "EVX",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Horizontal indirect steam generator with an internal coil heated by thermal oil or superheated water. Supplied with regulation and safety accessories, saddles and insulation.",
+  "specs": {
+   "Type": "Indirect steam boiler",
+   "Design pressure": "12 bar (15 bar on request)"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/evx/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/EVX_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/EVX_principale.jpeg"
+ },
+ {
+  "slug": "ici-bax",
+  "name": "BAX",
+  "model": "BAX",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Stainless steel (AISI 316 Ti) condensing heat recovery unit fitted after a gas-fired boiler. Recovers latent heat from the flue gas when system return water is below 57 °C.",
+  "specs": {
+   "Type": "Condensing Heat Recovery Unit"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/boiler-efficiency/bax/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/BAX_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/BAX_RGB-copy.jpeg"
+ },
+ {
+  "slug": "ici-ecxv",
+  "name": "ECXV",
+  "model": "ECXV",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Vertical economiser that preheats boiler feed water with heat recovered from the flue gas. Cuts fuel use on steam boilers.",
+  "specs": {
+   "Type": "Vertical Energy Saver"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/boiler-efficiency/ecxv/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/ECXV.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/ECXV-1.jpg"
+ },
+ {
+  "slug": "ici-eco-g",
+  "name": "ECO-G",
+  "model": "ECO-G",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Economiser for GSX-series steam boilers that preheats feed water using exhaust gas heat. Supplied in two versions.",
+  "specs": {
+   "Type": "Economiser for steam boilers series gsx"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/eco-g/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/08/Catalogo-Innovazione-e-qualita_EN_Web-1.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2025/10/ECO-S-G.jpg"
+ },
+ {
+  "slug": "ici-cov",
+  "name": "COV",
+  "model": "COV",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Custom distribution header that splits steam, water or thermal oil to individual users. Built from ASTM A106 Gr.B pipe with flanged outlets; steam headers include a dirt leg.",
+  "specs": {
+   "Type": "Distribution Headers"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/all-boilers/cov/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/COV_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/COV_Componenti-di-centrale.jpg"
+ },
+ {
+  "slug": "ici-veo",
+  "name": "VEO",
+  "model": "VEO",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Nitrogen-pressurised horizontal expansion vessel that absorbs thermal oil volume changes with temperature. PED-compliant carbon steel tank with its pressure and level accessories.",
+  "specs": {
+   "Type": "Thermal oil expansion vessel",
+   "Design pressure": "5 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/thermal-oil-boilers/veo/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VEO_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/VEO_Componenti-di-centrale.jpg"
+ },
+ {
+  "slug": "ici-add",
+  "name": "ADD",
+  "model": "ADD",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Automatic make-up water treatment unit for steam boilers, combining ion-exchange softening with chemical oxygen removal. Prevents scale and corrosion from dissolved gases.",
+  "specs": {
+   "Type": "Feed water treatment unit for steam boilers"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/add/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/ADD_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/Addolcitore_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-bdv",
+  "name": "BDV",
+  "model": "BDV",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Blowdown vessel that receives, cools and settles sludge discharged from steam boiler bottom blowdown before it goes to drain. PED-compliant.",
+  "specs": {
+   "Type": "Blowdown vessel"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/bdv/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/BDV_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/BDV_RGB.jpg"
+ },
+ {
+  "slug": "ici-storage-tank",
+  "name": "STORAGE TANK",
+  "model": "STORAGE TANK",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Horizontal double-skin carbon steel tank that collects and stores the thermal oil from the system and heater. Comes with drain valve, manhole and connections.",
+  "specs": {
+   "Type": "Thermal Oil Storage Tank"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/thermal-oil-boilers/storage-tank/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/STORAGE_TANK_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/Cisterna-di-stoccaggio_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-vex",
+  "name": "VEX",
+  "model": "VEX",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Horizontal steam accumulator that stores boiler steam as hot water and releases it when demand exceeds the boiler output. Supplied complete with accessories.",
+  "specs": {
+   "Type": "Steam accumulator",
+   "Design pressure": "5 or 12 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/vex/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VEX_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/VEX_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-vrc",
+  "name": "VRC",
+  "model": "VRC",
+  "category": "Boiler Room Ancillaries",
+  "summary": "AISI 316 L stainless steel tank that collects returning condensate and mixes it with softened or demineralised make-up water. Includes float level control.",
+  "specs": {
+   "Type": "Condensate Collection Tank"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/vrc/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2024/02/VRC_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/VRC_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-vea",
+  "name": "VEA",
+  "model": "VEA",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Expansion vessel for hot and superheated water systems, kept under air or nitrogen pressure to absorb water expansion. PED-compliant.",
+  "specs": {
+   "Type": "Super-heated water expansion vessel",
+   "Design pressure": "5 or 12 bar"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/hot-water-boilers/vea/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2026/03/VEA_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/VEA_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-deg",
+  "name": "DEG",
+  "model": "DEG",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Atmospheric deaerator that removes dissolved gases from steam boiler feed water by heating it with injected steam.",
+  "specs": {
+   "Type": "Atmospheric deaerator"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/deg/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2026/10/Depliant-DEG_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2024/03/DEG_RGB-1.jpg"
+ },
+ {
+  "slug": "ici-deg-p",
+  "name": "DEG P",
+  "model": "DEG P",
+  "category": "Boiler Room Ancillaries",
+  "summary": "Pressurised thermophysical deaerator in which make-up water is sprayed down a tower through perforated trays against heating steam. Level-controlled modulating feed.",
+  "specs": {
+   "Type": "Pressurised thermophysical deaerator"
+  },
+  "page_url": "https://www.icicaldaie.com/en/boiler-room-ancillaries/steam-boilers/deg-p/",
+  "datasheet_url": "https://www.icicaldaie.com/wp-content/uploads/2025/03/DEG-P_EN.pdf",
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2025/03/DEG-P_RGB-1.jpg"
+ }
+]
