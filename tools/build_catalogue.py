@@ -135,6 +135,49 @@ for mk, maker in (('ici', 'ICI Caldaie'), ('coterm', 'Coterm'), ('klinger', 'KLI
         if gallery(s_): p['imgs'] = gallery(s_)
         out.append(p)
 
+
+# Ecoflam burners and Jeremias chimney systems (raw/catalogue/{ecoflam,jeremias}/*.json); galleries from public/a/cat/g/<slug>-N.webp
+JER_SUB = {'Single wall exhaust system': ('Single-wall flue systems', 'Single-wall flue system'), 'Concentric exhaust system': ('Concentric flue systems', 'Concentric flue system'),
+           'Double wall exhaust system': ('Double-wall chimney systems', 'Double-wall chimney system'), 'Lightweight chimney and wall duct': ('Lightweight chimney shafts', 'Lightweight chimney shaft'),
+           'Industrial steel chimney': ('Industrial chimneys', 'Industrial steel chimney'), 'Industrial flue gas systems': ('Industrial flue gas systems', '')}
+def gal_all(slug):
+    d = os.path.join(R, 'public/a/cat/g')
+    g = sorted((f for f in os.listdir(d) if re.fullmatch(re.escape(slug) + r'-\d\.webp', f)), key=lambda f: int(f[len(slug) + 1:-5]))
+    return ['a/cat/g/' + f for f in g]
+for mk, maker in (('ecoflam', 'Ecoflam'), ('jeremias', 'Jeremias')):
+    jp = os.path.join(R, 'raw/catalogue/%s/%s.json' % (mk, mk))
+    if not os.path.exists(jp): continue
+    for o in json.load(open(jp, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        sp = {k: v for k, v in (o.get('specs') or {}).items() if v}
+        if mk == 'ecoflam':
+            outs = [(k[7:], v) for k, v in sp.items() if k.startswith('Output ')]
+            sp = {k: v for k, v in sp.items() if not k.startswith('Output ') and k != 'Ecoflam range'}
+            if 'Models' in sp: sp['Models in range'] = sp.pop('Models')
+            nm = o['name'].replace('TS ', 'TS duoblock ')
+            fuel = o.get('fuel', '')
+            name = ov.get('name') or '%s burner %s' % ({'Gas': 'Gas', 'Light oil': 'Light oil', 'Heavy oil': 'Heavy oil', 'Dual fuel': 'Dual fuel'}.get(fuel, ''), nm)
+            for a, b in (('TS duoblock gas / light oil', 'TS duoblock (gas / light oil)'), ('TS duoblock gas / heavy oil', 'TS duoblock (gas / heavy oil)'), ('TS duoblock light oil', 'TS duoblock'), ('TS duoblock heavy oil', 'TS duoblock'), ('TS duoblock gas', 'TS duoblock')):
+                if a in name: name = name.replace(a, b); break
+            line = ' · '.join(x for x in [o.get('firing_kw', ''), o.get('operation', '').split(' / ')[-1] if o.get('operation') else ''] if x)
+            op = 'Progressive / modulating' if ('Progressive' in o.get('operation', '') or 'Modulating' in o.get('operation', '')) else ('Two-stage' if 'Two' in o.get('operation', '') else o.get('operation', ''))
+            p = dict(slug=s_, cat='Burners', name=name, line=ov.get('line') or line, maker=maker, model='', summary=ov.get('summary') or o.get('summary', ''), specs=sp, img=img,
+                     sub=ov.get('sub') or FUEL_SUB.get(fuel, 'Other burners'), op=op, nox=o.get('low_nox', '').split(' / ')[0] or 'Standard',
+                     page=o.get('page_url', ''), pdf=o.get('datasheet_url', ''))
+        else:
+            sub, noun = JER_SUB.get(o.get('category', ''), ('Chimney systems', ''))
+            nm = o['name']
+            name = ov.get('name') or (noun + ' ' + nm if noun else nm)
+            line = sp.get('Inner diameter', '').split(' · ')[0].replace('and1', 'and 1')
+            if line: line = 'Ø ' + line
+            p = dict(slug=s_, cat='Chimneys', name=name, line=ov.get('line') or line, maker=maker, model='', summary=ov.get('summary') or o.get('summary', ''), specs=sp, img=img,
+                     sub=ov.get('sub') or sub, op='', nox='', page=o.get('page_url', ''), pdf=o.get('datasheet_url', ''))
+        if gal_all(s_): p['imgs'] = gal_all(s_)
+        out.append(p)
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):
@@ -155,7 +198,7 @@ for p in out:
 ORIGIN = {'Riello': 'Italian', 'ICI Caldaie': 'Italian', 'Coterm': 'Italian', 'PHE Thermal': 'Italian', 'Unical': 'Italian', 'Cordivari': 'Italian',
           'Wieland Onda': 'Italian', 'Caleffi': 'Italian', 'Ariston': 'Italian', 'Ecoflam': 'Italian',
           'KLINGER Schöneberg': 'German', 'Siemens': 'German', 'Dungs': 'German', 'Jeremias': 'German', 'Gestra': 'German', 'WIKA': 'German',
-          'Klinger': 'Austrian', 'Danfoss': 'Danish', 'Alfa Laval': 'Swedish', 'Spirax Sarco': 'British', 'A. O. Smith': 'American'}
+          'Klinger': 'Austrian', 'Danfoss': 'Danish', 'Alfa Laval': 'Swedish', 'Spirax Sarco': 'British'}
 for p in out:
     if ORIGIN.get(p['maker']): p['origin'] = ORIGIN[p['maker']] + ' product'
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

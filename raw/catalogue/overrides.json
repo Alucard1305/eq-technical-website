@@ -124,7 +124,8 @@
    "Recovery": "435 L/h at 56 K rise",
    "Max temperature": "83 °C"
   },
-  "sub": "Gas water heaters"
+  "sub": "Gas water heaters",
+  "skip": true
  },
  "w-pilot": {
   "name": "Pilot flame water heater",
@@ -133,7 +134,8 @@
    "Storage": "280 L",
    "Recovery": "276 L/h at 56 K rise"
   },
-  "sub": "Gas water heaters"
+  "sub": "Gas water heaters",
+  "skip": true
  },
  "w-gas": {
   "name": "Gas water heater",
@@ -141,7 +143,8 @@
   "specs": {
    "Storage": "380 L"
   },
-  "sub": "Gas water heaters"
+  "sub": "Gas water heaters",
+  "skip": true
  },
  "w-electric": {
   "name": "Electric water heater",
@@ -149,7 +152,8 @@
   "specs": {
    "Storage": "300 L (range 200–450 L)"
   },
-  "sub": "Electric water heaters"
+  "sub": "Electric water heaters",
+  "skip": true
  },
  "d-single": {
   "name": "Single coil cylinder",
@@ -266,7 +270,8 @@
   "name": "One / two-stage burner",
   "line": "18–735 kW",
   "sub": "Light oil burners",
-  "op": "One-stage / two-stage"
+  "op": "One-stage / two-stage",
+  "skip": true
  },
  "ch-ss": {
   "name": "Stainless steel chimney",
@@ -289,7 +294,8 @@
  "ch-dw": {
   "name": "Double wall chimney",
   "line": "Insulated stainless steel",
-  "sub": "Chimney systems"
+  "sub": "Chimney systems",
+  "skip": true
  },
  "sp-ign-el": {
   "name": "Ignition electrodes",
@@ -567,5 +573,14 @@
  },
  "kls-intec-k410-s": {
   "name": "Manifold ball valve INTEC K410-S"
+ },
+ "jer-supporting-lattice-tower": {
+  "name": "Supporting lattice tower for industrial chimneys"
+ },
+ "jer-exhaust-silencers": {
+  "name": "Exhaust silencers for CHP plants and gensets"
+ },
+ "jer-flue-gas-duct": {
+  "name": "Industrial flue gas ducts and components"
  }
 }
