@@ -88,7 +88,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .usp li{display:flex;align-items:center;gap:8px;background:#fff;border-radius:var(--pill);padding:7px 14px 7px 10px;font-size:14px;font-weight:500}
 .usp li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
 .intro-img{position:relative;height:210px}
-.intro-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.intro-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
 
 /* shop */
 .shop{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;padding-block:32px 72px}
@@ -466,7 +466,7 @@ const KW=[['Up to 100 kW',0,100],['100–500 kW',100,500],['500–2,000 kW',500,
 function inKw(p,n){if(!n)return true;if(!p.kw)return false;const b=KW.find(x=>x[0]===n);return p.kw[0]<b[2]&&p.kw[1]>b[1]}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-sub],[data-op],[data-nx],[data-kw]');if(!b)return;const d=b.dataset;
   if(d.sub!==undefined){sub=d.sub;op=nx=kw=''}else if(d.op!==undefined)op=d.op;else if(d.nx!==undefined)nx=d.nx;else kw=d.kw;drawSide();drawFacets();drawBrands();draw()});
-function brandsFor(){const pool=C.filter(p=>(cat==='All'||p.cat===cat)&&(!sub||p.sub===sub));return Object.entries(count(pool.map(p=>p.maker).filter(Boolean))).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
+function brandsFor(){const pool=C.filter(p=>(cat==='All'||p.cat===cat)&&(!sub||p.sub===sub));return Object.entries(count(pool.map(p=>p.maker).filter(Boolean))).sort((a,b)=>a[0].localeCompare(b[0],'en',{sensitivity:'base'}))}
 function drawBrands(){
   const list=brandsFor();for(const b of [...brands])if(!list.some(([n])=>n===b))brands.delete(b);
   $('#sideBrands').innerHTML=list.map(([n,k])=>`<label><input type="checkbox" value="${esc(n)}"${brands.has(n)?' checked':''}>${esc(n)}<span>${k}</span></label>`).join('');
