@@ -1,0 +1,1193 @@
+[
+ {
+  "key": "mb-d-le-403-420-b01-b07-one-stage-mode",
+  "name": "MB-D(LE) 403-420 B01/B07, One-stage mode",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "20 kPa / 36 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2"
+  },
+  "summary": "The DUNGS GasMultiBloc ® MB-D(LE) integrates filter, regulator, valves and pressure switches in one compact fitting. The B07 version also features an integrated bypass valve.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/570x570/27a57dba47/kachel-mb-d-alle-560x560.png?_hash=s2Fguetqdi5XmGBbBIDjG_6Li13KBhDqTKTCrhOoUq4",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/7a129df7b2/mb-dle-403-053-b01_datasheet_en_214765.pdf?_hash=kVYW0M_aPdqwkbkEoeIjdhvR0JAObO06o9_tiXh-nY8",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-d-le-403-420-b01-b07-one-stage-mode-195837390035327",
+  "img_file": "mb-d-le-403-420-b01-b07-one-stage-mode.png"
+ },
+ {
+  "key": "mpa-41xx-v2-0-automatic-burner-controls",
+  "name": "MPA 41xx V2.0 – Automatic Burner Controls",
+  "family": "",
+  "groups": [
+   "automatic-burner-controls-and-flame-monitoring"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA, UL",
+   "Mains Voltage": "230 VAC 50/60 Hz, 115 VAC 50/60 Hz"
+  },
+  "summary": "The DUNGS Automatic Burner Controls MPA 41xx V2.0 for forced draught or industrial single and multi-burner applications in the low or high temperature range.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/4e3294c72a/kachel-mpa41xx-v2-0.png?_hash=Czp-K7dJ4Xw9PasFoyt6zV0BdXaSmy5FQdDl7jP-nYE",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-burner-controls-and-flame-monitoring/mpa-41xx-v2-0-automatic-burner-controls-597060687",
+  "img_file": "mpa-41xx-v2-0-automatic-burner-controls.png"
+ },
+ {
+  "key": "flw-2x-uv-uv-flame-sensors",
+  "name": "FLW 2x UV – UV-Flame Sensors",
+  "family": "",
+  "groups": [
+   "automatic-burner-controls-and-flame-monitoring"
+  ],
+  "facts": {
+   "Approvals": "CE, UA, EAC, AGA",
+   "Mains Voltage": "230 VAC, 50/60 Hz"
+  },
+  "summary": "The DUNGS flame scanner FLW 2x UV are used for optical flame detection in the ultraviolet spectrum. These compact flame scanners are suitable for intermittent operation.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/3e728d61cd/product_placeholder.jpg?_hash=v8hXB1evC1rNmLOK3Ho7hjwrPalsPBxC30IF7ULVaLk",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-burner-controls-and-flame-monitoring/flw-2x-uv-uv-flame-sensors-597060686",
+  "img_file": "flw-2x-uv-uv-flame-sensors.jpg"
+ },
+ {
+  "key": "flw-1x-ir-ir-flame-sensors",
+  "name": "FLW 1x IR – IR-Flame Sensors",
+  "family": "",
+  "groups": [
+   "automatic-burner-controls-and-flame-monitoring"
+  ],
+  "facts": {
+   "Approvals": "CE, UA, EAC, AGA",
+   "Mains Voltage": "230 VAC, 50/60 Hz"
+  },
+  "summary": "The DUNGS flame scanner FLW 1x IR are used for optical flame detection in the infrared spectrum. These compact flame scanners work with flicker frequency detection and are suitable for intermittent operation.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/3e728d61cd/product_placeholder.jpg?_hash=v8hXB1evC1rNmLOK3Ho7hjwrPalsPBxC30IF7ULVaLk",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-burner-controls-and-flame-monitoring/flw-1x-ir-ir-flame-sensors-597060685",
+  "img_file": "flw-1x-ir-ir-flame-sensors.jpg"
+ },
+ {
+  "key": "frn-oh-zero-pressure-regulator",
+  "name": "FRN OH – Zero Pressure Regulator",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Approvals": "CE, CSA, EAC, UA, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "DN 40 - DN 150"
+  },
+  "summary": "The DUNGS FRN OH zero pressure regulators are spring-loaded gas pressure regulators for pressure regulation with a pressure ratio of -0,2 to 0,3 kPa.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/6037dea53a/frn-oh.png?_hash=_fktQAX48Pnai26Nb6EkyDnMjoHbPYmF_-tG5rP_LqI",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frn-oh-zero-pressure-regulator-62523093662357",
+  "img_file": "frn-oh-zero-pressure-regulator.png"
+ },
+ {
+  "key": "sav-slam-shut-valves-dn-65-dn-80",
+  "name": "SAV – Slam Shut Valves DN 65-DN 80",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Approvals": "CE, CRN, EAC, UA, UKCA",
+   "Max. operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 65 - DN 80, NPS 2 ½ - NPS 3"
+  },
+  "summary": "The DUNGS spring loaded Slam Shut Valves SAV for over and under pressure protection of components downstream.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/cbc20612f7/sav_dn_65-80.png?_hash=a59wdqBzvCqYjLs-b5jtmHKItaE6JO0wNreXmmhAZs0",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/4f85e7aa60/sav-dn65-dn80_datasheet_en_291415.pdf?_hash=Ud8FiTlQseUjKoFDOUE7HhOniNFf8i2GpEj_ymisH2U",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/sav-slam-shut-valves-dn-65-dn-80-597060700",
+  "img_file": "sav-slam-shut-valves-dn-65-dn-80.png"
+ },
+ {
+  "key": "sav-slam-shut-valves-dn-25-dn-50",
+  "name": "SAV – Slam Shut Valves DN 25-DN 50",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 25 - DN 50, NPS 1 - NPS 2",
+   "Approvals": "CE, CRN, EAC, UA, UKCA"
+  },
+  "summary": "The DUNGS spring loaded Slam Shut Valves SAV for over and under pressure protection of components downstream.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x682/cae596649c/sav_dungswinkel_1c.png?_hash=j8t7zwfgVqOelAD4acZAfks5Pyvp3lpXwrvGqE1Kk70",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/fb47357512/sav-dn25-dn50_datasheet_en_279849.pdf?_hash=MPVPhDrr--m8Zfto-Xwiz6tZ4RC2eah1DR9ZhltErps",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/sav-slam-shut-valves-dn-25-dn-50-597060699",
+  "img_file": "sav-slam-shut-valves-dn-25-dn-50.png"
+ },
+ {
+  "key": "fru-circulation-regulator",
+  "name": "FRU – Circulation Regulator",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2, DN 40 - DN 100",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "summary": "The DUNGS Circulation Regulator FRU are spring loaded pressure regulator for circulating pressure monitoring and limiting inlet presure for a range from 0,5 to 15 kPa.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/7ac894d96b/fru_1c.png?_hash=kxp_v4v1G2Wd7zOuELuWEUbMfEg5cP4Y2nj1yrzH9Xw",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/659b889e32/fru_datasheet_en_214745.pdf?_hash=dgvnTIvjnuT1QdPP-mqusHtu_QKv0dz2dbaULzElGXc",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/fru-circulation-regulator-597060698",
+  "img_file": "fru-circulation-regulator.png"
+ },
+ {
+  "key": "frsbv-safety-pressure-relief-valves-up-to-1-bar",
+  "name": "FRSBV – Safety Pressure Relief Valves up to 1 bar",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "100 kPa",
+   "Nominal diameter": "Rp 1",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "summary": "The spring loaded DUNGS Safety Pressure Relief Valves FRSBV for relief pressure settings from 7 to 83 kPa.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/9c46206b69/frsbv_1c_01.png?_hash=9bM3DbDi72bs_e0xKcmO6Ric-DkxvnP9cpJeI5AvsoM",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/7f0d3eed32/frsbv_datasheet_en_226603.pdf?_hash=rl2BCd5Ev4sgEIc2CK5PDVwjbax7yyIM2QXQEwUMkqg",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frsbv-safety-pressure-relief-valves-up-to-1-bar-62526155447352",
+  "img_file": "frsbv-safety-pressure-relief-valves-up-to-1-bar.png"
+ },
+ {
+  "key": "frsbv-safety-pressure-relief-valves-up-to-5-bar",
+  "name": "FRSBV – Safety Pressure Relief Valves up to 5 bar",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "5 bar, 20 bar",
+   "Nominal diameter": "Rp 1",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "summary": "The spring loaded DUNGS High Pressure Safety Relief Valves FRSBV for relief pressure settings from 4,5 to 200 kPa.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/38dd547599/frsbv_2.png?_hash=gOceOZbCEl07bTY7QJ-kbzVZNk7owEEPVKzRf-zfCLA",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/5ffc144d16/frsbv-high-pressure_datasheet_en_291569.pdf?_hash=dDZzGGWIvTsua9FH9XpPb1r0qr3nR6hYNkskKaeECJ0",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frsbv-safety-pressure-relief-valves-up-to-5-bar-597060697",
+  "img_file": "frsbv-safety-pressure-relief-valves-up-to-5-bar.png"
+ },
+ {
+  "key": "frs-gas-pressure-regulator",
+  "name": "FRS – Gas Pressure Regulator",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2 ½, DN 40 - DN 150",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "summary": "The DUNGS Gas Pressure Regulator FRS are spring loaded gas pressure regulator with an adjustable setpoint spring for a constant outlet pressure in a range from 0,25 to 20 kPa.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/32e540270b/frs_1c.png?_hash=Kzpn7qr6IE0f3mxZ3tk0YvcWWOEYiuovUiT7tgB6FmY",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/44608831ef/frs_datasheet_en_214743.pdf?_hash=PyKNuSq7Hf9DwlL-PpoSfqEkN0XucnixwDJ7iWoCBW8",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frs-gas-pressure-regulator-597060694",
+  "img_file": "frs-gas-pressure-regulator.png"
+ },
+ {
+  "key": "frng-zero-proportional-pressure-regulator",
+  "name": "FRNG – Zero/Proportional Pressure Regulator",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2 ½, DN 40 - DN 150",
+   "Approvals": "CE, CSA, EAC, UA, UKCA"
+  },
+  "summary": "The DUNGS Zero/Proportional Pressure Regulator FRNG are spring loaded gas pressure regulator for proportional pressure control with an offset from 0,25 to 20 kPa and pressure proportion up to 15 kPa. Also suitable for zero pressure regulation function from -0,3 to 0,5 kPa.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/f016dae191/frng_dn_1c.png?_hash=j4KUlCpqfmBPGV4Rs297CA_XlEwt8bKVIYI7zhQOzII",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/b21db4dfb9/frng_datasheet_en_219570.pdf?_hash=Uh4AxeGIfzDNFLtOSWaTz5tpemh8HTbQwZeizFbzrHI",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frng-zero-proportional-pressure-regulator-597060693",
+  "img_file": "frng-zero-proportional-pressure-regulator.png"
+ },
+ {
+  "key": "frm-noc-medium-pressure-regulator",
+  "name": "FRM-NOC – Medium Pressure Regulator",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "1000 kPa",
+   "Nominal diameter": "Rp 1 - Rp 2, NPT 1 - NPT 2, DN 25 - DN 50, NPS 1 - NPS 2",
+   "Approvals": "CE, CRN, EAC, UA, UKCA"
+  },
+  "summary": "The DUNGS Medium Pressure Regulator FRM-NOC are spring loaded pressure regulator with fast reaction time for constant outlet pressure in a range from 2 to 400 kPa. Optionally with slam shut valve incorporated.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/e0989c529a/frm_noc.png?_hash=I5EuSyRIZMqJIC2drEV1czoTyV4PsLocvVMPNc90Zr8",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/a695e184eb/frm-noc_datasheet_en_290842.pdf?_hash=ZaQqS_crRnwGRt6j9P9NnP228y_SfLhE3OiLc9nKBCU",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-noc-medium-pressure-regulator-597060692",
+  "img_file": "frm-noc-medium-pressure-regulator.png"
+ },
+ {
+  "key": "frm-medium-pressure-regulator-dn-65-dn-80",
+  "name": "FRM – Medium Pressure Regulator DN 65-DN 80",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Max. operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 65 - DN 80, NPS 2 ½ - NPS 3",
+   "Approvals": "CE, CRN, EAC, UA, UKCA"
+  },
+  "summary": "The DUNGS Medium Pressure Regulator FRM are spring loaded pressure regulator for constant outlet pressure in a range from 9 to 400 kPa. With inlet pressure compensation. Optionally with Slam shut valve incorporated.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/bdc0ae568a/frm_md_hd_sav_1c_560x560.png?_hash=YjRUNUSRe0LWZvysZ-w5XR66Yzzja92Ei7k2GaLNYtc",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/d333de5d94/frm-dn65-dn80_datasheet_en_272422.pdf?_hash=L1jReE8b251l-YIcQY4C1sWB0_Cr7hSObiQDuzGreYo",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-medium-pressure-regulator-dn-65-dn-80-597060691",
+  "img_file": "frm-medium-pressure-regulator-dn-65-dn-80.png"
+ },
+ {
+  "key": "frm-medium-pressure-regulator-dn-25-dn-50",
+  "name": "FRM – Medium Pressure Regulator DN 25-DN 50",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Approvals": "CE, CRN, EAC, UA, UKCA",
+   "Max. operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 25 - DN 50, NPS 1 - NPS 2"
+  },
+  "summary": "The DUNGS Medium Pressure Regulator FRM are spring loaded pressure regulator for constant outlet pressure in a range from 3 to 400 kPa. With inlet pressure compensation. Optionally with Slam shut valve incorporated.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/0ca86c3102/frm_hd_sav_1c.png?_hash=DJWSOm6d3E9AU12T5uGAE-SpHNPfRXeNccwOfDCULrg",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/25f2398bcb/frm-dn25-dn50_datasheet_en_270440.pdf?_hash=UY1lYNlUZ7WGvTMjKrAyXcdSehe0PpZAwqwainAJFvQ",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-medium-pressure-regulator-dn-25-dn-50-597060690",
+  "img_file": "frm-medium-pressure-regulator-dn-25-dn-50.png"
+ },
+ {
+  "key": "fri-pressure-regulator-for-dmv",
+  "name": "FRI – Pressure Regulator for DMV",
+  "family": "",
+  "groups": [
+   "pressure-regulators"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max. operating pressure": "7 PSI, 5 PSI",
+   "Nominal diameter": "Rp ½ - Rp 1 ¼, NPT ½ - NPT 2"
+  },
+  "summary": "The DUNGS Pressure Regulator FRI are spring loaded pressure regulator for constant outlet pressure in a range from 0,25 to 20 kPa with included filter. Possible to mount with flanges or direct in combination with the DUNGS double solenoid valves DMV.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/fd99915bb6/fri.png?_hash=gdweXJPZkY3piMhJXmvY5AKPn93AESOR8MFsQvKFX48",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/fri-pressure-regulator-for-dmv-597060689",
+  "img_file": "fri-pressure-regulator-for-dmv.png"
+ },
+ {
+  "key": "Ub-nb-a4-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "name": "ÜB, NB...A4 – Pressure Limiters for gas, air, flue, exhaust gases and hydrogen",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "50/60 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches ÜB, NB…A4 with manual reset for monitoring overpressure. Suitable for air, flue, exhaust gases, hydrogen and gases of gas families 1, 2 and 3 in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/56a1d9a8c9/ub_nb_a4_1c.png?_hash=IjUYLH19boIySx3_6t19HyTtQpFW9pr7M1DxOP6LoUc",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/e8b5264808/ub-nb-a4_datasheet_en_214747.pdf?_hash=T5elNWtHRSeVVE5ZqRsCescN4UrjNttbOKWt7H1b4uE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/Ub-nb-a4-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-597060724",
+  "img_file": "Ub-nb-a4-pressure-limiters-for-gas-air-flue-exhaust-gases-an.png"
+ },
+ {
+  "key": "Ub-nb-a2-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-gas-controls",
+  "name": "ÜB, NB...A2 – Pressure Limiters for gas, air, flue, exhaust gases and hydrogen for multifunctional gas controls",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "50/60 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches ÜB, NB...A2 with manual reset for monitoring overpressure, specially developed for mounting on DUNGS multifunctional device, double solenoid valves, safety valves and pressure regulators. Suitable for air, flue, exhaust gases, hydrogen and gases of gas families 1, 2 and 3 in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/95f7e81268/ub_nb_a2_1c.png?_hash=t_JhFRwLyp2DyYkbncdF9S9xClFtZ7DxCoFEBdzRORc",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/660ccebc3b/ub-nb-a2_datasheet_en_215183.pdf?_hash=TMtFX9UTD8VYHgYhpwSQjc-2kdOP6xVibFyNEdBjwK4",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/Ub-nb-a2-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-gas-controls-597060723",
+  "img_file": "Ub-nb-a2-pressure-limiters-for-gas-air-flue-exhaust-gases-an.png"
+ },
+ {
+  "key": "valves-and-pressure-switches-for-special-gas-applications",
+  "name": "Valves and Pressure Switches for Special Gas Applications",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air",
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "summary": "Special-Gases | Portfolio-Overview DE PDF Special-Gases | Portfolio-Overview EN PDF Special-Gases | Portfolio-Overview CN PDF Manuals MBE | Manual DE-EN-FR-ES-IT PDF MBE | Manual EN-JP-CN-RU-TR PDF MBE-S | Manual DE-EN-FR-ES-IT PDF MBE-S | Manual EN-JP-CN-RU-TR PDF MVD-MVDLE-SG | Manual DE-EN-FR-IT PDF MVD-MVDLE-SG | Manual RU-CZ-PL-TR PDF MVD-MVDLE-SG | Manual DE-EN-CN PDF GW-A4-2-HP-SGS | Manual DE-EN-FR-IT PDF GW-A4-2-HP-SGS | Manual RU-CZ-PL-TR PDF GW-A4-2-HP-SGS | Manual DE-EN-CN PDF GW-A2-SGV | Manual DE-EN-FR-IT PDF GW-A2-SGV | Manual RU-CZ-PL-TR PDF GW-A2-SGV | Manual DE-EN-CN PDF LGW-A2-SGN | Manual DE-EN-FR-IT PDF LGW-A2-SGN | Manual RU-CZ-PL-TR PDF LGW-A2-SGN | Manual DE-EN-CN PDF LGW-A4-SGV | Manual DE-EN-FR-IT PDF LGW-A4-SGV | Manual RU-CZ-PL-TR PDF LGW-A4-SGV | Manual DE-EN-CN PDF Product Handbooks Special Gases | Product Handbook DE PDF Special Gases | Product Handbook EN PDF Certificates MBE-MBE-S | Certificate | Oktagon-Biogas PDF MVD | Certificate | Oktagon-Biogas PDF GW-LGW | Certificate | Oktagon-Biogas PDF MV | Certificate | AGA PDF MV | Certificate | CE-GAR PDF MV | Certificate | CE-PED PDF Valves | Certificate | EAC PDF Valves | Certificate | UA PDF MV | Certificate | UKCA-GAR PDF MV | Certificate | UKCA-PER PDF MV-MVD | Certificate | SIL PDF GW-LGW | Certificate | AGA PDF GW-GGW-NB-UB | Certificate | CE-GAR PDF GW-GGW-NB-ÜB | Certificate | CE-PED PDF GW-LGW-KS | Certificate | SIL PDF Pressure-Switches | Certificate | EAC PDF GW-GGW-LGW-NB-UB | Certificate | UA PDF GW-GGW-NB-UB | Certificate | UKCA-GAR PDF GW-GGW-NB-UB | Certificate | UKCA-PER PDF LGW-A | Certificate | CE-GAR PDF LGW-A | Certificate | CE-PED PDF LGW-A | Certificate | UKCA-GAR PDF LGW-A | Certificate | UKCA-PER PDF Contact us Karl Dungs GmbH & Co. KG",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/0125d77015/gruppe-sondergas.png?_hash=Dz0YXeLmicJR8RPgi9GBrWLHHr-2ulGkchvLh1uYFBA",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/valves-and-pressure-switches-for-special-gas-applications-597060722",
+  "img_file": "valves-and-pressure-switches-for-special-gas-applications.png"
+ },
+ {
+  "key": "valves-and-pressure-switches-for-atex-applications",
+  "name": "Valves and Pressure Switches for ATEX Applications",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air",
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "CE"
+  },
+  "summary": "ATEX | Portfolio-Overview DE PDF ATEX | Portfolio-Overview EN PDF Manuals ATEX-GGW-A4-2-X | Manual DE-EN-FR-IT PDF ATEX-GW-A42-HP-X | Manual DE-EN-FR-IT PDF ATEX-MV-X_MVD-X | Manual DE-EN-FR-IT PDF Product Handbooks ATEX | Product Handbook DE PDF ATEX | Product Handbook EN PDF Certificates MV | Manufacturers Declaration | ATEX DE-EN PDF Pressure Switch | Manufacturers Declaration | ATEX DE-EN PDF Contact us Karl Dungs GmbH & Co. KG",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/c4c932e9dc/atex-titel.png?_hash=S-WTimTMc21LE0z7OhcMEA-RT2a4gCxcFx1aUdZDQt4",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/valves-and-pressure-switches-for-atex-applications-597060721",
+  "img_file": "valves-and-pressure-switches-for-atex-applications.png"
+ },
+ {
+  "key": "lgw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "name": "LGW...A4 – Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches LGW...A4 for monitoring overpressure, underpressure or differential pressure. Suitable for air, flue, exhaust gases and non-aggressive gases in burner, ventilation and air-conditioning systems. When used as an overpressure monitor or for measuring the differential pressure, gases of gas families 1, 2 and 3, gas-air mixtures or hydrogen can be connected to P+ (G 1/4\").",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/ac95164d9e/lgw_a4_1c.png?_hash=CqXaWzyOUDNzWnR2Xx5CqrAd2fd5xxAzbEWZhVCS3P0",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/519b41dcb7/lgw-a4_datasheet_en_223839.pdf?_hash=ky6iBvcaAOxNTl3y8nRtsZon7f4hTyaK9tREHWzIUHs",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060720",
+  "img_file": "lgw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-.png"
+ },
+ {
+  "key": "lgw-a1-pressure-switches-for-air-factory-adjusted",
+  "name": "LGW...A1 – Pressure Switches for air, factory adjusted",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "10 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "summary": "Factory-adjusted DUNGS Pressure Switches LGW…A1 for monitoring overpressure, underpressure or differential pressure. Suitable for air and non-aggressive gases in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/43862a351d/lgw_a1_1c.png?_hash=s1R-PRhuUF5dB1tTIjSwXR2biZR8D4Op3tQ8p3dap8E",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/c0cf97931c/lgw-a1_datasheet_en_214748.pdf?_hash=Ht-EPmuSNrJTIY7p30cT1NU0ZWgaJwaLUlAhS0JunGw",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a1-pressure-switches-for-air-factory-adjusted-597060717",
+  "img_file": "lgw-a1-pressure-switches-for-air-factory-adjusted.png"
+ },
+ {
+  "key": "lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases",
+  "name": "LGW...A2 – Pressure Switches for air, flue and exhaust gases",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches LGW...A2 for monitoring overpressure, underpressure or differential pressure. Suitable for air, flue, exhaust gases and non-aggressive gases in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/3ccaddfa15/lgw_a2_p_1c.png?_hash=3F1IrprPdHudH-C2geZBtU3atFgjiHIpKitEaPVcFGw",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5d2ca53b6a/lgw-a2_datasheet_en_214749.pdf?_hash=PhwEnBJeGYdO6uwOroaWRUPsOyaYdxMjKdu5FMfpLFw",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases-597060716",
+  "img_file": "lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases.png"
+ },
+ {
+  "key": "ks-a2-pressure-switches-for-air-incl-climate-set",
+  "name": "KS...A2 – Pressure Switches for air, incl. Climate-Set",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "10 kPa",
+   "Approvals": "AGA, CE, EAC, UA"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches KS…A2 for monitoring overpressure, underpressure or differential pressure. Suitable for air and non-aggressive gases in burner, ventilation and air-conditioning systems. Incl. Climate-Set.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/4c58838e66/ks_a2_2_1c.png?_hash=_A-2otgVrxhu_5YSL9ipy455rrAkfcsiToZvWPf5pTY",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/bf39e22f8b/ks-a2-7_datasheet_en_260520.pdf?_hash=q_vL2tfgy8A2g0_awUwhnWcDD6mzUg94nSnGG0d6tV0",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/ks-a2-pressure-switches-for-air-incl-climate-set-597060715",
+  "img_file": "ks-a2-pressure-switches-for-air-incl-climate-set.png"
+ },
+ {
+  "key": "gw-a6-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "name": "GW...A6 – Compact Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "50/100 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches GW…A6 for monitoring pressure deviations. Suitable for air, flue, exhaust gases, hydrogen and gases of gas families 1, 2 and 3 in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/b1f2edc427/gw_a6_1c.png?_hash=-PKW0JN5OW59xW6ztFm3kKH18bpUpEpal9WLh6dihQU",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/37ebca6ecc/gw-a6_datasheet_en_229544.pdf?_hash=_bxeE5oQpKU5k6jyZPbM4HWrOlTmQcZfI72oDjLPiEE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a6-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060714",
+  "img_file": "gw-a6-compact-pressure-switches-for-gas-air-flue-exhaust-gas.png"
+ },
+ {
+  "key": "gw-a5-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-device",
+  "name": "GW...A5 – Compact Pressure Switches for gas, air, flue, exhaust gases and hydrogen for multifunctional device",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "50/100 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches GW...A5 for monitoring pressure deviations, specially developed for mounting on DUNGS multifunctional device, double solenoid valves, safety valves and pressure regulators. Suitable for air, flue, exhaust gases, hydrogen and gases of gas families 1, 2 and 3 in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/a7f966c8d3/gw_a5_1c.png?_hash=S-Hr5EOx6a7VB1lkKnndH4Bc4zTAZV3srWpuPxC_vYQ",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/e352685a0e/gw-a5_datasheet_en_225901.pdf?_hash=DeT2H00gLwxdGxPQyMiZQiLAvRlu2jfrJUce5F3oR5k",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a5-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-device-597060713",
+  "img_file": "gw-a5-compact-pressure-switches-for-gas-air-flue-exhaust-gas.png"
+ },
+ {
+  "key": "gw-a4-hp-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-high-pressure-application",
+  "name": "GW...A4 HP – Pressure Switches for gas, air, flue, exhaust gases and hydrogen for high pressure application",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "200/500/800 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches GW…A4 HP for monitoring pressure deviations. Suitable for air, flue, exhaust gases, hydrogen and gases of gas families 1, 2 and 3 in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/fbf8591ce6/gw_6000_a4_hp_1_1c.png?_hash=mqdig7r08RMrVlb0cXbwVdeTtv8yn-EU4CHY3IpZ1Rk",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/0892361e5d/gw-a4-hp_datasheet_en_241654.pdf?_hash=RKlKWCzF-o8Rq7KEXcEcyJWCyZoHiFuljGxrDbTV_w4",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a4-hp-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-high-pressure-application-597060711",
+  "img_file": "gw-a4-hp-pressure-switches-for-gas-air-flue-exhaust-gases-an.png"
+ },
+ {
+  "key": "gw-500-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "name": "GW 500 A4 – Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "60 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches GW 500 A4 for monitoring pressure deviations. Suitable for air, flue, exhaust gases, hydrogen and gases of gas families 1, 2 and 3 in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/6f2effc7d1/gw500a4.png?_hash=n99bXGfbx7110SL-FzQhXwhbPw2QvLMioN2EcGeA0A4",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5c9ce54f71/gw-500-a4_datasheet_en_255960.pdf?_hash=YG6r1_UQJDEsFnqDvNnn3qw3r_6eZmGCVx5oCmqk_dE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-500-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060708",
+  "img_file": "gw-500-a4-pressure-switches-for-gas-air-flue-exhaust-gases-a.png"
+ },
+ {
+  "key": "ggw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "name": "GGW...A4 – Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "family": "",
+  "groups": [
+   "pressure-switches-gas-air"
+  ],
+  "facts": {
+   "Max. operating pressure": "50/60 kPa",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "summary": "Adjustable DUNGS Pressure Switches GGW…A4 for monitoring overpressure, underpressure or differential pressure. Suitable for air, flue, exhaust gases, hydrogen and gases of gas families 1, 2 and 3 in burner, ventilation and air-conditioning systems.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/2d8846d969/ggw_group_1c.png?_hash=cWP_aZt6NUTxry70pfGeLH8lgZCqZjSjN-QogRQxvv0",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/28ec21a72a/ggw-a4_datasheet_en_215168.pdf?_hash=5HsMVaYZYxMajZfhqJWqusMkzPZtCuASt7Xr6xTZRP0",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/ggw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060707",
+  "img_file": "ggw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-.png"
+ },
+ {
+  "key": "zrdle-two-stage-safety-solenoid-valves",
+  "name": "ZRDLE – Two-stage Safety Solenoid Valves",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ¾ - Rp 2"
+  },
+  "summary": "The DUNGS Safety Solenoid Valves ZR are two-stage automatic shut-off valves for gas burners and gas appliances.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/65dc5ac223/kachel-zrdle-neu.png?_hash=LB_RufNH4B-tL_5iCEdyotabmhLn03f_mPHXoUXRh7k",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/4ce4b2a975/zrdle_datasheet_en_214757.pdf?_hash=TOyHUk8LhVibtKRb1TnqJUyKhkdB6WgBPGXie9uPsBw",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/zrdle-two-stage-safety-solenoid-valves-597060740",
+  "img_file": "zrdle-two-stage-safety-solenoid-valves.png"
+ },
+ {
+  "key": "mvd-mvdle-safety-shut-off-valves",
+  "name": "MVD, MVDLE – Safety Shut-off Valves",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, SVGW, UA, UKCA, Biogas, SIL",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2, DN 40 - DN 50"
+  },
+  "summary": "The DUNGS Safety Solenoid Valves MVD, MVDLE are single-stage automatic shut-off valves for gas burners and gas appliance.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/570x570/efa2697b5b/mvd_mvdle_1c.png?_hash=YOee7QKYmBaT9LfW3KE91cCoEo5_zw7hnJu_5ODbhFc",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/851a62f931/mvd-mvdle_datasheet_en_214756.pdf?_hash=joB0NbuNl87IWy6AXYBnHhDzE9Kd4COo7Se5JcJ3M9c",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mvd-mvdle-safety-shut-off-valves-597060736",
+  "img_file": "mvd-mvdle-safety-shut-off-valves.png"
+ },
+ {
+  "key": "mv-502-ignition-gas-valves",
+  "name": "MV 502 – Ignition Gas Valves",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ¼, DN 8"
+  },
+  "summary": "The DUNGS Safety Solenoid Valves MV 50 are single-stage automatic shut-off valves for gas burners and gas appliances.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/92d045bdb2/mv_502_1c.png?_hash=tZVBNy8mK8PDnLb2o6tDYgiddRIqejaozSLF36iQ4I0",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/57802be2de/mv-502_datasheet_en_214755.pdf?_hash=A97Z4d9ucxlH0ppe3eNxAc0HXCnGmdSM1LnEs-rnmZE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mv-502-ignition-gas-valves-597060735",
+  "img_file": "mv-502-ignition-gas-valves.png"
+ },
+ {
+  "key": "mv-1000-safety-solenoid-valves",
+  "name": "MV 1000 – Safety Solenoid Valves",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "100 kPa",
+   "Nominal diameter": "Rp ½ - Rp ¾"
+  },
+  "summary": "The DUNGS Safety Solenoid Valves MV 1000 are single-stage automatic shut-off valves for gas burners and gas appliances.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/c381c048b1/mv_10_1c.png?_hash=PLSk2y9izQXo56W4ZXiO3y70oYqld5GFshm4N7oiuJ0",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/f46bc8ff8c/mv-1000_datasheet_en_247739.pdf?_hash=ji8Xga2Q_Xzq6SOqN-NRS1pGfNrfw_6NRHr1b39Fmto",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mv-1000-safety-solenoid-valves-597060734",
+  "img_file": "mv-1000-safety-solenoid-valves.png"
+ },
+ {
+  "key": "mbe-s-safety-shut-off-valves",
+  "name": "MBE-S – Safety Shut-off Valves",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA, UL (C/US), Biogas",
+   "Max. operating pressure": "70 kPa, 10 PSI",
+   "Nominal diameter": "DN 65 - DN 150"
+  },
+  "summary": "The DUNGS Single Shut-off Valves MBE-S combine the housing with a safety shut-off valve (ValveBody-S) and electronic drive (ValveDrive) for actuating the safety valve and, optionally, for controlling the safety valve outlet pressure.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/f31f0dd22f/kachel-mbe-s-560x560.png?_hash=LTw0nKMtxoBXy3LVh2cfR0YF76rYQh0limSkPPORTJw",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/191b7500a8/mbe-s_datasheet_en_301354.pdf?_hash=CasAdaVnzcd1uq9g_bbsRqh_u-kerfbuvbQLL1RvKB8",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mbe-s-safety-shut-off-valves-597060733",
+  "img_file": "mbe-s-safety-shut-off-valves.png"
+ },
+ {
+  "key": "lv-d-solenoid-valves-for-air",
+  "name": "LV-D – Solenoid Valves for Air",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Max. operating pressure": "20 kPa",
+   "Nominal diameter": "Rp 1 - Rp 2 ½"
+  },
+  "summary": "The DUNGS Air Solenoid Valves LV-D are single-stage automatic shut-off valves for cold-air operation in industrial burners.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/39b2ca469d/lvd_1_1c.png?_hash=E_Xp4z7p-EfH_I7wM8rvZ3SGJ9BrCX_rd2GybgMHGNQ",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/f17a0badb0/lv-d_datasheet_en_257656.pdf?_hash=6vohPNwsY-05omACYNRSg7J5WzdJxHSeGH8ngPZzQd0",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/lv-d-solenoid-valves-for-air-597060732",
+  "img_file": "lv-d-solenoid-valves-for-air.png"
+ },
+ {
+  "key": "lgv-vent-gas-solenoid-valves",
+  "name": "LGV – Vent Gas Solenoid Valves",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA, SIL",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ¾"
+  },
+  "summary": "The DUNGS Vent Gas Solenoid Valves LGV are normally open, automatic pressure relief valves for gas burners and gas appliances.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/25214d18fe/lgv_5_1c.png?_hash=Ht7Q_EEk0NddK6JMsu4HVDYYlFjea1Dt_9oTZQt37kM",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/d7a3e9667c/lgv-5_datasheet_en_214759.pdf?_hash=nIQbL3RDyO6s8-Q59-C1UyKhaIMV6ydMTPrUltLx6Nc",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/lgv-vent-gas-solenoid-valves-597060731",
+  "img_file": "lgv-vent-gas-solenoid-valves.png"
+ },
+ {
+  "key": "epv-electro-pneumatic-valves",
+  "name": "EPV – Electro-Pneumatic Valves",
+  "family": "",
+  "groups": [
+   "automatic-shut-off-and-vent-valves"
+  ],
+  "facts": {
+   "Approvals": "CE",
+   "Max. operating pressure": "1600 kPa",
+   "Nominal diameter": "DN 25 - DN 100"
+  },
+  "summary": "The DUNGS Electro-Pneumatic Valves EPV are coaxial valves operated with electro pneumatic auxiliary energy (5/2-way valve).",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/540f809a62/kachel-epv-560x560.png?_hash=XoSdiayyv2PpYMgQengoo5pKQMQTsd-cwqdhLeega_Q",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/1ffa11ecad/epv_datasheet_en_296932.pdf?_hash=k3uBQ_G0skviWuwV4N4Nxg8rVLIWf-nldnY-X9TTeEw",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/epv-electro-pneumatic-valves-597060727",
+  "img_file": "epv-electro-pneumatic-valves.png"
+ },
+ {
+  "key": "mbe-gasmultibloc-R",
+  "name": "MBE GasMultiBloc®",
+  "family": "",
+  "groups": [
+   "double-valves",
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA, UL (C/US), Biogas",
+   "Max. operating pressure": "60 kPa, 70 kPa",
+   "Nominal diameter": "Rp 1 ½ - 2, NPT 1 ½ - 2, DN 65 - DN 150, NPS 2 ½ - 6"
+  },
+  "summary": "The DUNGS Multifunctional Control MBE combines the housing with two safety shut-off valves (ValveBody) and two electronic drives (ValveDrive) to actuate the safety valves and, optionally, to control the outlet pressure.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/570x570/ea77ea7443/kachel-mbe-560x560.png?_hash=fqMDPXGXlpeYpI9NjQPvPAv1WlMEMzrwDaqBVRyGvNI",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/c7ed6dc37e/mbe_datasheet_en_294594.pdf?_hash=M7H85JtUE5Mby56E0WEDm6QfWcb2qUT9bAwfBu9ZVFE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/mbe-gasmultibloc-R-597060757",
+  "img_file": "mbe-gasmultibloc-R.png"
+ },
+ {
+  "key": "dmv-d-le-12-double-solenoid-valves",
+  "name": "DMV-D(LE)/12 – Double Solenoid Valves",
+  "family": "",
+  "groups": [
+   "double-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp 2, DN 65 - DN 125"
+  },
+  "summary": "The DUNGS Double Solenoid Valves DMV integrate two solenoid valves in one compact fitting.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/6f9799d664/dmv_5065_12_1c.png?_hash=8pE9KF8O1dfQ6DEWb2izf-3AuQXurlc6TWegGc6f7is",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/17410258b5/dmv-dle-12_datasheet_en_245124.pdf?_hash=XjDTHHGjH90jUwmMANiBHbfUVb3CHFStzp23piUpf1w",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-12-double-solenoid-valves-597060752",
+  "img_file": "dmv-d-le-12-double-solenoid-valves.png"
+ },
+ {
+  "key": "dmv-d-le-11-eco-double-solenoid-valves",
+  "name": "DMV-D(LE)/11 eco – Double Solenoid Valves",
+  "family": "",
+  "groups": [
+   "double-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp 2, DN 65 - DN 125"
+  },
+  "summary": "The DUNGS Double Solenoid Valves DMV integrate two solenoid valves in one compact fitting.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/01085c053c/dmv_5080_11eco_1c.png?_hash=K6VGhETFSwRW8HrWu8EiMyHHcxs6uejQhjW3zd01QRs",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/8b3105475b/dmv-dle-11-eco_datasheet_en_251418.pdf?_hash=z_wGFvSWLE-ymUvbVJCARUj4ZvOEK6kzWb03Ful1fJI",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-11-eco-double-solenoid-valves-597060751",
+  "img_file": "dmv-d-le-11-eco-double-solenoid-valves.png"
+ },
+ {
+  "key": "dmv-d-le-11-double-solenoid-valves",
+  "name": "DMV-D(LE)/11 – Double Solenoid Valves",
+  "family": "",
+  "groups": [
+   "double-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2, DN 40 - DN 125"
+  },
+  "summary": "The DUNGS Double Solenoid Valves DMV integrate two solenoid valves in one compact fitting.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/8bfbcd11f3/dmv11-kachel-storyblok.png?_hash=m-msgA19F7A3OoU8ySSzmoDopcveYMKQZ5Sjad3K338",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/88689d5999/dmv-dle-11_datasheet_en_218375.pdf?_hash=b7hns7RaV34vNRT8o623eXpxNpAh-urWdRflBLpXrWE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-11-double-solenoid-valves-597060750",
+  "img_file": "dmv-d-le-11-double-solenoid-valves.png"
+ },
+ {
+  "key": "dmv-50050-double-solenoid-valves",
+  "name": "DMV 50050 – Double Solenoid Valves",
+  "family": "",
+  "groups": [
+   "double-valves"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max. operating pressure": "500 kPa",
+   "Nominal diameter": "DN 50"
+  },
+  "summary": "The DUNGS Double Solenoid Valves DMV integrate two solenoid valves in one compact fitting.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/aba37708b9/dmv_50050_1c.png?_hash=B-3kTfIjAv-JW7uMxC9_qeG935IvtzvT1UOg_ow97qk",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/adff809b16/dmv-50050_datasheet_en_252752.pdf?_hash=mlhRI4xX6Sts48AWZQfe8nYbcBN1oAh2mgrdBNJBnPI",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-50050-double-solenoid-valves-597060743",
+  "img_file": "dmv-50050-double-solenoid-valves.png"
+ },
+ {
+  "key": "pre-mount-filter-for-gasmultibloc-R-double-solenoid-valve",
+  "name": "Pre-Mount filter for GasMultiBloc®/Double solenoid valve",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "MB415/420, DMV507/512/520"
+  },
+  "summary": "The DUNGS microfilter for gas pipes with high dust retention capacity for DUNGS multiple actuators.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/cd052c39bf/premount_filter_1_1c.png?_hash=hj7p5YgCeqYW2IZAhuJmlW5q8B5wiD8wRPOFESOHtKo",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/6383f8908a/pre-mount-filter_datasheet_en_226616.pdf?_hash=ffOdAMYuC_TWYS1kLVRp_GPPybv8hiwaca7kEdHy3kg",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/pre-mount-filter-for-gasmultibloc-R-double-solenoid-valve-597060779",
+  "img_file": "pre-mount-filter-for-gasmultibloc-R-double-solenoid-valve.png"
+ },
+ {
+  "key": "vsa-venturi-signal-amplifier",
+  "name": "VSA – Venturi Signal Amplifier",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {},
+  "summary": "Product family VSA GasMultiBloc® Multifunctional Gas Controls VSA – Venturi Signal Amplifier The DUNGS Venturi Signal Amplifier VSA for direct suction side mounting on pre-mix blower. The blower generates a negative pressure on the suction side during operation, thereby producing an air and gas volumetric flow thanks to the signal amplifier.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/7dbcf17abf/vse-kachel.png?_hash=_pN2tQPqlnk9G2z_bvCUEnrBNXe7mwZPFpvzPkAUehk",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/0fc180ffa6/vsa_datasheet_en_294585.pdf?_hash=4Au025B4f272c6nWKXsZ9_8IlVOP0TuIBWWIXduSMrI",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/vsa-venturi-signal-amplifier-597060778",
+  "img_file": "vsa-venturi-signal-amplifier.png"
+ },
+ {
+  "key": "mbc-wnd-dungs-whirlwind-system-R",
+  "name": "MBC-WND – DUNGS WhirlWind System®",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "CE, UL, CSA, FM, UKCA, AGA, EAC, UK",
+   "Nominal diameter": "Rp ½ - Rp 2, NPT ½ - NPT 2"
+  },
+  "summary": "The DUNGS WhirlWind System ® MBC-WND as integrated Gas-Air System with high power density based on DUNGS zero pressure multiple actuator MBC to EN 161 for modulating or multi-stage mode.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/17b7f5ecd3/whirlwind.png?_hash=azDHDMflWMKOEauRZ2LyVLqM4vlEq14V71MFyZKjXb4",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/1ff2d89efa/mbc-wnd_datasheet_en_252945.pdf?_hash=7xyeOWu6GRzKv5PETWB_Uz_lz6CW7cqg236v5ntLQv4",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-wnd-dungs-whirlwind-system-R-597060777",
+  "img_file": "mbc-wnd-dungs-whirlwind-system-R.png"
+ },
+ {
+  "key": "mbc-65-120-one-stage-mode",
+  "name": "MBC-65/120..., One-stage mode",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA",
+   "Max. operating pressure": "20/36 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp ¾"
+  },
+  "summary": "The DUNGS GasMultiBloc ® MBC-65 offers filter, valves, regulator and pressure switch in one compact unit.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/9849dcb2c4/mbc_120_1c.png?_hash=EhJy-J8izANpTu-l-EEcVGb7byAEr5aigijrt345Ow4",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5318b22025/mbc-65-120_datasheet_en_239405.pdf?_hash=Dg1dwxoeOVOawwaCIWVzqDOwLbQV_xnAaBG6Igy1EVA",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-65-120-one-stage-mode-597060773",
+  "img_file": "mbc-65-120-one-stage-mode.png"
+ },
+ {
+  "key": "mbc-300-700-1200-vef-infinitely-variable-air-gas-ratio-control-mode",
+  "name": "MBC-300/700/1200-VEF, Infinitely variable air/gas ratio control mode",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA",
+   "Max. operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "summary": "The DUNGS GasMultiBloc ® MBC…VEF offers filter, valves and servo pressure regulator in one compact unit.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/0f1a85d452/mbc_vef_us.png?_hash=0c8YdEs7i0qZoHRa-nBpPRgY8PZCOFPdw4zAiv43heM",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/ecd54e6efc/mbc-300-700-1200-vef_datasheet_en_243549.pdf?_hash=F80IiSYk-8S1Dxc79szUeTkZjBadD5kwWBVOs44rxRk",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-300-700-1200-vef-infinitely-variable-air-gas-ratio-control-mode-597060772",
+  "img_file": "mbc-300-700-1200-vef-infinitely-variable-air-gas-ratio-contr.png"
+ },
+ {
+  "key": "mbc-300-700-1200-se-n-safety-shut-off-valves",
+  "name": "MBC-300/700/1200-SE/N, safety shut-off valves",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA",
+   "Max. operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "summary": "The DUNGS GasMultiBloc ® MBC...SE integrates filter, valves and servo pressure regulator in one compact unit.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/aa365a4ab7/mbc_se_us.png?_hash=J5CzuN1J5HbwDkWZ7fE-QmXllFBPiP-rd95yNH6gWEg",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/42581ccb04/mbc-300-700-1200-se-n_datasheet_en_240417.pdf?_hash=zjAdu0QcrRGYKTK0C0eMxtToCjWQI9hy20Mkf1twkd0",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-300-700-1200-se-n-safety-shut-off-valves-597060771",
+  "img_file": "mbc-300-700-1200-se-n-safety-shut-off-valves.png"
+ },
+ {
+  "key": "mb-zrd-le-405-420-b01-b07-two-stage-function",
+  "name": "MB-ZRD(LE) 405-420 B01/B07, Two-stage function",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "summary": "The DUNGS GasMultiBloc ® MB-ZRD(LE) integrates filter, regulator, valves and pressure switches in one compact fitting. The B07 version also features an integrated bypass valve.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/1400x1594/3295b9dce6/kachel-mb-zr-alle-560x560.png?_hash=l8kbZZeqLPRF8M9genVP4IOpLDILRHJx1cQZLb6u0v8",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5b8cf4667f/mb-zrdle-405-412-b01_datasheet_en_214763.pdf?_hash=lYp4U_ImLBzh0xJRrzTLk6vBu_F5oGP2I7NK4Nmji3Q",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-zrd-le-405-420-b01-b07-two-stage-function-195870788297208",
+  "img_file": "mb-zrd-le-405-420-b01-b07-two-stage-function.png"
+ },
+ {
+  "key": "mb-vef-407-425-b01-gas-air-ratio-control",
+  "name": "MB-VEF 407-425 B01, Gas-air-ratio control",
+  "family": "",
+  "groups": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "summary": "The DUNGS GasMultiBloc ® MB-VEF integrates filter, gas-air ratio controls, valves and pressure switches in one compact fitting.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/1400x1594/cc5f3bc950/kachel-mb-vef-alle-560x560.png?_hash=WbZ3Khv5nKZSRSKLFF3WAyi5kq2LyH4ZvlWianDFhLM",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/00e10cca02/mb-vef-407-412-b01_datasheet_en_219543.pdf?_hash=5Jkn0wrNppDeGteC2v7OcSbJ68-EtA-5ubW5SOOIuTE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-vef-407-425-b01-gas-air-ratio-control-194053381253050",
+  "img_file": "mb-vef-407-425-b01-gas-air-ratio-control.png"
+ },
+ {
+  "key": "vps-50x-valve-proving-systems-for-multifunctional-controls",
+  "name": "VPS 50x – Valve Proving Systems for Multifunctional Controls",
+  "family": "",
+  "groups": [
+   "valve-proving-systems"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Test volume": "≤ 4l, ≤ 8l"
+  },
+  "summary": "The DUNGS VPS 50x are compact Valve Proving Systems for direct mounting to DUNGS multifunctional controls with mounting adaper, also suitable for mounting to single valve combinations.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/f3d62c4d02/vps_504_1c.png?_hash=EoHtYV3-4ux_XChIaAoFh6prLOMl9MlQ6HBBC9iOrPY",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/05e3fdf888/vps-504_datasheet_en_219547.pdf?_hash=n1dOdzPKLSXplOIbcxKmBERKSCoTXiH6fkPC3cl6A3w",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/valve-proving-systems/vps-50x-valve-proving-systems-for-multifunctional-controls-597060782",
+  "img_file": "vps-50x-valve-proving-systems-for-multifunctional-controls.png"
+ },
+ {
+  "key": "vpm-vc-valve-proving-modules",
+  "name": "VPM-VC – Valve proving modules",
+  "family": "",
+  "groups": [
+   "valve-proving-systems"
+  ],
+  "facts": {
+   "Approvals": "AGA, CE, EAC, FM, UA, UKCA, UL",
+   "Max. operating pressure": "∞",
+   "Test volume": "∞"
+  },
+  "summary": "The DUNGS Valve Proving Modules VPM-VC for system leak test joints check the tightness of gas shut-off valves in conjunction with one or two gas pressure switches.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/7dc2db6304/vpm-24-vdc.png?_hash=0pYmv3ehMGMpOko37K5LlErI1tvakzdznnDPDWSDXbU",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/4811fcec4d/vpm-vc-ac_datasheet_en_294651.pdf?_hash=d54tupm22NwF-vsqPaEU00q0MWkxWacfpzwxOQp-IUo",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/valve-proving-systems/vpm-vc-valve-proving-modules-597060780",
+  "img_file": "vpm-vc-valve-proving-modules.png"
+ },
+ {
+  "key": "mqm-quantometer-with-mechanical-counter",
+  "name": "MQM – Quantometer with mechanical counter",
+  "family": "",
+  "groups": [
+   "quantometers"
+  ],
+  "facts": {
+   "Approvals": "CE, ATEX",
+   "Max. operating pressure": "400 kPa, 1600 kPa",
+   "Nominal diameter": "Rp 1 - Rp 1½, DN 25 - DN 150"
+  },
+  "summary": "The DUNGS Quantometer MQM are turbine wheel gas meters that register the operating volume using a 8-digit mechanical counter.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/97b4c48fe6/mqm-mechanisch.png?_hash=sO_W0-FtqKTUnU_UydjDuCcUm2SaxH0p_PkuQrA5TeE",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/c49194bb4d/mqm_datasheet_en_293144.pdf?_hash=hm16DThpRfKqPAF41m5VL5xA2mrs9DZztNhYke2GIGU",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/quantometers/mqm-quantometer-with-mechanical-counter-597060812",
+  "img_file": "mqm-quantometer-with-mechanical-counter.png"
+ },
+ {
+  "key": "mqme-quantometer-with-electronic-counter",
+  "name": "MQMe – Quantometer with electronic counter",
+  "family": "",
+  "groups": [
+   "quantometers"
+  ],
+  "facts": {
+   "Approvals": "CE, ATEX",
+   "Max. operating pressure": "400 kPa, 1600 kPa",
+   "Nominal diameter": "Rp 1 - Rp 1 ½, DN 25 - DN 150"
+  },
+  "summary": "The DUNGS Quantometer MQMe are turbine wheel gas meters that register the operating volume using a 9-digit electronical counter.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/1bec4f0d00/mqm-elektrisch.png?_hash=6syk2sNO1Lb1NEi6Q_9YBK5zM3Gfb8McDZ1eDr_mmY4",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/04a10830db/mqme_datasheet_en_293145.pdf?_hash=8voQbD5eWlZhIG995AzShNliHAkAKPO-PnaPHMUmqQU",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/quantometers/mqme-quantometer-with-electronic-counter-597060811",
+  "img_file": "mqme-quantometer-with-electronic-counter.png"
+ },
+ {
+  "key": "fcvl-g-flow-control-valves-linear-for-gas",
+  "name": "FCVL-G – Flow Control Valves Linear for Gas",
+  "family": "",
+  "groups": [
+   "actuators-and-flow-control-valves"
+  ],
+  "facts": {
+   "Approvals": "CE, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2, NPT ½ - NPT 2"
+  },
+  "summary": "The DUNGS Flow Control Valves Linear FCVL-G for the regulation of the gas supply to gas burners and gas equipment.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/75170fc0d5/kachel-fcvl-g-560x560.png?_hash=OYYvqu9gQkIK_9ar4hEaQ_Y3UJWlZM4FXgbVQjp_-VU",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/014089d5f3/fcvl-g_datasheet_en_301224.pdf?_hash=MZAN-YwTxOaSNElPR7OeEoWu8CqtvlB1XdnIxqVIQOo",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcvl-g-flow-control-valves-linear-for-gas-597060798",
+  "img_file": "fcvl-g-flow-control-valves-linear-for-gas.png"
+ },
+ {
+  "key": "fcv-g-flow-control-valves-for-gas",
+  "name": "FCV-G – Flow Control Valves for Gas",
+  "family": "",
+  "groups": [
+   "actuators-and-flow-control-valves"
+  ],
+  "facts": {
+   "Approvals": "CE, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "DN 40 - DN 150"
+  },
+  "summary": "The DUNGS Flow Control Valves FCV-G for the regulation of the gas supply to gas burners and gas equipment.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/09a0158da3/kachel-fcv-g-5040.png?_hash=L-Ffu8hnQn1mMO8txnmP0CL4XTzaX6rqFVZ2qJWBSiw",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/0894ae5d11/fcv-g_datasheet_en_297692.pdf?_hash=HEuXKy3L5B9wocs_8ti-VQ0LO_iWkr9N474trvU0l7A",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcv-g-flow-control-valves-for-gas-597060797",
+  "img_file": "fcv-g-flow-control-valves-for-gas.png"
+ },
+ {
+  "key": "fcv-a-flow-control-valves-for-air",
+  "name": "FCV-A – Flow Control Valves for Air",
+  "family": "",
+  "groups": [
+   "actuators-and-flow-control-valves"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "DN 40 - DN 200"
+  },
+  "summary": "The DUNGS Flow Control Valves FCV-A for the regulation of the air supply to air-consumption devices.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/bf03ea8c08/kachel-fcv-a.png?_hash=5CaOqAY837kHacTUp4izut8NBcI7EyPiupBH5vE4FoM",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/841a74c3e9/fcv-a_datasheet_en_297693.pdf?_hash=M6Rps5yUIqBNe_vg7jxb67FBhBXLEf8djNjzc251ylo",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcv-a-flow-control-valves-for-air-597060796",
+  "img_file": "fcv-a-flow-control-valves-for-air.png"
+ },
+ {
+  "key": "fcd-actuators",
+  "name": "FCD – Actuators",
+  "family": "",
+  "groups": [
+   "actuators-and-flow-control-valves"
+  ],
+  "facts": {
+   "Approvals": "CE, UKCA, EAC",
+   "Mains Voltage": "90…260 VAV, 50/60Hz-24V DC",
+   "Torque": "4 - 35 Nm"
+  },
+  "summary": "The DUNGS Flow Control Drive actuators are programmable, electronic actuators with 3-point step as well as analogue control.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/403ca064de/kachel-fcd-gruppe.png?_hash=SxAkuYudQpSoBkwxzPjrHuszEnb194bEyK6TPo5Vs-c",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/a5143fedc6/fcd_datasheet_en_297694.pdf?_hash=-4HybMmsyLg4Ibx0bQqI4n7P2JzWGbc6pQ8cvC4pOQA",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcd-actuators-597060794",
+  "img_file": "fcd-actuators.png"
+ },
+ {
+  "key": "fav-flow-adjusting-valve",
+  "name": "FAV – Flow Adjusting Valve",
+  "family": "",
+  "groups": [
+   "ball-valves"
+  ],
+  "facts": {
+   "Approvals": "CE, AGA",
+   "Max. operating pressure": "500 kPa",
+   "Nominal diameter": "Rp ¼ - Rp 2"
+  },
+  "summary": "The DUNGS Flow Adjusting Valves FAV with threaded connection for installation in gas and air pipes to adjust volume flows.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/b35ef0b36d/kachel-fav-560x560.png?_hash=DySrDHB6foAJmcSBocZRjs_0lKm46q0OmNVZ-hQIMeA",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/16b7cfc4dc/fav_datasheet_en_307591.pdf?_hash=RGAEfjYN1TuKII_aW3RVpoyT8iVTvTVqOe-oQZno508",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/ball-valves/fav-flow-adjusting-valve-689143029",
+  "img_file": "fav-flow-adjusting-valve.png"
+ },
+ {
+  "key": "kh-ball-valves",
+  "name": "KH – Ball Valves",
+  "family": "",
+  "groups": [
+   "ball-valves"
+  ],
+  "facts": {
+   "Approvals": "CE, AGA",
+   "Max. operating pressure": "500 / 1600 kPa",
+   "Nominal diameter": "Rp ¼ - Rp 2, DN 25 - DN 200"
+  },
+  "summary": "The DUNGS Ball Valves KH for manual shutoff and releasing of gas.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/ef6016e31b/kachel-ballvalve-560x560.png?_hash=khm0c2XKCKgfO2BuTRm9QOVv9T5KxyfiBJYS4JmSQHc",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/2a4683bb84/kh_datasheet_en_290584.pdf?_hash=CFQxXRN60LLkjnwE5hnEphdSvC_WZA7fB8AD9crV1uM",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/ball-valves/kh-ball-valves-597060801",
+  "img_file": "kh-ball-valves.png"
+ },
+ {
+  "key": "gf-gas-and-air-filters",
+  "name": "GF – Gas and Air Filters",
+  "family": "",
+  "groups": [
+   "filters"
+  ],
+  "facts": {
+   "Approvals": "CE",
+   "Max. operating pressure": "100 kPa, 500 kPa, 600 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2, DN 25 - DN 200"
+  },
+  "summary": "The DUNGS Gas and Air Filters GF with threaded or flanged connection for installation in gas and air lines to protect downstream fittings.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/353b2f8fca/kachel-gasfilter-neu.png?_hash=wHgpy2cuPFLsjPuFgrrpylJR6TBNXO0voqXt_YS8usY",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/5de997de0a/gf_datasheet_en_305550.pdf?_hash=btuYIJDuqFwuOtHThuKjKWvpDsL2dR08YIZwRQSy6Jc",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/filters/gf-gas-and-air-filters-597060799",
+  "img_file": "gf-gas-and-air-filters.png"
+ },
+ {
+  "key": "fh-flexible-hoses",
+  "name": "FH – Flexible Hoses",
+  "family": "",
+  "groups": [
+   "compensators-and-flexible-hoses"
+  ],
+  "facts": {
+   "Max. operating pressure": "500 kPa, 1600 kPa",
+   "Nominal diameter": "R ½ - R 2, DN 50 - DN 100",
+   "Approvals": "CE"
+  },
+  "summary": "The DUNGS Flexible Hoses FH with threaded or flanged connection for compensating movements, vibrations and thermal expansions in gas and air pipes. The stainless steel flexible hoses can be used to compensate for installation inaccuracies or as a flexible pipe element.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/a9e923a9b9/kachel-fh-560x560.png?_hash=JJxcazpF7pF8mfCLUMqDQSpFn_4Ncymkj95WF2mEzzY",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/f27b8b81ef/fh_datasheet_en_307647.pdf?_hash=QTQm25bQYryvPRx3R7jYfdNgmk6eaWpO5TvfrhF1ZPE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/compensators-and-flexible-hoses/fh-flexible-hoses-66414855081424",
+  "img_file": "fh-flexible-hoses.png"
+ },
+ {
+  "key": "aco-compensators",
+  "name": "ACO – Compensators",
+  "family": "",
+  "groups": [
+   "compensators-and-flexible-hoses"
+  ],
+  "facts": {
+   "Approvals": "CE",
+   "Max. operating pressure": "500 kPa, 1000 kPa",
+   "Nominal diameter": "Rp/R 1 ½ - 2, DN 25 - DN 200"
+  },
+  "summary": "The DUNGS axial compensators ACO with threaded or flanged connection to prevent vibration transmission in the gas and air pipes. The stainless steel compensators ensure a stress-free pipe installation and compensate for axial relative movements.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/b6745c9166/kachel-aco-560x560.png?_hash=5Ywi2giup9VhLUm4TPNEwp6zXtj551LCKpPDvP9NDdk",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/ccce38fa67/aco_datasheet_en_307621.pdf?_hash=Vn-1Lo-gka3x-DPG9daL3u9Cp84if2pS8RaOf4dkGIE",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/compensators-and-flexible-hoses/aco-compensators-62115135986323",
+  "img_file": "aco-compensators.png"
+ },
+ {
+  "key": "sav-reed-contact",
+  "name": "SAV Reed Contact",
+  "family": "",
+  "groups": [
+   "accessories"
+  ],
+  "facts": {},
+  "summary": "Product family SAV Accessories SAV Reed Contact The DUNGS reed contact is a magnetic activated switch for electrically monitoring the open or closed position for SAV. Valid for FRM DN 25-50, FRM-NOC, SAV DN 25-50 & Rp 1-2.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/f44ffa219f/kachel-proximitiyswitch-560x560.png?_hash=T-OT-CHJa2tObLl1O6_yv0R9lm2U6tEm7oQdHIWJhKo",
+  "datasheet_url": "",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/sav-reed-contact-597060808",
+  "img_file": "sav-reed-contact.png"
+ },
+ {
+  "key": "sav-limit-switch",
+  "name": "SAV Limit Switch",
+  "family": "",
+  "groups": [
+   "accessories"
+  ],
+  "facts": {},
+  "summary": "Product family SAV Accessories SAV Limit Switch The DUNGS limit switch is a mechanically activated microswitch for electrically monitoring the open or closed position for SAV. Valid for FRM and SAV DN 65-80.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/9fd9d80389/reed_contact_limit_switch.png?_hash=mGyfw-OE47ETeWwJ6j5MLBYIMl92Fg36AOOQ47WyOIM",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5c46e2ec73/sav-limit-switch_datasheet_en_290848.pdf?_hash=qDIAEIDyrF4ljYkXJCaOnJJDgTmMROfPGqcygANW6FY",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/sav-limit-switch-597060807",
+  "img_file": "sav-limit-switch.png"
+ },
+ {
+  "key": "pb-2-test-burners",
+  "name": "PB 2 – Test Burners",
+  "family": "",
+  "groups": [
+   "accessories"
+  ],
+  "facts": {
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "R ½, Rp ½"
+  },
+  "summary": "PB-2 | Datasheet DE PDF PB-2 | Datasheet EN PDF PB-2 | Datasheet FR PDF PB-2 | Datasheet IT PDF Contact us Karl Dungs GmbH & Co. KG",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/04845b7b6d/pb2_1c.png?_hash=UBz5yBZAMOSe20SNO9hnHdOzO_SRSLWQMrj_C_3LHKE",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/a11d56342e/pb-2_datasheet_en_214773.pdf?_hash=BJTYm7WKb14wR6BInXxvrF7f6WUUQRhthSydMBUyCb0",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/pb-2-test-burners-597060806",
+  "img_file": "pb-2-test-burners.png"
+ },
+ {
+  "key": "pressure-gauges-dkh-push-button-cocks-mav-pressure-gauge-shut-off-valves",
+  "name": "Pressure Gauges / DKH – Push Button Cocks / MAV – Pressure Gauge Shut-off Valves",
+  "family": "",
+  "groups": [
+   "accessories"
+  ],
+  "facts": {
+   "Max. operating pressure": "60 kPa, 2500 kPa",
+   "Nominal diameter": "G 1/2B"
+  },
+  "summary": "The DUNGS Pressure Gauges are pressure measuring instruments with capsule (KP) or spiral element (RF) and steel housing.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/6613cf07cd/kachel-pressuregauge560x560.png?_hash=-lnFnPM5PVEPW2Ao02CAiFiG0D9AoSa9NfB-iKcCt8E",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/c937bcaffd/pressure-gauges-dkh-mav_datasheet_en_290583.pdf?_hash=1PRU1SrrK7KS9aJbS9YT9FN2WxDZXtl3Z3Ri_GUMTnI",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/pressure-gauges-dkh-push-button-cocks-mav-pressure-gauge-shut-off-valves-597060805",
+  "img_file": "pressure-gauges-dkh-push-button-cocks-mav-pressure-gauge-shu.png"
+ },
+ {
+  "key": "k01-1-closed-position-indicator-switch-for-solenoid-valves-double-solenoid-valves-gasmultibloc-R",
+  "name": "K01/1 – Closed Position Indicator switch for solenoid valves, double solenoid valves & GasMultiBloc®",
+  "family": "",
+  "groups": [
+   "accessories"
+  ],
+  "facts": {
+   "Approvals": "CE, EAC, FM, UA, UKCA",
+   "Max. operating pressure": "50 kPa",
+   "Nominal diameter": "G 1/8"
+  },
+  "summary": "The DUNGS Closed Posoition Indicator K01/1 is a mechanically activated microswitch for monitoring the position of the valve plate in DUNGS multiple actuators and solenoid valves.",
+  "img_url": "https://hub.dungs.com/storyblok/asset/312456/560x560/1fa7128afa/k01_1c.png?_hash=bZQB2j3QoghDVsc7svsTULJTSgM28MLnqdvv86q5M4o",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/8dd9b763bf/k01-1_datasheet_en_214774.pdf?_hash=EugVLGILY8xqmemgO_vi3ExNUqAri8iR6sib0HZDxws",
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/k01-1-closed-position-indicator-switch-for-solenoid-valves-double-solenoid-valves-gasmultibloc-R-597060804",
+  "img_file": "k01-1-closed-position-indicator-switch-for-solenoid-valves-d.png"
+ }
+]

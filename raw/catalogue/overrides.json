@@ -384,7 +384,8 @@
  "f-multibloc": {
   "name": "Multibloc gas valve",
   "line": "Dungs MB-DLE",
-  "sub": "Gas train"
+  "sub": "Gas train",
+  "skip": true
  },
  "f-pump": {
   "name": "Oil pump",

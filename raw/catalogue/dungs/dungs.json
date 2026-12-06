@@ -1,0 +1,996 @@
+[
+ {
+  "slug": "dg-mb-dle",
+  "name": "GasMultiBloc MB-D(LE), one-stage",
+  "model": "MB-D(LE) 403-420 B01/B07, One-stage mode",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp ⅜–Rp 2 · 20 kPa / 36 kPa",
+  "summary": "Filter, pressure regulator, two safety shut-off valves and pressure switches in one compact fitting, for one-stage burners. The B07 version adds an integrated bypass valve.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "20 kPa / 36 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-d-le-403-420-b01-b07-one-stage-mode-195837390035327",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/7a129df7b2/mb-dle-403-053-b01_datasheet_en_214765.pdf?_hash=kVYW0M_aPdqwkbkEoeIjdhvR0JAObO06o9_tiXh-nY8"
+ },
+ {
+  "slug": "dg-mpa-41xx",
+  "name": "Automatic burner control MPA 41xx V2.0",
+  "model": "MPA 41xx V2.0 – Automatic Burner Controls",
+  "cat": "Burner spare parts",
+  "sub": "Burner controls",
+  "line": "",
+  "summary": "Burner control for forced-draught and industrial single- and multi-burner applications, low or high temperature.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA, UL",
+   "Mains Voltage": "230 VAC 50/60 Hz, 115 VAC 50/60 Hz"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-burner-controls-and-flame-monitoring/mpa-41xx-v2-0-automatic-burner-controls-597060687",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "dg-frn-oh",
+  "name": "Zero pressure regulator FRN OH",
+  "model": "FRN OH – Zero Pressure Regulator",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "DN 40–DN 150 · 50 kPa",
+  "summary": "Spring-loaded zero-pressure regulator for a pressure ratio of -0.2 to 0.3 kPa.",
+  "specs": {
+   "Approvals": "CE, CSA, EAC, UA, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "DN 40 - DN 150"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frn-oh-zero-pressure-regulator-62523093662357",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "dg-sav-65",
+  "name": "Slam shut valve SAV, DN 65–80",
+  "model": "SAV – Slam Shut Valves DN 65-DN 80",
+  "cat": "Fuel line parts",
+  "sub": "Slam shut and relief valves",
+  "line": "DN 65–DN 80, NPS 2 ½–NPS 3 · 1000 kPa, 2000 kPa",
+  "summary": "Spring-loaded slam shut valve that protects downstream components against over- and under-pressure.",
+  "specs": {
+   "Approvals": "CE, CRN, EAC, UA, UKCA",
+   "Max operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 65 - DN 80, NPS 2 ½ - NPS 3"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/sav-slam-shut-valves-dn-65-dn-80-597060700",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/4f85e7aa60/sav-dn65-dn80_datasheet_en_291415.pdf?_hash=Ud8FiTlQseUjKoFDOUE7HhOniNFf8i2GpEj_ymisH2U"
+ },
+ {
+  "slug": "dg-sav-25",
+  "name": "Slam shut valve SAV, DN 25–50",
+  "model": "SAV – Slam Shut Valves DN 25-DN 50",
+  "cat": "Fuel line parts",
+  "sub": "Slam shut and relief valves",
+  "line": "DN 25–DN 50, NPS 1–NPS 2 · 1000 kPa, 2000 kPa",
+  "summary": "Spring-loaded slam shut valve that protects downstream components against over- and under-pressure.",
+  "specs": {
+   "Max operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 25 - DN 50, NPS 1 - NPS 2",
+   "Approvals": "CE, CRN, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/sav-slam-shut-valves-dn-25-dn-50-597060699",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/fb47357512/sav-dn25-dn50_datasheet_en_279849.pdf?_hash=MPVPhDrr--m8Zfto-Xwiz6tZ4RC2eah1DR9ZhltErps"
+ },
+ {
+  "slug": "dg-fru",
+  "name": "Circulation regulator FRU",
+  "model": "FRU – Circulation Regulator",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "Rp ½–Rp 2, DN 40–DN 100 · 50 kPa",
+  "summary": "Spring-loaded regulator for circulating-pressure monitoring and limiting the inlet pressure, range 0.5 to 15 kPa.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2, DN 40 - DN 100",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/fru-circulation-regulator-597060698",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/659b889e32/fru_datasheet_en_214745.pdf?_hash=dgvnTIvjnuT1QdPP-mqusHtu_QKv0dz2dbaULzElGXc"
+ },
+ {
+  "slug": "dg-frsbv-1",
+  "name": "Safety relief valve FRSBV, up to 1 bar",
+  "model": "FRSBV – Safety Pressure Relief Valves up to 1 bar",
+  "cat": "Fuel line parts",
+  "sub": "Slam shut and relief valves",
+  "line": "Rp 1 · 100 kPa",
+  "summary": "Spring-loaded safety pressure relief valve, relief settings from 7 to 83 kPa.",
+  "specs": {
+   "Max operating pressure": "100 kPa",
+   "Nominal diameter": "Rp 1",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frsbv-safety-pressure-relief-valves-up-to-1-bar-62526155447352",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/7f0d3eed32/frsbv_datasheet_en_226603.pdf?_hash=rl2BCd5Ev4sgEIc2CK5PDVwjbax7yyIM2QXQEwUMkqg"
+ },
+ {
+  "slug": "dg-frsbv-5",
+  "name": "Safety relief valve FRSBV, up to 5 bar",
+  "model": "FRSBV – Safety Pressure Relief Valves up to 5 bar",
+  "cat": "Fuel line parts",
+  "sub": "Slam shut and relief valves",
+  "line": "Rp 1 · 5 bar, 20 bar",
+  "summary": "Spring-loaded high-pressure safety relief valve, relief settings from 4.5 to 200 kPa.",
+  "specs": {
+   "Max operating pressure": "5 bar, 20 bar",
+   "Nominal diameter": "Rp 1",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frsbv-safety-pressure-relief-valves-up-to-5-bar-597060697",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/5ffc144d16/frsbv-high-pressure_datasheet_en_291569.pdf?_hash=dDZzGGWIvTsua9FH9XpPb1r0qr3nR6hYNkskKaeECJ0"
+ },
+ {
+  "slug": "dg-frs",
+  "name": "Gas pressure regulator FRS",
+  "model": "FRS – Gas Pressure Regulator",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "Rp ⅜–Rp 2 ½, DN 40–DN 150 · 50 kPa",
+  "summary": "Spring-loaded regulator with adjustable setpoint spring for a constant outlet pressure from 0.25 to 20 kPa.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2 ½, DN 40 - DN 150",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frs-gas-pressure-regulator-597060694",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/44608831ef/frs_datasheet_en_214743.pdf?_hash=PyKNuSq7Hf9DwlL-PpoSfqEkN0XucnixwDJ7iWoCBW8"
+ },
+ {
+  "slug": "dg-frng",
+  "name": "Zero / proportional pressure regulator FRNG",
+  "model": "FRNG – Zero/Proportional Pressure Regulator",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "Rp ⅜–Rp 2 ½, DN 40–DN 150 · 50 kPa",
+  "summary": "Spring-loaded regulator for proportional pressure control (offset 0.25 to 20 kPa, ratio up to 15 kPa), also for zero-pressure regulation from -0.3 to 0.5 kPa.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2 ½, DN 40 - DN 150",
+   "Approvals": "CE, CSA, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frng-zero-proportional-pressure-regulator-597060693",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/b21db4dfb9/frng_datasheet_en_219570.pdf?_hash=Uh4AxeGIfzDNFLtOSWaTz5tpemh8HTbQwZeizFbzrHI"
+ },
+ {
+  "slug": "dg-frm-noc",
+  "name": "Medium pressure regulator FRM-NOC",
+  "model": "FRM-NOC – Medium Pressure Regulator",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "Rp 1–Rp 2, NPT 1–NPT 2, DN 25–DN 50, NPS 1–NPS 2 · 1000 kPa",
+  "summary": "Fast-reacting spring-loaded regulator for a constant outlet pressure from 2 to 400 kPa, optionally with built-in slam shut valve.",
+  "specs": {
+   "Max operating pressure": "1000 kPa",
+   "Nominal diameter": "Rp 1 - Rp 2, NPT 1 - NPT 2, DN 25 - DN 50, NPS 1 - NPS 2",
+   "Approvals": "CE, CRN, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-noc-medium-pressure-regulator-597060692",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/a695e184eb/frm-noc_datasheet_en_290842.pdf?_hash=ZaQqS_crRnwGRt6j9P9NnP228y_SfLhE3OiLc9nKBCU"
+ },
+ {
+  "slug": "dg-frm-65",
+  "name": "Medium pressure regulator FRM, DN 65–80",
+  "model": "FRM – Medium Pressure Regulator DN 65-DN 80",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "DN 65–DN 80, NPS 2 ½–NPS 3 · 1000 kPa, 2000 kPa",
+  "summary": "Spring-loaded regulator with inlet pressure compensation for a constant outlet pressure from 9 to 400 kPa, optionally with built-in slam shut valve.",
+  "specs": {
+   "Max operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 65 - DN 80, NPS 2 ½ - NPS 3",
+   "Approvals": "CE, CRN, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-medium-pressure-regulator-dn-65-dn-80-597060691",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/d333de5d94/frm-dn65-dn80_datasheet_en_272422.pdf?_hash=L1jReE8b251l-YIcQY4C1sWB0_Cr7hSObiQDuzGreYo"
+ },
+ {
+  "slug": "dg-frm-25",
+  "name": "Medium pressure regulator FRM, DN 25–50",
+  "model": "FRM – Medium Pressure Regulator DN 25-DN 50",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "DN 25–DN 50, NPS 1–NPS 2 · 1000 kPa, 2000 kPa",
+  "summary": "Spring-loaded regulator with inlet pressure compensation for a constant outlet pressure from 3 to 400 kPa, optionally with built-in slam shut valve.",
+  "specs": {
+   "Approvals": "CE, CRN, EAC, UA, UKCA",
+   "Max operating pressure": "1000 kPa, 2000 kPa",
+   "Nominal diameter": "DN 25 - DN 50, NPS 1 - NPS 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-medium-pressure-regulator-dn-25-dn-50-597060690",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/25f2398bcb/frm-dn25-dn50_datasheet_en_270440.pdf?_hash=UY1lYNlUZ7WGvTMjKrAyXcdSehe0PpZAwqwainAJFvQ"
+ },
+ {
+  "slug": "dg-fri",
+  "name": "Pressure regulator FRI for DMV",
+  "model": "FRI – Pressure Regulator for DMV",
+  "cat": "Fuel line parts",
+  "sub": "Gas pressure regulators",
+  "line": "Rp ½–Rp 1 ¼, NPT ½–NPT 2 · 7 PSI, 5 PSI",
+  "summary": "Spring-loaded regulator with built-in filter for a constant outlet pressure from 0.25 to 20 kPa. Mounts with flanges or directly on DUNGS DMV double solenoid valves.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max operating pressure": "7 PSI, 5 PSI",
+   "Nominal diameter": "Rp ½ - Rp 1 ¼, NPT ½ - NPT 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/fri-pressure-regulator-for-dmv-597060689",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "dg-ub-nb-a4",
+  "name": "Pressure limiter ÜB / NB...A4",
+  "model": "ÜB, NB...A4 – Pressure Limiters for gas, air, flue, exhaust gases and hydrogen",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "50/60 kPa",
+  "summary": "Adjustable overpressure limiter with manual reset, for air, flue and exhaust gases, hydrogen and gas families 1, 2 and 3.",
+  "specs": {
+   "Max operating pressure": "50/60 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/Ub-nb-a4-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-597060724",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/e8b5264808/ub-nb-a4_datasheet_en_214747.pdf?_hash=T5elNWtHRSeVVE5ZqRsCescN4UrjNttbOKWt7H1b4uE"
+ },
+ {
+  "slug": "dg-ub-nb-a2",
+  "name": "Pressure limiter ÜB / NB...A2",
+  "model": "ÜB, NB...A2 – Pressure Limiters for gas, air, flue, exhaust gases and hydrogen for multifunctional gas controls",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "50/60 kPa",
+  "summary": "Adjustable overpressure limiter with manual reset, made to mount directly on DUNGS multiblocs, double solenoid valves, safety valves and regulators.",
+  "specs": {
+   "Max operating pressure": "50/60 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/Ub-nb-a2-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-gas-controls-597060723",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/660ccebc3b/ub-nb-a2_datasheet_en_215183.pdf?_hash=TMtFX9UTD8VYHgYhpwSQjc-2kdOP6xVibFyNEdBjwK4"
+ },
+ {
+  "slug": "dg-lgw-a4",
+  "name": "Pressure switch LGW...A4",
+  "model": "LGW...A4 – Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "50 kPa",
+  "summary": "Adjustable switch for over-, under- or differential pressure of air, flue and exhaust gases. As an overpressure or differential monitor it also takes gas families 1, 2 and 3, gas-air mixtures or hydrogen.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060720",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/519b41dcb7/lgw-a4_datasheet_en_223839.pdf?_hash=ky6iBvcaAOxNTl3y8nRtsZon7f4hTyaK9tREHWzIUHs"
+ },
+ {
+  "slug": "dg-lgw-a1",
+  "name": "Air pressure switch LGW...A1, factory set",
+  "model": "LGW...A1 – Pressure Switches for air, factory adjusted",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "10 kPa",
+  "summary": "Factory-adjusted switch for over-, under- or differential pressure of air and non-aggressive gases.",
+  "specs": {
+   "Max operating pressure": "10 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a1-pressure-switches-for-air-factory-adjusted-597060717",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/c0cf97931c/lgw-a1_datasheet_en_214748.pdf?_hash=Ht-EPmuSNrJTIY7p30cT1NU0ZWgaJwaLUlAhS0JunGw"
+ },
+ {
+  "slug": "dg-lgw-a2",
+  "name": "Pressure switch LGW...A2",
+  "model": "LGW...A2 – Pressure Switches for air, flue and exhaust gases",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "50 kPa",
+  "summary": "Adjustable switch for over-, under- or differential pressure of air, flue and exhaust gases in burners, ventilation and air conditioning.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases-597060716",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5d2ca53b6a/lgw-a2_datasheet_en_214749.pdf?_hash=PhwEnBJeGYdO6uwOroaWRUPsOyaYdxMjKdu5FMfpLFw"
+ },
+ {
+  "slug": "dg-ks-a2",
+  "name": "Air pressure switch KS...A2",
+  "model": "KS...A2 – Pressure Switches for air, incl. Climate-Set",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "10 kPa",
+  "summary": "Adjustable switch for over-, under- or differential pressure of air and non-aggressive gases, including Climate-Set.",
+  "specs": {
+   "Max operating pressure": "10 kPa",
+   "Approvals": "AGA, CE, EAC, UA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/ks-a2-pressure-switches-for-air-incl-climate-set-597060715",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/bf39e22f8b/ks-a2-7_datasheet_en_260520.pdf?_hash=q_vL2tfgy8A2g0_awUwhnWcDD6mzUg94nSnGG0d6tV0"
+ },
+ {
+  "slug": "dg-gw-a6",
+  "name": "Compact pressure switch GW...A6",
+  "model": "GW...A6 – Compact Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "50/100 kPa",
+  "summary": "Adjustable switch for pressure deviations of air, flue and exhaust gases, hydrogen and gas families 1, 2 and 3.",
+  "specs": {
+   "Max operating pressure": "50/100 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a6-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060714",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/37ebca6ecc/gw-a6_datasheet_en_229544.pdf?_hash=_bxeE5oQpKU5k6jyZPbM4HWrOlTmQcZfI72oDjLPiEE"
+ },
+ {
+  "slug": "dg-gw-a5",
+  "name": "Compact pressure switch GW...A5",
+  "model": "GW...A5 – Compact Pressure Switches for gas, air, flue, exhaust gases and hydrogen for multifunctional device",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "50/100 kPa",
+  "summary": "Adjustable switch for pressure deviations, made to mount directly on DUNGS multiblocs, double solenoid valves, safety valves and regulators.",
+  "specs": {
+   "Max operating pressure": "50/100 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a5-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-device-597060713",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/e352685a0e/gw-a5_datasheet_en_225901.pdf?_hash=DeT2H00gLwxdGxPQyMiZQiLAvRlu2jfrJUce5F3oR5k"
+ },
+ {
+  "slug": "dg-gw-a4-hp",
+  "name": "High-pressure switch GW...A4 HP",
+  "model": "GW...A4 HP – Pressure Switches for gas, air, flue, exhaust gases and hydrogen for high pressure application",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "200/500/800 kPa",
+  "summary": "Adjustable switch for pressure deviations at high pressure, for air, flue and exhaust gases, hydrogen and gas families 1, 2 and 3.",
+  "specs": {
+   "Max operating pressure": "200/500/800 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA, SIL"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a4-hp-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-high-pressure-application-597060711",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/0892361e5d/gw-a4-hp_datasheet_en_241654.pdf?_hash=RKlKWCzF-o8Rq7KEXcEcyJWCyZoHiFuljGxrDbTV_w4"
+ },
+ {
+  "slug": "dg-gw-500",
+  "name": "Pressure switch GW 500 A4",
+  "model": "GW 500 A4 – Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "60 kPa",
+  "summary": "Adjustable switch for pressure deviations of air, flue and exhaust gases, hydrogen and gas families 1, 2 and 3.",
+  "specs": {
+   "Max operating pressure": "60 kPa",
+   "Approvals": "AGA, CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-500-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060708",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5c9ce54f71/gw-500-a4_datasheet_en_255960.pdf?_hash=YG6r1_UQJDEsFnqDvNnn3qw3r_6eZmGCVx5oCmqk_dE"
+ },
+ {
+  "slug": "dg-ggw-a4",
+  "name": "Pressure switch GGW...A4",
+  "model": "GGW...A4 – Pressure Switches for gas, air, flue, exhaust gases and hydrogen",
+  "cat": "Burner spare parts",
+  "sub": "Pressure switches",
+  "line": "50/60 kPa",
+  "summary": "Adjustable switch for over-, under- or differential pressure of air, flue and exhaust gases, hydrogen and gas families 1, 2 and 3.",
+  "specs": {
+   "Max operating pressure": "50/60 kPa",
+   "Approvals": "CE, EAC, UA, UKCA"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/ggw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060707",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/28ec21a72a/ggw-a4_datasheet_en_215168.pdf?_hash=5HsMVaYZYxMajZfhqJWqusMkzPZtCuASt7Xr6xTZRP0"
+ },
+ {
+  "slug": "dg-zrdle",
+  "name": "Two-stage safety solenoid valve ZRDLE",
+  "model": "ZRDLE – Two-stage Safety Solenoid Valves",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "Rp ¾–Rp 2 · 36 kPa",
+  "summary": "Two-stage automatic shut-off valve for gas burners and gas appliances.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ¾ - Rp 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/zrdle-two-stage-safety-solenoid-valves-597060740",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/4ce4b2a975/zrdle_datasheet_en_214757.pdf?_hash=TOyHUk8LhVibtKRb1TnqJUyKhkdB6WgBPGXie9uPsBw"
+ },
+ {
+  "slug": "dg-mvd",
+  "name": "Safety shut-off valve MVD / MVDLE",
+  "model": "MVD, MVDLE – Safety Shut-off Valves",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "Rp ⅜–Rp 2, DN 40–DN 50 · 50 kPa",
+  "summary": "Single-stage automatic shut-off valve for gas burners and gas appliances.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, SVGW, UA, UKCA, Biogas, SIL",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2, DN 40 - DN 50"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mvd-mvdle-safety-shut-off-valves-597060736",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/851a62f931/mvd-mvdle_datasheet_en_214756.pdf?_hash=joB0NbuNl87IWy6AXYBnHhDzE9Kd4COo7Se5JcJ3M9c"
+ },
+ {
+  "slug": "dg-mv-502",
+  "name": "Ignition gas valve MV 502",
+  "model": "MV 502 – Ignition Gas Valves",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "Rp ¼, DN 8 · 50 kPa",
+  "summary": "Single-stage automatic shut-off valve for the ignition gas line of burners and gas appliances.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ¼, DN 8"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mv-502-ignition-gas-valves-597060735",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/57802be2de/mv-502_datasheet_en_214755.pdf?_hash=A97Z4d9ucxlH0ppe3eNxAc0HXCnGmdSM1LnEs-rnmZE"
+ },
+ {
+  "slug": "dg-mv-1000",
+  "name": "Safety solenoid valve MV 1000",
+  "model": "MV 1000 – Safety Solenoid Valves",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "Rp ½–Rp ¾ · 100 kPa",
+  "summary": "Single-stage automatic shut-off valve for gas burners and gas appliances.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "100 kPa",
+   "Nominal diameter": "Rp ½ - Rp ¾"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mv-1000-safety-solenoid-valves-597060734",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/f46bc8ff8c/mv-1000_datasheet_en_247739.pdf?_hash=ji8Xga2Q_Xzq6SOqN-NRS1pGfNrfw_6NRHr1b39Fmto"
+ },
+ {
+  "slug": "dg-mbe-s",
+  "name": "Safety shut-off valve MBE-S",
+  "model": "MBE-S – Safety Shut-off Valves",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "DN 65–DN 150 · 70 kPa, 10 PSI",
+  "summary": "One safety shut-off valve (ValveBody-S) with electronic drive (ValveDrive), which can also control the outlet pressure.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA, UL (C/US), Biogas",
+   "Max operating pressure": "70 kPa, 10 PSI",
+   "Nominal diameter": "DN 65 - DN 150"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mbe-s-safety-shut-off-valves-597060733",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/191b7500a8/mbe-s_datasheet_en_301354.pdf?_hash=CasAdaVnzcd1uq9g_bbsRqh_u-kerfbuvbQLL1RvKB8"
+ },
+ {
+  "slug": "dg-lv-d",
+  "name": "Air solenoid valve LV-D",
+  "model": "LV-D – Solenoid Valves for Air",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "Rp 1–Rp 2 ½ · 20 kPa",
+  "summary": "Single-stage automatic shut-off valve for cold air in industrial burners.",
+  "specs": {
+   "Max operating pressure": "20 kPa",
+   "Nominal diameter": "Rp 1 - Rp 2 ½"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/lv-d-solenoid-valves-for-air-597060732",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/f17a0badb0/lv-d_datasheet_en_257656.pdf?_hash=6vohPNwsY-05omACYNRSg7J5WzdJxHSeGH8ngPZzQd0"
+ },
+ {
+  "slug": "dg-lgv",
+  "name": "Vent gas solenoid valve LGV",
+  "model": "LGV – Vent Gas Solenoid Valves",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "Rp ¾ · 50 kPa",
+  "summary": "Normally open automatic relief (vent) valve for gas burners and gas appliances.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA, SIL",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ¾"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/lgv-vent-gas-solenoid-valves-597060731",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/d7a3e9667c/lgv-5_datasheet_en_214759.pdf?_hash=nIQbL3RDyO6s8-Q59-C1UyKhaIMV6ydMTPrUltLx6Nc"
+ },
+ {
+  "slug": "dg-epv",
+  "name": "Electro-pneumatic valve EPV",
+  "model": "EPV – Electro-Pneumatic Valves",
+  "cat": "Fuel line parts",
+  "sub": "Safety shut-off valves",
+  "line": "DN 25–DN 100 · 1600 kPa",
+  "summary": "Coaxial valve operated by an electro-pneumatic 5/2-way pilot valve.",
+  "specs": {
+   "Approvals": "CE",
+   "Max operating pressure": "1600 kPa",
+   "Nominal diameter": "DN 25 - DN 100"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/epv-electro-pneumatic-valves-597060727",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/1ffa11ecad/epv_datasheet_en_296932.pdf?_hash=k3uBQ_G0skviWuwV4N4Nxg8rVLIWf-nldnY-X9TTeEw"
+ },
+ {
+  "slug": "dg-mbe",
+  "name": "GasMultiBloc MBE",
+  "model": "MBE GasMultiBloc®",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp 1 ½–2, NPT 1 ½–2, DN 65–DN 150, NPS 2 ½–6 · 60 kPa, 70 kPa",
+  "summary": "Multifunctional control with two safety shut-off valves (ValveBody) and two electronic drives (ValveDrive); the drives can also control the outlet pressure.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA, UL (C/US), Biogas",
+   "Max operating pressure": "60 kPa, 70 kPa",
+   "Nominal diameter": "Rp 1 ½ - 2, NPT 1 ½ - 2, DN 65 - DN 150, NPS 2 ½ - 6"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/mbe-gasmultibloc-R-597060757",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/c7ed6dc37e/mbe_datasheet_en_294594.pdf?_hash=M7H85JtUE5Mby56E0WEDm6QfWcb2qUT9bAwfBu9ZVFE"
+ },
+ {
+  "slug": "dg-dmv-12",
+  "name": "Double solenoid valve DMV-D(LE)/12",
+  "model": "DMV-D(LE)/12 – Double Solenoid Valves",
+  "cat": "Fuel line parts",
+  "sub": "Double solenoid valves",
+  "line": "Rp 2, DN 65–DN 125 · 50 kPa",
+  "summary": "Two solenoid valves integrated in one compact fitting.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp 2, DN 65 - DN 125"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-12-double-solenoid-valves-597060752",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/17410258b5/dmv-dle-12_datasheet_en_245124.pdf?_hash=XjDTHHGjH90jUwmMANiBHbfUVb3CHFStzp23piUpf1w"
+ },
+ {
+  "slug": "dg-dmv-11-eco",
+  "name": "Double solenoid valve DMV-D(LE)/11 eco",
+  "model": "DMV-D(LE)/11 eco – Double Solenoid Valves",
+  "cat": "Fuel line parts",
+  "sub": "Double solenoid valves",
+  "line": "Rp 2, DN 65–DN 125 · 50 kPa",
+  "summary": "Two solenoid valves integrated in one compact fitting.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp 2, DN 65 - DN 125"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-11-eco-double-solenoid-valves-597060751",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/8b3105475b/dmv-dle-11-eco_datasheet_en_251418.pdf?_hash=z_wGFvSWLE-ymUvbVJCARUj4ZvOEK6kzWb03Ful1fJI"
+ },
+ {
+  "slug": "dg-dmv-11",
+  "name": "Double solenoid valve DMV-D(LE)/11",
+  "model": "DMV-D(LE)/11 – Double Solenoid Valves",
+  "cat": "Fuel line parts",
+  "sub": "Double solenoid valves",
+  "line": "Rp ⅜–Rp 2, DN 40–DN 125 · 50 kPa",
+  "summary": "Two solenoid valves integrated in one compact fitting.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp 2, DN 40 - DN 125"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-11-double-solenoid-valves-597060750",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/88689d5999/dmv-dle-11_datasheet_en_218375.pdf?_hash=b7hns7RaV34vNRT8o623eXpxNpAh-urWdRflBLpXrWE"
+ },
+ {
+  "slug": "dg-dmv-50050",
+  "name": "Double solenoid valve DMV 50050",
+  "model": "DMV 50050 – Double Solenoid Valves",
+  "cat": "Fuel line parts",
+  "sub": "Double solenoid valves",
+  "line": "DN 50 · 500 kPa",
+  "summary": "Two solenoid valves integrated in one compact fitting.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, UA, UKCA",
+   "Max operating pressure": "500 kPa",
+   "Nominal diameter": "DN 50"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-50050-double-solenoid-valves-597060743",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/adff809b16/dmv-50050_datasheet_en_252752.pdf?_hash=mlhRI4xX6Sts48AWZQfe8nYbcBN1oAh2mgrdBNJBnPI"
+ },
+ {
+  "slug": "dg-premount-filter",
+  "name": "Pre-mount filter for GasMultiBloc / DMV",
+  "model": "Pre-Mount filter for GasMultiBloc®/Double solenoid valve",
+  "cat": "Fuel line parts",
+  "sub": "Gas filters",
+  "line": "MB415/420, DMV507/512/520 · 50 kPa",
+  "summary": "Micro-filter with high dust retention, mounted directly on DUNGS multiple actuators.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "MB415/420, DMV507/512/520"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/pre-mount-filter-for-gasmultibloc-R-double-solenoid-valve-597060779",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/6383f8908a/pre-mount-filter_datasheet_en_226616.pdf?_hash=ffOdAMYuC_TWYS1kLVRp_GPPybv8hiwaca7kEdHy3kg"
+ },
+ {
+  "slug": "dg-vsa",
+  "name": "Venturi signal amplifier VSA",
+  "model": "VSA – Venturi Signal Amplifier",
+  "cat": "Burner spare parts",
+  "sub": "Flow control valves",
+  "line": "",
+  "summary": "Mounts on the suction side of a pre-mix blower; the blower vacuum drives the air and gas flow through the signal amplifier.",
+  "specs": {},
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/vsa-venturi-signal-amplifier-597060778",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/0fc180ffa6/vsa_datasheet_en_294585.pdf?_hash=4Au025B4f272c6nWKXsZ9_8IlVOP0TuIBWWIXduSMrI"
+ },
+ {
+  "slug": "dg-mbc-wnd",
+  "name": "WhirlWind System MBC-WND",
+  "model": "MBC-WND – DUNGS WhirlWind System®",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp ½–Rp 2, NPT ½–NPT 2",
+  "summary": "Integrated gas-air system with high power density, built on the DUNGS MBC zero-pressure multiple actuator (EN 161), for modulating or multi-stage operation.",
+  "specs": {
+   "Approvals": "CE, UL, CSA, FM, UKCA, AGA, EAC, UK",
+   "Nominal diameter": "Rp ½ - Rp 2, NPT ½ - NPT 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-wnd-dungs-whirlwind-system-R-597060777",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/1ff2d89efa/mbc-wnd_datasheet_en_252945.pdf?_hash=7xyeOWu6GRzKv5PETWB_Uz_lz6CW7cqg236v5ntLQv4"
+ },
+ {
+  "slug": "dg-mbc-65",
+  "name": "GasMultiBloc MBC-65/120, one-stage",
+  "model": "MBC-65/120..., One-stage mode",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp ⅜–Rp ¾ · 20/36 kPa",
+  "summary": "Filter, valves, regulator and pressure switch in one compact unit.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA",
+   "Max operating pressure": "20/36 kPa",
+   "Nominal diameter": "Rp ⅜ - Rp ¾"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-65-120-one-stage-mode-597060773",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5318b22025/mbc-65-120_datasheet_en_239405.pdf?_hash=Dg1dwxoeOVOawwaCIWVzqDOwLbQV_xnAaBG6Igy1EVA"
+ },
+ {
+  "slug": "dg-mbc-vef",
+  "name": "GasMultiBloc MBC-300/700/1200-VEF",
+  "model": "MBC-300/700/1200-VEF, Infinitely variable air/gas ratio control mode",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp ½–Rp 2 · 36 kPa",
+  "summary": "Filter, valves and servo pressure regulator in one compact unit, with infinitely variable air/gas ratio control.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA",
+   "Max operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-300-700-1200-vef-infinitely-variable-air-gas-ratio-control-mode-597060772",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/ecd54e6efc/mbc-300-700-1200-vef_datasheet_en_243549.pdf?_hash=F80IiSYk-8S1Dxc79szUeTkZjBadD5kwWBVOs44rxRk"
+ },
+ {
+  "slug": "dg-mbc-se",
+  "name": "GasMultiBloc MBC-300/700/1200-SE/N",
+  "model": "MBC-300/700/1200-SE/N, safety shut-off valves",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp ½–Rp 2 · 36 kPa",
+  "summary": "Filter, safety shut-off valves and servo pressure regulator in one compact unit.",
+  "specs": {
+   "Approvals": "AGA, CE, CSA, EAC, FM, UA, UKCA",
+   "Max operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-300-700-1200-se-n-safety-shut-off-valves-597060771",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/42581ccb04/mbc-300-700-1200-se-n_datasheet_en_240417.pdf?_hash=zjAdu0QcrRGYKTK0C0eMxtToCjWQI9hy20Mkf1twkd0"
+ },
+ {
+  "slug": "dg-mb-zrdle",
+  "name": "GasMultiBloc MB-ZRD(LE), two-stage",
+  "model": "MB-ZRD(LE) 405-420 B01/B07, Two-stage function",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp ½–Rp 2 · 36 kPa",
+  "summary": "Filter, pressure regulator, valves and pressure switches in one compact fitting, for two-stage burners. The B07 version adds an integrated bypass valve.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-zrd-le-405-420-b01-b07-two-stage-function-195870788297208",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5b8cf4667f/mb-zrdle-405-412-b01_datasheet_en_214763.pdf?_hash=lYp4U_ImLBzh0xJRrzTLk6vBu_F5oGP2I7NK4Nmji3Q"
+ },
+ {
+  "slug": "dg-mb-vef",
+  "name": "GasMultiBloc MB-VEF, gas-air ratio control",
+  "model": "MB-VEF 407-425 B01, Gas-air-ratio control",
+  "cat": "Fuel line parts",
+  "sub": "Gas multiblocs",
+  "line": "Rp ½–Rp 2 · 36 kPa",
+  "summary": "Filter, gas-air ratio control, valves and pressure switches in one compact fitting, for modulating burners.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "36 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-vef-407-425-b01-gas-air-ratio-control-194053381253050",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/00e10cca02/mb-vef-407-412-b01_datasheet_en_219543.pdf?_hash=5Jkn0wrNppDeGteC2v7OcSbJ68-EtA-5ubW5SOOIuTE"
+ },
+ {
+  "slug": "dg-vps",
+  "name": "Valve proving system VPS 50x",
+  "model": "VPS 50x – Valve Proving Systems for Multifunctional Controls",
+  "cat": "Fuel line parts",
+  "sub": "Valve proving systems",
+  "line": "50 kPa",
+  "summary": "Compact valve proving system that mounts directly on DUNGS multifunctional controls (with adapter) or on single-valve combinations.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, UA, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Test volume": "≤ 4l, ≤ 8l"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/valve-proving-systems/vps-50x-valve-proving-systems-for-multifunctional-controls-597060782",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/05e3fdf888/vps-504_datasheet_en_219547.pdf?_hash=n1dOdzPKLSXplOIbcxKmBERKSCoTXiH6fkPC3cl6A3w"
+ },
+ {
+  "slug": "dg-vpm-vc",
+  "name": "Valve proving module VPM-VC",
+  "model": "VPM-VC – Valve proving modules",
+  "cat": "Fuel line parts",
+  "sub": "Valve proving systems",
+  "line": "∞",
+  "summary": "Checks the tightness of gas shut-off valves, working with one or two gas pressure switches.",
+  "specs": {
+   "Approvals": "AGA, CE, EAC, FM, UA, UKCA, UL",
+   "Max operating pressure": "∞",
+   "Test volume": "∞"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/valve-proving-systems/vpm-vc-valve-proving-modules-597060780",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/4811fcec4d/vpm-vc-ac_datasheet_en_294651.pdf?_hash=d54tupm22NwF-vsqPaEU00q0MWkxWacfpzwxOQp-IUo"
+ },
+ {
+  "slug": "dg-mqm",
+  "name": "Gas meter MQM, mechanical counter",
+  "model": "MQM – Quantometer with mechanical counter",
+  "cat": "Fuel line parts",
+  "sub": "Gas meters",
+  "line": "Rp 1–Rp 1½, DN 25–DN 150 · 400 kPa, 1600 kPa",
+  "summary": "Turbine-wheel gas meter that records the operating volume on an 8-digit mechanical counter.",
+  "specs": {
+   "Approvals": "CE, ATEX",
+   "Max operating pressure": "400 kPa, 1600 kPa",
+   "Nominal diameter": "Rp 1 - Rp 1½, DN 25 - DN 150"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/quantometers/mqm-quantometer-with-mechanical-counter-597060812",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/c49194bb4d/mqm_datasheet_en_293144.pdf?_hash=hm16DThpRfKqPAF41m5VL5xA2mrs9DZztNhYke2GIGU"
+ },
+ {
+  "slug": "dg-mqme",
+  "name": "Gas meter MQMe, electronic counter",
+  "model": "MQMe – Quantometer with electronic counter",
+  "cat": "Fuel line parts",
+  "sub": "Gas meters",
+  "line": "Rp 1–Rp 1 ½, DN 25–DN 150 · 400 kPa, 1600 kPa",
+  "summary": "Turbine-wheel gas meter that records the operating volume on a 9-digit electronic counter.",
+  "specs": {
+   "Approvals": "CE, ATEX",
+   "Max operating pressure": "400 kPa, 1600 kPa",
+   "Nominal diameter": "Rp 1 - Rp 1 ½, DN 25 - DN 150"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/quantometers/mqme-quantometer-with-electronic-counter-597060811",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/04a10830db/mqme_datasheet_en_293145.pdf?_hash=8voQbD5eWlZhIG995AzShNliHAkAKPO-PnaPHMUmqQU"
+ },
+ {
+  "slug": "dg-fcvl-g",
+  "name": "Linear gas flow control valve FCVL-G",
+  "model": "FCVL-G – Flow Control Valves Linear for Gas",
+  "cat": "Burner spare parts",
+  "sub": "Flow control valves",
+  "line": "Rp ½–Rp 2, NPT ½–NPT 2 · 50 kPa",
+  "summary": "Regulates the gas supply to gas burners and gas equipment, with linear characteristic.",
+  "specs": {
+   "Approvals": "CE, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2, NPT ½ - NPT 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcvl-g-flow-control-valves-linear-for-gas-597060798",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/014089d5f3/fcvl-g_datasheet_en_301224.pdf?_hash=MZAN-YwTxOaSNElPR7OeEoWu8CqtvlB1XdnIxqVIQOo"
+ },
+ {
+  "slug": "dg-fcv-g",
+  "name": "Gas flow control valve FCV-G",
+  "model": "FCV-G – Flow Control Valves for Gas",
+  "cat": "Burner spare parts",
+  "sub": "Flow control valves",
+  "line": "DN 40–DN 150 · 50 kPa",
+  "summary": "Regulates the gas supply to gas burners and gas equipment.",
+  "specs": {
+   "Approvals": "CE, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "DN 40 - DN 150"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcv-g-flow-control-valves-for-gas-597060797",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/0894ae5d11/fcv-g_datasheet_en_297692.pdf?_hash=HEuXKy3L5B9wocs_8ti-VQ0LO_iWkr9N474trvU0l7A"
+ },
+ {
+  "slug": "dg-fcv-a",
+  "name": "Air flow control valve FCV-A",
+  "model": "FCV-A – Flow Control Valves for Air",
+  "cat": "Burner spare parts",
+  "sub": "Flow control valves",
+  "line": "DN 40–DN 200 · 50 kPa",
+  "summary": "Regulates the air supply to air-consuming equipment.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "DN 40 - DN 200"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcv-a-flow-control-valves-for-air-597060796",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/841a74c3e9/fcv-a_datasheet_en_297693.pdf?_hash=M6Rps5yUIqBNe_vg7jxb67FBhBXLEf8djNjzc251ylo"
+ },
+ {
+  "slug": "dg-fcd",
+  "name": "Actuator FCD",
+  "model": "FCD – Actuators",
+  "cat": "Burner spare parts",
+  "sub": "Actuators and switches",
+  "line": "",
+  "summary": "Programmable electronic actuator with 3-point step and analogue control.",
+  "specs": {
+   "Approvals": "CE, UKCA, EAC",
+   "Mains Voltage": "90…260 VAV, 50/60Hz-24V DC",
+   "Torque": "4 - 35 Nm"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcd-actuators-597060794",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/a5143fedc6/fcd_datasheet_en_297694.pdf?_hash=-4HybMmsyLg4Ibx0bQqI4n7P2JzWGbc6pQ8cvC4pOQA"
+ },
+ {
+  "slug": "dg-fav",
+  "name": "Flow adjusting valve FAV",
+  "model": "FAV – Flow Adjusting Valve",
+  "cat": "Burner spare parts",
+  "sub": "Flow control valves",
+  "line": "Rp ¼–Rp 2 · 500 kPa",
+  "summary": "Threaded valve for setting the flow in gas and air pipes.",
+  "specs": {
+   "Approvals": "CE, AGA",
+   "Max operating pressure": "500 kPa",
+   "Nominal diameter": "Rp ¼ - Rp 2"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/ball-valves/fav-flow-adjusting-valve-689143029",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/16b7cfc4dc/fav_datasheet_en_307591.pdf?_hash=RGAEfjYN1TuKII_aW3RVpoyT8iVTvTVqOe-oQZno508"
+ },
+ {
+  "slug": "dg-kh",
+  "name": "Gas ball valve KH",
+  "model": "KH – Ball Valves",
+  "cat": "Fuel line parts",
+  "sub": "Ball valves, hoses and compensators",
+  "line": "Rp ¼–Rp 2, DN 25–DN 200 · 500 / 1600 kPa",
+  "summary": "Ball valve for manual shut-off and release of gas.",
+  "specs": {
+   "Approvals": "CE, AGA",
+   "Max operating pressure": "500 / 1600 kPa",
+   "Nominal diameter": "Rp ¼ - Rp 2, DN 25 - DN 200"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/ball-valves/kh-ball-valves-597060801",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/2a4683bb84/kh_datasheet_en_290584.pdf?_hash=CFQxXRN60LLkjnwE5hnEphdSvC_WZA7fB8AD9crV1uM"
+ },
+ {
+  "slug": "dg-gf",
+  "name": "Gas and air filter GF",
+  "model": "GF – Gas and Air Filters",
+  "cat": "Fuel line parts",
+  "sub": "Gas filters",
+  "line": "Rp ½–Rp 2, DN 25–DN 200 · 100 kPa, 500 kPa, 600 kPa",
+  "summary": "Threaded or flanged filter for gas and air lines that protects the fittings downstream.",
+  "specs": {
+   "Approvals": "CE",
+   "Max operating pressure": "100 kPa, 500 kPa, 600 kPa",
+   "Nominal diameter": "Rp ½ - Rp 2, DN 25 - DN 200"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/filters/gf-gas-and-air-filters-597060799",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/5de997de0a/gf_datasheet_en_305550.pdf?_hash=btuYIJDuqFwuOtHThuKjKWvpDsL2dR08YIZwRQSy6Jc"
+ },
+ {
+  "slug": "dg-fh",
+  "name": "Flexible hose FH",
+  "model": "FH – Flexible Hoses",
+  "cat": "Fuel line parts",
+  "sub": "Ball valves, hoses and compensators",
+  "line": "R ½–R 2, DN 50–DN 100 · 500 kPa, 1600 kPa",
+  "summary": "Stainless steel flexible hose, threaded or flanged, that takes up movement, vibration, thermal expansion and installation misalignment in gas and air pipes.",
+  "specs": {
+   "Max operating pressure": "500 kPa, 1600 kPa",
+   "Nominal diameter": "R ½ - R 2, DN 50 - DN 100",
+   "Approvals": "CE"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/compensators-and-flexible-hoses/fh-flexible-hoses-66414855081424",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/f27b8b81ef/fh_datasheet_en_307647.pdf?_hash=QTQm25bQYryvPRx3R7jYfdNgmk6eaWpO5TvfrhF1ZPE"
+ },
+ {
+  "slug": "dg-aco",
+  "name": "Axial compensator ACO",
+  "model": "ACO – Compensators",
+  "cat": "Fuel line parts",
+  "sub": "Ball valves, hoses and compensators",
+  "line": "Rp/R 1 ½–2, DN 25–DN 200 · 500 kPa, 1000 kPa",
+  "summary": "Stainless steel axial compensator, threaded or flanged, that stops vibration travelling along gas and air pipes and takes up axial movement.",
+  "specs": {
+   "Approvals": "CE",
+   "Max operating pressure": "500 kPa, 1000 kPa",
+   "Nominal diameter": "Rp/R 1 ½ - 2, DN 25 - DN 200"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/compensators-and-flexible-hoses/aco-compensators-62115135986323",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/x/ccce38fa67/aco_datasheet_en_307621.pdf?_hash=Vn-1Lo-gka3x-DPG9daL3u9Cp84if2pS8RaOf4dkGIE"
+ },
+ {
+  "slug": "dg-sav-reed",
+  "name": "Reed contact for SAV",
+  "model": "SAV Reed Contact",
+  "cat": "Burner spare parts",
+  "sub": "Actuators and switches",
+  "line": "",
+  "summary": "Magnetic switch that signals the open or closed position of SAV slam shut valves. For FRM DN 25–50, FRM-NOC, SAV DN 25–50 and Rp 1–2.",
+  "specs": {},
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/sav-reed-contact-597060808",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "dg-sav-limit",
+  "name": "Limit switch for SAV",
+  "model": "SAV Limit Switch",
+  "cat": "Burner spare parts",
+  "sub": "Actuators and switches",
+  "line": "",
+  "summary": "Mechanical microswitch that signals the open or closed position of SAV slam shut valves. For FRM and SAV DN 65–80.",
+  "specs": {},
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/sav-limit-switch-597060807",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/5c46e2ec73/sav-limit-switch_datasheet_en_290848.pdf?_hash=qDIAEIDyrF4ljYkXJCaOnJJDgTmMROfPGqcygANW6FY"
+ },
+ {
+  "slug": "dg-pb-2",
+  "name": "Test burner PB 2",
+  "model": "PB 2 – Test Burners",
+  "cat": "Burner spare parts",
+  "sub": "Ignition and flame",
+  "line": "R ½, Rp ½ · 50 kPa",
+  "summary": "DUNGS PB 2 test burner. See the datasheet for details.",
+  "specs": {
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "R ½, Rp ½"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/pb-2-test-burners-597060806",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/a11d56342e/pb-2_datasheet_en_214773.pdf?_hash=BJTYm7WKb14wR6BInXxvrF7f6WUUQRhthSydMBUyCb0"
+ },
+ {
+  "slug": "dg-gauges",
+  "name": "Pressure gauges, DKH push-button cocks, MAV shut-off valves",
+  "model": "Pressure Gauges / DKH – Push Button Cocks / MAV – Pressure Gauge Shut-off Valves",
+  "cat": "Fuel line parts",
+  "sub": "Ball valves, hoses and compensators",
+  "line": "G 1/2B · 60 kPa, 2500 kPa",
+  "summary": "Pressure gauges with capsule (KP) or spiral (RF) element in a steel housing, with push-button cocks and gauge shut-off valves.",
+  "specs": {
+   "Max operating pressure": "60 kPa, 2500 kPa",
+   "Nominal diameter": "G 1/2B"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/pressure-gauges-dkh-push-button-cocks-mav-pressure-gauge-shut-off-valves-597060805",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/c937bcaffd/pressure-gauges-dkh-mav_datasheet_en_290583.pdf?_hash=1PRU1SrrK7KS9aJbS9YT9FN2WxDZXtl3Z3Ri_GUMTnI"
+ },
+ {
+  "slug": "dg-k01",
+  "name": "Closed position indicator switch K01/1",
+  "model": "K01/1 – Closed Position Indicator switch for solenoid valves, double solenoid valves & GasMultiBloc®",
+  "cat": "Burner spare parts",
+  "sub": "Actuators and switches",
+  "line": "G 1/8 · 50 kPa",
+  "summary": "Microswitch that signals the valve plate position in DUNGS solenoid valves, double solenoid valves and multiblocs.",
+  "specs": {
+   "Approvals": "CE, EAC, FM, UA, UKCA",
+   "Max operating pressure": "50 kPa",
+   "Nominal diameter": "G 1/8"
+  },
+  "page_url": "https://www.dungs.com/en-gb/controls/controls/accessories/k01-1-closed-position-indicator-switch-for-solenoid-valves-double-solenoid-valves-gasmultibloc-R-597060804",
+  "datasheet_url": "https://hub.dungs.com/storyblok/asset/312456/8dd9b763bf/k01-1_datasheet_en_214774.pdf?_hash=EugVLGILY8xqmemgO_vi3ExNUqAri8iR6sib0HZDxws"
+ }
+]

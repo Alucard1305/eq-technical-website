@@ -1,0 +1,481 @@
+[
+ {
+  "key": "mb-d-le-403-420-b01-b07-one-stage-mode",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-d-le-403-420-b01-b07-one-stage-mode-195837390035327",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "mpa-41xx-v2-0-automatic-burner-controls",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-burner-controls-and-flame-monitoring/mpa-41xx-v2-0-automatic-burner-controls-597060687",
+  "families": [
+   "automatic-burner-controls-and-flame-monitoring"
+  ]
+ },
+ {
+  "key": "flw-2x-uv-uv-flame-sensors",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-burner-controls-and-flame-monitoring/flw-2x-uv-uv-flame-sensors-597060686",
+  "families": [
+   "automatic-burner-controls-and-flame-monitoring"
+  ]
+ },
+ {
+  "key": "flw-1x-ir-ir-flame-sensors",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-burner-controls-and-flame-monitoring/flw-1x-ir-ir-flame-sensors-597060685",
+  "families": [
+   "automatic-burner-controls-and-flame-monitoring"
+  ]
+ },
+ {
+  "key": "frn-oh-zero-pressure-regulator",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frn-oh-zero-pressure-regulator-62523093662357",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "sav-slam-shut-valves-dn-65-dn-80",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/sav-slam-shut-valves-dn-65-dn-80-597060700",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "sav-slam-shut-valves-dn-25-dn-50",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/sav-slam-shut-valves-dn-25-dn-50-597060699",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "fru-circulation-regulator",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/fru-circulation-regulator-597060698",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "frsbv-safety-pressure-relief-valves-up-to-1-bar",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frsbv-safety-pressure-relief-valves-up-to-1-bar-62526155447352",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "frsbv-safety-pressure-relief-valves-up-to-5-bar",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frsbv-safety-pressure-relief-valves-up-to-5-bar-597060697",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "frs-gas-pressure-regulator",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frs-gas-pressure-regulator-597060694",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "frng-zero-proportional-pressure-regulator",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frng-zero-proportional-pressure-regulator-597060693",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "frm-noc-medium-pressure-regulator",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-noc-medium-pressure-regulator-597060692",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "frm-medium-pressure-regulator-dn-65-dn-80",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-medium-pressure-regulator-dn-65-dn-80-597060691",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "frm-medium-pressure-regulator-dn-25-dn-50",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/frm-medium-pressure-regulator-dn-25-dn-50-597060690",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "fri-pressure-regulator-for-dmv",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-regulators/fri-pressure-regulator-for-dmv-597060689",
+  "families": [
+   "pressure-regulators"
+  ]
+ },
+ {
+  "key": "Ub-nb-a4-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/Ub-nb-a4-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-597060724",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "Ub-nb-a2-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-gas-controls",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/Ub-nb-a2-pressure-limiters-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-gas-controls-597060723",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "valves-and-pressure-switches-for-special-gas-applications",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/valves-and-pressure-switches-for-special-gas-applications-597060722",
+  "families": [
+   "pressure-switches-gas-air",
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "valves-and-pressure-switches-for-atex-applications",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/valves-and-pressure-switches-for-atex-applications-597060721",
+  "families": [
+   "pressure-switches-gas-air",
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "lgw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060720",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "lgw-a1-pressure-switches-for-air-factory-adjusted",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a1-pressure-switches-for-air-factory-adjusted-597060717",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/lgw-a2-pressure-switches-for-air-flue-and-exhaust-gases-597060716",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "ks-a2-pressure-switches-for-air-incl-climate-set",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/ks-a2-pressure-switches-for-air-incl-climate-set-597060715",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "gw-a6-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a6-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060714",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "gw-a5-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-device",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a5-compact-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-multifunctional-device-597060713",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "gw-a4-hp-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-high-pressure-application",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-a4-hp-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-for-high-pressure-application-597060711",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "gw-500-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/gw-500-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060708",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "ggw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen",
+  "url": "https://www.dungs.com/en-gb/controls/controls/pressure-switches-gas-air/ggw-a4-pressure-switches-for-gas-air-flue-exhaust-gases-and-hydrogen-597060707",
+  "families": [
+   "pressure-switches-gas-air"
+  ]
+ },
+ {
+  "key": "zrdle-two-stage-safety-solenoid-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/zrdle-two-stage-safety-solenoid-valves-597060740",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "mvd-mvdle-safety-shut-off-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mvd-mvdle-safety-shut-off-valves-597060736",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "mv-502-ignition-gas-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mv-502-ignition-gas-valves-597060735",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "mv-1000-safety-solenoid-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mv-1000-safety-solenoid-valves-597060734",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "mbe-s-safety-shut-off-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/mbe-s-safety-shut-off-valves-597060733",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "lv-d-solenoid-valves-for-air",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/lv-d-solenoid-valves-for-air-597060732",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "lgv-vent-gas-solenoid-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/lgv-vent-gas-solenoid-valves-597060731",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "epv-electro-pneumatic-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/automatic-shut-off-and-vent-valves/epv-electro-pneumatic-valves-597060727",
+  "families": [
+   "automatic-shut-off-and-vent-valves"
+  ]
+ },
+ {
+  "key": "mbe-gasmultibloc-R",
+  "url": "https://www.dungs.com/en-gb/controls/controls/double-valves/mbe-gasmultibloc-R-597060757",
+  "families": [
+   "double-valves",
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "dmv-d-le-12-double-solenoid-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-12-double-solenoid-valves-597060752",
+  "families": [
+   "double-valves"
+  ]
+ },
+ {
+  "key": "dmv-d-le-11-eco-double-solenoid-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-11-eco-double-solenoid-valves-597060751",
+  "families": [
+   "double-valves"
+  ]
+ },
+ {
+  "key": "dmv-d-le-11-double-solenoid-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-d-le-11-double-solenoid-valves-597060750",
+  "families": [
+   "double-valves"
+  ]
+ },
+ {
+  "key": "dmv-50050-double-solenoid-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/double-valves/dmv-50050-double-solenoid-valves-597060743",
+  "families": [
+   "double-valves"
+  ]
+ },
+ {
+  "key": "pre-mount-filter-for-gasmultibloc-R-double-solenoid-valve",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/pre-mount-filter-for-gasmultibloc-R-double-solenoid-valve-597060779",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "vsa-venturi-signal-amplifier",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/vsa-venturi-signal-amplifier-597060778",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "mbc-wnd-dungs-whirlwind-system-R",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-wnd-dungs-whirlwind-system-R-597060777",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "mbc-65-120-one-stage-mode",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-65-120-one-stage-mode-597060773",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "mbc-300-700-1200-vef-infinitely-variable-air-gas-ratio-control-mode",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-300-700-1200-vef-infinitely-variable-air-gas-ratio-control-mode-597060772",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "mbc-300-700-1200-se-n-safety-shut-off-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mbc-300-700-1200-se-n-safety-shut-off-valves-597060771",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "mb-zrd-le-405-420-b01-b07-two-stage-function",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-zrd-le-405-420-b01-b07-two-stage-function-195870788297208",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "mb-vef-407-425-b01-gas-air-ratio-control",
+  "url": "https://www.dungs.com/en-gb/controls/controls/gasmultibloc-multifunctional-gas-controls/mb-vef-407-425-b01-gas-air-ratio-control-194053381253050",
+  "families": [
+   "gasmultibloc-multifunctional-gas-controls"
+  ]
+ },
+ {
+  "key": "vps-50x-valve-proving-systems-for-multifunctional-controls",
+  "url": "https://www.dungs.com/en-gb/controls/controls/valve-proving-systems/vps-50x-valve-proving-systems-for-multifunctional-controls-597060782",
+  "families": [
+   "valve-proving-systems"
+  ]
+ },
+ {
+  "key": "vpm-vc-valve-proving-modules",
+  "url": "https://www.dungs.com/en-gb/controls/controls/valve-proving-systems/vpm-vc-valve-proving-modules-597060780",
+  "families": [
+   "valve-proving-systems"
+  ]
+ },
+ {
+  "key": "mqm-quantometer-with-mechanical-counter",
+  "url": "https://www.dungs.com/en-gb/controls/controls/quantometers/mqm-quantometer-with-mechanical-counter-597060812",
+  "families": [
+   "quantometers"
+  ]
+ },
+ {
+  "key": "mqme-quantometer-with-electronic-counter",
+  "url": "https://www.dungs.com/en-gb/controls/controls/quantometers/mqme-quantometer-with-electronic-counter-597060811",
+  "families": [
+   "quantometers"
+  ]
+ },
+ {
+  "key": "fcvl-g-flow-control-valves-linear-for-gas",
+  "url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcvl-g-flow-control-valves-linear-for-gas-597060798",
+  "families": [
+   "actuators-and-flow-control-valves"
+  ]
+ },
+ {
+  "key": "fcv-g-flow-control-valves-for-gas",
+  "url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcv-g-flow-control-valves-for-gas-597060797",
+  "families": [
+   "actuators-and-flow-control-valves"
+  ]
+ },
+ {
+  "key": "fcv-a-flow-control-valves-for-air",
+  "url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcv-a-flow-control-valves-for-air-597060796",
+  "families": [
+   "actuators-and-flow-control-valves"
+  ]
+ },
+ {
+  "key": "fcd-actuators",
+  "url": "https://www.dungs.com/en-gb/controls/controls/actuators-and-flow-control-valves/fcd-actuators-597060794",
+  "families": [
+   "actuators-and-flow-control-valves"
+  ]
+ },
+ {
+  "key": "fav-flow-adjusting-valve",
+  "url": "https://www.dungs.com/en-gb/controls/controls/ball-valves/fav-flow-adjusting-valve-689143029",
+  "families": [
+   "ball-valves"
+  ]
+ },
+ {
+  "key": "kh-ball-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/ball-valves/kh-ball-valves-597060801",
+  "families": [
+   "ball-valves"
+  ]
+ },
+ {
+  "key": "gf-gas-and-air-filters",
+  "url": "https://www.dungs.com/en-gb/controls/controls/filters/gf-gas-and-air-filters-597060799",
+  "families": [
+   "filters"
+  ]
+ },
+ {
+  "key": "fh-flexible-hoses",
+  "url": "https://www.dungs.com/en-gb/controls/controls/compensators-and-flexible-hoses/fh-flexible-hoses-66414855081424",
+  "families": [
+   "compensators-and-flexible-hoses"
+  ]
+ },
+ {
+  "key": "aco-compensators",
+  "url": "https://www.dungs.com/en-gb/controls/controls/compensators-and-flexible-hoses/aco-compensators-62115135986323",
+  "families": [
+   "compensators-and-flexible-hoses"
+  ]
+ },
+ {
+  "key": "sav-reed-contact",
+  "url": "https://www.dungs.com/en-gb/controls/controls/accessories/sav-reed-contact-597060808",
+  "families": [
+   "accessories"
+  ]
+ },
+ {
+  "key": "sav-limit-switch",
+  "url": "https://www.dungs.com/en-gb/controls/controls/accessories/sav-limit-switch-597060807",
+  "families": [
+   "accessories"
+  ]
+ },
+ {
+  "key": "pb-2-test-burners",
+  "url": "https://www.dungs.com/en-gb/controls/controls/accessories/pb-2-test-burners-597060806",
+  "families": [
+   "accessories"
+  ]
+ },
+ {
+  "key": "pressure-gauges-dkh-push-button-cocks-mav-pressure-gauge-shut-off-valves",
+  "url": "https://www.dungs.com/en-gb/controls/controls/accessories/pressure-gauges-dkh-push-button-cocks-mav-pressure-gauge-shut-off-valves-597060805",
+  "families": [
+   "accessories"
+  ]
+ },
+ {
+  "key": "k01-1-closed-position-indicator-switch-for-solenoid-valves-double-solenoid-valves-gasmultibloc-R",
+  "url": "https://www.dungs.com/en-gb/controls/controls/accessories/k01-1-closed-position-indicator-switch-for-solenoid-valves-double-solenoid-valves-gasmultibloc-R-597060804",
+  "families": [
+   "accessories"
+  ]
+ }
+]
