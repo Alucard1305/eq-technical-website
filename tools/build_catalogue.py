@@ -214,6 +214,18 @@ if os.path.exists(cj_):
                         summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
                         page=o['page_url'], pdf=o['datasheet_url']))
 
+# Pedrollo pumps, booster sets and pump controls (raw/catalogue/pedrollo/pedrollo.json, built by make_pedrollo.py from pedrollo.com/en)
+pj_ = os.path.join(R, 'raw/catalogue/pedrollo/pedrollo.json')
+if os.path.exists(pj_):
+    for o in json.load(open(pj_, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        out.append(dict(slug=s_, cat=o['cat'], name=ov.get('name') or o['name'], line=ov.get('line') or o['line'], maker='Pedrollo', model=o['model'],
+                        summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
+                        page=o['page_url'], pdf=o['datasheet_url']))
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):
@@ -232,7 +244,7 @@ for p in out:
     if ov.get('imgs'): p['imgs'] = ov['imgs']
 # Country of origin for brands (shown as "Italian product" etc.; non-European brands get none)
 ORIGIN = {'Riello': 'Italian', 'ICI Caldaie': 'Italian', 'Coterm': 'Italian', 'PHE Thermal': 'Italian', 'Unical': 'Italian', 'Cordivari': 'Italian',
-          'Wieland Onda': 'Italian', 'Caleffi': 'Italian', 'Ariston': 'Italian', 'Ecoflam': 'Italian',
+          'Wieland Onda': 'Italian', 'Caleffi': 'Italian', 'Pedrollo': 'Italian', 'Ariston': 'Italian', 'Ecoflam': 'Italian',
           'KLINGER Schöneberg': 'German', 'Siemens': 'German', 'Dungs': 'German', 'Jeremias': 'Spanish', 'Gestra': 'German', 'WIKA': 'German',
           'Klinger': 'Austrian', 'Danfoss': 'Danish', 'Alfa Laval': 'Swedish', 'Spirax Sarco': 'British'}
 for p in out:

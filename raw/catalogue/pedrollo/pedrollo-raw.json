@@ -1,0 +1,1300 @@
+[
+ {
+  "slug": "dhl",
+  "url": "https://www.pedrollo.com/en/product/surface/circulation-pumps/electronic-circulators/dhl/",
+  "path": "surface/circulation-pumps/electronic-circulators/dhl/",
+  "name": "DHL",
+  "type": "Electronic circulators for heating systems",
+  "desc": "Energy-efficient, class A electronic circulators significantly reduce electricity use by up to 85% compared to traditional models with similar performance, making them an ideal choice for home and residential heating systems. These circulators feature advanced control electronics that allow for customizable functionality to meet the specific needs of various systems.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 3.5 m³/h (0.97 l/s)",
+   "Head up": "up to 6 m",
+   "Liquid temperature": "between 2 °C and +95 °C",
+   "Ambient temperature": "between 0 °C and +40 °C",
+   "Maximum working pressure": "6 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP 44"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Technopolymer",
+   "Shaft": "Ceramic"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/DHL.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/DHL_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "vsp2",
+  "url": "https://www.pedrollo.com/en/product/pressure-groups/variable-speed/vsp2/",
+  "path": "pressure-groups/variable-speed/vsp2/",
+  "name": "VSP2",
+  "type": "Variable speed booster sets",
+  "desc": "VSP2 is a pressurization system comprising two pumping units connected in parallel. Integrated inverter devices automatically adjust their operation to varying water demands while ensuring constant pressure. When system pressure drops due to water withdrawal, the first VSP unit starts working to provide the necessary water flow rate, maintaining pressure. Once the maximum rotation speed is reached, the second VSP unit starts to fulfill the system's water demand.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 400 l/min (24 m³/h)",
+   "Head up": "up to 114 m",
+   "Liquid temperature": "between 5 °C and +55 °C",
+   "Ambient temperature": "between 5 °C and +40 °C",
+   "Max. pressure in the pump body": "11 bar",
+   "Power supply": "Single-phase 1~230V; Three-phase 3~400V",
+   "Motor": "2 poles"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/VSP2.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/VSP2_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "tissel-100",
+  "url": "https://www.pedrollo.com/en/product/surface/automatic-pressure-increasing-systems/automatic-pressurization-system-with-inverter/tissel-100/",
+  "path": "surface/automatic-pressure-increasing-systems/automatic-pressurization-system-with-inverter/tissel-100/",
+  "name": "TISSEL 100",
+  "type": "Variable speed pressure boosting unit",
+  "desc": "TISSEL-100 is a system comprising a pump and a water flow inverter with an integrated pressure sensor. It adjusts the motor speed based on water demand, maintaining constant system pressure. The TISSEL-100 is a pumping unit designed for water supply and pressure boosting in residential settings, as well as for irrigation purposes.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 160 l/min (9.6 m³/h)",
+   "Head": "up to 62 m",
+   "Manometric suction head": "up to 8 m",
+   "Liquid temperature": "between 0 °C and +55 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "– 6 bar for 3-4CP ; – 7bar for 5CR; – 10 bar for 2CP",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/TISSEL-100.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/TISSEL-100_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "qem",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-panels/electrical-panel-for-pumps/qem/",
+  "path": "panels-and-control-devices/control-panels/electrical-panel-for-pumps/qem/",
+  "name": "QEM",
+  "type": "Control panel for single-phase submersible borehole pumps",
+  "desc": "QEM is a control panel for starting up and protecting single-phase 3” – 4” submersible borehole pumps.",
+  "apps": [],
+  "tech": {
+   "Power": "from 0.37 to 2.2 kW",
+   "Power supply": "1~230 V ±10%",
+   "Frequency": "50 Hz",
+   "Ambient temperature": "from -5 °C to +40 °C",
+   "Relative humidity": "50% at 40 °C",
+   "Ingress protection rating": "IP55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/QEM.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/QEM_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "qes",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-panels/electrical-panel-for-pumps/qes/",
+  "path": "panels-and-control-devices/control-panels/electrical-panel-for-pumps/qes/",
+  "name": "QES",
+  "type": "Control panel for three-phase submersible pumps",
+  "desc": "QES is a control panel designed for starting up and protecting a three-phase submersible pump, recommended for the VXC, VXC-F, MC, MC-F series.",
+  "apps": [],
+  "tech": {
+   "Power": "from 1.1 to 3 kW",
+   "Power supply": "3~400 V ±10%",
+   "Frequency": "50 Hz",
+   "Ambient temperature": "from -5 °C to +40 °C",
+   "Relative humidity": "50% at 40 °C",
+   "Ingress protection rating": "IP55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/QES.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/QES_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "qet",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-panels/electrical-panel-for-pumps/qet/",
+  "path": "panels-and-control-devices/control-panels/electrical-panel-for-pumps/qet/",
+  "name": "QET",
+  "type": "Control panel for three-phase submersible borehole pumps",
+  "desc": "QET is a control panel for starting up and protecting threephase 3”–4”–6” submersible borehole pumps.",
+  "apps": [],
+  "tech": {
+   "Power": "from 0.37 to 37 kW",
+   "Power supply": "3~400 V ±10%",
+   "Frequency": "50 Hz",
+   "Ambient temperature": "from -5 °C to +40 °C",
+   "Relative humidity": "50% at 40 °C",
+   "Ingress protection rating": "IP55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/QET.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/QET_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "qsm",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-panels/electrical-panel-for-pumps/qsm/",
+  "path": "panels-and-control-devices/control-panels/electrical-panel-for-pumps/qsm/",
+  "name": "QSM",
+  "type": "Control panel for single-phase 4” submersible pumps with level probes",
+  "desc": "QSM is a control panel for starting up and protecting single-phase 4\" submersible borehole pumps by level probes.",
+  "apps": [],
+  "tech": {
+   "Power": "from 0.37 to 2.2 kW",
+   "Power supply": "1~230 V ±10%",
+   "Frequency": "50 Hz",
+   "Ambient temperature": "from -5 °C to +40 °C",
+   "Relative humidity": "50% at 40 °C",
+   "Ingress protection rating": "IP55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/QSM.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/QSM_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "qst",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-panels/electrical-panel-for-pumps/qst/",
+  "path": "panels-and-control-devices/control-panels/electrical-panel-for-pumps/qst/",
+  "name": "QST",
+  "type": "Control panel for three-phase submersible pumps with level probes",
+  "desc": "QST is a control panel for starting up and protecting threephase 3”, 4” and 6” submersible borehole pumps by level probes.",
+  "apps": [],
+  "tech": {
+   "Power": "from 0.37 to 37 kW",
+   "Power supply": "3~400 V ±10%",
+   "Frequency": "50 Hz",
+   "Ambient temperature": "from -5 °C to +40 °C",
+   "Relative humidity": "50% at 40 °C",
+   "Ingress protection rating": "IP55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/QST.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/QST_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "kit-allarme",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-panels/electrical-panel-for-pumps/kit-allarme/",
+  "path": "panels-and-control-devices/control-panels/electrical-panel-for-pumps/kit-allarme/",
+  "name": "KIT ALLARME",
+  "type": "Alarm control panel",
+  "desc": "ALARM KIT is a control panel to be used as an alarm system even in case of blackout. Ideal for being installed in wastewater or drainage lifting systems for domestic or commercial use.",
+  "apps": [],
+  "tech": {
+   "Power supply": "1~230 V ±10%",
+   "Frequency": "50 Hz",
+   "Ambient temperature": "from -5 °C to +40 °C",
+   "Relative humidity": "50% at 40 °C",
+   "Ingress protection rating": "IP55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/KIT-ALLARME.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/ALARM-KIT_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "gpw",
+  "url": "https://www.pedrollo.com/en/product/pressure-groups/variable-speed/gpw/",
+  "path": "pressure-groups/variable-speed/gpw/",
+  "name": "GPW",
+  "type": "Variable speed booster sets",
+  "desc": "GPW is a variable speed pressurization system comprising two or three pumps assembled into one unit. It is electronically controlled by two or three STEADYPRES devices connected in parallel. These devices automatically adjust the pump operation based on the system's varying water demands, ensuring constant pressure.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 540 l/min (32.5 m³/h)",
+   "Head up": "up to 100 m",
+   "Liquid temperature": "between 0 °C and +40 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Max. pressure in the pump body": "11 bar (7 bar for GP2W - 5CR)",
+   "Power supply": "Single-phase 1~230V; Three-phase 3~400V",
+   "Motor": "2 poles"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/GPW.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/GPW_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "easypress",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/automatic-control-device/easypress/",
+  "path": "panels-and-control-devices/control-systems/automatic-control-device/easypress/",
+  "name": "EASYPRESS",
+  "type": "Automatic control device",
+  "desc": "EASYPRESS is a durable and reliable electronic device designed to control and safeguard single-phase domestic water pumps with a power capacity up to 2 HP. EASYPRESS features a pressure sensor and a flow sensor linked to an electronic system that automatically activates the pump when a faucet's opening lowers the pressure below a specified level and deactivates it when the flow stops or dips under 2 l/min. The integrated electronics protect the pump from:",
+  "apps": [
+   "dry running",
+   "frequent start-ups due to leaks in the system",
+   "lockout due to plant inactivity"
+  ],
+  "tech": {
+   "Restart pressure": "1.5 bar (standard)",
+   "Liquid temperature": "up to +55 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum pressure": "10 bar",
+   "Power supply voltage": "1~230V",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 65"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/EASYPRESS.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/EASYPRESS_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "presflo-vario",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/automatic-control-device/presflo-vario/",
+  "path": "panels-and-control-devices/control-systems/automatic-control-device/presflo-vario/",
+  "name": "PRESFLO VARIO",
+  "type": "Automatic control device",
+  "desc": "PRESFLO VARIO is an electronic device designed to control and protect single-phase domestic pumps with a power capacity of up to 2 HP. It is ideal for water supply and pressure boosting in residential settings, as well as for small-scale irrigation applications. PRESFLO VARIO features a pressure sensor and a flow sensor linked to an electronic system that automatically activates the pump when a faucet's opening lowers the pressure below a specified level and deactivates it when the flow stops or dips under 2 l/min. PRESFLO VARIO has a knob for quick and intuitive adjustment of the restart pressure from a minimum of 0.8 bar to a maximum of 2.4 bar.",
+  "apps": [],
+  "tech": {
+   "Restart pressure": "adjustable from 0,8 bar to 2.2bar",
+   "Liquid temperature": "up to+40 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum pressure": "10 bar",
+   "Power supply voltage": "1~230V",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 65"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/PRESFLO-VARIO.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/PRESFLO-VARIO_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "presflo-multi",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/automatic-control-device/presflo-multi/",
+  "path": "panels-and-control-devices/control-systems/automatic-control-device/presflo-multi/",
+  "name": "PRESFLO MULTI",
+  "type": "Automatic control device",
+  "desc": "PRESFLO MULTI is an electronic device designed to control and protect single-phase domestic pumps with a power capacity of up to 2 HP. It is ideal for water supply and pressure boosting in residential settings, as well as for small-scale irrigation applications. PRESFLO MULTI features a pressure sensor and a flow sensor linked to an electronic system that automatically activates the pump when a faucet's opening lowers the pressure below a specified level and deactivates it when the flow stops or dips under 2 l/min. PRESFLO MULTI is also equipped with:",
+  "apps": [
+   "pressure gauge",
+   "integrated 1-litre expansion tank",
+   "option to adjust the restart pressure from 1 bar to 5 bar",
+   "capability to set the maximum current up to 16 A."
+  ],
+  "tech": {
+   "Restart pressure": "adjustable from 1 bar to 5 bar",
+   "Liquid temperature": "up to +40 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum pressure": "8 bar",
+   "Power supply voltage": "1~230V",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 65"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/PRESFLO-MULTI.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/PRESFLO-MULTI_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "preset",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/electronic-pressure-switch/preset/",
+  "path": "panels-and-control-devices/control-systems/electronic-pressure-switch/preset/",
+  "name": "PRESET",
+  "type": "Electronic pressure switch",
+  "desc": "PRESET is an electronic device ideal for the control and protection of single-phase domestic pumps with power up to 2HP, in connection with autoclaves for water supply and pressure boosting in domestic applications and for residential irrigation systems. PRESET activates the pump when opening a faucet reduces system pressure below the operational threshold and turns it off once pressure surpasses the shut-off limit, serving as a modern alternative to conventional mechanical pressure switches. PRESET is equipped with:",
+  "apps": [
+   "pressure sensor enabling accurate digital control of start and stop pressures from 0.8 to 9 bar",
+   "display for reading the operating parameters",
+   "integrated and inspectable non-return valve."
+  ],
+  "tech": {
+   "Liquid temperature": "fino a +40 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum pressure": "10 bar",
+   "Power supply voltage": "1~230V",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 65"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/PRESET.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/PRESET_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "sf",
+  "url": "https://www.pedrollo.com/en/product/accessories/expansion-tanks/tanks-with-fixed-membrane/sf/",
+  "path": "accessories/expansion-tanks/tanks-with-fixed-membrane/sf/",
+  "name": "SF",
+  "type": "Expansion tanks with fixed membrane",
+  "desc": "SF tank is designed to be paired with any type of small-capacity pump for domestic water supply or for garden irrigation.",
+  "apps": [],
+  "tech": {
+   "Maximum operating pressure": "up to 10 bar",
+   "Liquid temperature": "up to +40 °C",
+   "Precharge": "1.2 bar",
+   "Capacity": "1 litre"
+  },
+  "materials": {
+   "Shell": "technopolymer",
+   "Connection": "technopolymer",
+   "Membrane": "butyl"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/2024/08/Serbatoio-1SF-1-foto-v23_2-scaled.jpg",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/SF_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "ep",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/protection-device/ep/",
+  "path": "panels-and-control-devices/protection-device/ep/",
+  "name": "EP",
+  "type": "Electronic protection device",
+  "desc": "Electronic device designed to safeguard the pump by automatically shutting it off in case of:",
+  "apps": [
+   "Dry running",
+   "Overcurrent",
+   "Overvoltage",
+   "Undervoltage"
+  ],
+  "tech": {
+   "Ambient temperature": "up to +55 °C",
+   "Power supply voltage": "1~110/230V",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/EP.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/EP_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "steadypres-4-0",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/inverter-with-water-passage/steadypres-4-0/",
+  "path": "panels-and-control-devices/control-systems/inverter-with-water-passage/steadypres-4-0/",
+  "name": "STEADYPRES 4.0",
+  "type": "Inverter with water passage",
+  "desc": "STEADYPRES is an inverter-based electronic control device compatible with both surface and submersible pumps, SINGLE-PHASE or THREE-PHASE, up to 1.5 HP (1.1 kW). STEADYPRES is connected to the pump's delivery system and adjusts the motor's rotation speed by modulating the output voltage's value and frequency. This adaptation is based on the required water flow, ensuring constant pressure within the system. Designed for domestic water supply and irrigation, it seamlessly integrates with any pressurization system, including existing setups, to enhance comfort, extend system lifespan, and achieve significant energy savings.",
+  "apps": [],
+  "tech": {
+   "Liquid temperature": "up to +40 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum pressure": "10 bar",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/STEADYPRES-4.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/STEADYPRES-4_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "dg-fit",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/wall-mounted-inverter/dg-fit/",
+  "path": "panels-and-control-devices/control-systems/wall-mounted-inverter/dg-fit/",
+  "name": "DG FIT",
+  "type": "Wall-mounted inverter",
+  "desc": "DG FIT is a wall-mounted frequency converter which, equipped with a pressure sensor, allows the rotation speed of the motor to adjust dynamically according to the amount of water required, thus ensuring constant pressure in the system. It is utilized for water supply in residential, commercial, and irrigation applications, and is compatible with all types of pressurization systems, including existing ones.",
+  "apps": [],
+  "tech": {
+   "Ambient temperature": "up to +40 °C",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 54"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/DG-FIT.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/DG-FIT_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "vsp",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-electronic/vsp/",
+  "path": "surface/multistage-centrifugal/multistage-electronic/vsp/",
+  "name": "VSP",
+  "type": "electronic multi-stage centrifugal pumps",
+  "desc": "VSP is a versatile pumping unit designed for various applications. It's ideal for residential and commercial use, providing water supply and pressure boosting. VSP is a system comprising a pump and an integrated frequency converter. Equipped with a pressure sensor, it ensures a constant pressure as the system's water demand fluctuates.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 200 l/min (12 m³/h)",
+   "Head up": "up to 112 m",
+   "Manometric suction head": "up to 7 m (9 m for VSP-PLURIJET)",
+   "Liquid temperature": "between -10 °C and +60 °C (+40°C for VSP-PLURIJET)",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "11 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304; Cast iron for VSP-MK",
+   "Impellers": "Stainless steel AISI 304; Noryl for VSP-MK",
+   "Diffusers": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304; Cast iron for VSP-MK"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/VSP.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/VSP_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "easysmall",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/automatic-control-device/easysmall/",
+  "path": "panels-and-control-devices/control-systems/automatic-control-device/easysmall/",
+  "name": "EASYSMALL",
+  "type": "Automatic control device",
+  "desc": "EASYSMALL is a compact and cost-effective electronic control and protection device for single-phase domestic pumps with power up to 1.5 HP. EASYSMALL features a pressure sensor and a flow sensor linked to an electronic system that automatically activates the pump when a faucet's opening lowers the pressure below a specified level and deactivates it when the flow stops or dips under 2 l/min. EASYSMALL is also equipped with:",
+  "apps": [
+   "a pressure gauge for immediate pressure readings",
+   "an integrated and inspectable check valve",
+   "two outlets to fit existing systems and to allow for the installation of a small expansion tank, ensuring better operation."
+  ],
+  "tech": {
+   "Restart pressure": "1.5 bar",
+   "Liquid temperature": "up to +50 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum pressure": "10 bar",
+   "Power supply voltage": "1~230V",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 65"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/EASYSMALL.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/EASYSMALL_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "e1-e2",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-panels/electronic-electrical-panels-for-pumps/e1-e2/",
+  "path": "panels-and-control-devices/control-panels/electronic-electrical-panels-for-pumps/e1-e2/",
+  "name": "E1 - E2",
+  "type": "Electronic electrical panels for pumps",
+  "desc": "The E1/E2 switchboards are multifunctional electronic switchboards designed to manage one or two pumps in residential, commercial, or industrial settings. Thanks to their versatility, they provide protection and facilitate operations such as pressurization, filling, drainage, and emptying, accommodating both clean and wastewater applications.",
+  "apps": [],
+  "tech": {
+   "Ambient temperature": "from -5 °C to +40 °C",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP55"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/E1-E2.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/E1-E2_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "cb2",
+  "url": "https://www.pedrollo.com/en/product/pressure-groups/fixed-speed/cb2/",
+  "path": "pressure-groups/fixed-speed/cb2/",
+  "name": "CB2",
+  "type": "Fixed speed booster sets",
+  "desc": "CB2 is a pressurization system featuring two pumps assembled in a unit, ready for connection to the water mains or a primary collection tank. Controlled by mechanical pressure switches, CB2 ensures automatic activation of one or both pumps in response to increased user demand, optimizing water supply and minimizing electricity consumption.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 900 l/min (54 m³/h)",
+   "Head up": "up to 113 m",
+   "Liquid temperature": "between 5 °C and +55 °C",
+   "Ambient temperature": "between 5 °C and +40 °C",
+   "Max. pressure in the pump body": "– 10 bar for CB2-2CP (6 bar 2CP25/130); – 7 bar for CB2-CR; – 11 bar for CB2-FCR/MK ; – 16 bar for CB2-HT",
+   "Power supply": "Single-phase 1~230V; Three-phase 3~400V",
+   "Motor": "2 poles"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/CB2.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/CB2_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "al-red",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/al-red/",
+  "path": "surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/al-red/",
+  "name": "AL-RED 60 Hz",
+  "type": "Stainless steel centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Thanks to their construction features, these centrifugal pumps are suited for domestic and industrial applications. All components in contact with the pumped liquid are made of AISI 304 or AISI 316L stainless steel, ensuring total hygiene and maximum corrosion resistance.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 280 l/min (16.8 m³/h)",
+   "Head up": "up to 60 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "– 6 bar for AL-RED 600-610-620; – 8 bar for AL-RED 650-660-670-650M-660M-670M-650L-660L-670L",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304 (AL-RED -4); Stainless steel AISI 316L (AL-RED -6)",
+   "Impeller": "Stainless steel AISI 304 (AL-RED -4); Stainless steel AISI 316L (AL-RED -6)",
+   "Shaft": "Stainless steel AISI 431 (AL-RED -4); Stainless steel AISI 316L (AL-RED -6)",
+   "Pump cover": "Stainless steel AISI 304 (AL-RED -4); Stainless steel AISI 316L (AL-RED -6)"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/AL-RED.webp",
+  "datasheet": ""
+ },
+ {
+  "slug": "steadypres",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/inverter-with-water-passage/steadypres/",
+  "path": "panels-and-control-devices/control-systems/inverter-with-water-passage/steadypres/",
+  "name": "STEADYPRES",
+  "type": "Inverter with water passage",
+  "desc": "STEADYPRES is an electronic device that manages and controls both surface and submersible pumps using inverter technology. STEADYPRES is connected to the pump's delivery system and regulates the motor's rotation speed by adjusting the voltage and frequency of the output, in response to water flow demand, ensuring constant pressure within the system. STEADYPRES is designed for water supply in homes, businesses, and for irrigation purposes. Suitable for all kinds of pressurization systems, including existing ones, STEADYPRES enhances comfort, extends the system's lifespan, and significantly reduces energy consumption.",
+  "apps": [],
+  "tech": {
+   "Liquid Temperature": "up to +40 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum pressure": "10 bar",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 65"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/STEADYPRES.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/STEADYPRES_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "dg-blu",
+  "url": "https://www.pedrollo.com/en/product/surface/automatic-pressure-increasing-systems/automatic-pressurization-system-with-inverter/dg-blu/",
+  "path": "surface/automatic-pressure-increasing-systems/automatic-pressurization-system-with-inverter/dg-blu/",
+  "name": "DG-BLU",
+  "type": "Automatic booster system with inverter",
+  "desc": "DG-BLU is a cutting-edge, automatic pressurization system featuring a high-efficiency, self-priming pump with multiple impellers. It comes complete with a storage tank, pressure and flow sensors, and a check valve, all designed to work quietly and efficiently. This compact powerhouse stands out for its advanced electronic inverter control, which intelligently manages the system performance by keeping the pressure constant according to water usage.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 130 l/min (7.8 m³/h)",
+   "Head up": "up to 60 m",
+   "Power supply": "1~ 230 V ± 10%",
+   "Manometric suction head": "up to 8 m",
+   "Liquid temperature": "between 0 °C and +40 °C",
+   "Ambient temperature": "between 0 °C and +40 °C",
+   "Maximum working pressure": "10 bar",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/DG-BLU.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/DG-BLU_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "2-5cp-i",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-horizontal/2-5cp-i/",
+  "path": "surface/multistage-centrifugal/multistage-horizontal/2-5cp-i/",
+  "name": "2-5CP - I",
+  "type": "Multi-stage centrifugal pumps",
+  "desc": "They are recommended for pumping clean water and chemically non-aggressive liquids for the pump materials. Due to their reliability and quietness, they are widely used in the domestic sector and especially for water distribution coupled with small or medium-sized autoclave tanks, for irrigating vegetable gardens or orchards, etc.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 130 l/min (7.8 m³/h)",
+   "Head up": "up to 67 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +60 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "6 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Noryl™",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/2-5CP-I.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/2-5CP-I_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "turbo",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/twin-impeller-centrifugal-pumps/turbo/",
+  "path": "surface/single-and-double-impeller-centrifugal/twin-impeller-centrifugal-pumps/turbo/",
+  "name": "TURBO",
+  "type": "Twin-impeller centrifugal pumps",
+  "desc": "Recommended for pumping clean water. Their high efficiency and versatility make them ideal for a wide range of domestic, civil, and industrial applications particularly for water distribution using booster sets and storage tanks, mains pressure boosting, and irrigation systems.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 200 l/min (12 m³/h)",
+   "Head up": "up to 68 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "10 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Inlet part": "Cast iron",
+   "Outlet part": "Cast iron",
+   "Impellers": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/TURBO.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/TURBO_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "2-5cr",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-horizontal/2-5cr/",
+  "path": "surface/multistage-centrifugal/multistage-horizontal/2-5cr/",
+  "name": "2-5CR",
+  "type": "Stainless-steel multi-stage centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Highly reliable and quiet, they are suitable for domestic applications. They work seamlessly with pressure tanks, offering an ideal setup for all irrigation requirements.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 130 l/min (7.8 m³/h)",
+   "Head up": "up to 67 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +60 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "7 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Noryl™",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/2-5CR.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/2-5CR_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "2cp",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/twin-impeller-centrifugal-pumps/2cp/",
+  "path": "surface/single-and-double-impeller-centrifugal/twin-impeller-centrifugal-pumps/2cp/",
+  "name": "2CP",
+  "type": "Twin-impeller centrifugal pumps",
+  "desc": "They are recommended for pumping clean water and liquids that are chemically non-aggressive for the pump materials. Its high efficiency and adaptability to a wide variety of applications make it an ideal choice in the domestic, civil and industrial sectors, particularly for water distribution in conjunction with autoclave tanks, for increasing network pressure, and for fire-fighting units.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 450 l/min (27 m³/h)",
+   "Head up": "up to 112 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "10 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Inlet part": "Cast iron",
+   "Outlet part": "Cast iron",
+   "Impellers": "Brass",
+   "Shaft": "Stainless steel AISI 431"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/2CP.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/2CP_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "cp-up-to-11kw",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/cp-up-to-11kw/",
+  "path": "surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/cp-up-to-11kw/",
+  "name": "CP up to 11kW",
+  "type": "Single-impeller centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Reliable and easy to operate, these pumps are widely used in civil, agricultural, and industrial settings for water supply, air conditioning and cooling systems, and irrigation purposes.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 900 l/min (54 m³/h)",
+   "Head": "up to 76 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "from -10 °C to a +90 °C",
+   "Ambient temperature": "from -10 °C to a +40 °C",
+   "Max. pressure in the pump body": "10 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Stainless steel AISI 304 (for CP 160); Brass (for CP 210, CP 220, CP 230); Cast iron (for CP 250)",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Cast iron"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/CP-1.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/CP-1_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "f",
+  "url": "https://www.pedrollo.com/en/product/surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f/",
+  "path": "surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f/",
+  "name": "F",
+  "type": "EN 733 close-couple centrifugal pumps",
+  "desc": "Close-coupled centrifugal electric pumps with flanges constructed according to the EN733 standard.",
+  "apps": [
+   "For clean water free from abrasive particles and liquids that will not damage the pump’s components",
+   "Water supply",
+   "Pressurization",
+   "Irrigation",
+   "Water circulation in air conditioning systems",
+   "Power washing systems",
+   "Firefighting systems",
+   "Industrial applications",
+   "Agriculture applications"
+  ],
+  "tech": {
+   "Flow rate": "up to 5750 l/min (345 m³/h)",
+   "Head up": "up to 98 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "10 bar (PN10)",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Cast iron; Brass (for F32/160-200, F40/125-160-200, F50/125-160)",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Cast iron"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/F.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "f-inox",
+  "url": "https://www.pedrollo.com/en/product/surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f-inox/",
+  "path": "surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f-inox/",
+  "name": "F-INOX",
+  "type": "EN 733 close-couple centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 2200 l/min (132 m³/h)",
+   "Head up": "up to 37 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "10 bar (PN10)",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 316",
+   "Impeller": "Stainless steel AISI 316",
+   "Shaft": "Stainless steel AISI 316L",
+   "Pump cover": "Stainless steel AISI 316"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/F-INOX.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F-INOX_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "fcr-15-30",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-horizontal/fcr-15-30/",
+  "path": "surface/multistage-centrifugal/multistage-horizontal/fcr-15-30/",
+  "name": "FCR 15-30",
+  "type": "Stainless steel horizontal multi-stage centrifugal pumps",
+  "desc": "Due to their silent operation and energy efficiency, these pumps are ideal for water supply and pressurization, wqter distribution in conjunction with autoclaves, industrial uses, and irrigation systems.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 800 l/min (48 m³/h)",
+   "Head up": "up to 120 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -15 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "12 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/FCR.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/FCR-15-30_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "hf-alte-portate",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/hf-alte-portate/",
+  "path": "surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/hf-alte-portate/",
+  "name": "HF High Flow",
+  "type": "Single-impeller centrifugal pumps",
+  "desc": "Designed for civil and agricultural use. Their high-efficiency levels and capability for continuous operation make them an ideal choice for furrow and sprinkler irrigation, in addition to drawing water from lakes, rivers, and wells. They are also suitable for a wide range of industrial applications that require substantial flow rates at medium-low head pressures.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 2400 l/min (144 m³/h)",
+   "Head up": "up to 24.5 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "– 6 bar for HF 4 ; – 10 bar for HF 6-8-20-30",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Stainless steel AISI 304 (for HF 4, HF 6); Brass (for HF 8); Cast iron (for HF 20, HF 30)",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Cast iron; Stainless steel AISI 304 (for HF 4)"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/HF-AP.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/HF-AP_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "ht-pro",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-vertical/ht-pro/",
+  "path": "surface/multistage-centrifugal/multistage-vertical/ht-pro/",
+  "name": "HT-PRO",
+  "type": "Vertical multi-stage stainless-steel centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Their high efficiency and adaptability to a wide variety of applications make them an ideal choice in the domestic, civil, agricultural, and industrial sectors, particularly for water distribution along pressure tanks to increase overall network pressure. Suggested uses include fire-fighting systems, heavy-duty cleaning applications, industrial washing systems, and irrigation.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 800 l/min (48 m³/h)",
+   "Head up": "up to 160 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -15 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "16 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304",
+   "Pump sleeve": "Stainless steel AISI 304",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/HT-PRO.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/HT-PRO_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "mk",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-vertical/mk/",
+  "path": "surface/multistage-centrifugal/multistage-vertical/mk/",
+  "name": "MK",
+  "type": "Vertical multi-stage centrifugal pumps",
+  "desc": "Compact and cost-effective vertical multistage centrifugal pumps suitable for water supply, clean liquids, and pressurization in domestic, civil, and agricultural systems, as well as irrigation.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 180 l/min (10.8 m³/h)",
+   "Head up": "up to 114 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +60 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "11 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Inlet part": "Cast iron",
+   "Outlet part": "Cast iron",
+   "Impellers": "Noryl™",
+   "Diffusers": "Noryl™",
+   "Shaft": "Stainless steel AISI 431"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/MK.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/MK_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "ht",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-vertical/ht/",
+  "path": "surface/multistage-centrifugal/multistage-vertical/ht/",
+  "name": "HT",
+  "type": "Vertical multi-stage stainless-steel centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Their high efficiency and adaptability to a wide variety of applications make them an ideal choice in the domestic, civil, agricultural, and industrial sectors, particularly for water distribution along pressure tanks to increase overall network pressure. Suggested uses include fire-fighting systems, heavy-duty cleaning applications, industrial washing systems, and irrigation.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 800 l/min (48 m³/h)",
+   "Head up": "up to 160 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -15 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "16 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron JL250",
+   "Pump sleeve": "Stainless steel AISI 304",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Cast iron JL250"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/HT.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/HT_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "fcr-80-100",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-horizontal/fcr-80-100/",
+  "path": "surface/multistage-centrifugal/multistage-horizontal/fcr-80-100/",
+  "name": "FCR 80-100",
+  "type": "Stainless steel horizontal multi-stage centrifugal pumps",
+  "desc": "Quiet performance and efficient energy use make them perfect for water supply and pressurization tasks. They integrate with pressure tanks for optimal water distribution, making them suitable for a wide range of uses from residential applications to irrigation systems.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 130 l/min (7.8 m³/h)",
+   "Head up": "up to 67 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +60 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "7 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Noryl™",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/FCR-80-100.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/FCR-80-100_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "fg",
+  "url": "https://www.pedrollo.com/en/product/surface/standardized-centrifugal/normalizzate-en-733-ad-asse-nudo/fg/",
+  "path": "surface/standardized-centrifugal/normalizzate-en-733-ad-asse-nudo/fg/",
+  "name": "FG",
+  "type": "EN 733 close-couple centrifugal pumps",
+  "desc": "Standardized centrifugal pumps equipped with a support structure and built according to EN733 standard. Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 5750 l/min (345 m³/h)",
+   "Head up": "up to 98 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Maximum working pressure": "10 bar (PN10)",
+   "Motor": "2 poles FG2; 4 poles FG4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Cast iron; Brass (for FG 32/160-200, FG 40/125-160-200, FG 50/125-160)",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Cast iron"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/FG.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/FG_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "2cp-25-130",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/twin-impeller-centrifugal-pumps/2cp-25-130/",
+  "path": "surface/single-and-double-impeller-centrifugal/twin-impeller-centrifugal-pumps/2cp-25-130/",
+  "name": "2CP 25-130",
+  "type": "Twin-impeller centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. They can be used in a variety of applications thanks to their high performance and adaptability. They are an ideal choice for domestic water distribution when used with pressure tanks.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 100 l/min (6 m³/h)",
+   "Head up": "up to 42 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "6 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/2CP-25-130.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/2CP-25-130_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "hf-medium-flow",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/hf-medium-flow/",
+  "path": "surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/hf-medium-flow/",
+  "name": "HF Medium Flow",
+  "type": "Single-impeller centrifugal pumps",
+  "desc": "Designed for civil and agricultural use. Their high-efficiency levels and capability for continuous operation make them an ideal choice for furrow and sprinkler irrigation, in addition to drawing water from lakes, rivers, and wells. They are also suitable for a wide range of industrial applications that require substantial flow rates at medium-low head pressures.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 700 l/min (42 m³/h)",
+   "Head up": "up to 39 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "– 6 bar for HF 5-50-51 ; – 10 bar for HF 5M-70",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304; Cast iron (for HF 5M, HF 70)"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/HF-MP.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/HF-MP_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "hydrofresh",
+  "url": "https://www.pedrollo.com/en/product/surface/automatic-pressure-increasing-systems/automatic-pressure-units/hydrofresh/",
+  "path": "surface/automatic-pressure-increasing-systems/automatic-pressure-units/hydrofresh/",
+  "name": "HYDROFRESH",
+  "type": "Pressure boosting unit",
+  "desc": "The HYDROFRESH group is designed for residential water supply or irrigation purposes and is available with a 24 litres or a 60 litres horizontal expansion tank. This cost-effective, ready-to-use system improves pressurization through two key features:",
+  "apps": [
+   "an expansion tank designed to reduce the number of times the pump needs to turn on and counteract any loss of water pressure that occurs when you open a faucet",
+   "a pressure switch that automatically controls the pump operation."
+  ],
+  "tech": {
+   "Flow rate": "up to 120 l/min (7.2 m³/h)",
+   "Head up": "up to 55 m",
+   "Manometric suction head": "up to 9 m",
+   "Liquid temperature": "between -10 °C and +40 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "– 6 bar for FUTURE JET 1; – 7 bar for FUTURE JET 2",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/HYDROFRESH.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/HYDROFRESH_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "wr",
+  "url": "https://www.pedrollo.com/en/product/surface/circulation-pumps/in-line-close-coupled-centrifugal-pumps/wr/",
+  "path": "surface/circulation-pumps/in-line-close-coupled-centrifugal-pumps/wr/",
+  "name": "WR",
+  "type": "IN-LINE close-coupled centrifugal pumps",
+  "desc": "WR centrifugal pumps are designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Suitable for civil and industrial applications such as heating, air conditioning, cooling, and circulation systems.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 700 l/min (42 m³/h)",
+   "Head up": "up to 26 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +110 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "10 bar (PN10)",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Cast iron"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/WR.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/WR_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "easypump",
+  "url": "https://www.pedrollo.com/en/product/surface/automatic-pressure-increasing-systems/automatic-pressure-units/easypump/",
+  "path": "surface/automatic-pressure-increasing-systems/automatic-pressure-units/easypump/",
+  "name": "EASYPUMP",
+  "type": "Electronic pressure boosting unit",
+  "desc": "EASYPUMP is a ready-to-use and easy-to-install pressurization system, designed to increase water pressure for residential use or irrigation purposes. EASYPUMP features a single-phase pump paired with an electronic control unit, known as EASYPRESS, that ensures automatic activation or deactivation of the pump based on water consumption, offering protection against dry running and system leaks.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 130 l/min (7.8 m³/h)",
+   "Head up": "up to 55 m",
+   "Manometric suction head": "– up to 7 m for 3-4CP, CP, 3-4CR ; – up to 9m for FUTURE JET, JCR, PLURIJET",
+   "Liquid temperature": "between -10 °C and +60 °C (+40°C for JCR and FUTUREJET)",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "6 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/EASYPUMP.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/EASYPUMP_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "f-inox-2",
+  "url": "https://www.pedrollo.com/en/product/surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f-inox-2/",
+  "path": "surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f-inox-2/",
+  "name": "F4-INOX",
+  "type": "EN 733 close-couple centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 1200 l/min (72 m³/h)",
+   "Head up": "up to 9.3 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "10 bar (PN10)",
+   "Motor": "4 poles",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 316",
+   "Impeller": "Stainless steel AISI 316",
+   "Shaft": "Stainless steel AISI 316L",
+   "Pump cover": "Stainless steel AISI 316"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/F4-INOX.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4-INOX_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "f4",
+  "url": "https://www.pedrollo.com/en/product/surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f4/",
+  "path": "surface/standardized-centrifugal/en-733-standardised-centrifugal-pumps/f4/",
+  "name": "F4",
+  "type": "EN 733 close-couple centrifugal pumps",
+  "desc": "Close-coupled centrifugal electric pumps with flanges constructed according to the EN733 standard. This pumps are equipped with high energy efficiency 4 poles motors.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 2900 l/min (174 m³/h)",
+   "Head up": "up to 23.8 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "10 bar (PN10)",
+   "Motor": "4 poles",
+   "Ingress protection rating": "IP 55"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Cast iron; Brass (for F4 32/160-200, F4 40/160-200, F4 50/125-160)",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Cast iron"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/F4.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "nga-pro",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/centrifugal-pumps-with-open-impeller/nga-pro/",
+  "path": "surface/single-and-double-impeller-centrifugal/centrifugal-pumps-with-open-impeller/nga-pro/",
+  "name": "NGA-PRO",
+  "type": "Precision casted stainless-steel centrifugal pumps with open impeller",
+  "desc": "Designed to transfer liquids that will not damage the pump’s components, NGA-PRO pumps feature an open impeller design. This allows them to efficiently handle impurity-laden fluids without clogging, making them ideal for various applications including transfers from channels, rivers, tanks, basins, and more. All components in contact with pumped liquids are constructed from AISI 316 stainless steel.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 900 l/min (54 m³/h)",
+   "Head up": "up to 20.5 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "– 6 bar for NGA1-2 -PRO ; – 10 bar for NGA3-PRO",
+   "Capable of processing suspended solids": "– up to Ø 12 mm for NGA1-2 -PRO; – up to Ø 20 mm for NGA3-PRO",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 316",
+   "Impeller": "Stainless steel AISI 316",
+   "Shaft": "Stainless steel AISI 316L",
+   "Pump cover": "Stainless steel AISI 316"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/NGA-PRO.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/NGA-PRO_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "nga",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/centrifugal-pumps-with-open-impeller/nga/",
+  "path": "surface/single-and-double-impeller-centrifugal/centrifugal-pumps-with-open-impeller/nga/",
+  "name": "NGA",
+  "type": "Centrifugal pumps with open impeller",
+  "desc": "Designed to transfer liquids that will not damage the pump’s components, NGA pumps feature an open impeller design. This allows them to efficiently handle impurity-laden fluids without clogging, making them ideal for various applications including transfers from channels, rivers, tanks, basins, and more.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 900 l/min (54 m³/h)",
+   "Head up": "up to 20.5 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Maximum working pressure": "– 6 bar for NGA1-2 ; – 10 bar for NGA3",
+   "Capable of processing suspended solids": "– up to Ø 12 mm for NGA1-2; – up to Ø 20 mm for NGA3",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron JL250",
+   "Pump cover": "Cast iron JL250 for NGA3; Stainless steel AISI 304 for NGA1-2",
+   "Impeller": "Cast iron",
+   "Shaft": "Stainless steel AISI 431"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/NGA.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/NGA_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "cp",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/cp/",
+  "path": "surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/cp/",
+  "name": "CP",
+  "type": "Single-impeller centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Reliable and easy to operate, these pumps have extensive application in domestic and civil settings, particularly for distributing water with small to medium-sized pressure tanks, transferring fluids, and watering orchards and gardens.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 160 l/min (9.6 m³/h)",
+   "Head up": "up to 56 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "– 6 bar for CP 100-130-132-150-158; – 10 bar for CP 170-190-200",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Cast iron",
+   "Impeller": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304; Cast iron for CP 170-170M-190-200"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/CP.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/CP_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "cp-st",
+  "url": "https://www.pedrollo.com/en/product/surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/cp-st/",
+  "path": "surface/single-and-double-impeller-centrifugal/single-impeller-centrifugal-pumps/cp-st/",
+  "name": "CP-ST",
+  "type": "Stainless steel centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and liquids that will not damage the pump’s components. Thanks to their construction features, these centrifugal pumps are suited for domestic and industrial applications. All components in contact with the pumped liquid are made of AISI 304 or AISI 316L stainless steel, ensuring total hygiene and maximum corrosion resistance.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 270 l/min (16.2 m³/h)",
+   "Head up": "up to 45 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "– 6 bar for CP 100-130-132-150-158 ST4-6; – 8 bar for CP 170-170M-180-190-200 ST4-6",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304 (CP-ST4); Stainless steel AISI 316L (CP-ST6)",
+   "Impeller": "Stainless steel AISI 304 (CP-ST4); Stainless steel AISI 316L (CP-ST6)",
+   "Shaft": "Stainless steel AISI 431 (CP-ST4); Stainless steel AISI 316L (CP-ST6)",
+   "Pump cover": "Stainless steel AISI 304 (CP-ST4); Stainless steel AISI 316L (CP-ST6)"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/CP-ST.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/CP-ST_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "pro-dg",
+  "url": "https://www.pedrollo.com/en/product/panels-and-control-devices/control-systems/wall-mounted-inverter/pro-dg/",
+  "path": "panels-and-control-devices/control-systems/wall-mounted-inverter/pro-dg/",
+  "name": "PRO-DG",
+  "type": "Wall-mounted inverter",
+  "desc": "PRO-DG is an inverter-based electronic control device compatible with both surface and submersible pumps, with motor powers of up to 15 HP. It is specifically engineered for professional applications in water supply, distribution, and transportation across commercial, industrial, and agricultural sectors Connected to an appropriate pressure sensor, PRO-DG adjusts the motor rotation speed to be varied according to water demand and maintains a constant pressure in the system for greater comfort and energy savings.",
+  "apps": [],
+  "tech": {
+   "Ambient temperature": "up to +40 °C",
+   "Frequency": "50/60 Hz",
+   "Ingress protection rating": "IP 54"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/PRO-DG.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/PRO-DG_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "fcr-90-130-200-240",
+  "url": "https://www.pedrollo.com/en/product/surface/multistage-centrifugal/multistage-horizontal/fcr-90-130-200-240/",
+  "path": "surface/multistage-centrifugal/multistage-horizontal/fcr-90-130-200-240/",
+  "name": "FCR 90-130-200-240",
+  "type": "Stainless steel horizontal multi-stage centrifugal pumps",
+  "desc": "Designed to transfer clean water free from abrasive particles and safe liquids that will not damage any of the pump's components. Highly reliable and quiet, they are suitable for domestic applications. They work seamlessly with small to medium-sized pressure tanks, offering an ideal setup for all irrigation requirements.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 240 l/min (14.4m³/h)",
+   "head up": "up to 113 m",
+   "Manometric suction head": "up to 7 m",
+   "Liquid temperature": "between -10 °C and +90 °C",
+   "Ambient temperature": "up to +40 °C",
+   "Maximum working pressure": "11 bar",
+   "Motor": "2 poles",
+   "Ingress protection rating": "IP X4"
+  },
+  "materials": {
+   "Pump housing": "Stainless steel AISI 304",
+   "Impellers": "Stainless steel AISI 304",
+   "Diffusers": "Stainless steel AISI 304",
+   "Shaft": "Stainless steel AISI 431",
+   "Pump cover": "Stainless steel AISI 304"
+  },
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/FCR-90-130-200-240.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/FCR-90-130-200-240_EN-datasheet_50Hz.pdf"
+ },
+ {
+  "slug": "gp3a",
+  "url": "https://www.pedrollo.com/en/product/pressure-groups/variable-speed/gp3a/",
+  "path": "pressure-groups/variable-speed/gp3a/",
+  "name": "GP3A",
+  "type": "Variable speed pumping units",
+  "desc": "GP3A is a variable-speed pressure boosting unit comprising three electric pumps connected in parallel and integrated into a single assembly. The system is electronically managed by three interconnected PRO-DG controllers, which automatically adjust pump operation to match varying water demand, maintaining a constant system pressure under all operating conditions.; When water withdrawal reduces the system pressure, the first pump activates to meet the required flow rate, maintaining pressure at the set value. As the maximum rotation speed is reached, additional pumps start up in sequence to fulfill the system's water demand.",
+  "apps": [],
+  "tech": {
+   "Flow rate": "up to 2250 l/min (135 m 3 /h)",
+   "Head up": "up to 160 m",
+   "Liquid temperature": "between 0 °C and +60 °C",
+   "Ambient temperature": "between -10 °C and +40 °C",
+   "Max. pressure in the pump body": "16 bar",
+   "Power supply": "Single-phase 1~230V; Three-phase 3~400V",
+   "Motor": "2 poles"
+  },
+  "materials": {},
+  "image": "https://www.pedrollo.com/wp-content/uploads/products/GP3A.webp",
+  "datasheet": "https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/GP3A_EN-datasheet_50Hz.pdf"
+ }
+]
