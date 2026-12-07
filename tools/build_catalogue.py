@@ -214,5 +214,6 @@ ORIGIN = {'Riello': 'Italian', 'ICI Caldaie': 'Italian', 'Coterm': 'Italian', 'P
 for p in out:
     if ORIGIN.get(p['maker']): p['origin'] = ORIGIN[p['maker']] + ' product'
     if p['maker'] in ('KLINGER Schöneberg', 'Klinger'): p['maker'] = 'KLINGER'  # one brand on the site (Dad #87); origin set above stays per product
+out.sort(key=lambda p: p['maker'] != 'Coterm')  # Coterm first in the default order (Dad #89)
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'products')
