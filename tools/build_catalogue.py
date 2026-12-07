@@ -238,6 +238,18 @@ if os.path.exists(wj_):
                         summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
                         page=o['page_url'], pdf=o['datasheet_url']))
 
+# Wieland Onda heat exchangers (raw/catalogue/onda/onda.json, built by make_onda.py from onda-it.com/eng, Dad #121)
+oj_ = os.path.join(R, 'raw/catalogue/onda/onda.json')
+if os.path.exists(oj_):
+    for o in json.load(open(oj_, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        out.append(dict(slug=s_, cat=o['cat'], name=ov.get('name') or o['name'], line=ov.get('line') or o['line'], maker='Wieland Onda', model=o['model'],
+                        summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
+                        page=o['page_url'], pdf=o['datasheet_url']))
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):
