@@ -2005,7 +2005,7 @@
 "cat": "Boiler spare parts",
 "name": "Level gauge and gaskets",
 "line": "Klinger reflex",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "Reflex level gauge with gauge cocks",
 "summary": "KLINGER reflex and transparent level gauges for boilers and vessels; in a reflex gauge the liquid space shows black and the steam space silver-white.",
 "specs": {
@@ -6824,7 +6824,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K110",
 "line": "DN 8 - DN 20",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K110: mini plant ball valve with female threaded ends. Available in sizes DN 8–DN 20, ratings PN 100, PN 160, -50 to +225 °C.",
 "specs": {
@@ -6846,7 +6846,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K120",
 "line": "DN 8 - DN 20",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K120: mini plant ball valve with male threaded ends. Available in sizes DN 8–DN 20, ratings PN 100, PN 160, -50 to +225 °C.",
 "specs": {
@@ -6868,7 +6868,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K130",
 "line": "DN 8 - DN 20",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K130: mini plant ball valve with male and female threaded ends. Available in sizes DN 8–DN 20, ratings PN 100, PN 160, -50 to +225 °C.",
 "specs": {
@@ -6890,7 +6890,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K140",
 "line": "DN 8 - DN15",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K140: mini plant ball valve with pipe screwing light/heavy series. Available in sizes DN 8–DN15, ratings PN 100, PN 160, PN 250, -50 to +225 °C.",
 "specs": {
@@ -6912,7 +6912,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K150",
 "line": "DN 8 - DN15",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K150: mini plant ball valve for clamping ring connection. Available in sizes DN 8–DN15, ratings PN 100, PN 160, PN 250, -50 to +225 °C.",
 "specs": {
@@ -6934,7 +6934,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K200",
 "line": "DN 15 - DN 200 · NPS 1/2\" - NPS 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K200: flanged ball valve, floating ball, soft seated. Available in sizes DN 15–DN 200 / NPS 1/2\"–NPS 8\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -6960,7 +6960,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K220",
 "line": "DN 15 - DN 200 · NPS 1/2\" - NPS 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K220: flanged ball valve, floating ball, single side spring loaded seat ring, soft seated. Available in sizes DN 15–DN 200 / NPS 1/2\"–NPS 8\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -6986,7 +6986,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K210",
 "line": "DN 80 - DN 500 · NPS 3\" - NPS 20\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K210: flanged ball valve, trunnion mounted ball, both sides spring loaded seat rings, soft seated. Available in sizes DN 80–DN 500 / NPS 3\"–NPS 20\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -7012,7 +7012,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K224",
 "line": "DN 15 - DN 200 · NPS 1/2\" - NPS 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K224: flanged ball valve, floating ball, single side spring loaded seat ring, PEEK seated. Available in sizes DN 15–DN 200 / NPS 1/2\"–NPS 8\", ratings PN 10, PN 16, PN 40, Class 150, Class 300, -29 to +260 °C.",
 "specs": {
@@ -7038,7 +7038,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K214",
 "line": "DN 80 - DN 500 · NPS 3\" - NPS 20\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K214: flanged ball valve, trunnion mounted ball, both sides spring loaded seat rings, PEEK seated. Available in sizes DN 80–DN 500 / NPS 3\"–NPS 20\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +260 °C.",
 "specs": {
@@ -7064,7 +7064,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K221",
 "line": "DN 15 - DN 200 · NPS 1/2\" - NPS 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K221: flanged ball valve, floating ball, single side spring loaded seat ring, metal seated. Available in sizes DN 15–DN 200 / NPS 1/2\"–NPS 8\", ratings PN 10, PN 16, PN 40, Class 150, Class 300, -29 to +400 °C.",
 "specs": {
@@ -7090,7 +7090,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K211",
 "line": "DN 80 - DN 300 · NPS 3\" - NPS 12\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K211: flanged ball valve, trunnion mounted ball, both sides spring loaded seat rings, metal seated. Available in sizes DN 80–DN 300 / NPS 3\"–NPS 12\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +400 °C.",
 "specs": {
@@ -7116,7 +7116,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K230",
 "line": "DN 80 - DN 500 · NPS 3\" - NPS 20\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K230: flanged ball valve, trunnion mounted ball, single side spring loaded seat ring, free outlet, soft seated. Available in sizes DN 80–DN 500 / NPS 3\"–NPS 20\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -7142,7 +7142,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K231",
 "line": "DN 80 - DN 300 · NPS 2\" - NPS 12\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K231: flanged ball valve, trunnion mounted ball, single side spring loaded seat ring, free outlet, metal seated. Available in sizes DN 80–DN 300 / NPS 2\"–NPS 12\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +400 °C.",
 "specs": {
@@ -7168,7 +7168,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K234",
 "line": "DN 80 - DN 500",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K234: flanged ball valve, trunnion mounted ball, single side spring loaded seat ring, free outlet, PEEK seated. Available in sizes DN 80–DN 500, ratings PN 16, PN 40, Class 150, Class 300, -29 to +260 °C.",
 "specs": {
@@ -7193,7 +7193,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K220-S-DE - cavity relief",
 "line": "DN 15 - DN 200 · NPS 1/2\" - NPS 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K220-S-DE - cavity relief: flanged ball valves, floating ball, soft seated, both sides spring loaded seat rings. Available in sizes DN 15–DN 200 / NPS 1/2\"–NPS 8\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -7219,7 +7219,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K224-S-DE - cavity relief",
 "line": "DN 15 - DN 200 · NPS 1/2\" - NPS 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K224-S-DE - cavity relief: flanged ball valves, floating ball, PEEK seated, both sides spring loaded seat rings. Available in sizes DN 15–DN 200 / NPS 1/2\"–NPS 8\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +260 °C.",
 "specs": {
@@ -7245,7 +7245,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K221-S-DE - cavity relief",
 "line": "DN 15 - DN 200 · NPS 1/2\" - 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K221-S-DE - cavity relief: flanged ball valves, floating ball, metal seated, both sides spring loaded seat rings. Available in sizes DN 15–DN 200 / NPS 1/2\"–8\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +400 °C.",
 "specs": {
@@ -7271,7 +7271,7 @@
 "cat": "Valves",
 "name": "INTEC Duoball K200-S",
 "line": "DN 15 - DN 100 · NPS 1/2\" - NPS 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC Duoball K200-S: duoball valve, floating ball, soft seated. Available in sizes DN 15–DN 100 / NPS 1/2\"–NPS 4\", ratings PN 16, PN 40, Class 150, Class 300, -10 to +225 °C.",
 "specs": {
@@ -7297,7 +7297,7 @@
 "cat": "Valves",
 "name": "INTEC Duoball K224-S",
 "line": "DN 15 - DN 100 · NPS 1/2\" - NPS 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC Duoball K224-S: duoball valve, floating ball, PEEK seated. Available in sizes DN 15–DN 100 / NPS 1/2\"–NPS 4\", ratings PN 16, PN 40, Class 150, Class 300, -10 to +260 °C.",
 "specs": {
@@ -7323,7 +7323,7 @@
 "cat": "Valves",
 "name": "INTEC Duoball K221-S",
 "line": "DN 15 - DN 100",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC Duoball K221-S: duoball valve, floating ball, metal seated. Available in sizes DN 15–DN 100, ratings PN 16, PN 40, Class 150, Class 300, -10 to +400 °C.",
 "specs": {
@@ -7348,7 +7348,7 @@
 "cat": "Valves",
 "name": "INTEC Duoball K210-S",
 "line": "DN 80 - DN 150 · NPS 3\" - NPS 6\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC Duoball K210-S: duoball valve, trunnion mounted ball, soft seated. Available in sizes DN 80–DN 150 / NPS 3\"–NPS 6\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -7374,7 +7374,7 @@
 "cat": "Valves",
 "name": "INTEC Duoball K214-S",
 "line": "DN 80 - DN 150 · NPS 3\" - NPS 6\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC Duoball K214-S: duoball valve, trunnion mounted ball, PEEK seated. Available in sizes DN 80–DN 150 / NPS 3\"–NPS 6\", ratings PN 16, PN 40, Class 150, Class 300, -10 to +260 °C.",
 "specs": {
@@ -7400,7 +7400,7 @@
 "cat": "Valves",
 "name": "INTEC Duoball K211-S",
 "line": "DN 80 - DN 150 · NPS 3\" - NPS 6\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC Duoball K211-S: duoball valve, trunnion mounted ball, metal seated. Available in sizes DN 80–DN 150 / NPS 3\"–NPS 6\", ratings PN 16, PN 40, Class 150, Class 300, -10 to +400 °C.",
 "specs": {
@@ -7426,7 +7426,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K200-K",
 "line": "DN 15 - DN 80",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K200-K: wafer type ball valve, floating ball, soft seated. Available in sizes DN 15–DN 80, ratings PN 40, -10 to +225 °C.",
 "specs": {
@@ -7449,7 +7449,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K221-K",
 "line": "DN 15 - DN 80",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K221-K: wafer type ball valve, floating ball, single side spring loaded seat ring, metal seated. Available in sizes DN 15–DN 80, ratings PN 40, -10 to +400 °C.",
 "specs": {
@@ -7472,7 +7472,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K224-K",
 "line": "DN 15 - DN 80",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K224-K: wafer type ball valve, floating ball, single side spring loaded seat ring, PEEK seated. Available in sizes DN 15–DN 80, ratings PN 40, -10 to +225 °C.",
 "specs": {
@@ -7495,7 +7495,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K204-S-D",
 "line": "DN 25/20",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K204-S-D: steam ball valve, outlet pressure relief connection threaded end. Available in sizes DN 25/20, ratings PN25, -10 to +210 °C.",
 "specs": {
@@ -7517,7 +7517,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K410",
 "line": "DN 15 - DN 100 · NPS 1/2\" - NPS 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K410: multiple way ball valve, trunnion mounted ball, both sides spring loaded seat rings, soft seated. Available in sizes DN 15–DN 100 / NPS 1/2\"–NPS 4\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -7543,7 +7543,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K411",
 "line": "DN 15 - DN 100 · NPS 1/2\" - NPS 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K411: multiple way ball valve, trunnion mounted ball, both sides spring loaded seat rings, metal seated. Available in sizes DN 15–DN 100 / NPS 1/2\"–NPS 4\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -7569,7 +7569,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K414",
 "line": "DN 15 - DN 100 · NPS 1/2\" - 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K414: multiple way ball valve, trunnion mounted ball, both sides spring loaded seat rings, PEEK seated. Available in sizes DN 15–DN 100 / NPS 1/2\"–4\", ratings PN 16, PN 40, Class 150, Class 300, -29 to +225 °C.",
 "specs": {
@@ -7595,7 +7595,7 @@
 "cat": "Valves",
 "name": "Manifold ball valve INTEC K410-S",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Multi-port manifold ball valve for precise sampling and online analysis, with minimal dead volume and a PEEK-bearing trunnion ball in stainless steel. TA-Luft certified for 100,000 cycles at -40 to +220 °C.",
 "specs": {
@@ -7617,7 +7617,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K500",
 "line": "DN 80/50 - DN 200/150",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K500: tank bottom ball valve, floating ball, single side spring loaded seat ring, soft seated. Available in sizes DN 80/50–DN 200/150, ratings PN 10, PN 16, -10 to +225 °C.",
 "specs": {
@@ -7639,7 +7639,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K521",
 "line": "DN 80/50 - DN 200/150",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K521: tank bottom ball valve, floating ball, single side spring loaded seat ring, metal seated. Available in sizes DN 80/50–DN 200/150, ratings PN 10, PN 16, -10 to +400 °C.",
 "specs": {
@@ -7661,7 +7661,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K524",
 "line": "DN 80/50 - DN 200/150",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K524: tank bottom ball valve, floating ball, single side spring loaded seat ring, PEEK seated. Available in sizes DN 80/50–DN 200/150, ratings PN 10, PN 16, -10 to +260 °C.",
 "specs": {
@@ -7683,7 +7683,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K531",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K531: tank bottom ball valve, trunnion mounted ball, single side spring loaded seat ring, free outlet, metal seated. Available in ratings PN 10, PN 16, -10 to +400 °C.",
 "specs": {
@@ -7704,7 +7704,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K610/3",
 "line": "DN 1/2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K610/3: pressure gauge ball valve, threaded pin, collar cap with cap nut / with vent bore. Available in sizes DN 1/2\", ratings PN 100, -50 to +225 °C.",
 "specs": {
@@ -7726,7 +7726,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K620/2",
 "line": "DN 15 - DN 100",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K620/2: pressure gauge ball valve, flange connection, collar cap with cap nut / without vent bore. Available in sizes DN 15–DN 100, ratings PN 16, PN 40, -50 to +225 °C.",
 "specs": {
@@ -7748,7 +7748,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K620/3",
 "line": "DN 15 - DN 100",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K620/3: pressure gauge ball valve, flange connection, collar cap with cap nut / with vent bore. Available in sizes DN 15–DN 100, ratings PN 16, PN 40, -50 to +225 °C.",
 "specs": {
@@ -7770,7 +7770,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K620/4-2",
 "line": "DN 15 - DN 100",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K620/4-2: pressure gauge ball valve, flange connection, collar cap with cap nut / with vent bore, expansion tube resp. test connection. Available in sizes DN 15–DN 100, ratings PN 16, PN 40, -50 to +225 °C.",
 "specs": {
@@ -7792,7 +7792,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K640/2",
 "line": "DN 15 - DN 100",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K640/2: pressure gauge ball valve, flange connection, pipe screwing / without vent bore. Available in sizes DN 15–DN 100, ratings PN 16, PN 40, -50 to +225 °C.",
 "specs": {
@@ -7814,7 +7814,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K730",
 "line": "DN 15 - DN 200",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K730: sampling device ball valve, ball bore 30mm, sample volume per switch 10/15/25 ml, soft seated. Available in sizes DN 15–DN 200, ratings PN 16, PN 40, -10 to +225 °C.",
 "specs": {
@@ -7836,7 +7836,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K740",
 "line": "DN 15 - DN 200",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K740: sampling device ball valve, ball bore 40mm, sample volume per switch 40/50/70 ml, soft seated. Available in sizes DN 15–DN 200, ratings PN 16, PN 40, -10 to +225 °C.",
 "specs": {
@@ -7858,7 +7858,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K731",
 "line": "DN 15 - DN 200",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K731: sampling device ball valve, ball bore 30mm, sample volume per switch 10/15/25 ml, metal seated. Available in sizes DN 15–DN 200, ratings PN 16, PN 40, -10 to +400 °C.",
 "specs": {
@@ -7880,7 +7880,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K741",
 "line": "DN 15 - DN 200",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K741: sampling device ball valve, ball bore 40mm, sample volume per switch 40/50/70 ml, metal seated. Available in sizes DN 15–DN 200, ratings PN 16, PN 40, -10 to +400 °C.",
 "specs": {
@@ -7902,7 +7902,7 @@
 "cat": "Valves",
 "name": "Ball valve INTEC K811",
 "line": "DN16, DN24, DN30, DN45, DN58",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC K811: high-pressure ball valve, trunnion mounted ball, both sides spring loaded seat rings, metal seated. Available in sizes DN16, DN24, DN30, DN45, DN58, ratings PN 325, -10 to +400 °C.",
 "specs": {
@@ -7925,7 +7925,7 @@
 "cat": "Valves",
 "name": "Ball valve TYPE 300 P",
 "line": "DN 1/4\" - DN 2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "TYPE 300 P: sampling device ball valve with sampling tube. Available in sizes DN 1/4\"–DN 2\", ratings PN 63, -10 to +210 °C.",
 "specs": {
@@ -7947,7 +7947,7 @@
 "cat": "Valves",
 "name": "Ball valve TYPE 300 P with spring close unit TYPE 43",
 "line": "DN 1/4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "TYPE 300 P with spring close unit TYPE 43: sampling device ball valve with sampling tube and spring close unit. Available in sizes DN 1/4\", ratings PN 63, -10 to +210 °C.",
 "specs": {
@@ -7969,7 +7969,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 1T M",
 "line": "DN 1/4\" - DN 2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 1T M: one-piece ball valve, threaded ends. Available in sizes DN 1/4\"–DN 2\", ratings PN 63, -10 to +225 °C.",
 "specs": {
@@ -7991,7 +7991,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 2T M (NC)",
 "line": "DN 1/4\" - DN 3\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 2T M (NC): two-piece ball valve, threaded ends. Available in sizes DN 1/4\"–DN 3\", ratings PN 40, PN 63, -10 to +225 °C.",
 "specs": {
@@ -8013,7 +8013,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH2T E",
 "line": "DN 6 - DN 16",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH2T E: two-piece ball valve with pipe screwing. Available in sizes DN 6–DN 16, ratings PN 63, -10 to +225 °C.",
 "specs": {
@@ -8035,7 +8035,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 2T K",
 "line": "DN 4 - DN 16",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 2T K: two-piece ball valve with clamping ring connection. Available in sizes DN 4–DN 16, ratings PN 63, -10 to +225 °C.",
 "specs": {
@@ -8057,7 +8057,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 2T K HP",
 "line": "DN 4 - DN 16",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 2T K HP: two-piece ball valve with clamping ring connection, high-pressure. Available in sizes DN 4–DN 16, ratings PN 160, -10 to +225 °C.",
 "specs": {
@@ -8079,7 +8079,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH3T M (NC)",
 "line": "DN 1/4\" - DN 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH3T M (NC): three-piece ball valve, threaded ends. Available in sizes DN 1/4\"–DN 4\", ratings PN 63, PN 100, -10 to +225 °C.",
 "specs": {
@@ -8102,7 +8102,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 3T S (NC)",
 "line": "DN 1/4\" - DN 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 3T S (NC): three-piece ball valve, butt weld ends. Available in sizes DN 1/4\"–DN 4\", ratings PN 63, PN 100, -10 to +225 °C.",
 "specs": {
@@ -8125,7 +8125,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 3T SV (NC)",
 "line": "DN 1/2\" - DN 4\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 3T SV (NC): three-piece ball valve, extended butt weld ends. Available in sizes DN 1/2\"–DN 4\", ratings PN 63, PN 100, -10 to +225 °C.",
 "specs": {
@@ -8148,7 +8148,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 3T F (NC)",
 "line": "DN 15 - DN 100",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 3T F (NC): three-piece ball valve, flange connection. Available in sizes DN 15–DN 100, ratings PN 16, PN 40, -10 to +225 °C.",
 "specs": {
@@ -8171,7 +8171,7 @@
 "cat": "Valves",
 "name": "RK-Proball KH 3W M",
 "line": "DN 1/4\" - DN 2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Proball KH 3W M: three-way ball valve, threaded ends. Available in sizes DN 1/4\"–DN 2\", ratings PN 40, PN 63, -10 to +225 °C.",
 "specs": {
@@ -8193,7 +8193,7 @@
 "cat": "Valves",
 "name": "Chemoball KH2F-CI",
 "line": "DN 15 - DN 100",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Chemoball KH2F-CI: ball valves for application in chemical industry, floating ball, soft seated. Available in sizes DN 15–DN 100, ratings PN 16, PN 40, -10 to +225 °C.",
 "specs": {
@@ -8215,7 +8215,7 @@
 "cat": "Valves",
 "name": "RK-Ball-o-top V 2000",
 "line": "DN 1/4\" - DN 2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "RK-Ball-o-top V 2000: brass ball valve, threaded ends, full bore. Available in sizes DN 1/4\"–DN 2\", ratings PN 25, PN 40, PN 63, -20 to +150 °C.",
 "specs": {
@@ -8237,7 +8237,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHE-FK",
 "line": "DN 15 - DN 200",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHE-FK: two-piece ball valve, short flange design. Available in sizes DN 15–DN 200, ratings PN 16, PN 40, -10 to +200 °C.",
 "specs": {
@@ -8260,7 +8260,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHE-CL",
 "line": "DN 1/2\" - DN 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHE-CL: two-piece ball valve, flange design (ANSI). Available in sizes DN 1/2\"–DN 8\", ratings Class 150, -10 to +300 °C.",
 "specs": {
@@ -8283,7 +8283,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHI",
 "line": "DN 150 - DN 800",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHI: two-piece ball valve, flange connection, full bore. Available in sizes DN 150–DN 800, ratings PN 25, PN 40, -10 to +200 °C.",
 "specs": {
@@ -8306,7 +8306,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHSVI",
 "line": "DN 150 - DN 1000",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHSVI: two-piece ball valve, butt weld ends, full bore. Available in sizes DN 150–DN 1000, ratings PN 25/40, -10 to +200 °C.",
 "specs": {
@@ -8328,7 +8328,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHA-F",
 "line": "DN 15 - DN 125",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHA-F: three-piece ball valve, flange design, full bore. Available in sizes DN 15–DN 125, ratings PN 40, -10 to +300 °C.",
 "specs": {
@@ -8351,7 +8351,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHA-S",
 "line": "DN 15 - DN 125",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHA-S: three-piece ball valve, welding ends, full bore. Available in sizes DN 15–DN 125, ratings PN 40, PN 63, PN 100, -10 to +300 °C.",
 "specs": {
@@ -8374,7 +8374,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHA-G",
 "line": "DN 1/2\" - DN 2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHA-G: three-piece ball valve, threaded connection, full bore. Available in sizes DN 1/2\"–DN 2\", ratings PN 40, PN 63, PN 100, -10 to +300 °C.",
 "specs": {
@@ -8397,7 +8397,7 @@
 "cat": "Valves",
 "name": "BALLOSTAR KHA-SL",
 "line": "DN 15 - DN 125",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER BALLOSTAR KHA-SL: three-piece ball valve, welding ends, full bore. Available in sizes DN 15–DN 125, ratings PN 40, PN 63, PN 100, -10 to +300 °C.",
 "specs": {
@@ -8420,7 +8420,7 @@
 "cat": "Valves",
 "name": "INTEC 40KS spring closing unit",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC 40KS spring return unit for hand-operated quarter-turn valves: releasing the lever sends the valve back to its safe position. Spring force adjustable in service.",
 "specs": {
@@ -8440,7 +8440,7 @@
 "cat": "Valves",
 "name": "INTEC air header",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Air header accessory for INTEC ball valves.",
 "specs": {
@@ -8459,7 +8459,7 @@
 "cat": "Valves",
 "name": "INTEC Duoball double block ball valve",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "INTEC Duoball valve with two balls in one body for double block and bleed shut-off in chemical, petrochemical and pharma plants.",
 "specs": {
@@ -8478,7 +8478,7 @@
 "cat": "Valves",
 "name": "Top entry ball valve INTEC K211-STD-SE-TT",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "INTEC K211-STD-SE-TT",
 "summary": "Top-entry ball valve INTEC K211-STD-SE-TT whose internals can be replaced through the cover with the valve left in the line. Can be supplied with weld ends instead of flanges.",
 "specs": {
@@ -8498,7 +8498,7 @@
 "cat": "Valves",
 "name": "Pressure relief ball valve INTEC K220-S-FS-DE",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "INTEC K220-S-FS-DE",
 "summary": "Flanged ball valve with spring-loaded seats on both sides that vents cavity overpressure (2 bar above line) to the upstream side. Works in both flow directions.",
 "specs": {
@@ -8518,7 +8518,7 @@
 "cat": "Valves",
 "name": "INTEC ball valve up to 1,500 bar",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Trunnion-mounted INTEC ball valve for water-jet cutting at up to 1,500 bar with abrasive sand slurry. High-strength steel body, strength-tested to 2,250 bar.",
 "specs": {
@@ -8538,7 +8538,7 @@
 "cat": "Valves",
 "name": "Special valves for custom applications",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Custom-engineered special valves developed with the customer for specific plant problems.",
 "specs": {
@@ -8557,7 +8557,7 @@
 "cat": "Valves",
 "name": "Actuated ball valves (automation solutions)",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Actuated versions of most KLINGER valves, with electric or pneumatic actuators to customer specification for remote and process-controlled operation.",
 "specs": {
@@ -8581,7 +8581,7 @@
 "cat": "Valves",
 "name": "Piston valve KVN DN15-50",
 "line": "DN 15 - DN 50",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER KVN DN15-50: piston valves, flange design. Available in sizes DN 15–DN 50, ratings PN 16, PN 40, -10 to +400 °C.",
 "specs": {
@@ -8606,7 +8606,7 @@
 "cat": "Valves",
 "name": "Piston valve KVN DN65-150",
 "line": "DN 65 - DN 150",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER KVN DN65-150: piston valves, flange design. Available in sizes DN 65–DN 150, ratings PN 16, -10 to +300 °C.",
 "specs": {
@@ -8628,7 +8628,7 @@
 "cat": "Valves",
 "name": "Piston valve KVN DN65-200",
 "line": "DN 65 - DN 200",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER KVN DN65-200: piston valves, flange design, pressure balanced. Available in sizes DN 65–DN 200, ratings PN 16, PN 40, -10 to +400 °C.",
 "specs": {
@@ -8651,7 +8651,7 @@
 "cat": "Valves",
 "name": "Piston valve KVMN",
 "line": "DN 1/2\" - DN 2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER KVMN: piston valves, DIN sleeved connections or NPT sleeved connections. Available in sizes DN 1/2\"–DN 2\", ratings PN 16, PN 63, -10 to +400 °C.",
 "specs": {
@@ -8674,7 +8674,7 @@
 "cat": "Valves",
 "name": "Piston valve KVSN socket weld",
 "line": "DN 1/2\" - DN 2\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER KVSN socket weld: piston valves, socket weld ends. Available in sizes DN 1/2\"–DN 2\", ratings PN 63, -10 to +400 °C.",
 "specs": {
@@ -8696,7 +8696,7 @@
 "cat": "Valves",
 "name": "Piston valve KVSN butt weld",
 "line": "DN 15 - DN 50",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER KVSN butt weld: piston valves, butt weld ends. Available in sizes DN 15–DN 50, ratings PN 63, -10 to +400 °C.",
 "specs": {
@@ -8718,7 +8718,7 @@
 "cat": "Valves",
 "name": "Piston valve KVN DN1/2\" - 8\" ANSI",
 "line": "DN 1/2\" - DN 8\"",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER KVN DN1/2\" - 8\" ANSI: piston valves, flange design (ANSI). Available in sizes DN 1/2\"–DN 8\", ratings Class 150, Class 300, -10 to +400 °C.",
 "specs": {
@@ -8740,7 +8740,7 @@
 "cat": "Valves",
 "name": "High-pressure needle valve NVK-HP",
 "line": "DN 4 - DN 10",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "NVK-HP - high-pressure valve: high-pressure needle valve with stuffing box. Available in sizes DN 4–DN 10, ratings PN 315, 0 to +300 °C.",
 "specs": {
@@ -8762,7 +8762,7 @@
 "cat": "Valves",
 "name": "Small needle valve NVFK-HP",
 "line": "DN 4 - DN 10",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "NVFK-HP - Small valve: high-pressure needle valve, bellow sealed, with stuffing box. Available in sizes DN 4–DN 10, ratings PN 250, 0 to +300 °C.",
 "specs": {
@@ -8784,7 +8784,7 @@
 "cat": "Valves",
 "name": "AB gauge cocks",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Simple, robust KLINGER AB plug cocks for instrument and measurement lines, with a cylindrical plug and elastic packing sleeve for quick quarter-turn shut-off.",
 "specs": {
@@ -8803,7 +8803,7 @@
 "cat": "Boiler spare parts",
 "name": "Liquid level gauges (reflex and transparent)",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER liquid level gauges in reflex and transparent designs for direct level reading on boilers and vessels, built in materials from low-temperature to high-temperature steels.",
 "specs": {
@@ -8826,7 +8826,7 @@
 "cat": "Boiler spare parts",
 "name": "Gauge glasses",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "KLINGER reflex and transparent gauge glasses made in-house from thermally toughened \"extra-hard\" borosilicate glass, in long and circular formats.",
 "specs": {
@@ -8849,7 +8849,7 @@
 "cat": "Boiler spare parts",
 "name": "Magnetic level gauges",
 "line": "",
-"maker": "KLINGER",
+"maker": "Klinger",
 "model": "",
 "summary": "Magnetic level gauges for toxic or hazardous media, giving continuous local or remote level indication. Can be built to almost any length.",
 "specs": {
