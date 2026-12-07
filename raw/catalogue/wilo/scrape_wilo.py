@@ -1,8 +1,8 @@
 """Wilo product series pages (Wilo Middle East catalogue, wilo.com/ae/en, 50 Hz) -> wilo-raw.json + img/.
-One page = one series. Batch A (heating and cooling), agreed with the owner 2026-12-07.
+One page = one series. Batch A (heating and cooling) and B (water supply, boosting, fire sets), agreed with the owner 2026-12-07.
 The catalogue list only paginates in the browser, so the series are named here; each name is looked up in the 50 Hz list per design type.
-Run: python -I raw/catalogue/wilo/scrape_wilo.py   (from the repo root)"""
-import html, json, os, re, subprocess
+Run: python -I raw/catalogue/wilo/scrape_wilo.py [b]   (from the repo root; no argument = batch A -> wilo-raw.json, b -> wilo-b-raw.json)"""
+import html, json, os, re, subprocess, sys
 
 D = os.path.dirname(os.path.abspath(__file__))
 UA = 'Mozilla/5.0 (EQ Technical catalogue build)'
@@ -15,6 +15,15 @@ BATCH_A = ['Atmos PICO', 'Stratos PICO', 'Stratos PICO-Z', 'Yonos PICO', 'Yonos 
            'Stratos GIGA2.0-B', 'Yonos GIGA2.0-B', 'Atmos GIGA-B', 'BM', 'BAC', 'Atmos BST',
            'Yonos GIGA-N', 'Atmos GIGA-N', 'Atmos GIGA-NHT', 'CronoNorm-NLG', 'Atmos GIGA-NX', 'VeroNorm NPG',
            'Atmos TERA-SCH', 'SCP', 'SiFlux']
+BATCH_B = ['Helix FIRST V', 'Helix2.0-VE', 'Helix VE', 'Helix V', 'Helix VF', 'Multivert MVIS', 'Multivert MVISE', 'Medana CV1-L',
+           'Economy MHI', 'HiMulti 3', 'HiMulti 5', 'Medana CH1-L', 'Medana CH1-LC', 'Medana CH3-LE', 'Medana CH1-LSP', 'Zeox FIRST H', 'Zeox FIRST V',
+           'Isar BOOST5', 'SiBoost2.0 Smart 1 Helix VE', 'SiBoost2.0 Smart Helix VE', 'Isar MODH1-E-1', 'Isar MODH1-E-2/3', 'Comfort CO-/COR-Helix V.../CC',
+           'Comfort CO-/COR-MVI.../CC', 'Comfort-Vario COR MVIE.../SCe', 'Comfort-Vario COR-1 MVIE...-GE', 'Economy CO-1 Helix V.../EC', 'Economy CO/T-1 Helix V',
+           'HiMulti 3 C', 'HiMulti 3 H', 'Isar MODH1-1', 'Isar MODH1-2/3', 'Isar MODV1-1', 'Isar MODV1-2/3', 'SiBoost Smart (FC) Helix V', 'SiBoost Smart 1 Helix VE',
+           'SiBoost Smart 1 MVISE', 'SiBoost Smart MVISE', 'Comfort-Vario COR/T-1 Helix2.0 VE...-GE', 'Isar 1ECH1-L', 'Isar 2ECH1-L',
+           'SiFire EN', 'SiFire Easy', 'SiFire FIRST', 'FireSet']
+B = sys.argv[1] if len(sys.argv) > 1 else 'a'
+NAMES = {'a': BATCH_A, 'b': BATCH_B}[B]
 K = '8ae2819c8e9774cf018ea36fa2c86c6b_SM_8ae2819c89cdcef00189e3827dff2b12_SF'  # 'Design type' filter
 
 
@@ -42,8 +51,8 @@ for t in sorted(set(re.findall(r'8ae2819c89cdcef00189e3827dff2b12_SF=(\d+)', fir
     for path, card in re.findall(r'href="/ae/en/Catalogue/en/products/([^"?]+)\?rcre1=50hz"[^>]*>(.*?)</a>', s, re.S):
         found.setdefault(path, text(card))
 paths = {}
-for n in BATCH_A:
-    hit = [p for p, c in found.items() if c.startswith(n + ' ') and not any(c.startswith(m + ' ') for m in BATCH_A if len(m) > len(n) and m.startswith(n))]
+for n in NAMES:
+    hit = [p for p, c in found.items() if c.startswith(n + ' ') and not any(c.startswith(m + ' ') for m in NAMES if len(m) > len(n) and m.startswith(n))]
     assert len(hit) == 1, (n, hit)
     paths[n] = hit[0]
 
@@ -60,6 +69,6 @@ for n, path in paths.items():
     out.append(dict(slug=slug, name=n, url=url, type=title.split(' | ', 1)[1] if ' | ' in title else '', design=' '.join(section(s, 'Design')),
                     application=' '.join(section(s, 'Application')), tech=section(s, 'Technical data'), materials=section(s, 'Materials'), image=img))
     print(slug, len(out[-1]['tech']), 'tech', len(out[-1]['materials']), 'mat')
-assert len(out) == 54, len(out)
-json.dump(out, open(os.path.join(D, 'wilo-raw.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+assert len(out) == len(NAMES), len(out)
+json.dump(out, open(os.path.join(D, 'wilo-raw.json' if B == 'a' else 'wilo-%s-raw.json' % B), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out), 'series')

@@ -1,0 +1,1351 @@
+[
+ {
+  "slug": "helix-first-v",
+  "name": "Helix FIRST V",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/helix-first-v_id582?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "Non-self-priming, multistage high-pressure centrifugal pump in vertical design with in-line connections",
+  "application": "Water distribution and pressure boosting Industrial circulation systems Process water Closed cooling circuits Fire-fighting systems Washing systems Irrigation",
+  "tech": [
+   "Electrical connection: 3~400 V ±10 %, 50 Hz",
+   "Fluid temperature range: -30 to 120 °C",
+   "Max. operating pressure: 16, 25 or 30 bar",
+   "IP rating: IP55",
+   "Max. ambient temperature: -15 °C – +50 °C",
+   "Helix FIRST V 2 – 16: PN 16 with oval flanges, PN 25/PN 40 with compatible round flanges according to ISO 2531 and ISO 7005",
+   "Helix FIRST V 22 – 52: PN 16/PN 25/PN 40 with round flanges according to ISO 2531 and ISO 7005"
+  ],
+  "materials": [
+   "Impellers, stage housings and guide vanes of stainless steel 1.4307 (AISI 304L) or 1.4401 (AISI 316)",
+   "Pump housing made of EN-GJL 250, cataphoretically coated",
+   "Shaft made of stainless steel 1.4057 (AISI 304L)",
+   "Sleeve under the mechanical seal 1.4404 (AISI 316L)",
+   "O-ring made of EPDM",
+   "Jacket pipe made of stainless steel 1.4301 (AISI 304)"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo23289/1530859/wilo23289_3.png"
+ },
+ {
+  "slug": "helix2-0-ve",
+  "name": "Helix2.0-VE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/helix2-0-ve_id745?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "Non-self-priming high-pressure multistage centrifugal pump in vertical design with in-line connections, equipped with electronically controlled EC motor of energy efficiency class IE5 in accordance with IEC 60034-30-2.",
+  "application": "Water supply and pressure boosting Industrial circulation systems Process water Closed cooling circuits Heating Washing systems Irrigation",
+  "tech": [
+   "Electrical connection: 3~ 380 V ... 480 V, ±10 %, 50/60 Hz TN, TT, IT",
+   "Fluid temperature range: With EPDM: -30 ... 120 °C (130 °C possible with cartridge and below 16 bar)",
+   "With FKM: -15 ... 90 °C",
+   "Max. operating pressure: 16/25 bar",
+   "IP rating: IP55",
+   "Max. ambient temperature: +50 °C (extended temperature ranges on request)",
+   "Available versions: Helix VE 2 – 16: PN 16 with oval flanges, PN 25 with compatible round flanges according to ISO 2531 and ISO 7005 (Victaulic coupling or tri-clamp connection on request)",
+   "Helix VE 22 – 105: PN 16 and PN 25 with round flanges according to ISO 2531 and ISO 7005"
+  ],
+  "materials": [
+   ""
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo517600/6345775/wilo517600_3.png"
+ },
+ {
+  "slug": "helix-ve",
+  "name": "Helix VE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/helix-ve_id585?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "Non-self-priming high-pressure multistage centrifugal pump in vertical design with in-line connections. Equipped with electronically controlled EC motor of energy efficiency class IE5 in accordance with IEC 60034-30-2",
+  "application": "Water supply and pressure boosting Industrial circulation systems Process water Closed cooling circuits Fire extinguishing systems Washing systems Irrigation",
+  "tech": [
+   "Electrical connection: 3~ 380 V ... 480 V, ±10 %, 50/60 Hz TN, TT, IT",
+   "Fluid temperature range: With EPDM: -30 ... 120 °C (130 °C possible with cartridge and below 16 bar)",
+   "With FKM: -15 ... 90 °C",
+   "Max. operating pressure: 16/25 bar",
+   "IP rating: IP55",
+   "Max. ambient temperature: +50 °C (extended temperature ranges on request)",
+   "Available versions: Helix VE 2 – 16: PN 16 with oval flanges, PN 25 with compatible round flanges according to ISO 2531 and ISO 7005 (Victaulic coupling on request)",
+   "Helix VE 22 – 105: PN 16 and PN 25 with round flanges according to ISO 2531 and ISO 7005"
+  ],
+  "materials": [
+   ""
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo552506/6831139/wilo552506_3.png"
+ },
+ {
+  "slug": "helix-v",
+  "name": "Helix V",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/helix-v_id586?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "Non-self-priming, multistage high-pressure centrifugal pump in vertical design with in-line connections",
+  "application": "Water supply and pressure boosting Industrial circulation systems Process water Closed cooling circuits Fire-fighting systems Washing systems Irrigation",
+  "tech": [
+   "Electrical connection: 3~400 V ±10 %, 50 Hz",
+   "Fluid temperature range: With EPDM: -30 ... 120 °C (130 °C possible with cartridge and below 16 bar)",
+   "With FKM: -15 ... 90 °C",
+   "Max. operating pressure: 16/25/30 bar",
+   "IP rating: IP55",
+   "Max. ambient temperature: +50 °C (extended temperature ranges on request)",
+   "Available versions: Helix V 2 – 16: PN 16 with oval flanges, PN 25/PN 40 with compatible round flanges according to ISO 2531 and ISO 7005 (Victaulic coupling or Tri-clamp connection on request)",
+   "Helix V 22 – 105: PN 16/PN 25/PN 40 with round flanges according to ISO 2531 and ISO 7005"
+  ],
+  "materials": [
+   ""
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo499137/5864705/wilo499137_3.png"
+ },
+ {
+  "slug": "helix-vf",
+  "name": "Helix VF",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/helix-vf_id470?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "High-pressure multistage centrifugal pump in vertical design with in-line connections, VdS or CNBOP certified for use in stationary water extinguishing systems.",
+  "application": "Non-self-priming multistage vertical inline pumps with IE3 efficiency motors, with coupling and spacer above 7,5 kW motor power.",
+  "tech": [
+   "Electrical connection: 3~400 V ± 10 %, 50 Hz",
+   "Max. operating pressure: 16/25/30 bar",
+   "IP rating: IP55",
+   "Available versions:",
+   "Helix ... 2 – 16: PN 16 with oval flanges, PN 25/PN 40 with compatible round flanges according to ISO 2531",
+   "Helix ... 22 – 52: PN 16/PN 25/PN 40 with round flanges according to ISO 2531 and ISO 7005"
+  ],
+  "materials": [
+   "Wilo-Helix FIRST VF are available in cast iron, Wilo-Helix VF are available in AISI304 and AISI316L. The pumps are available with standard mechanical seal or cartridge mechanical seal. Wilo-Helix VF and Wilo-Helix FIRST VF fulfil the VdS requirements for seal materials such as for example EPDM, FKM."
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo499137/5864705/wilo499137_3.png"
+ },
+ {
+  "slug": "multivert-mvis",
+  "name": "Multivert MVIS",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/multivert-mvis_id572?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "Non-self-priming multistage pump with glandless pump motor",
+  "application": "Water supply and pressure boosting systems",
+  "tech": [
+   "Mains connection 3~230 V (±10 %), 50 Hz (∆), 220 V (±10 %), 60 Hz (∆), 400 V (±10 %), 50 Hz (Y) or 380 V (±10 %), 60 Hz (Y)",
+   "Fluid temperature ‐15 to +50 °C",
+   "Max. operating pressure 16 bar",
+   "Max. inlet pressure 10 bar",
+   "IP rating IP 44",
+   "Nominal diameters of pipe connections Rp 1, Rp 1¼ or Rp 1½, depending on type"
+  ],
+  "materials": [
+   "Impellers stainless steel 1.4301",
+   "Stage chambers stainless steel 1.4301",
+   "Pump housing stainless steel 1.4301",
+   "Shaft stainless steel 1.4122",
+   "Seal EPDM (EP 851)",
+   "Lower housing section stainless steel 1.4301",
+   "Pressure shroud stainless steel 1.4301",
+   "Bearing carbon, synthetic resin impregnated",
+   "Pump base EN‐GJL‐250"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000250002e7df00010092/1169770/wilo_f_020000250002e7df00010092_3.png"
+ },
+ {
+  "slug": "multivert-mvise",
+  "name": "Multivert MVISE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/multivert-mvise_id575?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "Non-self-priming multistage pump with glandless pump motor and integrated variable frequency drive",
+  "application": "Water supply and pressure boosting",
+  "tech": [
+   "Mains connection 3 ~ 400 V (±10 %), 50 Hz",
+   "Fluid temperature ‐15 to +50 °C",
+   "Max. operating pressure 16 bar",
+   "Max. inlet pressure 10 bar",
+   "IP rating IP44",
+   "Nominal diameters of pipe connections Rp 1, Rp 1¼ or Rp 1½"
+  ],
+  "materials": [
+   "Impellers and stage chambers",
+   "stainless steel 1.4301/1.4404 (MVI 16‐6 only in 1.4301)",
+   "Pump housing stainless steel 1.4301 / 1.4404",
+   "Shaft, depending on type, stainless steel 1.4301 / 1.4404",
+   "Seal EPDM (EP 851) / Viton",
+   "Housing cover stainless steel 1.4301 / 1.4404",
+   "Lower housing section stainless steel 1.4301 / 1.4404",
+   "Mechanical seal B-carbon/tungsten carbide, SiC/carbon",
+   "Pressure shroud stainless steel 1.4301 / 1.4404",
+   "Bearing tungsten carbide",
+   "Pump base EN‐GJL‐250"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000250002e75800010092/1169752/wilo_f_020000250002e75800010092_3.png"
+ },
+ {
+  "slug": "medana-cv1-l",
+  "name": "Medana CV1-L",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/medana-cv1-l_id471?rcre1=50hz",
+  "type": "Multistage in-line pump",
+  "design": "Non-self-priming, multistage high-pressure centrifugal pump in vertical design with in-line connections.",
+  "application": "Water supply and pressure boosting Industrial recirculation systems Process water Closed cooling circuits Fire-fighting systems Washing systems Irrigation Rainwater utilisation",
+  "tech": [
+   "Mains connection 1~230 V (±10 %), 50 Hz, with integrated thermal motor protection",
+   "Mains connection up to 4 kW 3~230 V (±10 %), 50 Hz (Δ), 400 V (±10 %), 50 Hz (Y)",
+   "Mains connection up to 4 kW 3~265 V (±10 %), 60 Hz (Δ), 460 V (±10 %), 60 Hz (Y)",
+   "Mains connection up to 4 kW 3~220 V (±10 %), 60 Hz (Δ), 380 V (±10 %), 60 Hz (Y)",
+   "Mains connection 5.5 kW 3~400 V (±10 %), 50 Hz (Δ), 690 V (±10 %), 50 Hz (Y)",
+   "Mains connection 5.5 kW 3~460 V (±10 %), 60 Hz (Y)",
+   "Mains connection 5.5 kW 3~380 V (±10 %), 60 Hz (Δ), 660 V (±10 %), 60 Hz (Y)",
+   "3~ pumps can optionally be ordered with motors that are equipped with thermal sensors (PTC). This option could be required for use with external variable frequency drive.",
+   "IP rating IP55",
+   "Fluid temperature of -20 to +120 °C",
+   "Ambient temperature of -15 to +50 °C (extended temperature ranges on request)",
+   "Operating pressure max. 10 bar or max. 16 bar, depending on type",
+   "Max. inlet pressure 6 bar or max. 10 bar depending on type",
+   "Nominal diameters of pipe connections G1\", G1¼\", G1½” or G2\" depending on type",
+   "DIN round flange or Victaulic connection available upon request",
+   "Drinking water approval for pumps with parts in contact with the fluid made of stainless steel (EPDM version)"
+  ],
+  "materials": [
+   "Impellers 1.4301 (AISI 304) stainless steel",
+   "Stage chambers 1.4301 (AISI 304) stainless steel",
+   "Shaft 1.4301 (AISI 304) stainless steel",
+   "Pump housing 1.4301 (AISI 304) stainless steel",
+   "Pump impellers, stage chambers, shaft, and pump housing in 1.4404 (AISI316L) stainless steel upon request. Pump housing in 1.4404 (AISI316L) available only with DIN round flange.",
+   "Pump baseplate EN-GJL-250 (cataphoretic-coated)",
+   "Gasket EPDM (FKM optionally)",
+   "Mechanical seal B-carbon/silicon carbide",
+   "Bearing tungsten carbide/aluminium oxide"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo446199/5163627/wilo446199_3.png"
+ },
+ {
+  "slug": "economy-mhi",
+  "name": "Economy MHI",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/economy-mhi_id571?rcre1=50hz",
+  "type": "Multistage monobloc pump",
+  "design": "Non self-priming multistage pump",
+  "application": "Water supply and pressure boosting Irrigation Heating System industrial equipment: Cooling, washing, food, renewable energy, ship building",
+  "tech": [
+   "Mains connection 1~230 V (±10 %), 50 Hz or optionally 220 V (±10 %), 60 Hz",
+   "Mains connection: 3~230 V (±10 %), 50 Hz (Δ) or optionally 265 V (±10 %), 60 Hz (Δ), 400 V (±10 %), 50 Hz (Y) or optionally 460 V (±10 %), 60 Hz (Y);identical motor: 3~220 V (±10 %), 60 Hz (Δ), 380 V (±10 %), 60 Hz (Y);",
+   "Fluid temperature of -15 to +110 °C",
+   "Max. operating pressure 10 bar",
+   "Max. intake pressure of 6 bar",
+   "IP rating 1~: IPX4; 3~: IP54",
+   "Nominal diameters of pipe connections: Rp 1, Rp 1 ¼ or Rp 1 ½, depending on type"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of 1.4301/1.4404 stainless steel",
+   "Shaft 1.43.01 or 1.4404 stainless steel",
+   "Seal EPDM (EP 851) / FKM (Viton)",
+   "Mechanical sealEPDM version: B-carbon/silicon carbideFKM version: Silicon carbide/B-carbon",
+   "Bearing tungsten carbide/aluminium oxide",
+   "Pump base aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000250001090400010092/1168870/wilo_f_020000250001090400010092_3.png"
+ },
+ {
+  "slug": "himulti-3",
+  "name": "HiMulti 3",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/himulti-3_id516?rcre1=50hz",
+  "type": "Multistage monobloc pump",
+  "design": "Multistage centrifugal pump in non-self-priming version (HiMulti 3) or self-priming version (HiMulti 3 P)",
+  "application": "Water supply (drinking water approvals according to ACS – French water regulations advisory scheme, WRAS – Water Regulations Advisory Scheme and KTW – German water regulations advisory scheme) Sprinkling Irrigation and spraying Rainwater utilisation",
+  "tech": [
+   "Mains connection: 1~230 V, 50 Hz",
+   "Perm. fluid temperature: 0 °C to +40 °C (+55 °C for 10 min)",
+   "Perm. ambient temperature: -15 °C to +40 °C",
+   "Permissible storage temperature: -30 °C to +60 °C",
+   "Max. permissible operating pressure: 8 bar",
+   "Max. permissible inlet pressure: 3 bar",
+   "IP rating: IP X4",
+   "Suction side connection: Rp1",
+   "Connection on discharge side: Rp1"
+  ],
+  "materials": [
+   "Pump housing in Technopolymer",
+   "Impellers and stage casing made of Noryl GF30",
+   "Pump cover and shaft made of stainless steel",
+   "Mechanical seal made of ceramic/carbon"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo22898/1169626/wilo22898_3.png"
+ },
+ {
+  "slug": "himulti-5",
+  "name": "HiMulti 5",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/himulti-5_id10526?rcre1=50hz",
+  "type": "Multistage monobloc pump",
+  "design": "Low-noise pressure boosting pump applied engineering plastic",
+  "application": "Water supply and pressure boosting Small residence, building and multi complex",
+  "tech": [
+   "P2(W): 750 H max.(m): 50 Q max.(ℓ/min): 120 Pipe(mm): 32"
+  ],
+  "materials": [],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo532225/6521517/wilo532225_3.png"
+ },
+ {
+  "slug": "medana-ch1-l",
+  "name": "Medana CH1-L",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/medana-ch1-l_id579?rcre1=50hz",
+  "type": "Multistage monobloc pump",
+  "design": "Non-self-priming horizontal multistage pump",
+  "application": "Water distribution and boosting Irrigation Industrial process",
+  "tech": [
+   "Mains connection: 1~230 V (±10%), 50 Hz",
+   "Mains connection: 3~400 V (±10%), 50 Hz; 380-460 V (±10 %), 60 Hz (with UL listed motors)",
+   "Fluid temperature: -30 to +120°C (EPDM), -15 to +90°C (FKM)",
+   "Max. operating pressure: 10 bar up to 16 m 3 /h, 16 bar up to 52 m 3 /h",
+   "Max. inlet pressure: 6 bar",
+   "IP rating: IP55",
+   "Max. ambient temperature up to 50°C",
+   "Nominal diameter of pipe connections: from G1” to G2 1/2”"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of 1.4301/1.4404 stainless steel",
+   "Shaft 1.4301 or 1.4404 stainless steel",
+   "Seal EPDM/FKM (Viton)"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo194615/2205746/wilo194615_3.png"
+ },
+ {
+  "slug": "medana-ch1-lc",
+  "name": "Medana CH1-LC",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/medana-ch1-lc_id592?rcre1=50hz",
+  "type": "Multistage monobloc pump",
+  "design": "Non-self-priming horizontal multistage pump.",
+  "application": "Irrigation Industrial process",
+  "tech": [
+   "Mains connection 1~230 V (±10 %), 50Hz",
+   "Mains connection: 3~230 V-400 V (±10 %), 50 Hz; 265-460 V (±10 %), 60 Hz",
+   "Fluid temperature of -20 to +90 °C",
+   "Max. operating pressure 10 bar",
+   "Max. inlet pressure 6 bar",
+   "IP rating IP55",
+   "Nominal diameters of pipe connections: from Rp1” to Rp 1 1/4”depending on type"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of 1.4301/1.4404 stainless steel",
+   "Shaft 1.4301 or 1.4404 stainless steel",
+   "Seal EPDM",
+   "Mechanical seal: EPDM version: B-carbon/silicon carbide;",
+   "Bearing tungsten carbide/aluminum oxide",
+   "Pump base and pump housing EN-GJL-250"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo241784/3618429/wilo241784_3.png"
+ },
+ {
+  "slug": "medana-ch3-le",
+  "name": "Medana CH3-LE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/medana-ch3-le_id476?rcre1=50hz",
+  "type": "Multistage monobloc pump",
+  "design": "Non-self-priming, high-pressure multistage centrifugal pump in horizontal design including electronically controlled EC motor with energy efficiency class IE5 in accordance with IEC 60034-30-2.",
+  "application": "Water supply and pressure boosting Industrial circulation systems Process water Closed cooling circuits Heating Washing systems Irrigation",
+  "tech": [
+   "Electrical connection: 1~ 220 V …230 V (+/- 10%) 50 Hz/60 Hz; TN, TT, IT",
+   "3~ 380 V …440 V (+/- 10%) 50 Hz/60 Hz; TN, TT, IT",
+   "Fluid temperature range: -20 to 120 °C with EPDM seals",
+   "-20 to 90 °C with VITON seals",
+   "Max. operating pressure: 10 bar",
+   "Max. inlet pressure: 6 bar",
+   "IP rating: IP55",
+   "Nominal diameters of pipe connections: from G1” to G2” depending on temperature: +50°C"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of 1.4301/1.4404 stainless steel",
+   "Shaft 1.4301 or 1.4404 stainless steel",
+   "Seal EPDM/FKM (Viton)",
+   "Mechanical seal: EPDM version: B-carbon/silicon carbide; FKM version: B-carbon/silicon carbide",
+   "Bearing tungsten carbide/aluminium oxide",
+   "Pump base aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo517598/6343323/wilo517598_3.png"
+ },
+ {
+  "slug": "medana-ch1-lsp",
+  "name": "Medana CH1-LSP",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/medana-ch1-lsp_id478?rcre1=50hz",
+  "type": "Multistage monobloc pump",
+  "design": "Self-priming, horizontal, multistage, fixed speed pump",
+  "application": "Water distribution/boosting Water treatment Prof. irrigation/agriculture Cooling Air conditioning",
+  "tech": [
+   "Mains connection: 1~230 V (±10 %), 50 Hz",
+   "Mains connection: 3~230/400 V (±10 %), 50 Hz",
+   "Fluid temperature: +5 ... +40 °C (EPDM)",
+   "Max. operating pressure: 10 bar",
+   "Max. inlet pressure: 3 bar",
+   "IP rating: IP55",
+   "Nominal diameters of pipe connections: G1\"",
+   "Max. self-priming head: 8 m"
+  ],
+  "materials": [
+   "Impellers stage casing made of Noryl 30 % FV",
+   "Pump housing and shaft made of 1.4301stainless steel",
+   "Seal: EPDM",
+   "Mechanical seal: EPDM version: B-carbon/silicon carbide",
+   "Bearing: Tungsten carbide/aluminum oxide",
+   "Pump base: Aluminum"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo623023/8450826/wilo623023_3.png"
+ },
+ {
+  "slug": "zeox-first-h",
+  "name": "Zeox FIRST H",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/zeox-first-h_id599?rcre1=50hz",
+  "type": "Ring section pump",
+  "design": "Non-self-priming, highly efficient high-pressure multistage centrifugal pump",
+  "application": "Professional irrigation/agriculture Water supply/pressure boosting Firefighting Heating, air-conditioning, cooling",
+  "tech": [
+   "Mains connection 3~400 V, 50 Hz",
+   "Max. inlet pressure: 6 bar for vertical design, 16 bar for horizontal design",
+   "Max. fluid temperature range from -5 °C to +90 °C",
+   "Max. ambient temperature range from -10 °C to +40 °C",
+   "Max. operating pressure: 27 bar for vertical design, 55 bar for horizontal design DN 80 and 50 bar for horizontal design DN 100",
+   "IP rating: IP55",
+   "Connections on pressure and suction side: DN 80 and DN 100 for vertical design,DN 65, DN 80, DN 100, DN 150 for horizontal design"
+  ],
+  "materials": [
+   "Pump housing and coupling made of grey cast iron with high quality paintwork for high resistance to corrosion",
+   "Baseplate and motor support made of steel with high quality paintwork for high resistance to corrosion",
+   "Stage housing and guide vane apparatus made of grey cast iron and impellers made of grey cast iron with cataphoretic coating",
+   "Stage housing gaskets made of NBR",
+   "Plain bearing made of bronze",
+   "Shaft made of carbon steel or stainless steel",
+   "Rotating and stationary rings of the mechanical seal: Tungsten carbide/carbon",
+   "Mechanical gaskets made of NBR / PTFE",
+   "PTFE seals"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000300000028300010092/1167952/wilo_f_020000300000028300010092_3.png"
+ },
+ {
+  "slug": "zeox-first-v",
+  "name": "Zeox FIRST V",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/zeox-first-v_id595?rcre1=50hz",
+  "type": "Ring section pump",
+  "design": "Non-self-priming, highly efficient high-pressure multistage centrifugal pump",
+  "application": "Professional irrigation/agriculture Water supply/pressure boosting Firefighting Heating, air-conditioning, cooling",
+  "tech": [
+   "Mains connection 3~400 V, 50 Hz",
+   "Max. inlet pressure: 6 bar for vertical design, 16 bar for horizontal design",
+   "Max. fluid temperature range from -5 °C to +90 °C",
+   "Max. ambient temperature range from -10 °C to +40 °C",
+   "Max. operating pressure: 27 bar for vertical design, 55 bar for horizontal design DN 80 and 50 bar for horizontal design DN 100",
+   "IP rating: IP55",
+   "Connections on pressure and suction side: DN 80 and DN 100 for vertical design,DN 65, DN 80, DN 100, DN 150 for horizontal design"
+  ],
+  "materials": [
+   "Pump housing and coupling made of grey cast iron with high quality paintwork for high resistance to corrosion",
+   "Baseplate and motor support made of steel with high quality paintwork for high resistance to corrosion",
+   "Stage housing and guide vane apparatus made of grey cast iron and impellers made of grey cast iron with cataphoretic coating",
+   "Stage housing gaskets made of NBR",
+   "Plain bearing made of bronze",
+   "Shaft made of carbon steel or stainless steel",
+   "Rotating and stationary rings of the mechanical seal: Tungsten carbide/carbon",
+   "Mechanical gaskets made of NBR / PTFE",
+   "PTFE seals"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo511668/5927783/wilo511668_3.png"
+ },
+ {
+  "slug": "isar-boost5",
+  "name": "Isar BOOST5",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-boost5_id617?rcre1=50hz",
+  "type": "System",
+  "design": "Plug & Pump self-priming multistage centrifugal home booster",
+  "application": "Water supply Irrigation Rainwater utilisation Raw water intake",
+  "tech": [
+   "Mains connection: 1~230 V, 50/60 Hz",
+   "Perm. fluid temperature: 0 °C to +40 °C",
+   "Perm. ambient temperature: 0 °C to +40 °C",
+   "Max. permissible operating pressure: 10 bar",
+   "Max. suction head: 8 m",
+   "IP rating: IP X4",
+   "Suction side connection: G 1\"",
+   "Connection on discharge side: G 1\""
+  ],
+  "materials": [],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo741086/10282079/wilo741086_3.png"
+ },
+ {
+  "slug": "siboost2-0-smart-1-helix-ve",
+  "name": "SiBoost2.0 Smart 1 Helix VE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/siboost2-0-smart-1-helix-ve_id494?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit ready for connection, with a vertically arranged, non-self-priming, stainless steel, high-pressure multistage centrifugal pump from the Helix2.0 VE series, equipped with integrated, air-cooled variable frequency drives.",
+  "application": "Fully automatic water distribution and boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (a standby pump must be provided in accordance with the requirements of DIN 1988 and DIN EN 806). Approved fluid is water which does not corrode the materials used, neither chemically nor mechanically, and does not contain any abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection: 3~400 ±10%, 50 Hz; 3~380 ±10%, 60 Hz",
+   "Max. fluid temperature: +50 °C (+70 °C optional)",
+   "Max. ambient temperature: 40 °C",
+   "Operating pressure: 16 bar (25 bar optional)",
+   "Inlet pressure: 10 bar",
+   "Nominal connection diameters: On the end discharge side: R 1¼″ – DN 80",
+   "On the inlet side: Rp 1¼″ – Rp 3″",
+   "Speed range: 1500 – 3500 rpm",
+   "IP rating: IP54"
+  ],
+  "materials": [
+   "Pump housing made of 1.4301 [AISI 304]",
+   "Hydraulics made of 1.4307 [AISI 304L]",
+   "EPDM gasket",
+   "without cartridge",
+   "with cartridge",
+   "PN 25",
+   "FKM (Viton) gasket",
+   "Pump housing made of stainless steel and hydraulics made of 1.4404 [AISI 316L]"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo579070/7136819/wilo579070_3.png"
+ },
+ {
+  "slug": "siboost2-0-smart-helix-ve",
+  "name": "SiBoost2.0 Smart Helix VE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/siboost2-0-smart-helix-ve_id495?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit ready for connection, with 2 to 4 vertically arranged, stainless steel, high-pressure multistage centrifugal pumps that are connected in parallel and non-self-priming from the Helix2.0 VE series; every pump is equipped with an integrated air-cooled variable frequency drive. System equipped with Smart Controller SCe2.0.",
+  "application": "Fully automatic water supply in inlet mode, in the field of public water supply, for pressure boosting from tanks or pressure pipes, for municipal, commercial, industrial and domestic applications (e.g. water supply companies, trade and industrial companies, residential, office or public facilities, administration buildings, hotels, hospitals). Standby pump included according to DIN 1988 and DIN EN 806. Approved fluid is water which does not corrode the materials used, neither chemically nor mechanically, and does not contain any abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection: 3~400 ±10%, 50 Hz; 3~380 ±10%, 60 Hz",
+   "Max. fluid temperature: +50 °C (+70 °C optional)",
+   "Max. ambient temperature: +40 °C",
+   "Operating pressure: 16 bar (25 bar optional)",
+   "Inlet pressure: 10 bar",
+   "Nominal connection diameters: On the end discharge side R 1½″ – DN 200",
+   "On the inlet side R 1½″ – DN 200",
+   "Speed range: 1500 – 3500 (3600?) rpm",
+   "IP rating: IP54",
+   "Fuse on mains side: A, AC 3 according to motor power and EVU regulations"
+  ],
+  "materials": [
+   "Pump housing made of 1.4301 [AISI 304]",
+   "Hydraulics made of 1.4307 [AISI 304L]",
+   "EPDM gasket",
+   "without cartridge",
+   "with cartridge",
+   "PN 25",
+   "FKM (Viton) gasket",
+   "Pump housing made of stainless steel and hydraulics made of 1.4404 [AISI 316L]"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo586472/7136873/wilo586472_3.png"
+ },
+ {
+  "slug": "isar-modh1-e-1",
+  "name": "Isar MODH1-E-1",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-modh1-e-1_id492?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system with one non-self-priming stainless steel high-pressure multistage centrifugal pump",
+  "application": "Fully automatic water supply and pressure boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office, administration buildings, hotels, hospitals, trades, industry, water supply companies). Pumps drinking water, process water, cooling water or other industrial water, which does not affect the materials used, neither chemically nor mechanically, and does not have any abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connections: 3~400 V ± 10%, 50 Hz;",
+   "3~380/440 V ±10%, 60 Hz;",
+   "depending on type also 1~230 V, 50/60 Hz (other versions on request)",
+   "Max. fluid temperature: 50 °C (70 °C optional)",
+   "Max. ambient temperature: 40 °C",
+   "Operating pressure: 10 bar",
+   "Inlet pressure: 6 bar",
+   "Nominal connection diameter for end discharge side: R 2\"/DN 100",
+   "Nominal connection diameter inlet side: R 2\"/DN 100",
+   "IP rating: IP54",
+   "Fuse on mains side: A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request): Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. Cooling water",
+   "Drinking and process water"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of stainless steel 1.4301/1.4404",
+   "Shaft of stainless steel 1.4404",
+   "EPDM gasket (EP851)/FKM (Viton)",
+   "Mechanical seal made of tungsten carbide/carbon",
+   "Bearing of tungsten carbide",
+   "Pump support foot made of aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo579169/7390536/wilo579169_3.png"
+ },
+ {
+  "slug": "isar-modh1-e-2-3",
+  "name": "Isar MODH1-E-2/3",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-modh1-e-2-3_id493?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system with two or three non-self-priming stainless steel high-pressure multistage centrifugal pumps switched in parallel",
+  "application": "Fully automatic water supply and pressure boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office, administration buildings, hotels, hospitals, trades, industry, water supply companies). Pumps drinking water, process water, cooling water or other industrial water, which does not affect the materials used, neither chemically nor mechanically, and does not have any abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connections: 3~400 V ± 10%, 50 Hz;",
+   "3~380/440 V ±10%, 60 Hz,",
+   "also depending on type: 1~230 V, 50/60 Hz (other versions on request)",
+   "Max. fluid temperature: 50 °C (70 °C optional)",
+   "Max. ambient temperature: 40 °C",
+   "Operating pressure: 10 bar",
+   "Inlet pressure: 6 bar",
+   "Nominal connection diameter for end discharge side: R 2\"/DN 100",
+   "Nominal connection diameter inlet side: R 2\"/DN 100",
+   "IP rating: IP54",
+   "Fuse on mains side: A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request): Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. Cooling water",
+   "Drinking and process water"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of stainless steel 1.4301/1.4404",
+   "Shaft of stainless steel 1.4404",
+   "EPDM gasket (EP851)/FKM (Viton)",
+   "Mechanical seal made of tungsten carbide/carbon",
+   "Bearing of tungsten carbide",
+   "Pump support foot made of aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo582111/7136837/wilo582111_3.png"
+ },
+ {
+  "slug": "comfort-co-cor-helix-v-cc",
+  "name": "Comfort CO-/COR-Helix V.../CC",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/comfort-co-cor-helix-v-cc_id635?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit (non-self-priming) ready for connection with 2 to 6 vertically arranged glanded stainless steel high-pressure multistage centrifugal pumps from the Helix V series connected in parallel, including Comfort Controller CC (available with and without variable frequency drive)",
+  "application": "Fully automatic water supply and pressure boosting in residential, commercial and public buildings, hotels, hospitals, department stores and for industrial systems. Pumping of drinking water and process water, cooling water, fire water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~230 V/400 V ± 10%, 50 Hz",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Operating pressure 16 bar (25 bar optional)",
+   "Inlet pressure 10 bar",
+   "Nominal connection diameters on discharge side R 1½ ‐ DN 200",
+   "Nominal connection diameter on the intake side R 1½\" - DN 200",
+   "Rated speed 2850 rpm",
+   "IP rating IP54 (CC control device)",
+   "Fuse protection on mains side AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request):Note on fluids: Approved fluids are generally water mixtures which do not chemically or mechanically attack the materials used and do not contain either abrasive or fibrous matter Drinking water and domestic hot water",
+   "Cooling water",
+   "Fire water"
+  ],
+  "materials": [
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4307",
+   "Pump housing of stainless steel 1.4301",
+   "Shaft of stainless steel 1.4057",
+   "1.4404 shaft protection sleeve",
+   "O-Ring gaskets made of EPDM (FKM gasket on request)",
+   "Pipework made of 1.4404 stainless steel",
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4307",
+   "Pump housing of stainless steel 1.4308",
+   "Shaft of stainless steel 1.4057",
+   "1.4404 shaft protection sleeve",
+   "O-Ring gaskets made of EPDM (FKM gasket on request)",
+   "Pipework made of 1.4404 stainless steel"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo108715/1167268/wilo108715_3.png"
+ },
+ {
+  "slug": "comfort-co-cor-mvi-cc",
+  "name": "Comfort CO-/COR-MVI.../CC",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/comfort-co-cor-mvi-cc_id613?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system with 2 to 6 parallel-switched, non-self-priming stainless steel high-pressure multistage centrifugal pumps",
+  "application": "Fully automatic water supply and pressure boosting in residential, commercial and public buildings, hotels, hospitals, department stores and industrial systems. Pumping of drinking water and process water, cooling water, fire water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~230 V/400 V ± 10%, 50 Hz",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Operating pressure 16 bar (25 bar optional)",
+   "Inlet pressure 10 bar",
+   "Nominal connection diameters on discharge side R 1½ ‐ DN 200",
+   "Nominal connection diameter on the intake side R 1½\" - DN 200",
+   "Rated speed 2850 rpm",
+   "IP rating IP54 (CC control device)",
+   "Fuse protection on mains side AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request):Note on fluids: Approved fluids are generally water mixtures which do not chemically or mechanically attack the materials used and do not contain either abrasive or fibrous matter Drinking water and domestic hot water",
+   "Cooling water",
+   "Fire water"
+  ],
+  "materials": [
+   ""
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_02000025000397e400010092/1531132/wilo_f_02000025000397e400010092_3.png"
+ },
+ {
+  "slug": "comfort-vario-cor-mvie-sce",
+  "name": "Comfort-Vario COR MVIE.../SCe",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/comfort-vario-cor-mvie-sce_id628?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system ready for connection with 2 to 4 vertically arranged non-self-priming high-pressure multistage centrifugal pumps of the MVIE 70 or 95 series switched in parallel. Each pump is equipped with integrated air-cooled frequency inverters. The system features a Smart Controller SCe.",
+  "application": "Drinking water (depends on required drinking water approvals, please check materials section) Pure water Cooling water Process water Firefighting water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities)",
+  "tech": [
+   "Mains connections: 3~400 V ± 10 %, 50 Hz",
+   "3~380 V ±10 %, 60 Hz",
+   "Max. fluid temperature 60 °C (70 °C optional)",
+   "Max. ambient temperature of 40 °C",
+   "Operating pressure 16 bar (25 bar optional)",
+   "Inlet pressure 10 bar",
+   "Nominal connection diameters: Discharge-side DN 200 – DN 250",
+   "Inlet-side DN 200 – DN 250",
+   "Speed range 1500 – 3500rpm",
+   "IP rating IP54",
+   "Fuse protection A on mains side, AC 3 according to motor power and EVU regulations"
+  ],
+  "materials": [
+   "Pump housing made of EN-GJL-250, cataphoretic-coated grey cast iron",
+   "Hydraulics made of 1.4307 [AISI 304L]",
+   "EPDM gasket",
+   "With cartridge",
+   "PN 25",
+   "FKM (Viton) gasket"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo430392/4693592/wilo430392_3.png"
+ },
+ {
+  "slug": "comfort-vario-cor-1-mvie-ge",
+  "name": "Comfort-Vario COR-1 MVIE...-GE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/comfort-vario-cor-1-mvie-ge_id622?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit with a non-self-priming high-pressure multistage centrifugal pump and integrated speed control",
+  "application": "Fully automatic water supply in inlet mode, either from the public water supply network or from a tank. Pumping of drinking water, process water, cooling water, fire water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~400 V ± 10 %, 50 Hz; 3~380 V ±10 %, 60 Hz or, depending on type, also 1~230 V ± 10 %, 50 Hz; 1~220 V ±10 %, 60 Hz (other versions on request)",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Max. ambient temperature 40 °C",
+   "Operating pressure 16 bar",
+   "Inlet pressure 6 bar",
+   "Nominal connection diameters on discharge side R 1¼\" - R 1½\"",
+   "Nominal connection diameters on inlet side Rp 1¼\" - Rp 1½\"",
+   "Speed range 1160 - 3500 rpm",
+   "IP rating IP54",
+   "Fuse protection on mains side AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request): Pure water without settling sediments",
+   "Process water, cold water, cooling water and rainwater",
+   "Drinking water"
+  ],
+  "materials": [
+   "Impellers 1.4301/1.4404 stainless steel",
+   "Stage chambers 1.4301/1.4404 stainless steel",
+   "Pump housing EN-GJL-250/1.4404",
+   "Shaft 1.4057/1.4404 stainless steel",
+   "Gaskets EPDM (EP851)/FKM (Viton)",
+   "Housing cover made of 1.4301/1.4404 stainless steel",
+   "Housing bottom 1.4301/1.4404 stainless steel",
+   "Mechanical seal B-carbon/tungsten cade, SiC/carbon",
+   "Pressure shroud 1.4301/1.4404 stainless steel",
+   "Bearing, tungsten cade",
+   "Pipework made of 1.4571 stainless steel"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000250003884700010092/3734520/wilo_f_020000250003884700010092_3.png"
+ },
+ {
+  "slug": "economy-co-1-helix-v-ec",
+  "name": "Economy CO-1 Helix V.../EC",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/economy-co-1-helix-v-ec_id637?rcre1=50hz",
+  "type": "System",
+  "design": "High-efficiency, water-supply unit ready for connection. With vertical stainless steel high-pressure multistage centrifugal pump in glanded version, incl. EC controller (Easy Controller).",
+  "application": "Fully automatic water supply and pressure boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office, administration buildings, hotels, hospitals, trades, industry, water supply companies). Pumping of drinking water and process water, cooling water, fire water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~230/400 V ±10 %, 50 Hz (other versions on request)",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Max. ambient temperature of 40 °C",
+   "Operating pressure 16 bar",
+   "Inlet pressure 10 bar",
+   "Switching pressure ratings 6/10/16 bar",
+   "Nominal connection diameters on the discharge side Rp 1 ¼\" - DN 80",
+   "Nominal connection diameters on the inlet side (DN32) Rp 1 ¼\"- DN 80",
+   "Rated speed 2850 rpm",
+   "IP rating IP54",
+   "Switching capacity P2 max. at max. 10 A = 4 kW (for > 4-kW downstream electromechanical power section)",
+   "Fuse protection on mains side AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request): Note regarding fluids: Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. Pure water without settling sediments",
+   "Process water, cold water, cooling water and rainwater",
+   "Drinking water",
+   "Firefighting water"
+  ],
+  "materials": [
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4307",
+   "Pump housing of stainless steel 1.4301",
+   "Shaft of stainless steel 1.4057",
+   "1.4404 shaft protection sleeve",
+   "O-ring gaskets made of EPDM (FKM gasket on request)",
+   "Pipework made of 1.4571 stainless steel"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo622997/7783161/wilo622997_3.png"
+ },
+ {
+  "slug": "economy-co-t-1-helix-v",
+  "name": "Economy CO/T-1 Helix V",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/economy-co-t-1-helix-v_id606?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit with system separation and a non-self-priming high-pressure multistage centrifugal pump",
+  "application": "Fully automatic water supply including break tank for indirect connection to the public water supply network Pumping of drinking water and process water, cooling water, fire water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~230/400 V ±10 %, 50 Hz (other versions on request)",
+   "Max. fluid temperature 40 °C",
+   "Max. ambient temperature of 40 °C",
+   "Operating pressure 16 bar",
+   "Inlet pressure 6 bar",
+   "Rated pressure stages 6/10/16 bar",
+   "Nominal connection diameters on discharge side Rp 1 ¼\"",
+   "Nominal connection diameters on inlet side Rp 1 ¼\"",
+   "Rated speed 2900 rpm",
+   "IP rating IP54",
+   "Switching capacity P2 max. at max. 10 A = 4 kW (with > 4 kW downstream electromechanical power section)",
+   "Fuse protection on mains side AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request): Note regarding fluids: Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. Pure water without settling sediments",
+   "Process water, cold water, cooling water and rainwater",
+   "Drinking water",
+   "Firefighting water"
+  ],
+  "materials": [
+   "Impellers and stage chambers 1.4301/1.4404 stainless steel",
+   "Pump housing made of 1.4301/1.4404 stainless steel",
+   "Shaft 1.4301/1.4404 stainless steel",
+   "Gasket EPDM (EP 851) / FKM (Viton)",
+   "Housing cover made of 1.4301/1.4404 stainless steel",
+   "Housing bottom 1.4301/1.4404 stainless steel",
+   "Mechanical seal of B-carbon/tungsten carbide, SiC/carbon",
+   "Pressure shroud made of 1.4301/1.4404 stainless steel",
+   "Bearing of tungsten carbide",
+   "Pump base EN-GJL-250",
+   "Pipework made of 1.4307 stainless steel"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo560326/6894542/wilo560326_3.png"
+ },
+ {
+  "slug": "himulti-3-c",
+  "name": "HiMulti 3 C",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/himulti-3-c_id517?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply system with automatic pump control system in non-self-priming version (HiMulti 3 C) or self-priming version (HiMulti 3 C P)",
+  "application": "Water supply (drinking water certification in accordance with ACS) Sprinkling Irrigation and spraying Rainwater utilisation",
+  "tech": [
+   "Mains connection: 1~230 V, 50 Hz",
+   "Perm. fluid temperature: 0 °C to +40 °C (+55 °C for 10 min)",
+   "Perm. ambient temperature: -15 °C to +40 °C",
+   "Permissible storage temperature: -30 °C to +60 °C",
+   "Max. permissible operating pressure: 8 bar",
+   "Max. permissible inlet pressure: 3 bar",
+   "Start-up pressure: 1.5 bar",
+   "Switch off volume flow: 95l/h",
+   "IP rating: IP54",
+   "Suction side connection: Rp1",
+   "Connection on discharge side: Rp1",
+   "Information about the automatic can be found in the documentation for Wilo-HiControl 1"
+  ],
+  "materials": [
+   "Pump housing in Technopolymer with ACS, WRAS and KTW drinking certifications",
+   "Impellers and stage casing made of Noryl 30% GF with drinking water certification in accordance with ACS, WRAS and KTW",
+   "Pump cover and shaft made of stainless steel",
+   "Mechanical seal made of ceramic/carbon",
+   "Housing for the pressure monitoring made of Nylon PA6 with drinking water certification in accordance with ACS"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo23557/1531168/wilo23557_3.png"
+ },
+ {
+  "slug": "himulti-3-h",
+  "name": "HiMulti 3 H",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/himulti-3-h_id518?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply system with diaphragm pressure vessel in non-self-priming version (HiMulti 3 H) or self-priming version (HiMulti 3 H P)",
+  "application": "Water supply (drinking water certification in accordance with ACS) Sprinkling Irrigation and spraying Rainwater utilisation",
+  "tech": [
+   "Mains connection: 1~230 V, 50 Hz",
+   "Perm. fluid temperature: 0 °C to +40 °C (+55 °C for 10 min)",
+   "Perm. ambient temperature: -15 °C to +40 °C",
+   "Permissible storage temperature: -30 °C to +60 °C",
+   "Max. permissible operating pressure: 8 bar",
+   "Max. permissible inlet pressure: 3 bar",
+   "Tank volume: 50 or 100 l",
+   "Configuration range for the pressure switch: 1-5 bar",
+   "IP rating IP54",
+   "Pipe connection on discharge side: Rp1",
+   "Pipe connection on suction side: Rp1"
+  ],
+  "materials": [
+   "Pump housing in Technopolymer with ACS, WRAS and KTW drinking certifications",
+   "Impellers and stage casing made of Noryl 30% GF with drinking water certification in accordance with ACS, WRAS and KTW",
+   "Pump cover and shaft made of stainless steel",
+   "Mechanical seal made of ceramic/carbon"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo23316/1530895/wilo23316_3.png"
+ },
+ {
+  "slug": "isar-modh1-1",
+  "name": "Isar MODH1-1",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-modh1-1_id615?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system with non-self-priming stainless-steel high-pressure multistage centrifugal pump",
+  "application": "Fully automatic water supply and pressure boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office, administration buildings, hotels, hospitals, trades, industry, water supply companies). Pumping drinking water, process water, cooling water or other industrial water, which does not affect the materials used, neither chemically nor mechanically, and does not have any abrasive or long-fibre constituents",
+  "tech": [
+   "3~400 V ± 10 %, 50 Hz; 3~380/440 V ±10 %, 60 Hz mains connection, depending on type also 1~230 V, 50/60 Hz (other versions on request)",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Max. ambient temperature 40 °C",
+   "Operating pressure 10 bar",
+   "Inlet pressure 6 bar",
+   "Nominal connection diameter, on the discharge side R 2\"/DN 100",
+   "Nominal connection diameter, on the inlet side R 2\"/DN 100",
+   "IP rating IP54",
+   "Fuse protection on mains side A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request). Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents.",
+   "Cooling water",
+   "Drinking and process water"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of stainless steel 1.4301/1.4404",
+   "Shaft of stainless steel 1.4404",
+   "EPDM gasket (EP851)/FKM (Viton)",
+   "Mechanical seal made of tungsten carbide/carbon",
+   "Bearing of tungsten carbide",
+   "Pump support foot made of aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo352266/4774737/wilo352266_3.png"
+ },
+ {
+  "slug": "isar-modh1-2-3",
+  "name": "Isar MODH1-2/3",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-modh1-2-3_id618?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system with two or three non-self-priming stainless steel high-pressure multistage centrifugal pumps switched in parallel",
+  "application": "Fully automatic water supply and pressure boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office, administration buildings, hotels, hospitals, trades, industry, water supply companies). Pumping drinking water, process water, cooling water or other industrial water, which does not affect the materials used, neither chemically nor mechanically, and does not have any abrasive or long-fibre constituents",
+  "tech": [
+   "3~400 V ± 10 %, 50 Hz; 3~380/440 V ±10 %, 60 Hz mains connection, depending on type also 1~230 V, 50/60 Hz (other versions on request)",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Max. ambient temperature 40 °C",
+   "Operating pressure 10 bar",
+   "Inlet pressure 6 bar",
+   "Nominal connection diameter, on the discharge side R 2\"/DN 100",
+   "Nominal connection diameter, on the inlet side R 2\"/DN 100",
+   "IP rating IP54",
+   "Fuse protection on mains side A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request). Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents.",
+   "Cooling water",
+   "Drinking and process water"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of stainless steel 1.4301/1.4404",
+   "Shaft of stainless steel 1.4404",
+   "EPDM gasket (EP851)/FKM (Viton)",
+   "Mechanical seal made of tungsten carbide/carbon",
+   "Bearing of tungsten carbide",
+   "Pump support foot made of aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo353110/4825492/wilo353110_3.png"
+ },
+ {
+  "slug": "isar-modv1-1",
+  "name": "Isar MODV1-1",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-modv1-1_id619?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system with one non-self-priming stainless steel high-pressure multistage centrifugal pump",
+  "application": "Fully automatic water supply and pressure boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office, administration buildings, hotels, hospitals, trades, industry, water supply companies). Pumping drinking water, process water, cooling water or other industrial water, which does not affect the materials used, neither chemically nor mechanically, and does not have any abrasive or long-fibre constituents",
+  "tech": [
+   "3~400 V ± 10 %, 50 Hz; 3~380/440 V ±10 %, 60 Hz mains connection, depending on type also 1~230 V, 50/60 Hz (other versions on request)",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Max. ambient temperature 40 °C",
+   "Operating pressure 10 bar",
+   "Inlet pressure 6 bar",
+   "Nominal connection diameter, on the discharge side R 2\"/DN 100",
+   "Nominal connection diameter, on the inlet side R 2\"/DN 100",
+   "IP rating IP54",
+   "Fuse protection on mains side A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request). Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents.",
+   "Cooling water",
+   "Drinking and process water"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of stainless steel 1.4301/1.4404",
+   "Shaft of stainless steel 1.4404",
+   "EPDM gasket (EP851)/FKM (Viton)",
+   "Mechanical seal made of tungsten carbide/carbon",
+   "Bearing of tungsten carbide",
+   "Pump support foot made of aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo446202/5807487/wilo446202_3.png"
+ },
+ {
+  "slug": "isar-modv1-2-3",
+  "name": "Isar MODV1-2/3",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-modv1-2-3_id620?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system with two or three non-self-priming stainless steel high-pressure multistage centrifugal pumps switched in parallel",
+  "application": "Fully automatic water supply and pressure boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office, administration buildings, hotels, hospitals, trades, industry, water supply companies). Pumping drinking water, process water, cooling water or other industrial water, which does not affect the materials used, neither chemically nor mechanically, and does not have any abrasive or long-fibre constituents",
+  "tech": [
+   "3~400 V ± 10 %, 50 Hz; 3~380/440 V ±10 %, 60 Hz mains connection, depending on type also 1~230 V, 50/60 Hz (other versions on request)",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Max. ambient temperature 40 °C",
+   "Operating pressure 10 bar",
+   "Inlet pressure 6 bar",
+   "Nominal connection diameter, on the discharge side R 2\"/DN 100",
+   "Nominal connection diameter, on the inlet side R 2\"/DN 100",
+   "IP rating IP54",
+   "Fuse protection on mains side A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request). Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents.",
+   "Cooling water",
+   "Drinking and process water"
+  ],
+  "materials": [
+   "Impellers, stage chambers and pump housing made of stainless steel 1.4301/1.4404",
+   "Shaft of stainless steel 1.4404",
+   "EPDM gasket (EP851)/FKM (Viton)",
+   "Mechanical seal made of tungsten carbide/carbon",
+   "Bearing of tungsten carbide",
+   "Pump support foot made of aluminium"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo446203/5807469/wilo446203_3.png"
+ },
+ {
+  "slug": "siboost-smart-fc-helix-v",
+  "name": "SiBoost Smart (FC) Helix V",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/siboost-smart-fc-helix-v_id675?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit ready for connection (non-self-priming). With 2 to 4 vertically arranged glanded stainless steel high-pressure multistage centrifugal pumps from the Helix V series connected in parallel, including Smart Controller SC (available with and without variable frequency drive – FC)",
+  "application": "Fully automatic water supply and pressure boosting in residential, commercial and public buildings, hotels, hospitals, department stores and for industrial systems. Pumping of drinking water, process water, cooling water, fire water (apart from fire-extinguishing systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~230 V/400 V ± 10%, 50 Hz",
+   "Max. fluid temperature 50 °C (70 °C optional)",
+   "Max. ambient temperature of 40 °C",
+   "Operating pressure 16 bar (25 bar optional)",
+   "Inlet pressure 10 bar",
+   "Nominal connection diameters on discharge side R 1½ ‐ DN 200",
+   "Nominal connection diameter on the intake side R 1½\" - DN 200",
+   "Rated speed 2850 rpm",
+   "IP rating IP 54 (SC control device)",
+   "Fuse protection on mains side A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request):Note on fluids: Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. System in accordance with DIN 1988 (EN 806) Drinking water and domestic hot water",
+   "Cooling water",
+   "Fire water"
+  ],
+  "materials": [
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4307",
+   "Pump housing of stainless steel 1.4301",
+   "Shaft of stainless steel 1.4057",
+   "1.4404 shaft protection sleeve",
+   "O-Ring gaskets made of EPDM (FKM gasket on request)",
+   "Pipework made of 1.4301 stainless steel",
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4307",
+   "Pump housing of stainless steel 1.4308",
+   "Shaft of stainless steel 1.4057",
+   "1.4404 shaft protection sleeve",
+   "O-Ring gaskets made of EPDM (FKM gasket on request)",
+   "Pipework made of 1.4301 stainless steel"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_0200002d00017feb00010092/1167178/wilo_f_0200002d00017feb00010092_3.png"
+ },
+ {
+  "slug": "siboost-smart-1-helix-ve",
+  "name": "SiBoost Smart 1 Helix VE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/siboost-smart-1-helix-ve_id679?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit ready for connection with one vertically arranged non-self-priming high-pressure multistage centrifugal pump of the Helix VE series with integrated air-cooled variable frequency drives.",
+  "application": "Fully automatic water supply in inlet mode, either from the public water supply network or from a tank Pumping of drinking water, process water, cooling water, fire water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~400 V ± 10%, 50 Hz; 3~380/440 V ±10 %, 60 Hz",
+   "Max. fluid temperature +50 °C (+70 °C optional)",
+   "Ambient temperature max. 40 °C",
+   "Operating pressure 16 bar (25 bar optional)",
+   "Inlet pressure 10 bar",
+   "Nominal connection diameters on discharge side R 1¼\" - R 1½\"",
+   "Nominal connection diameters on inlet side Rp 1¼\" - Rp 2\"",
+   "Speed range 1500-3770 rpm",
+   "IP rating: IP 54",
+   "Fuse protection on mains side A, AC 3 according to motor power and EVU regulations",
+   "Approved fluids (other fluids on request):Note on fluids: Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. Drinking water and domestic hot water",
+   "Cooling water",
+   "Fire water"
+  ],
+  "materials": [
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4307",
+   "Pump housing of stainless steel 1.4301",
+   "Shaft of stainless steel 1.4057",
+   "1.4404 shaft protection sleeve",
+   "O-Ring gaskets made of EPDM (FKM gasket on request)",
+   "Pipework made of 1.4301 stainless steel",
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4307",
+   "Pump housing made of cataphoretically coated EN-GJL 250 grey cast iron",
+   "Shaft of stainless steel 1.4057",
+   "1.4404 shaft protection sleeve",
+   "O-Ring gaskets made of EPDM (FKM gasket on request)",
+   "Pipework made of 1.4301 stainless steel"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo108857/1168600/wilo108857_3.png"
+ },
+ {
+  "slug": "siboost-smart-1-mvise",
+  "name": "SiBoost Smart 1 MVISE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/siboost-smart-1-mvise_id624?rcre1=50hz",
+  "type": "System",
+  "design": "Low noise water-supply unit ready for connection with a vertically arranged non-self-priming glandless stainless steel high-pressure multistage centrifugal pump of MVISE series with an integrated water-cooled frequency inverter.",
+  "application": "Drinking water Cooling water Process water Firefighting water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities)",
+  "tech": [
+   "Mains connections 3~400 V, 50 Hz",
+   "Max fluid temperature +50 °C",
+   "Max. ambient temperature 40 °C",
+   "Operating pressure 16 bar",
+   "Inlet pressure 6 bar",
+   "Nominal connection diameters Rp 1¼ ‐ Rp 1½",
+   "Speed range 1100 - 2750 rpm",
+   "IP rating IP44"
+  ],
+  "materials": [
+   "Pump housing in 1.4301 [Aisi 304]",
+   "Hydraulics in 1.4301 [Aisi 304]",
+   "Gasket EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo299475/3734502/wilo299475_3.png"
+ },
+ {
+  "slug": "siboost-smart-mvise",
+  "name": "SiBoost Smart MVISE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/siboost-smart-mvise_id625?rcre1=50hz",
+  "type": "System",
+  "design": "Low noise water-supply unit ready for connection with 2 to 4 vertically arranged, non-self-priming glandless stainless steel high-pressure multistage centrifugal pumps of MVISE series switched in parallel. Each pump is equipped with integrated water-cooled frequency inverter. The system features a Smart Controller SCe.",
+  "application": "Drinking water Cooling water Process water Firefighting water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities).",
+  "tech": [
+   "Mains connections 3~400 ±10 %, 50 Hz",
+   "Max. fluid temperature +50 °C",
+   "Max. ambient temperature +40 °C",
+   "Operating pressure 16 bar",
+   "Inlet pressure 6 bar",
+   "Nominal connection diameters: on discharge side R 2\" - R 3\"",
+   "on inlet side R 2\" - R 3\"",
+   "Speed range 1100 - 2750 rpm",
+   "IP rating IP44",
+   "Fuse protection on mains side [AC 3] according to motor power and EVU regulations"
+  ],
+  "materials": [
+   "Pump housing in 1.4301 [Aisi 304]",
+   "Hydraulics in 1.4301 [Aisi 304]",
+   "Gasket EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo299496/3769193/wilo299496_3.png"
+ },
+ {
+  "slug": "comfort-vario-cor-t-1-helix2-0-ve-ge",
+  "name": "Comfort-Vario COR/T-1 Helix2.0 VE...-GE",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/comfort-vario-cor-t-1-helix2-0-ve-ge_id610?rcre1=50hz",
+  "type": "System",
+  "design": "Water-supply unit with system separation and a non-self-priming high-pressure multistage centrifugal pump with speed-controlled motor",
+  "application": "Fully automatic water distribution and boosting in inlet mode, either from the public water supply network or from a tank, for domestic, commercial, industrial and municipal applications (e.g. residential, office and administrative buildings, workshops, industrial and agricultural enterprises, water supply companies). Pumping of drinking water and process water, cooling water, fire water (apart from fire-fighting systems in accordance with DIN 14462 and with the approval of the local fire safety authorities) or other types of industrial water that do not attack the materials either chemically or mechanically and do not contain abrasive or long-fibre constituents.",
+  "tech": [
+   "Mains connection 3~400 V ±10 %, 50 Hz; 3~380/440 V ±10 %, 60 Hz",
+   "Max. fluid temperature 40 °C",
+   "Max. ambient temperature of 40 °C",
+   "Operating pressure 16 bar",
+   "Inlet pressure 6 bar",
+   "Rated pressure stages 6/10/16 bar",
+   "Nominal connection diameters on discharge side Rp 1 ¼\"",
+   "Nominal connection diameters on inlet side Rp 1 ¼\"",
+   "Rated speed 1500 – 3770 rpm",
+   "Switching capacity P2 max. at max. 10 A = 4 kW",
+   "Approved fluids (other fluids on request): Note regarding fluids: Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. Pure water without settling sediments",
+   "Process water, cold water, cooling water and rainwater",
+   "Drinking water",
+   "Firefighting water"
+  ],
+  "materials": [
+   "Impellers and stage chambers stainless steel 1.4301",
+   "Pump housing made of 1.4301 stainless steel",
+   "Shaft made of 1.4301 stainless steel",
+   "Gasket EPDM (EP 851) / FKM (Viton)",
+   "Housing cover made of 1.4301 stainless steel",
+   "Housing bottom made of 1.4301 stainless steel",
+   "Mechanical seal of B-carbon/tungsten carbide, SiC/carbon",
+   "Pressure shroud made of 1.4301 stainless steel",
+   "Bearing made of tungsten carbide",
+   "Pump base EN-GJL-250",
+   "Pipework made of 1.4307 stainless steel"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo677195/8938663/wilo677195_3.png"
+ },
+ {
+  "slug": "isar-1ech1-l",
+  "name": "Isar 1ECH1-L",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-1ech1-l_id499?rcre1=50hz",
+  "type": "System",
+  "design": "Non-self-priming water-supply unit with horizontally arranged high-pressure multistage centrifugal pump in glanded design of the Medana CH1-L series, equipped with variable frequency drive.",
+  "application": "Water distribution and boosting (drinking water approval according to ACS, UBA compliant) Pumping drinking and clean industrial water Irrigation and spraying Rainwater utilisation",
+  "tech": [
+   "Mains connection: 1~230, 50/60 Hz",
+   "Max. fluid temperature +40 °C",
+   "Max. ambient temperature: 50 °C",
+   "Operating pressure: 10 bar"
+  ],
+  "materials": [
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4301",
+   "Pump housing made of 1.4301 stainless steel",
+   "Shaft of made of 1.4301 stainless steel",
+   "Mechanical seal made of Si carbide / carbon",
+   "O-ring seals made of EPDM",
+   "Rotatable connection: Brass",
+   "Shut-off valve: POM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo685244/9283127/wilo685244_3.png"
+ },
+ {
+  "slug": "isar-2ech1-l",
+  "name": "Isar 2ECH1-L",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/isar-2ech1-l_id500?rcre1=50hz",
+  "type": "System",
+  "design": "Ready for connection, non-self-priming water-supply unit with 2 high-pressure multistage centrifugal pumps in glanded design of the Medana CH1-L series connected in parallel and arranged horizontally, equipped with two ElectronicControl switchgears for speed control.",
+  "application": "Fully automatic water supply and pressure boosting in residential buildings and small commercial locations. Pumping drinking and clean industrial water",
+  "tech": [
+   "Mains connection: 1~230, 50/60 Hz",
+   "IE3 standard motor for 3~ 230 V, from 0.75 kW",
+   "Max. fluid temperature +40 °C",
+   "Operating pressure: 10 bar",
+   "Inlet pressure: 6 bar",
+   "Nominal connection diameter R1 ¼\" to R2\"",
+   "IP rating: IP54",
+   "Fuse on mains side: A"
+  ],
+  "materials": [
+   "Impellers, guide vanes, stage housing made of stainless steel 1.4301",
+   "Pump housing made of 1.4301 stainless steel",
+   "Shaft of made of 1.4301 stainless steel",
+   "O-ring seals made of EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo724441/10792403/wilo724441_3.png"
+ },
+ {
+  "slug": "sifire-en",
+  "name": "SiFire EN",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/sifire-en_id674?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting systems for firefighting according to EN 12845:2015 + A1:2019. Consists of 1 or 2 pumps, depending on the module, with horizontal baseplate - EN 733 - with spacer coupling, electric or diesel motor and a multistage, vertical electric jockey pump.",
+  "application": "Fully automatic water supply of fire-fighting systems with a sprinkler system in residential, commercial, public and industrial buildings, as well as hotels, hospitals and department stores.",
+  "tech": [
+   "Mains connection 3~400 V, 50 Hz (1~230 V, 50 Hz for the control panel of the diesel pump)",
+   "IE-equivalent standard motors, diesel motor with direct injection or turbo diesel motor with air or water cooling",
+   "Max. ambient temperature +4°C to +40°C (+10°C to +40°C, if a diesel pump is installed)",
+   "Max. fluid temperature +40°C",
+   "Max. operating pressure 10 or 16 bar",
+   "Max. inlet pressure 6 bar",
+   "Volume flow 10 m³/h to 750 m³/h",
+   "Max. delivery head 128 m",
+   "Nominal connection diameters on the discharge side DN 65 to DN 250",
+   "Nominal connection diameters on the intake side DN 50 to DN 200",
+   "Switch cabinet IP54 rating",
+   "Main/standby pump with horizontal base plate in accordance with EN 733",
+   "With epoxy resin painted piping and hydraulic connections",
+   "Permitted fluids:Note on fluids: Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. System in accordance with EN 12845:2015 + A1:2019 Non-aggressive, clean water",
+   "Fire water"
+  ],
+  "materials": [
+   "Impellers made of bronze CuSn10 or CuAl10Fe5Ni5 or stainless steel AISI 316/ 1.4401",
+   "Pump housing made of grey cast iron EN-GJL-250",
+   "Shaft made of stainless steel AISI420/1.4021 or AISI 431/ 1.4057",
+   "Neck rings made of stainless steel AISI316L/1.4409 or bronze",
+   "Impellers made of stainless steel AISI 304/ 1.4301",
+   "Pump housing made of stainless steel AISI304/1.4301",
+   "Shaft made of stainless steel AISI 304/ 1.4301",
+   "O-ring seals made of EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo23584/2205728/wilo23584_3.png"
+ },
+ {
+  "slug": "sifire-easy",
+  "name": "SiFire Easy",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/sifire-easy_id673?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting systems for firefighting according to EN 12845:2015 + A1:2019. Consists of 1 or 2 pumps, depending on the module, with horizontal baseplate - EN 733 - with spacer coupling, electric or diesel motor and a multistage, vertical electric jockey pump.",
+  "application": "Fully automatic water supply for fire-fighting systems with sprinklers in domestic, commercial and public buildings, hotels, hospitals, shopping centres and industrial buildings.",
+  "tech": [
+   "Mains connection 3~400 V, 50 Hz (1~230 V, 50 Hz for the control panel of the diesel pump)",
+   "IE equivalent standard motors, diesel motor with direct injection or turbo diesel motor with air or water cooling",
+   "Max. ambient temperature +4 °C to +40 °C (+10 °C to +40 °C, if a diesel pump is installed)",
+   "Max. fluid temperature +25 °C",
+   "Max. operating pressure 10 or 16 bar",
+   "Max. inlet pressure 6 bar",
+   "Volume flow 10 m³/h to 750 m³/h",
+   "Max. delivery head 128m",
+   "Nominal connection diameters on the discharge side DN 65 to DN 250",
+   "Nominal connection diameters on the intake side DN 50 to DN 200",
+   "Switch cabinet IP rating IP54",
+   "Main/standby pump with horizontal base frame in accordance with EN 733",
+   "With epoxy resin painted piping and hydraulic connections",
+   "Permissible fluids: Note on fluids: Approved fluids are generally waters which do not attack the materials used, neither chemically nor mechanically, and do not contain any abrasive or long-fibre constituents. System in accordance with EN 12845:2015 + A1:2019 Non-aggressive, clean water",
+   "Firefighting water"
+  ],
+  "materials": [
+   "Impellers made of bronze CuSn10 or CuAl10Fe5Ni5 or stainless steel AISI 316/ 1.4401",
+   "Pump housing made of grey cast iron EN-GJL-250",
+   "Shaft made of stainless steel AISI420/1.4021 or AISI 431/ 1.4057",
+   "Neck rings made of stainless steel AISI316L/1.4409 or bronze",
+   "Impellers made of stainless steel AISI 304/ 1.4301",
+   "Pump housing made of stainless steel AISI304/1.4301",
+   "Shaft made of stainless steel AISI 304/ 1.4301",
+   "O-ring seals made of EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo28511/1643373/wilo28511_3.png"
+ },
+ {
+  "slug": "sifire-first",
+  "name": "SiFire FIRST",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/sifire-first_id463?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting systems for firefighting in accordance with EN 12845:2015 + A1:2019. Depending on the model, composed of 1 horizontal base plate pump – EN 733 – with spacer coupling or cardanic joint, electrical or diesel motor and electrical multistage vertical jockey pump.",
+  "application": "Fully automatic water supply for fire-fighting systems with sprinklers in residential, commercial and public buildings, hotels, hospitals, department stores, and for office or industrial buildings.",
+  "tech": [
+   "Non-aggressive clean water, free of abrasive or long fiber substances",
+   "Power supply 3~400 V, 50 Hz (1~230 V, 50 Hz for Jockey pump and Diesel pump control panel)",
+   "Fluid temperature max. +25 °C",
+   "Ambiant temperature min/max. +4 to +40 °C (+10 to +40 °C if diesel pump is installed)",
+   "Maximum operating pressure 16 bar (12 bar with Jockey pump)",
+   "Maximum inlet pressure 6 bar",
+   "Flow from 10 to 320 m³/h",
+   "Maximum head 95 m",
+   "Bronze for main horizontal base plate pump",
+   "Stainless steel for vertical multistage jockey pump",
+   "IE3 standard motors",
+   "Maximum power 55 kW",
+   "Nominal speed 2900 rpm",
+   "IP55 rating",
+   "Direct injection or supercharged diesel motor with air or water cooling.",
+   "Maximum power 66 kW",
+   "Forced lubrification with gear pump and oil filter",
+   "Cooling depending on the power: Up to 17,7 kW with air flow, direct or with water in closed circuit with radiator. From 26,5 kW with heat exchanger water/water.",
+   "Epoxy painted pipes and hydraulic connections",
+   "Discharge nominal connection diameters DN 50 until DN 150 - EN 1092, PN 16",
+   "Suction nominal connection diameters DN 50 until DN 125 - EN 1092, PN 16",
+   "IP rating for Control box: IP54"
+  ],
+  "materials": [
+   "Impellers made of Bronze CuSn10 or CuAl10Fe5Ni5",
+   "Wear rings made of AISI316L/1.4409 stainless steel",
+   "Pump housing made of cast iron EN-GJL-250",
+   "Shaft made of AISI420/1.4021 stainless steel",
+   "Impellers made of AISI304/1.4301 stainless steel",
+   "Pump housing made of AISI304/1.4301 stainless steel",
+   "Shaft made of AISI304/1.4301 stainless steel",
+   "O-ring-seals made of EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo424040/4672768/wilo424040_3.png"
+ },
+ {
+  "slug": "fireset",
+  "name": "FireSet",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/fireset_id969?rcre1=50hz",
+  "type": "System",
+  "design": "Pressure-boosting system for firefighting. Consists of 1 pump, depending on the model, with a horizontal baseplate – pump with split housing or in back pull-out design – with spacer coupling, electric or diesel motor, and a switchgear.",
+  "application": "Fully automatic water supply for fire-fighting systems with sprinklers in domestic, commercial and public buildings, hotels, hospitals, shopping centres, office blocks and industrial buildings.",
+  "tech": [
+   "Non-aggressive, clean water",
+   "Mains connection: 3~400 V, 50 Hz (1~230 V, 50 Hz for the switchgear for the diesel pump)",
+   "Max. fluid temperature: +25 °C (NFPA20: +30 °C)",
+   "Max. ambient temperature: +4 °C to +40 °C (electric motor), +10 °C to +40 °C (diesel motor)",
+   "NFPA20: +5 °C to +25 °C (electric motor), +10 °C to +25 °C (diesel motor)",
+   "Max. operating pressure: 16 – 25 bar, depending on the version",
+   "NFPA20: 200 – 355 psi",
+   "Max. height for the installation: Diesel: 91 m",
+   "Electric: 1000 m",
+   "NFPA20: Electric: 300 m",
+   "Flow: up to 750 m³/h",
+   "NFPA20: Nominal flow from 500 to 3000 gpm (113 to 681 m 3 /H)",
+   "Max. delivery head: 128 m",
+   "NFPA20: 260 psi (179 m)",
+   "Main/standby pump with a horizontally split housing or in back pull-out design",
+   "IEC34 UL (NFPA20) or IEC IE3/IE4 standard motors",
+   "Max. power: 315 kW",
+   "2980 or 1480 rpm",
+   "IP rating: IP55",
+   "Direct injection or supercharged diesel motor with water cooling",
+   "Max. power: 336 kW",
+   "Forced lubrication with gear pump and oil filter",
+   "Heating device (optional)",
+   "Nominal connection diameters on the discharge side DN 32 to DN 200",
+   "Nominal connection diameters on the suction side DN 50 to DN 200",
+   "For NFPA20: Nominal connection diameters on the discharge side 5 to12 inch",
+   "Nominal connection diameters on the suction side 5 to 12 inch",
+   "IP rating for the switchgear: IP54"
+  ],
+  "materials": [
+   "Impeller made of bronze CuSn10",
+   "Pump housing made of cast iron GG 30",
+   "Shaft made of stainless steel AISI 410",
+   "Shaft sleve made of stainless steel AISI 410",
+   "Wear rings made of bronze",
+   "Impeller made of bronze CuSn10 or CuAl10Fe5Ni5",
+   "Neck ring made of stainless steel AISI316L/1.4409",
+   "Pump housing made of cast iron EN-GJL-250",
+   "Shaft made of stainless steel AISI420/1.4021",
+   "Impeller made of stainless steel AISI 304/1.4301",
+   "pump housing of stainless steel AISI 304/1.4301",
+   "Shaft made of stainless steel AISI 304/1.4301",
+   "O-ring-sealings of EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo725899/9844387/wilo725899_3.png"
+ }
+]

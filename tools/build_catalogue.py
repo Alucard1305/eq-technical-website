@@ -226,7 +226,7 @@ if os.path.exists(pj_):
                         summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
                         page=o['page_url'], pdf=o['datasheet_url']))
 
-# Wilo pumps, batch A heating and cooling (raw/catalogue/wilo/wilo.json, built by make_wilo.py from wilo.com/ae/en, 50 Hz)
+# Wilo pumps, batches A (heating and cooling) and B (water supply, boosting, fire sets) (raw/catalogue/wilo/wilo.json, built by make_wilo.py from wilo.com/ae/en, 50 Hz)
 wj_ = os.path.join(R, 'raw/catalogue/wilo/wilo.json')
 if os.path.exists(wj_):
     for o in json.load(open(wj_, encoding='utf-8')):
