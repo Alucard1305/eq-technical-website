@@ -1,0 +1,292 @@
+[
+ {
+  "slug": "gs-bk",
+  "name": "BK thermostatic steam traps, bimetallic",
+  "model": "BK 45",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Up to PN 630 / Class 2500",
+  "summary": "Steam traps with a bimetallic regulator for the toughest operating conditions. The bimetallic regulator makes them particularly resistant to waterhammer and frost. BK 45 serves applications up to PN 40 / Class 300 and also for air-venting.",
+  "specs": {
+   "Pressure rating": "Up to PN 630 / Class 2500",
+   "Regulator": "Bimetallic"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/steam-traps/bk-thermostatic-steam-traps-bimetallic",
+  "datasheet_url": "https://content.gestra.com/-/media/gestra/international/documents/en/dbl/dbl_810436_bk45-bk45u-bk45lt-bk46_en.ashx?rev=38aa046ea2e7471691c5507e5da9e9cc"
+ },
+ {
+  "slug": "gs-mk",
+  "name": "MK thermostatic steam traps, membrane",
+  "model": "MK 45-2",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Up to PN 40 / Class 300",
+  "summary": "Steam traps with a membrane regulator: the GESTRA thermostatic capsule discharges condensate with very high control precision, for small and large condensate flowrates. MK 45-2 handles large flowrates up to 32 bar and also air-venting.",
+  "specs": {
+   "Pressure rating": "Up to PN 40 / Class 300",
+   "Regulator": "Membrane capsule"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/steam-traps/mk-thermostatic-steam-traps-membrane",
+  "datasheet_url": "https://content.gestra.com/-/media/gestra/international/documents/en/dbl/dbl_810317_mk45-1-mk45-2-mk45a-1-mk45a-2_en.ashx?rev=678fa124c45e47ea81fc0881e81e4cfc"
+ },
+ {
+  "slug": "gs-una",
+  "name": "UNA ball float steam traps",
+  "model": "UNA 1, UNA 4",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Up to PN 160 / Class 900",
+  "summary": "Steam traps with ball float for condensate discharge without banking-up, for extreme and sudden changes in pressure and condensate flowrate. UNA 1 and UNA 4 can be installed horizontally or vertically.",
+  "specs": {
+   "Pressure rating": "Up to PN 160 / Class 900",
+   "Regulator": "Ball float"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/steam-traps/una-ball-float-steam-trap",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-una25pk",
+  "name": "UNA 25 PK/PS pump steam trap",
+  "model": "UNA 25 PK",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "PN 40 · motive steam up to 6 or 13 bar",
+  "summary": "Pump steam trap and condensate lifter: pumping is driven by motive steam up to 6 or 13 bar, so condensate leaves without banking-up in all operating conditions, including low pressure and vacuum. Motive steam is switched on automatically.",
+  "specs": {
+   "Pressure rating": "PN 40",
+   "Motive steam": "Up to 6 or 13 bar"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/steam-traps/una-25pk-ps-ball-float-steam-traps-with-pump-function",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-vk",
+  "name": "Vaposcope VK sight glass for trap monitoring",
+  "model": "Type VK",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Horizontal or vertical pipework",
+  "summary": "Sight glass that shows the flow in pipelines and monitors the discharge downstream of steam traps. Fits horizontal or vertical pipework without modification.",
+  "specs": {},
+  "page_url": "https://www.gestra.com/global/en-US/products/steam-traps/vk-steam-trap-monitoring",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-vkp",
+  "name": "VKP 41plus steam trap testing equipment",
+  "model": "VKP 41plus (Ex)",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Leak detection, steam loss and CO₂",
+  "summary": "Diagnostic tool for testing, analysing and evaluating steam trap operation. Detects leaks in steam systems and calculates steam loss and CO₂ emissions. Ex version available.",
+  "specs": {},
+  "page_url": "https://www.gestra.com/global/en-US/products/steam-traps/vkp-steam-trap-testing-equipment",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-sbo",
+  "name": "SBO gravity circulation check",
+  "model": "SBO 21",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "DN ¾\"–1¼\"",
+  "summary": "Prevents gravity circulation in heating and hot-water installations. Fitted by union nut to the circulation pump or with a threaded connection at the pump outlet, depending on type.",
+  "specs": {
+   "Sizes": "DN ¾\" to 1¼\""
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/check-valves/gravity-circulation-check-valves",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-rk41",
+  "name": "RK 41 non-return valve",
+  "model": "RK 41",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "DN 15–200 · PN 6–16",
+  "summary": "Non-return valve in special brass (DN 15-100) or grey cast iron (DN 125-200) with metal-to-metal seating, for liquids, gases and vapours and for heating installations. Soft seats available. Short overall length to DIN EN 558-1, series 49.",
+  "specs": {
+   "Sizes": "DN 15-200",
+   "Pressure rating": "PN 6-16",
+   "Body": "Special brass (DN 15-100), grey cast iron (DN 125-200)"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/check-valves/non-return-valves",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-rk86",
+  "name": "RK 86 non-return valve",
+  "model": "RK 86",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "DN 15–200 · PN 40 / Class 300",
+  "summary": "Non-return valve for standard piping applications and for corrosive media and low temperatures. Soft seats available. Short overall length to DIN EN 558-1, series 49.",
+  "specs": {
+   "Sizes": "DN 15-200",
+   "Pressure rating": "PN 40 / Class 300"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/check-valves/non-return-valves",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-cb26",
+  "name": "CB 26 swing check valve",
+  "model": "CB 26",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "DN 50–300 · PN 40",
+  "summary": "Cost-efficient swing check valve for liquids, gases and vapours, available in extremely short overall lengths.",
+  "specs": {
+   "Sizes": "DN 50-300",
+   "Pressure rating": "PN 40"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/check-valves/swing-plate-check-valves",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-bb",
+  "name": "BB dual-plate check valve",
+  "model": "Type BB",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "DN 50–1000",
+  "summary": "Dual-plate check valve with low pressure losses and high reliability, also for gaseous media. Short overall length to DIN EN 558-1, series 16. Special versions with plate dampers and various linings.",
+  "specs": {
+   "Sizes": "DN 50-1000"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/check-valves/dual-plate-check-valves",
+  "datasheet_url": "https://content.gestra.com/-/media/gestra/international/documents/en/dbl/dbl_819635_bb3_en.ashx?rev=7bfc68dd88784556b63f6501bc4c8282"
+ },
+ {
+  "slug": "gs-mpa",
+  "name": "MPA intermittent blowdown valve",
+  "model": "MPA 46",
+  "cat": "Boiler spare parts",
+  "sub": "Blowdown",
+  "line": "DN 20–50 · PN 40–250",
+  "summary": "Automatic, program-controlled intermittent blowdown of steam boilers and waste-heat boilers. Especially suited to boilers operating without constant supervision (TRD 604).",
+  "specs": {
+   "Sizes": "DN 20-50",
+   "Pressure rating": "PN 40-250"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/boiler-room/bottom-blowdown-valves",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-bae",
+  "name": "BAE continuous blowdown valve",
+  "model": "BAE 46",
+  "cat": "Boiler spare parts",
+  "sub": "Blowdown",
+  "line": "DN 15–40 · PN 40–320",
+  "summary": "Continuous blowdown valve with adjustable stage nozzle, sampling valve and electric actuator for automatically controlled continuous blowdown. Especially suited to boilers operating without continuous supervision (TRD 604).",
+  "specs": {
+   "Sizes": "DN 15-40",
+   "Pressure rating": "PN 40-320",
+   "Actuator": "Electric"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/boiler-room/continuous-blowdown-valves",
+  "datasheet_url": "https://content.gestra.com/-/media/gestra/international/documents/en/dbl/dbl_818614_ba46-ba47-bae46-bae47_en.ashx?rev=9f7e301fdbf24c56980db4f56729ad2c"
+ },
+ {
+  "slug": "gs-cw",
+  "name": "CW cooling water control valves",
+  "model": "CW 41, CW 44",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "DN 25–100 · PN 16",
+  "summary": "Proportional controllers that work without auxiliary energy, regulating the cooling-water flow of each user or plant component as a function of the cooling-water return temperature.",
+  "specs": {
+   "Sizes": "DN 25-100",
+   "Pressure rating": "PN 16",
+   "Auxiliary energy": "None"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/control-valves/cooling-water-control-valves",
+  "datasheet_url": "https://content.gestra.com/-/media/gestra/international/documents/en/dbl/dbl_810293_cw41-cw41-4_en.ashx?rev=b06190288d044434bee8657545ee8fdc"
+ },
+ {
+  "slug": "gs-bw",
+  "name": "BW return-temperature control valves",
+  "model": "BW 31, BW 31A",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "DN 15/20/25/40 · PN 40/25",
+  "summary": "Proportional return-temperature controllers that work without auxiliary energy. BW 31 for hot water, BW 31A for hot oil. External setting device available as an option.",
+  "specs": {
+   "Sizes": "DN 15, 20, 25, 40",
+   "Pressure rating": "PN 40/25",
+   "Media": "Hot water (BW 31), hot oil (BW 31A)"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/control-valves/return-temperature-control-valves",
+  "datasheet_url": "https://content.gestra.com/-/media/gestra/international/documents/en/dbl/dbl_810292_bw31-bw31a_en.ashx?rev=c548db2384884e41bab6f85b323268c2"
+ },
+ {
+  "slug": "gs-5801",
+  "name": "5801 pressure-reducing valve",
+  "model": "Type 5801",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "Steam, gases and liquids",
+  "summary": "Directly controlled pressure-reducing valve with large set-point ranges for steam, gases and liquids.",
+  "specs": {},
+  "page_url": "https://www.gestra.com/global/en-US/products/control-valves/mechanical-pressure-regulators",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-clorius",
+  "name": "Clorius self-acting temperature control valves",
+  "model": "Clorius",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "Steam, gas and liquids",
+  "summary": "Self-acting temperature control valves, normal-acting or reverse-acting, with external sensor. For steam, gas and liquids.",
+  "specs": {},
+  "page_url": "https://www.gestra.com/global/en-US/products/control-valves/mechanical-temperature-regulators",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-701",
+  "name": "Type 701 control valve",
+  "model": "Type 701",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "DN 15–100 · PN 16/40",
+  "summary": "Automatic control of level, temperature, pressure and flow of liquids in heat engineering and process technology. Pneumatic or electric actuators.",
+  "specs": {
+   "Sizes": "DN 15-100",
+   "Pressure rating": "PN 16/40",
+   "Actuator": "Pneumatic or electric"
+  },
+  "page_url": "",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "gs-zk",
+  "name": "ZK control valve for high differential pressures",
+  "model": "Type ZK",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "DN 25–300 · up to PN 630 / CL 2500",
+  "summary": "Control valve with multi-stage pressure reduction for differential pressures up to 560 barg, for water, condensate and steam. High wear resistance, low noise and leakage rate A / Class VI. Pneumatic, electric or hydraulic actuator, or handwheel.",
+  "specs": {
+   "Sizes": "DN 25-300",
+   "Pressure rating": "Up to PN 630 / CL 2500",
+   "Differential pressure": "Up to 560 barg",
+   "Leakage rate": "A / Class VI"
+  },
+  "page_url": "https://www.gestra.com/global/en-US/products/control-valves-for-severe-services/zk-type-control-valves-for-severe-service-applications",
+  "datasheet_url": "https://content.gestra.com/-/media/gestra/international/documents/en/dbl/dbl_810514_zk29-din_en.ashx?rev=8fa262e1ea794ecdb2b681e7d8d6a63d"
+ },
+ {
+  "slug": "gs-vhe",
+  "name": "VHE vapour heat exchanger",
+  "model": "VHE",
+  "cat": "Heat exchangers",
+  "sub": "Heat recovery",
+  "line": "Energy saving",
+  "summary": "High-efficiency shell-and-tube heat exchanger that recovers energy from vapour.",
+  "specs": {},
+  "page_url": "",
+  "datasheet_url": ""
+ }
+]
