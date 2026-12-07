@@ -272,5 +272,739 @@
   "specs": {},
   "page_url": "https://www.caleffi.com/en-int/straight-tundish-5520-caleffi-552050",
   "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-548",
+  "name": "Hydraulic separator",
+  "model": "Series 548 · 548006, 548052, 548200",
+  "cat": "Boiler room equipment",
+  "sub": "Hydraulic separators",
+  "line": "0–100 °C · 10 bar",
+  "summary": "Hydraulic separator. Complete with: air vent with automatic shut-off cock; drain cock with hose connection. With insulation.",
+  "specs": {
+   "Insulation": "Yes",
+   "Finish": "coated",
+   "Material": "steel",
+   "Medium temperature range": "0–100 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/hydraulic-separator-548-caleffi-548006",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01404_EN.pdf"
+ },
+ {
+  "slug": "cf-5495",
+  "name": "Multifunction hydraulic separator",
+  "model": "Series 5495 · 549506",
+  "cat": "Boiler room equipment",
+  "sub": "Hydraulic separators",
+  "line": "0–100 °C · 10 bar",
+  "summary": "Multifunction hydraulic separator. Complete with: hydraulic separator; automatic air vent; dirt separator; magnetic ring; drain cock with hose connection. With insulation.",
+  "specs": {
+   "Insulation": "Yes",
+   "Finish": "coated",
+   "Material": "steel",
+   "Medium temperature range": "0–100 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/multifunction-hydraulic-separator-5495-caleffi-549506",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01249_EN.pdf"
+ },
+ {
+  "slug": "cf-548-2",
+  "name": "Stainless steel hydraulic separator",
+  "model": "Series 548 · 548006IN",
+  "cat": "Boiler room equipment",
+  "sub": "Hydraulic separators",
+  "line": "5–80 °C · 6 bar",
+  "summary": "Stainless steel hydraulic separator. Complete with: air vent complete with automatic shut-off cock; drain cock. With insulation.",
+  "specs": {
+   "Insulation": "Yes",
+   "Material": "stainless steel",
+   "Medium temperature range": "5–80 °C",
+   "Maximum working pressure": "6 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/stainless-steel-hydraulic-separator-548-caleffi-548006in",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/H0017038.pdf"
+ },
+ {
+  "slug": "cf-559",
+  "name": "Hydraulic separator-manifold for heating and cooling systems",
+  "model": "Series 559 · 559220, 559221, 559222, 559231",
+  "cat": "Boiler room equipment",
+  "sub": "Hydraulic separators",
+  "line": "PN 6 · 0–110 °C",
+  "summary": "Hydraulic separator-manifold for heating and cooling systems. 2 outlets. Complete with mounting brackets. With insulation.",
+  "specs": {
+   "Insulation": "Yes",
+   "Outlet centre distance": "125 mm",
+   "Material": "steel",
+   "Nominal pressure": "PN 6",
+   "Medium temperature range": "0–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/hydraulic-separator-manifold-for-heating-and-cooling-systems-2-outlets-559-caleffi-559220",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01084_EN.pdf"
+ },
+ {
+  "slug": "cf-574",
+  "name": "Automatic charging unit with BA type backflow preventer, Y-strainer and shut-off valve",
+  "model": "Series 574 · 574000, 574001",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "0,2–4 bar · 5–65 °C",
+  "summary": "Automatic charging unit with BA type backflow preventer, Y-strainer and shut-off valve. Backflow preventer certified to EN 12729 standard.",
+  "specs": {
+   "Adjustment pressure range": "0,2–4 bar",
+   "Medium temperature range": "5–65 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/automatic-charging-unit-with-ba-type-backflow-preventer-y-strainer-and-shut-off-valve-574-caleffi-574000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01061_EN.pdf"
+ },
+ {
+  "slug": "cf-573",
+  "name": "Automatic charging unit with CAa type backflow preventer and shut-off valve",
+  "model": "Series 573 · 573001",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "0,2–4 bar · 5–65 °C",
+  "summary": "Automatic charging unit with CAa type backflow preventer and shut-off valve. Backflow preventer certified to EN 14367 standard.",
+  "specs": {
+   "Adjustment pressure range": "0,2–4 bar",
+   "Medium temperature range": "5–65 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/automatic-charging-unit-with-caa-type-backflow-preventer-and-shut-off-valve-573-caleffi-573001",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01061_EN.pdf"
+ },
+ {
+  "slug": "cf-580",
+  "name": "Automatic compact charging unit to EN 1717 standard with BA type backflow preventer, shut-off valve, strainer, pressure test ports for controlling the backflow preventer, pressure reducing valve",
+  "model": "Series 580 · 580010, 580011",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "0,8–4 bar · 2–65 °C",
+  "summary": "Automatic compact charging unit to EN 1717 standard with BA type backflow preventer, shut-off valve, strainer, pressure test ports for controlling the backflow preventer, pressure reducing valve. For horizontal or vertical installations. With insulation. Backflow preventer conforming to EN 12729. Pressure reducing valve certified to EN 1567 standard.",
+  "specs": {
+   "Insulation": "Yes",
+   "Adjustment pressure range": "0,8–4 bar",
+   "Material": "dezincification resistant brass DR",
+   "Medium temperature range": "2–65 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/automatic-compact-charging-unit-to-en-1717-standard-with-ba-type-backflow-preventer-shut-off-valve-strainer-pressure-test-ports-for-controlling-the-backflow-preventer-pressure-reducing-valve-580-caleffi-580010",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01333_EN.pdf"
+ },
+ {
+  "slug": "cf-553",
+  "name": "Automatic filling unit, with manual cock, strainer, check valve",
+  "model": "Series 553 · 553040",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "0,3–4 bar · 5–70 °C",
+  "summary": "Automatic filling unit, with manual cock, strainer, check valve.",
+  "specs": {
+   "Adjustment pressure range": "0,3–4 bar",
+   "Medium temperature range": "5–70 °C",
+   "Maximum upstream pressure": "16 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/automatic-filling-unit-with-manual-cock-strainer-check-valve-553-caleffi-553040",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01025_EN.pdf"
+ },
+ {
+  "slug": "cf-3006",
+  "name": "Boiler filling loop",
+  "model": "Series 3006 · 300600",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "2–95 °C · 10 bar",
+  "summary": "Boiler filling loop. Complete with: double check valve with shut-off valve; hose connection; shut-off valve.",
+  "specs": {
+   "Material": "dezincification resistant brass DR",
+   "Length hose": "0,4 m",
+   "Medium temperature range": "2–95 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/boiler-filling-loop-3006-caleffi-300600",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/38069_EN.pdf"
+ },
+ {
+  "slug": "cf-574-2",
+  "name": "Compact automatic charging unit with BA type backflow preventer, shut-off valve and strainer",
+  "model": "Series 574 · 574011",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "0,2–4 bar · 2–65 °C",
+  "summary": "Compact automatic charging unit with BA type backflow preventer, shut-off valve and strainer. With insulation. Backflow preventer conforming to EN 12729.",
+  "specs": {
+   "Insulation": "Yes",
+   "Adjustment pressure range": "0,2–4 bar",
+   "Medium temperature range": "2–65 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/compact-automatic-charging-unit-with-ba-type-backflow-preventer-shut-off-valve-and-strainer-574-caleffi-574011",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01161_EN.pdf"
+ },
+ {
+  "slug": "cf-553-2",
+  "name": "Pre-adjustable automatic filling unit, anti-scale, inspectionable, with pressure setting indicator, manual cock, strainer, check valve",
+  "model": "Series 553 · 553540, 553740",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "0,2–4 bar · 5–65 °C",
+  "summary": "Pre-adjustable automatic filling unit, anti-scale, inspectionable, with pressure setting indicator, manual cock, strainer, check valve.",
+  "specs": {
+   "Adjustment pressure range": "0,2–4 bar",
+   "Medium temperature range": "5–65 °C",
+   "Maximum upstream pressure": "16 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/pre-adjustable-automatic-filling-unit-anti-scale-inspectionable-with-pressure-setting-indicator-manual-cock-strainer-check-valve-553-caleffi-553540",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01061_EN.pdf"
+ },
+ {
+  "slug": "cf-554",
+  "name": "Pre-adjustable automatic filling unit for high flow rates, with double shut-off valve, check valve",
+  "model": "Series 554 · 554040",
+  "cat": "Boiler room equipment",
+  "sub": "Filling units",
+  "line": "1–6 bar · 5–60 °C",
+  "summary": "Pre-adjustable automatic filling unit for high flow rates, with double shut-off valve, check valve. Self-contained replaceable cartridge.",
+  "specs": {
+   "Adjustment pressure range": "1–6 bar",
+   "Medium temperature range": "5–60 °C",
+   "Maximum upstream pressure": "16 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/pre-adjustable-automatic-filling-unit-for-high-flow-rates-with-double-shut-off-valve-check-valve-554-caleffi-554040",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01125_EN.pdf"
+ },
+ {
+  "slug": "cf-621",
+  "name": "Adjustable contact thermostat",
+  "model": "Series 621 · 621000",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "20–90 °C",
+  "summary": "Adjustable contact thermostat.",
+  "specs": {
+   "Protection class": "IP 20",
+   "Adjustment temperature range": "20–90 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/adjustable-contact-thermostat-621-caleffi-621000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/621.pdf"
+ },
+ {
+  "slug": "cf-622",
+  "name": "Adjustable immersion thermostat",
+  "model": "Series 622 · 622000",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "0–90 °C",
+  "summary": "Adjustable immersion thermostat.",
+  "specs": {
+   "Protection class": "IP 40",
+   "Adjustment temperature range": "0–90 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/adjustable-immersion-thermostat-622-caleffi-622000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/622.pdf"
+ },
+ {
+  "slug": "cf-547",
+  "name": "Air separator",
+  "model": "Series 547 · 547060, 547400",
+  "cat": "Boiler room equipment",
+  "sub": "Air separators",
+  "line": "",
+  "summary": "Air separator.",
+  "specs": {
+   "Material": "cast iron",
+   "Finish": "coated"
+  },
+  "page_url": "https://www.caleffi.com/en-int/air-separator-547-caleffi-547060",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05071.pdf"
+ },
+ {
+  "slug": "cf-693",
+  "name": "Bulb thermometer",
+  "model": "Series 693 · 693000",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "0–120 °C",
+  "summary": "Bulb thermometer.",
+  "specs": {
+   "Medium temperature range": "0–120 °C",
+   "Temperature gauge scale": "0–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/bulb-thermometer-693-caleffi-693000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05112.pdf"
+ },
+ {
+  "slug": "cf-623",
+  "name": "Double immersion thermostat",
+  "model": "Series 623 · 623000",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "",
+  "summary": "Double immersion thermostat. Safety thermostat with manual reset: setting 96 °C (±3 °C); setting 110 °C (+0 °C -6 °C). Adjustment thermostat: temperature range: 0–90 °C; temperature range: 0–100 °C. With 1/2” connection pocket.",
+  "specs": {
+   "Protection class": "IP 40"
+  },
+  "page_url": "https://www.caleffi.com/en-int/double-immersion-thermostat-623-caleffi-623000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/623.pdf"
+ },
+ {
+  "slug": "cf-538",
+  "name": "Drain cock with hose connection and cap",
+  "model": "Series 538 · 538201, 538405",
+  "cat": "Piping accessories",
+  "sub": "Valves",
+  "line": "-5–110 °C · 10 bar",
+  "summary": "Drain cock with hose connection and cap.",
+  "specs": {
+   "Medium temperature range": "-5–110 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/drain-cock-with-hose-connection-and-cap-538-caleffi-538201",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05141.pdf"
+ },
+ {
+  "slug": "cf-613",
+  "name": "Float switch, 250 V 10 A",
+  "model": "Series 613 · 613030",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "",
+  "summary": "Float switch, 250 V 10 A. Approved for heavy commissioning.",
+  "specs": {},
+  "page_url": "https://www.caleffi.com/en-int/float-switch-250-v-10-a-613-caleffi-613030",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/REACH-Caleffi%20declaration.pdf"
+ },
+ {
+  "slug": "cf-689",
+  "name": "Flow gauge",
+  "model": "Series 689 · 689010",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "-20–90 °C",
+  "summary": "Flow gauge.",
+  "specs": {
+   "Medium temperature range": "-20–90 °C",
+   "Ø": "80 mm",
+   "Accuracy class": "Pressure gauge UNI 2,5"
+  },
+  "page_url": "https://www.caleffi.com/en-int/flow-gauge-689-caleffi-689010",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05124.pdf"
+ },
+ {
+  "slug": "cf-626",
+  "name": "Flow switch",
+  "model": "Series 626 · 626600",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "15 (5) A · -30–120 °C",
+  "summary": "Flow switch. For pipes from 1\" to 8\".",
+  "specs": {
+   "Contact rating (250 V)": "15 (5) A",
+   "Protection class": "IP 54",
+   "Medium temperature range": "-30–120 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/flow-switch-626-caleffi-626600",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01052_EN.pdf"
+ },
+ {
+  "slug": "cf-315",
+  "name": "Flow switch with magnetically operated contacts",
+  "model": "Series 315 · 315400",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "0,02 A · -15–100 °C",
+  "summary": "Flow switch with magnetically operated contacts.",
+  "specs": {
+   "Electrical Components": "Yes",
+   "Contact rating (230 V)": "0,02 A",
+   "Medium temperature range": "-15–100 °C",
+   "Maximum working pressure": "6 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/flow-switch-with-magnetically-operated-contacts-315-caleffi-315400",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01184_EN.pdf"
+ },
+ {
+  "slug": "cf-624",
+  "name": "Immersion safety thermostat, with manual reset",
+  "model": "Series 624 · 624000",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "",
+  "summary": "Immersion safety thermostat, with manual reset. Setting: 96 °C (±3 °C); 110 °C (+0 °C -6 °C). With 1/2” connection pocket.",
+  "specs": {
+   "Protection class": "IP 40"
+  },
+  "page_url": "https://www.caleffi.com/en-int/immersion-safety-thermostat-with-manual-reset-624-caleffi-624000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/624.pdf"
+ },
+ {
+  "slug": "cf-625",
+  "name": "Minimum pressure safety switch, with manual reset",
+  "model": "Series 625 · 625100",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "16 (10) A · 0–50 °C",
+  "summary": "Minimum pressure safety switch, with manual reset.",
+  "specs": {
+   "Contact rating (250 V)": "16 (10) A",
+   "Protection class": "IP 44",
+   "Ambient temperature range": "0–50 °C",
+   "Medium temperature range": "-20–110 °C",
+   "Maximum working pressure": "5 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/minimum-pressure-safety-switch-with-manual-reset-625-caleffi-625100",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05100.pdf"
+ },
+ {
+  "slug": "cf-557",
+  "name": "Pressure gauge",
+  "model": "Series 557 · 557104",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "-20–90 °C",
+  "summary": "Pressure gauge.",
+  "specs": {
+   "Medium temperature range": "-20–90 °C",
+   "Accuracy class": "Pressure gauge UNI 2,5"
+  },
+  "page_url": "https://www.caleffi.com/en-int/pressure-gauge-557-caleffi-557104",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05124.pdf"
+ },
+ {
+  "slug": "cf-5560",
+  "name": "Pressure gauge for expansion vessel pressure test",
+  "model": "Series 5560 · 556000",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "",
+  "summary": "Pressure gauge for expansion vessel pressure test.",
+  "specs": {
+   "Accuracy class": "Pressure gauge UNI 2,5"
+  },
+  "page_url": "https://www.caleffi.com/en-int/pressure-gauge-for-expansion-vessel-pressure-test-5560-caleffi-556000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/REACH-Caleffi%20declaration.pdf"
+ },
+ {
+  "slug": "cf-625-2",
+  "name": "Safety pressure switch, with manual reset",
+  "model": "Series 625 · 625000",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "16 (10) A · 0–50 °C",
+  "summary": "Safety pressure switch, with manual reset.",
+  "specs": {
+   "Contact rating (250 V)": "16 (10) A",
+   "Protection class": "IP 44",
+   "Ambient temperature range": "0–50 °C",
+   "Medium temperature range": "-20–110 °C",
+   "Maximum working pressure": "5 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-pressure-switch-with-manual-reset-625-caleffi-625000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05100.pdf"
+ },
+ {
+  "slug": "cf-688",
+  "name": "Temperature gauge",
+  "model": "Series 688 · 688000, 688100",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "0–120 °C",
+  "summary": "Temperature gauge. With pocket.",
+  "specs": {
+   "Medium temperature range": "0–120 °C",
+   "Ø": "80 mm",
+   "Accuracy class": "Temperature gauge UNI 2",
+   "Temperature gauge scale": "0–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/temperature-gauge-688-caleffi-688000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05115.pdf"
+ },
+ {
+  "slug": "cf-687",
+  "name": "Temperature gauge for cooling",
+  "model": "Series 687 · 687000, 687110",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "-30–50 °C",
+  "summary": "Temperature gauge for cooling. With pocket.",
+  "specs": {
+   "Medium temperature range": "-30–50 °C",
+   "Ø": "80 mm",
+   "Accuracy class": "Temperature gauge UNI 2",
+   "Temperature gauge scale": "-30–50 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/temperature-gauge-for-cooling-687-caleffi-687000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05118.pdf"
+ },
+ {
+  "slug": "cf-503",
+  "name": "Temperature/pressure gauge",
+  "model": "Series 503 · 503040, 503140",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "0–120 °C",
+  "summary": "Temperature/pressure gauge. With shut-off pocket.",
+  "specs": {
+   "Ø": "80 mm",
+   "Accuracy class": "Pressure gauge UNI 2,5, Temperature gauge UNI 2",
+   "Temperature gauge scale": "0–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/temperaturepressure-gauge-503-caleffi-503040",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05134.pdf"
+ },
+ {
+  "slug": "cf-692",
+  "name": "Thermometer in sleeve",
+  "model": "Series 692 · 692000",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "0–120 °C",
+  "summary": "Thermometer in sleeve.",
+  "specs": {
+   "Medium temperature range": "0–120 °C",
+   "Length pocket": "45 mm",
+   "Temperature gauge scale": "0–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/thermometer-in-sleeve-692-caleffi-692000",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05085.pdf"
+ },
+ {
+  "slug": "cf-691",
+  "name": "Water hammer reducing loop",
+  "model": "Series 691 · 691200",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "",
+  "summary": "Water hammer reducing loop.",
+  "specs": {
+   "Material": "copper",
+   "Finish": "chrome plated"
+  },
+  "page_url": "https://www.caleffi.com/en-int/water-hammer-reducing-loop-691-caleffi-691200",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05110.pdf"
+ },
+ {
+  "slug": "cf-336",
+  "name": "Assembled instrument holder for heating systems",
+  "model": "Series 336 · 336630",
+  "cat": "Boiler room equipment",
+  "sub": "Instrument holders",
+  "line": "50 kW · -5–110 °C",
+  "summary": "Assembled instrument holder for heating systems. Complete with: air vent; safety relief valve; pressure gauge; automatic shut-off cock for expansion vessel.",
+  "specs": {
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/assembled-instrument-holder-for-heating-systems-336-caleffi-336630",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05349.pdf"
+ },
+ {
+  "slug": "cf-335",
+  "name": "Assembled wall mounting manifold",
+  "model": "Series 335 · 335631",
+  "cat": "Boiler room equipment",
+  "sub": "Instrument holders",
+  "line": "-5–110 °C",
+  "summary": "Assembled wall mounting manifold. Complete with: automatic air vent; safety relief valve; pressure gauge; automatic shut-off cock for expansion vessel.",
+  "specs": {
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/assembled-wall-mounting-manifold-335-caleffi-335631",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/03632_EN.pdf"
+ },
+ {
+  "slug": "cf-302",
+  "name": "Combined air separator with heating system accessories",
+  "model": "Series 302 · 302631",
+  "cat": "Boiler room equipment",
+  "sub": "Instrument holders",
+  "line": "50 kW · -5–110 °C",
+  "summary": "Combined air separator with heating system accessories. Complete with air vent, safety relief valve, pressure gauge. With insulation.",
+  "specs": {
+   "Insulation": "Yes",
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/combined-air-separator-with-heating-system-accessories-302-caleffi-302631",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05138.pdf"
+ },
+ {
+  "slug": "cf-336-2",
+  "name": "Instrument holder for heating systems",
+  "model": "Series 336 · 336600",
+  "cat": "Boiler room equipment",
+  "sub": "Instrument holders",
+  "line": "-5–110 °C",
+  "summary": "Instrument holder for heating systems. Complete with automatic shut-off cock for expansion vessel and male connection for safety valve 531 series. Up to 50 kW.",
+  "specs": {
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/instrument-holder-for-heating-systems-336-caleffi-336600",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/REACH-Caleffi%20declaration.pdf"
+ },
+ {
+  "slug": "cf-305",
+  "name": "Instrument holder in technopolymer material for heating systems",
+  "model": "Series 305 · 305572, 305663",
+  "cat": "Boiler room equipment",
+  "sub": "Instrument holders",
+  "line": "50 kW · 5–90 °C",
+  "summary": "Instrument holder in technopolymer material for heating systems. Complete with: air vent in technopolymer material; safety relief valve; pressure gauge. With insulation.",
+  "specs": {
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "5–90 °C",
+   "Insulation": "Yes"
+  },
+  "page_url": "https://www.caleffi.com/en-int/instrument-holder-in-technopolymer-material-for-heating-systems-305-caleffi-305572",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/38823.pdf"
+ },
+ {
+  "slug": "cf-305-2",
+  "name": "Instrument holder kit in technopolymer material for heating systems",
+  "model": "Series 305 · 305503",
+  "cat": "Boiler room equipment",
+  "sub": "Instrument holders",
+  "line": "50 kW · 5–90 °C",
+  "summary": "Instrument holder kit in technopolymer material for heating systems. Complete with: air vent; safety relief valve in technopolymer material; pressure gauge; automatic shut-off cock for expansion vessels and fixing brackets. With insulation.",
+  "specs": {
+   "Insulation": "Yes",
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "5–90 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/instrument-holder-kit-in-technopolymer-material-for-heating-systems-305-caleffi-305503",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/38835.pdf"
+ },
+ {
+  "slug": "cf-5771",
+  "name": "Inspectable strainer with shut-off function",
+  "model": "Series 5771 · 577105",
+  "cat": "Piping accessories",
+  "sub": "Strainers",
+  "line": "",
+  "summary": "Inspectable strainer with shut-off function. HEATING SYSTEMS APPLICATION: Maximum working pressure: 10 bar Medium temperature range: 0–90 °C Maximum percentage of glycol: 30 % Medium: water, glycol solutions DOMESTIC WATER SYSTEMS APPLICATION: Maximum working pressure: 16 bar Medium temperature range: 5–40 °C PATENT PENDING",
+  "specs": {
+   "Material": "brass"
+  },
+  "page_url": "https://www.caleffi.com/en-int/inspectable-strainer-with-shut-off-function-5771-caleffi-577105",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01427_EN.pdf"
+ },
+ {
+  "slug": "cf-577",
+  "name": "Y-strainer",
+  "model": "Series 577 · 577004",
+  "cat": "Piping accessories",
+  "sub": "Strainers",
+  "line": "-20–110 °C",
+  "summary": "Y-strainer. Filtering mesh in stainless steel AISI 304.",
+  "specs": {
+   "Material": "bronze",
+   "Medium": "water, glycol solutions",
+   "Maximum percentage of glycol": "30 %",
+   "Medium temperature range": "-20–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/y-strainer-577-caleffi-577004",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/05284.pdf"
+ },
+ {
+  "slug": "cf-579",
+  "name": "Y strainer for heating systems",
+  "model": "Series 579 · 579051",
+  "cat": "Piping accessories",
+  "sub": "Strainers",
+  "line": "PN 16 · -10–110 °C",
+  "summary": "Y strainer for heating systems. Ductile cast iron body, blue epoxy coating. With drain cock. Filtering mesh in stainless steel AISI 304. To be coupled with flat counterflanges EN 1092-1.",
+  "specs": {
+   "Material": "cast iron",
+   "Medium": "water, glycol solutions",
+   "Maximum percentage of glycol": "50 %",
+   "Nominal pressure": "PN 16",
+   "Medium temperature range": "-10–110 °C",
+   "Maximum working pressure": "16 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/y-strainer-for-heating-systems-579-caleffi-579051",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/H0001529.pdf"
+ },
+ {
+  "slug": "cf-510",
+  "name": "Anti-thermosiphon check valve to prevent natural circulation of water",
+  "model": "Series 510 · 510500",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "-5–110 °C · 10 bar",
+  "summary": "Anti-thermosiphon check valve to prevent natural circulation of water. Straight or angled connections, by moving the cap.",
+  "specs": {
+   "Medium temperature range": "-5–110 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/anti-thermosiphon-check-valve-to-prevent-natural-circulation-of-water-510-caleffi-510500",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01045_EN.pdf"
+ },
+ {
+  "slug": "cf-327",
+  "name": "Ball valve with built-in check valve for heating systems",
+  "model": "Series 327 · 327400",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "-5–110 °C · 16 bar",
+  "summary": "Ball valve with built-in check valve for heating systems. Low pressure drops.",
+  "specs": {
+   "Medium temperature range": "-5–110 °C",
+   "Maximum working pressure": "16 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/ball-valve-with-built-in-check-valve-for-heating-systems-327-caleffi-327400",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01021_EN.pdf"
+ },
+ {
+  "slug": "cf-518",
+  "name": "Differential by-pass valve, adjustable with graduated scale, series 518",
+  "model": "Series 518 · 518015, 518500",
+  "cat": "Valves",
+  "sub": "By-pass valves",
+  "line": "0–100 °C · 10 bar",
+  "summary": "Differential by-pass valve, adjustable with graduated scale.",
+  "specs": {
+   "Maximum percentage of glycol": "30 %",
+   "Medium": "water, glycol solutions",
+   "Medium temperature range": "0–100 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/differential-by-pass-valve-adjustable-with-graduated-scale-518-caleffi-518015",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01410_EN.pdf"
+ },
+ {
+  "slug": "cf-519",
+  "name": "Differential by-pass valve, adjustable with graduated scale, series 519",
+  "model": "Series 519 · 519500",
+  "cat": "Valves",
+  "sub": "By-pass valves",
+  "line": "0–110 °C · 10 bar",
+  "summary": "Differential by-pass valve, adjustable with graduated scale.",
+  "specs": {
+   "Maximum percentage of glycol": "30 %",
+   "Medium": "water, glycol solutions",
+   "Medium temperature range": "0–110 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/differential-by-pass-valve-adjustable-with-graduated-scale-519-caleffi-519500",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01007_EN.pdf"
+ },
+ {
+  "slug": "cf-558",
+  "name": "Automatic shut-off cock, for expansion vessels",
+  "model": "Series 558 · 558500",
+  "cat": "Piping accessories",
+  "sub": "Expansion vessels",
+  "line": "-5–110 °C · 10 bar",
+  "summary": "Automatic shut-off cock, for expansion vessels. For domestic water circuit.",
+  "specs": {
+   "Medium temperature range": "-5–110 °C",
+   "Maximum working pressure": "10 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/automatic-shut-off-cock-for-expansion-vessels-for-domestic-water-circuit-558-caleffi-558500",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/H0013279.pdf"
  }
 ]

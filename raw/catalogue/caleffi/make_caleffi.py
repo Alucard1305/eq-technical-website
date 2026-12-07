@@ -43,6 +43,63 @@ for items in groups.values():
     bg.save(os.path.join(R, 'public/a/cat', slug + '.webp'), quality=90)
     out.append(dict(slug=slug, name=name, model='Series ' + o['series'] + ' · ' + ', '.join(codes), cat='Boiler spare parts', sub='Safety valves',
                     line=line, summary=summary, specs=specs, page_url=o['url'], datasheet_url=o['brochure']))
+assert len(out) == 18, len(out)
+
+# Boiler-room batch (boiler-raw.json): one entry per series + product title. Spares for other Caleffi items, INAIL-only parts
+# and domestic/solar items are left out (agreed with the owner 2026-12-07).
+import re
+DROP = {('622', 'Pocket'), ('623', 'Pocket'), ('622', 'Stainless steel pocket for domestic application'), ('626', 'Set of blades'),
+        ('559', 'Pair of plugs with gaskets for unused outlets'), ('559', 'Pocket with magnetic insert'), ('694', 'INAIL test pocket'),
+        ('690', 'Three way tap for INAIL master pressure gauge'), ('625', 'Pressure switch for boosting sets and domestic water applications'),
+        ('5580', 'Ball shut-off valve for expansion vessels, with drain cock')}
+GAUGES = {'557', '5560', '688', '687', '503', '692', '693', '689', '691'}
+BR, PA, BSP, VA = 'Boiler room equipment', 'Piping accessories', 'Boiler spare parts', 'Valves'
+
+
+def place(fam, series):
+    if fam.startswith('hydraulic-separators'): return BR, 'Hydraulic separators'
+    if fam == 'filling-units': return BR, 'Filling units'
+    if fam == 'instrument-holders': return BR, 'Instrument holders'
+    if fam == 'strainers': return PA, 'Strainers'
+    if fam == 'check-valves': return VA, 'Check valves'
+    if fam == 'differential-pressure-control-devices': return VA, 'By-pass valves'
+    if fam == 'accessories-expansion-vessels': return PA, 'Expansion vessels'
+    if series in GAUGES: return PA, 'Gauges'
+    if series == '547': return BR, 'Air separators'
+    if series == '538': return PA, 'Valves'
+    return BSP, 'Sensors and switches'
+
+
+def body(o):  # the page splits a sentence over several lines; rejoin, and stop at the download links
+    L = [o['title']] + o['desc']
+    L = L[:L.index('Download')] if 'Download' in L else L
+    t = re.sub(r'\s+([,.;:])', r'\1', ' '.join(L)).replace('..', '.')
+    t = re.sub(r':\s*-\s*', ': ', t); t = re.sub(r';\s*-\s*', '; ', t)
+    m = re.match(r'(.+?\.)(\s|$)', t)
+    return (m.group(1) if m else t).rstrip('.'), t[m.end():].strip() if m else ''
+
+
+groups = {}
+for o in json.load(open(os.path.join(D, 'boiler-raw.json'), encoding='utf-8')):
+    title, rest = body(o)
+    if (o['series'], title) in DROP: continue
+    groups.setdefault((o['series'], title.replace('cooling systems', 'cooling')), []).append((o, title, rest))
+names = [t for t, *_ in [(v[0][1],) for v in groups.values()]]
+for (series, _), items in groups.items():
+    o, title, rest = items[0]
+    cat, sub = place(o['sub'], series)
+    name = title if names.count(title) == 1 else title + ', series ' + series
+    slug = 'cf-' + series.lower(); n = 2
+    while any(x['slug'] == slug for x in out): slug = 'cf-%s-%d' % (series.lower(), n); n += 1
+    specs = {}
+    for i, *_ in items:
+        for k, v in i['tech'].items(): specs.setdefault(k, v)
+    src = os.path.join(D, 'img', o['code'] + os.path.splitext(o['image'])[1])
+    im = Image.open(src).convert('RGBA'); bg = Image.new('RGB', im.size, 'white'); bg.paste(im, mask=im.split()[3])
+    bg.thumbnail((1200, 1200)); bg.save(os.path.join(R, 'public/a/cat', slug + '.webp'), quality=90)
+    out.append(dict(slug=slug, name=name, model='Series ' + series + ' · ' + ', '.join(i['code'] for i, *_ in items), cat=cat, sub=sub,
+                    line=' · '.join(list(dict.fromkeys(v for k, v in specs.items() if re.search(r'pressure|temperature|scale|setting|discharge|rating', k, re.I)))[:2]), summary=title + '.' + (' ' + rest if rest else ''), specs=specs,
+                    page_url=o['url'], datasheet_url=o['brochure']))
 json.dump(out, open(os.path.join(D, 'caleffi.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-assert len(out) == len({o['slug'] for o in out}) == 18, len(out)
+assert len(out) == len({o['slug'] for o in out}) == 18 + 46, len(out)
 print(len(out), 'Caleffi entries')

@@ -1,6 +1,8 @@
-"""Fetches Caleffi safety relief valves (caleffi.com en-int, the range Dad linked) into caleffi-raw.json + cover photos in img/.
-Run: python -I raw/catalogue/caleffi/scrape_caleffi.py   (from the repo root)"""
-import html, json, os, re, subprocess, time
+"""Fetches Caleffi product families (caleffi.com en-int) into <name>-raw.json + cover photos in img/.
+Sub-families on a family page are followed one level down.
+Run: python -I raw/catalogue/caleffi/scrape_caleffi.py                       (safety relief valves -> caleffi-raw.json)
+     python -I raw/catalogue/caleffi/scrape_caleffi.py <name> <family> ...   (e.g. boiler hydraulic-separators strainers)"""
+import html, json, os, re, subprocess, sys, time
 
 D = os.path.dirname(os.path.abspath(__file__))
 UA = 'Mozilla/5.0 (EQ Technical catalogue build)'
@@ -18,10 +20,18 @@ def lines(s):
     return [x.strip() for x in t.split('\n') if x.strip()]
 
 
-out = []
-for sub in SUBS:
-    page = get(B + '/en-int/products/' + sub).decode('utf-8')
-    for path in sorted(set(re.findall(r'href="(/en-int/[a-z0-9-]+-caleffi-[a-z0-9-]+)"', page))):
+NAME, FAM = (sys.argv[1], sys.argv[2:]) if len(sys.argv) > 2 else ('caleffi', SUBS)
+fams = lambda page: set(re.findall(r'href="/en-int/products/([a-z0-9-]+)"', page))
+NAV = fams(get(B + '/en-int/products/components-central-heating-systems').decode('utf-8'))
+pages = []
+for fam in FAM:  # a family page plus its own sub-family pages
+    page = get(B + '/en-int/products/' + fam).decode('utf-8'); pages.append((fam, page))
+    if fam not in SUBS:
+        pages += [(fam, get(B + '/en-int/products/' + s).decode('utf-8')) for s in sorted(fams(page) - NAV - {fam})]
+out, seen = [], set()
+for sub, page in pages:
+    for path in sorted(set(re.findall(r'href="(/en-int/[a-z0-9-]+-caleffi-[a-z0-9-]+)"', page)) - seen):
+        seen.add(path)
         p = get(B + path).decode('utf-8')
         code = path.rsplit('-caleffi-', 1)[1].upper()
         L = lines(re.sub(r'<script.*?</script>|<style.*?</style>', '', p, flags=re.S))
@@ -46,5 +56,5 @@ for sub in SUBS:
             if not os.path.exists(f): open(f, 'wb').write(get(o['image']))
         out.append(o)
         print(code, series, o['title'], len(tech))
-json.dump(out, open(os.path.join(D, 'caleffi-raw.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump(out, open(os.path.join(D, NAME + '-raw.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out), 'items')
