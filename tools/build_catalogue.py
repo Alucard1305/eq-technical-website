@@ -213,5 +213,6 @@ ORIGIN = {'Riello': 'Italian', 'ICI Caldaie': 'Italian', 'Coterm': 'Italian', 'P
           'Klinger': 'Austrian', 'Danfoss': 'Danish', 'Alfa Laval': 'Swedish', 'Spirax Sarco': 'British'}
 for p in out:
     if ORIGIN.get(p['maker']): p['origin'] = ORIGIN[p['maker']] + ' product'
+    if p['maker'] in ('KLINGER Schöneberg', 'Klinger'): p['maker'] = 'KLINGER'  # one brand on the site (Dad #87); origin set above stays per product
 json.dump(out, open(os.path.join(R, 'public/catalogue.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'products')
