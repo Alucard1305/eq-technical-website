@@ -1,0 +1,1284 @@
+[
+ {
+  "slug": "atmos-pico",
+  "name": "Atmos PICO",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-pico_id189?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "All hot-water heating systems, air-conditioning applications, industrial circulation systems.",
+  "tech": [
+   "Fluid temperature -10 °C to +95 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX2D",
+   "Screwed connection G1, G1½, G2",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron (EN-GJL-200)",
+   "Impeller: Plastic (PP - 40% GF)",
+   "Pump shaft: Stainless steel",
+   "Bearing: carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo784817/12104887/wilo784817_3.png"
+ },
+ {
+  "slug": "stratos-pico",
+  "name": "Stratos PICO",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-pico_id331?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "All hot-water heating systems, air-conditioning applications, industrial circulation systems.",
+  "tech": [
+   "Fluid temperature -10 °C to +110 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX4D",
+   "Screwed connection: G1, G1½, G2",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron with cataphoretic coating (stainless steel: type …-N)",
+   "Thermal insulation: Polypropylene",
+   "Shaft: Stainless steel",
+   "Bearing: carbon, metal impregnated",
+   "Impeller: Plastic"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo430340/4721579/wilo430340_3.png"
+ },
+ {
+  "slug": "stratos-pico-z",
+  "name": "Stratos PICO-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-pico-z_id334?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "Domestic hot water circulation systems in building services and industry.",
+  "tech": [
+   "Fluid temperature +2 °C to +95 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX4D",
+   "Screwed connection G1¼, G1½, G2",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Stainless steel",
+   "Thermal insulation: Polypropylene",
+   "Impeller: Plastic",
+   "Shaft: Oxide ceramic",
+   "Bearing: Carbon, synthetic resin-impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo542910/7069088/wilo542910_3.png"
+ },
+ {
+  "slug": "yonos-pico",
+  "name": "Yonos PICO",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-pico_id199?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "All hot-water heating systems, air-conditioning applications, industrial circulation systems.",
+  "tech": [
+   "Fluid temperature -10 °C to +95 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX4D",
+   "Screwed connection G1, G1½, G2",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron (EN-GJL-200)",
+   "Impeller: Plastic (PP - 40% GF)",
+   "Pump shaft: Stainless steel",
+   "Bearing: carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo428005/4693620/wilo428005_3.png"
+ },
+ {
+  "slug": "yonos-pico1-0",
+  "name": "Yonos PICO1.0",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-pico1-0_id194?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "All hot-water heating systems, air-conditioning applications, industrial circulation systems.",
+  "tech": [
+   "Fluid temperature -10 °C to +95 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX4D",
+   "Screwed connection G1, G1½, G2",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron (EN-GJL-200)",
+   "Impeller: Plastic (PP - 40% GF)",
+   "Pump shaft: Stainless steel",
+   "Bearing: carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo453232/5791790/wilo453232_3.png"
+ },
+ {
+  "slug": "yonos-pico-d",
+  "name": "Yonos PICO-D",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-pico-d_id158?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless twin-head circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "All hot water heating systems, air-conditioning applications, industrial circulation systems.",
+  "tech": [
+   "Fluid temperature -10 °C to +95 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX4D",
+   "G2 screwed connection",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo430342/4693638/wilo430342_3.png"
+ },
+ {
+  "slug": "yonos-pico-z",
+  "name": "Yonos PICO-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-pico-z_id336?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "Domestic hot water circulation systems in building services and industry.",
+  "tech": [
+   "Fluid temperature +2 °C to +95 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX4D",
+   "Screwed connection G1, G1½, G1¼",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Stainless steel",
+   "Impeller: Plastic",
+   "Shaft: Oxide ceramic",
+   "Bearing: Carbon, synthetic resin-impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo558743/7069070/wilo558743_3.png"
+ },
+ {
+  "slug": "yonos-pico-zd",
+  "name": "Yonos PICO-ZD",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-pico-zd_id335?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless twin-head circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "Domestic hot water circulation systems in building services and industry.",
+  "tech": [
+   "Fluid temperature +2 °C to +95 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IPX4D",
+   "Screwed connection G1½",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Stainless steel",
+   "Impeller: Plastic",
+   "Shaft: Oxide ceramic",
+   "Bearing: Carbon, synthetic resin-impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo627385/8112476/wilo627385_3.png"
+ },
+ {
+  "slug": "varios-pico-stg",
+  "name": "Varios PICO-STG",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/varios-pico-stg_id188?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection, blocking-current proof EC motor and integrated electronic power control.",
+  "application": "All hot-water heating systems, air-conditioning applications, industrial circulation systems, primary circuits of solar and geothermal systems.",
+  "tech": [
+   "Fluid temperature -20 °C to +110 °C",
+   "Mains connection: 1~230 V, 50 Hz",
+   "IP rating: IPX4D",
+   "Screwed connection: G1, G1½, G2",
+   "Max. operating pressure: 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron (EN-GJL-200)",
+   "Impeller: Plastic (PP - 40% GF)",
+   "Pump shaft: Stainless steel",
+   "Bearing: carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo246407/3734484/wilo246407_3.png"
+ },
+ {
+  "slug": "star-z-nova",
+  "name": "Star-Z NOVA",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/star-z-nova_id146?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection and blocking-current proof synchronous motor",
+  "application": "Domestic hot water circulation systems in building services and industry.",
+  "tech": [
+   "Fluid temperature: Potable water, max.+95 °C",
+   "Mains connection, 1~230 V, 50 Hz",
+   "IP rating IP42",
+   "Nominal diameter Rp ½",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Brass",
+   "Impeller: Plastic",
+   "Shaft: ceramic",
+   "Bearing: Carbon, synthetic resin-impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo161005/1627163/wilo161005_3.png"
+ },
+ {
+  "slug": "star-rs",
+  "name": "Star-RS",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/star-rs_id111?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with threaded connection. Preselectable speed stages for power adjustment",
+  "application": "Hot-water heating systems of all kinds, industrial circulation systems, chilled water systems and air-conditioning systems",
+  "tech": [
+   "Permissible temperature range -10°C to +110°C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IP 44",
+   "Threaded connection Rp ½, Rp 1 or Rp 1¼",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron",
+   "Impeller: Plastic",
+   "Shaft: stainless steel",
+   "Bearing: Carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo37404/1315945/wilo37404_3.png"
+ },
+ {
+  "slug": "star-stg",
+  "name": "Star-STG",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/star-stg_id153?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with threaded connection. Preselectable speed stages for power adjustment",
+  "application": "Primary circuits of solar and geothermal systems",
+  "tech": [
+   "Permissible temperature range ‐10°C to +110 °C, in short-time duty (2 h) +120 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IP44",
+   "Screwed connection Rp ½, Rp 1 and Rp 1¼",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron",
+   "Impeller: Polypropylene",
+   "Shaft: stainless steel",
+   "Bearing: Carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_0200002500012b5900010092/1315909/wilo_f_0200002500012b5900010092_3.png"
+ },
+ {
+  "slug": "star-z",
+  "name": "Star-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/star-z_id121?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with threaded connection",
+  "application": "Domestic hot water circulation systems in building services and industry.",
+  "tech": [
+   "Constant speed or, for Star-Z...-3, three selectable speed stages",
+   "Fluid temperature: Drinking water up to 3.21 mmol/l (18 °dH): max. +65 °C, in short-time duty (2 h) up to +70 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IP44",
+   "Nominal diameter G1, G1¼, G1½",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: Bronze",
+   "Impeller: Plastic",
+   "Shaft: Oxide ceramic",
+   "Bearing: Carbon, synthetic resin impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo623021/8380974/wilo623021_3.png"
+ },
+ {
+  "slug": "star-zd",
+  "name": "Star-ZD",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/star-zd_id148?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless twin-head circulator with threaded connection; preselectable speed stages for power adjustment",
+  "application": "Domestic hot water circulation systems in industry and building services.",
+  "tech": [
+   "Fluid temperature Drinking water up to 3.21 mmol/l (18 °dH): max. +65 °C, in short-time duty (2 h) up to +70 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IP44",
+   "Nominal diameter G1½",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: red brass",
+   "Impeller: Plastic",
+   "Shaft: Ceramic",
+   "Bearing: Carbon, synthetic resin-impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000290000eec800010092/1296110/wilo_f_020000290000eec800010092_3.png"
+ },
+ {
+  "slug": "stratos-maxo",
+  "name": "Stratos MAXO",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-maxo_id171?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Smart glandless circulator with screwed connection or flange connection, EC motor with integrated electronic power adjustment.",
+  "application": "Hot-water heating systems of all kinds, air-conditioning systems, closed cooling circuits, industrial circulation systems.",
+  "tech": [
+   "Permissible temperature range -10 °C to +110 °C, -10 °C to +90 °C",
+   "Mains connection 1~230 V, 50/60 Hz",
+   "IP rating IPX4D",
+   "Screwed connection or flange connection (depending on type) Rp 1 to DN 100",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar or 16 bar)",
+   "Insulation class: F",
+   "Interference emission in acc. with: EN 61800-3:2004+A1:2012/residential environment (C1)",
+   "Interference immunity in acc. with: EN 61800-3:2004+A1:2012 / industrial environment (C2)",
+   "Max. volume flow Q: 74 m³/h",
+   "Max. delivery head H: 16 m"
+  ],
+  "materials": [
+   "Pump housing: grey cast iron with cataphoretic coating",
+   "Thermal insulation: polypropylene",
+   "Shaft: Stainless steel",
+   "Bearing: Carbon",
+   "Impeller: Plastic"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo56735/1169356/wilo56735_3.png"
+ },
+ {
+  "slug": "stratos-maxo-d",
+  "name": "Stratos MAXO-D",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-maxo-d_id172?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Smart glandless twin-head circulator with screwed connection or flange connection, EC motor with integrated electronic power adjustment.",
+  "application": "Hot-water heating systems of all kinds, air-conditioning systems, closed cooling circuits, industrial circulation systems.",
+  "tech": [
+   "Permissible temperature range -10 °C to +110 °C, -10 °C to +90 °C",
+   "Mains connection 1~230 V, 50/60 Hz",
+   "IP rating IPX4D",
+   "Screwed connection DN 30 (RP 1 1/4)",
+   "Flange connection DN 32 to DN 80",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar or 16 bar)",
+   "Insulation class: F",
+   "Interference emission in acc. with: EN 61800-3:2004+A1:2012/residential environment (C1)",
+   "Interference immunity in acc. with: EN 61800-3:2004+A1:2012 / industrial environment (C2)",
+   "Max. volume flow Q: 112 m³/h",
+   "Max. delivery head H: 16 m"
+  ],
+  "materials": [
+   "Pump housing: grey cast iron with cataphoretic coating",
+   "Shaft: Stainless steel",
+   "Bearing: Carbon",
+   "Impeller: Plastic"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo57001/1169248/wilo57001_3.png"
+ },
+ {
+  "slug": "stratos-maxo-z",
+  "name": "Stratos MAXO-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-maxo-z_id173?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Smart glandless circulator with screwed connection or flange connection, EC motor with integrated electronic power adjustment",
+  "application": "Domestic hot water circulation systems of all kinds, hot-water heating systems of all kinds, air-conditioning systems, closed cooling circuits, industrial circulation systems.",
+  "tech": [
+   "Permissible temperature range Drinking water up to 3.57 mmol/l (20 °dH): 0 °C to +80 °C.",
+   "Heating water: -10 °C to +110 °C.",
+   "Mains connection 1~230 V, 50/60 Hz",
+   "IP rating IPX4D",
+   "Screwed connection or flange connection (depending on type) Rp 1 to DN 65",
+   "Max. operating pressure of standard version: 6/10 bar (special version: 16 bar)",
+   "Max. volume flow Q: 46 m³/h",
+   "Max. delivery head H: 12 m"
+  ],
+  "materials": [
+   "Pump housing made of stainless steel",
+   "Thermal insulation: polypropylene",
+   "Impeller: Plastic",
+   "Shaft: Stainless steel",
+   "Bearing: Carbon"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo57002/1525937/wilo57002_3.png"
+ },
+ {
+  "slug": "yonos-maxo",
+  "name": "Yonos MAXO",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-maxo_id155?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with threaded connection or flange connection, EC motor with automatic power adjustment.",
+  "application": "Hot-water heating systems of all kinds, air-conditioning systems, closed cooling circuits, industrial circulation systems.",
+  "tech": [
+   "Permissible temperature range of -20°C to +110°C",
+   "Mains connection 1~230 V, 50/60 Hz",
+   "IP rating IP X4D",
+   "Flange connection DN 32 to DN 80",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar)"
+  ],
+  "materials": [
+   "Pump housing: grey cast iron with cataphoretic coating",
+   "Shaft: Stainless steel",
+   "Bearing: carbon, metal impregnated",
+   "Impeller: Plastic"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo525971/6386336/wilo525971_3.png"
+ },
+ {
+  "slug": "yonos-maxo-d",
+  "name": "Yonos MAXO-D",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-maxo-d_id156?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with threaded connection or flange connection, EC motor with automatic power adjustment.",
+  "application": "Hot-water heating systems of all kinds, air-conditioning systems, closed cooling circuits, industrial circulation systems.",
+  "tech": [
+   "Permissible temperature range of -20 °C to +110 °C",
+   "Mains connection 1~230 V, 50/60 Hz",
+   "IP rating IPX4D",
+   "DN 30 screwed connection (RP 1¼)",
+   "Flange connection DN 32 to DN 80",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar)"
+  ],
+  "materials": [
+   "Pump housing: grey cast iron with cataphoretic coating",
+   "Shaft: Stainless steel",
+   "Bearing: carbon, metal impregnated",
+   "Impeller: Plastic"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo525973/6386300/wilo525973_3.png"
+ },
+ {
+  "slug": "yonos-maxo-z",
+  "name": "Yonos MAXO-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-maxo-z_id186?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with threaded connection or flange connection, EC motor with automatic power adjustment.",
+  "application": "Domestic hot water circulation systems in industry and building services.",
+  "tech": [
+   "Permissible temperature range drinking water up to 3.57 mmol/l (20 °dH): 0 °C to +80 °C",
+   "Mains connection 1~230 V, 50/60 Hz",
+   "IP rating IPX4D",
+   "Screwed connection or flange connection (depending on type) Rp 1 to DN 65",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar)"
+  ],
+  "materials": [
+   "Pump housing made of stainless steel",
+   "Shaft: Stainless steel",
+   "Bearing: Carbon, synthetic resin-impregnated",
+   "Impeller: Plastic"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo525976/6386487/wilo525976_3.png"
+ },
+ {
+  "slug": "top-s",
+  "name": "TOP-S",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/top-s_id112?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection or flange connection.",
+  "application": "Hot-water heating systems of all kinds, industrial circulation systems, air-conditioning systems and closed cooling circuits",
+  "tech": [
+   "Permitted temperature range -20 °C to +130 °C, for short periods (2 h) to +140 °C (TOP-S 25/13, 80/15, 80/20: -20 °C to +110 °C)",
+   "Mains connection: 1~230 V, 50 Hz (depending on type)",
+   "3~230 V, 50 Hz (with optional switching plug)",
+   "3~400 V, 50 Hz",
+   "IP rating IP X4D",
+   "Screwed connection or flange connection (depending on type) Rp 1 to DN 100",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar)"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron",
+   "Impeller: Plastic",
+   "Shaft: stainless steel",
+   "Bearing: Carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo37516/1315999/wilo37516_3.png"
+ },
+ {
+  "slug": "top-sd",
+  "name": "TOP-SD",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/top-sd_id114?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless twin-head circulator with flange connection (TOP-SD 30/5 with screwed connection).",
+  "application": "Hot-water heating systems of all kinds, industrial circulation systems, air-conditioning systems and closed cooling circuits",
+  "tech": [
+   "Permitted temperature range -20 °C to +130 °C, for short periods (2 h) to +140 °C (TOP-SD 80/15, 80/20: -20 °C to +110 °C)",
+   "Mains connection: 1~230 V, 50 Hz (depending on type)",
+   "3~230 V, 50 Hz (with optional switching plug)",
+   "3~400 V, 50 Hz",
+   "IP rating IP X4D",
+   "Screwed connection or flange connection (depending on type) Rp 1¼ to DN 80",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar)"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron",
+   "Impeller: Plastic",
+   "Shaft: stainless steel",
+   "Bearing: Carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_0200002500011a4b00010092/1315981/wilo_f_0200002500011a4b00010092_3.png"
+ },
+ {
+  "slug": "top-z",
+  "name": "TOP-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/top-z_id123?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection or flange connection. Pre-selectable speed stages for power adjustment",
+  "application": "Domestic hot water circulation systems in industry and building services.",
+  "tech": [
+   "Permissible temperature range TOP-Z 20/4 and TOP-Z 25/6 drinking water up to 3.21 mmol/l (18 °dH): max. +65 °C, in short-term operation (2 h) up to +80 °C",
+   "from TOP-Z 25/10 drinking water up to 3.57 mmol/l (20 °dH): max. +80 °C, in short-term operation (2 h) up to +110 °C",
+   "Mains connection: 1~230 V, 50 Hz (depending on type)",
+   "3~230 V, 50 Hz (with optional switching plug)",
+   "3~400 V, 50 Hz",
+   "IP rating IP X4D",
+   "Screwed connection or flange connection (depending on type) Rp ¾ to DN 80",
+   "Max. operating pressure of standard version: 6/10 bar or 6 bar (special version: 10 bar or 16 bar)"
+  ],
+  "materials": [
+   "Pump housing: Stainless steel/red brass/grey cast iron (depending on type)",
+   "Impeller: Plastic",
+   "Shaft: Stainless steel/ceramic (depending on type)",
+   "Bearing: Carbon, synthetic resin impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000250001193d00010092/1167484/wilo_f_020000250001193d00010092_3.png"
+ },
+ {
+  "slug": "top-rl",
+  "name": "TOP-RL",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/top-rl_id125?rcre1=50hz",
+  "type": "Glandless pump circulator",
+  "design": "Glandless circulator with screwed connection or flange connection",
+  "application": "Hot-water heating systems of all kinds, air-conditioning systems, closed cooling circuits, industrial circulation systems",
+  "tech": [
+   "Permitted temperature range -20 °C to +130 °C, for short periods (2 h) to +140 °C",
+   "Mains connection 1~230 V, 50 Hz",
+   "IP rating IP X4D",
+   "Screwed connection or flange connection (depending on type) Rp 1. Rp 1¼ or DN 40",
+   "Max. operating pressure, standard version: 10 bar or 6/10 bar"
+  ],
+  "materials": [
+   "Pump housing: Grey cast iron",
+   "Impeller: Plastic",
+   "Shaft: stainless steel",
+   "Bearing: Carbon, metal impregnated"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_02000025000118b600010092/1315963/wilo_f_02000025000118b600010092_3.png"
+ },
+ {
+  "slug": "stratos-giga2-0-i",
+  "name": "Stratos GIGA2.0-I",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-giga2-0-i_id210?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "High-efficiency glanded pump with IE5 motor and electronic power adjustment. Version with single-stage low-pressure centrifugal pump with flange connection and mechanical seal.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permitted temperature range of the fluid: -20 °C to +140 °C",
+   "Ambient temperature: -30 °C to +50 °C (3~)",
+   "Ambient temperature: 0 °C to +50 °C (1~)",
+   "Mechanical seal for pumping water up to Tmax = +140 °C. Up to T ≤ +40 °C, a glycol admixture of 20 % to 40 % by volume is permissible. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection: 3~440 V ±10%, 50/60 Hz, 3~400 V ±10%, 50/60 Hz, 3~380 V -5% +10%, 50/60 Hz",
+   "Version M-: 1~220 V ... 240 V ±10%, 50/60 Hz",
+   "Compliance with electromagnetic compatibility without additional measures: Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP55 rating",
+   "Flange nominal diameter DN 32 to DN 200",
+   "Max. operating pressure 16 bar up to +120 °C, 13 bar up to +140 °C"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Pump housing and motor flange with cataphoretic coating as standard",
+   "Impeller (depending on type): PPS-GF40 (DN 32 – DN 100) or EN-GJL-200 (DN 100 – DN 200)",
+   "Shaft: 1.4057",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo778673/11023359/wilo778673_3.png"
+ },
+ {
+  "slug": "stratos-giga2-0-d",
+  "name": "Stratos GIGA2.0-D",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-giga2-0-d_id209?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "High-efficiency glanded twin-head pump with IE5 motor and electronic power adjustment. Version with single-stage low-pressure centrifugal pump with flange connection and mechanical seal.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permitted temperature range of the fluid: -20 °C to +140 °C",
+   "Ambient temperature: -30 °C to +50 °C (3~)",
+   "Ambient temperature: 0 °C to +50 °C (1~)",
+   "Mechanical seal for pumping water up to Tmax = +140 °C. Up to T ≤ +40 °C, a glycol admixture of 20 % to 40 % by volume is permissible. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection: 3~440 V ±10%, 50/60 Hz, 3~400 V ±10%, 50/60 Hz, 3~380 V -5% +10%, 50/60 Hz",
+   "Version M-: 1~220 V ... 240 V ±10%, 50/60 Hz",
+   "Compliance with electromagnetic compatibility without additional measures: Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP55 rating",
+   "Flange nominal diameter DN 32 to DN 200",
+   "Max. operating pressure 16 bar up to +120 °C, 13 bar up to +140 °C"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Pump housing and motor flange with cataphoretic coating as standard",
+   "Impeller (depending on type): PPS-GF40 (DN 32 – DN 100) or EN-GJL-200 (DN 100 – DN 200)",
+   "Shaft: 1.4057",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo778670/11023335/wilo778670_3.png"
+ },
+ {
+  "slug": "stratos-giga",
+  "name": "Stratos GIGA",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-giga_id239?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "High-efficiency glanded pump with IE5 motor and electronic power adjustment. Version with single-stage low-pressure centrifugal pump with flange connection and mechanical seal.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permitted temperature range of the fluid: -20 °C to +140 °C",
+   "Mechanical seal for pumping water up to Tmax = +140 °C. Up to T ≤ +40 °C, a glycol admixture of 20 % to 40 % by volume is permissible. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection:",
+   "3~440 V ±10 %, 50/60 Hz",
+   "3~400 V ±10 %, 50/60 Hz",
+   "3~380 V -5% +10%, 50/60 Hz",
+   "EMC standards, interference emission EN 61800-3",
+   "EMC standards, interference immunity EN 61800-3",
+   "IP55 rating",
+   "Nominal diameter DN 100 to DN 200",
+   "Max. operating pressure 16 bar up to +120 °C, 13 bar up to +140 °C"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Impeller: EN-GJL-200 Special version: Bronze CuSn 10 or CuAl10Fe5Ni5 – C (DIN EN 1982) (depending on type)",
+   "Special version: Stainless steel 1.4408 (depending on type)",
+   "Shaft: 1.4122 or 1.4057 (depending on type)",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo778671/11023318/wilo778671_3.png"
+ },
+ {
+  "slug": "yonos-giga2-0-i",
+  "name": "Yonos GIGA2.0-I",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-giga2-0-i_id276?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "In-line glanded pump with IE5 motor (0.37 – 7.5 kW) or IE4 motor (11 – 22 kW) and electronic power adjustment. Version with single-stage low-pressure centrifugal pump with flange connection and mechanical seal.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permissible temperature range of the fluid -20 °C to +120 °C or -20 °C to +140 °C (depending on the pump type)",
+   "Ambient temperature: -30 °C to +50 °C (3~)",
+   "Ambient temperature: 0 °C to +50 °C (1~)",
+   "Mechanical seal for water pumping up to Tmax = +120 °C or +140 °C (depending on the pump type). A glycol admixture of 20% to 40% by volume is permitted up to T ≤ +40 °C. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection: 3~440 V ±10%, 50/60 Hz, 3~400 V ±10%, 50/60 Hz, 3~380 V -5% +10%, 50/60 Hz",
+   "Version M-: 1~220 V … 240 V ±10 %, 50/60 Hz",
+   "Compliance with electromagnetic compatibility without additional measures: Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP55 rating",
+   "Flange nominal diameter DN 32 to DN 200",
+   "Max. operating pressure 16 bar up to +120 °C"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250;",
+   "Pump housing and lantern / motor flange with cataphoretic coating as standard",
+   "Impeller (depending on type): PPO-GF30 or EN-GJL-200",
+   "Shaft (depending on the type): 1.4057 or 1.4122",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo522641/11418778/wilo522641_3.png"
+ },
+ {
+  "slug": "yonos-giga2-0-d",
+  "name": "Yonos GIGA2.0-D",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-giga2-0-d_id277?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "In-line glanded twin-head pump with IE5 motor (0.37 – 7.5 kW) or IE4 motor (11 – 22 kW) and electronic power adjustment. Version with single-stage low-pressure centrifugal pump with flange connection and mechanical seal.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permissible temperature range of the fluid -20 °C to +120 °C or -20 °C to +140 °C (depending on the pump type)",
+   "Ambient temperature: -30 °C to +50 °C (3~)",
+   "Ambient temperature: 0 °C to +50 °C (1~)",
+   "Mechanical seal for water pumping up to Tmax = +120 °C or +140 °C (depending on the pump type). A glycol admixture of 20% to 40% by volume is permitted up to T ≤ +40 °C. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection: 3~440 V ±10%, 50/60 Hz, 3~400 V ±10%, 50/60 Hz, 3~380 V -5% +10%, 50/60 Hz",
+   "Version M-: 1~220 V … 240 V ±10 %, 50/60 Hz",
+   "Compliance with electromagnetic compatibility without additional measures: Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP55 rating",
+   "Flange nominal diameter DN 32 to DN 200",
+   "Max. operating pressure 16 bar up to +120 °C"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250;",
+   "Pump housing and lantern / motor flange with cataphoretic coating as standard",
+   "Impeller (depending on type): PPO-GF30 or EN-GJL-200",
+   "Shaft (depending on the type): 1.4057 or 1.4122",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo524612/6374506/wilo524612_3.png"
+ },
+ {
+  "slug": "verotwin-dp-e",
+  "name": "VeroTwin-DP-E",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/verotwin-dp-e_id211?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Electronically controlled glanded twin-head pump in in-line design with flange connection and automatic power adjustment",
+  "application": "Pumping of heating water (acc. to VDI 2035), chilled water and water/glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permissible temperature range -20 °C to +120 °C",
+   "Mains connection",
+   "3~440 V ±10 %, 50/60 Hz",
+   "3~400 V ±10 %, 50/60 Hz",
+   "3~380 V -5 % +10 %, 50/60 Hz",
+   "Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 80",
+   "Max. operating pressure 10 bar (special version: 16 bar)"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Impeller: PPO-GF30",
+   "Shaft: 1.4021",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo182493/2112277/wilo182493_3.png"
+ },
+ {
+  "slug": "atmos-giga-i",
+  "name": "Atmos GIGA-I",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-giga-i_id216?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded pump in in-line design with flange connection",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permitted temperature range of the fluid: -20 °C to +140 °C",
+   "Max. ambient temperature 40 °C",
+   "Mechanical seal for pumping water up to Tmax = +140 °C. Up to T ≤ +40 °C, a glycol admixture of 20 % to 40 % by volume is permissible. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 250",
+   "Standard version for operating pressure: 13 bar (up to +140 °C) / 16 bar (up to +120 °C)"
+  ],
+  "materials": [
+   "Pump housing and lantern: Standard: EN-GJL-250;",
+   "Impeller: Standard: EN-GJL-200; special version: Bronze CuSn 10 stainless steel 1.4408",
+   "Shaft: 1.4122",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo538708/6698010/wilo538708_3.png"
+ },
+ {
+  "slug": "atmos-giga-d",
+  "name": "Atmos GIGA-D",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-giga-d_id230?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded twin-head pump in in-line design with flange connection",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permitted temperature range of the fluid: -20 °C to +140 °C",
+   "Max. ambient temperature 40 °C",
+   "Mechanical seal for pumping water up to Tmax = +140 °C. Up to T ≤ +40 °C, a glycol admixture of 20 % to 40 % by volume is permissible. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 200",
+   "Standard version for operating pressure: 13 bar (up to +140 °C) / 16 bar (up to +120 °C)"
+  ],
+  "materials": [
+   "Pump housing and lantern: Standard: EN-GJL-250;",
+   "Impeller: Standard: EN-GJL-200; special version: Bronze CuSn 10, stainless steel 1.4408",
+   "Shaft: 1.4122",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo610561/7965591/wilo610561_3.png"
+ },
+ {
+  "slug": "veroline-ipl",
+  "name": "VeroLine-IPL",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/veroline-ipl_id221?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded pump in in-line design with screwed connection or flange connection",
+  "application": "Pumping of heating water (acc. to VDI 2035), chilled water and water/glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permissible temperature range -20 °C to +120 °C",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter Rp 1 to DN 100",
+   "Max. operating pressure 10 bar (special version: 16 bar)"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Impeller: PPO fibreglass-reinforced EN‐GJL‐200 (depending on pump type)",
+   "Shaft: 1.4021",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo178567/2112427/wilo178567_3.png"
+ },
+ {
+  "slug": "verotwin-dpl",
+  "name": "VeroTwin-DPL",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/verotwin-dpl_id231?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded twin-head pump in in-line design with flange connection",
+  "application": "Pumping of heating water (acc. to VDI 2035), chilled water and water/glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permissible temperature range -20 °C to +120 °C",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 100",
+   "Max. operating pressure 10 bar (special version: 16 bar)"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Impeller: PP fibreglass-reinforced /EN‐GJL‐200 (depending on pump type)",
+   "Shaft: 1.4021",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo179242/2112409/wilo179242_3.png"
+ },
+ {
+  "slug": "veroline-ipl-z",
+  "name": "VeroLine-IPL-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/veroline-ipl-z_id247?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded pump in in-line design with flange connection.",
+  "application": "Pumping drinking water, heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permissible temperature range: Drinking water in accordance with TrinkwV 2001: 0 °C to +80 °C with water hardness up to 5 mmol/l (28°dH/50°TH)",
+   "Heating water in accordance with VDI 2035 or cooling water: -20 °C to +110 °C",
+   "Water-glycol mixtures (at 20% to 40% glycol by volume): ≤ 40 °C",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 32",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing and lantern: CC470K red brass",
+   "Impeller: Fibreglass-reinforced PPO",
+   "Shaft: 1.4021",
+   "Mechanical seal: Carbon-graphite material/ceramic/EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo667629/9307441/wilo667629_3.png"
+ },
+ {
+  "slug": "verotwin-dpl-z",
+  "name": "VeroTwin-DPL-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/verotwin-dpl-z_id248?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded twin-head pump in in-line design with flange connection",
+  "application": "Pumping drinking water, heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permissible temperature range: Drinking water in accordance with TrinkwV 2001: 0 °C to +80 °C with water hardness up to 5 mmol/l (28°dH/50°TH)",
+   "Heating water in accordance with VDI 2035 or cooling water: -20 °C to +110 °C",
+   "Water-glycol mixtures (at 20% to 40% glycol by volume): ≤ 40 °C",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 40",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing and lantern: CC470K red brass",
+   "Impeller: Fibreglass-reinforced PPO",
+   "Shaft: 1.4021",
+   "Mechanical seal: Carbon-graphite material/ceramic/EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo675335/9307429/wilo675335_3.png"
+ },
+ {
+  "slug": "veroline-ip-z",
+  "name": "VeroLine-IP-Z",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/veroline-ip-z_id235?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded circulator in in-line design with threaded connection",
+  "application": "For pumping drinking water, cold and hot water (in accordance with VDI 2035) without abrasive substances, in heating, chilled water and cooling water systems",
+  "tech": [
+   "Permissible temperature range Drinking water up to 5 mmol/l (28 °dH): max. +80 °C, in short-term operation (2 h) up to +110 °C",
+   "Heating water: -8 °C to +110 ° C)",
+   "Mains connection 1~230 V, 50 Hz or 3~230/400 V, 50 Hz",
+   "IP rating IP44 motor, IP54 terminal box",
+   "Nominal diameter Rp 1",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing and lantern: 1.4306",
+   "Impeller: Noryl",
+   "Shaft: 1.4404",
+   "Mechanical seal: Ceramic/graphite/EPDM"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000250001cc3a00010092/1167988/wilo_f_020000250001cc3a00010092_3.png"
+ },
+ {
+  "slug": "veroline-iph-o",
+  "name": "VeroLine-IPH-O",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/veroline-iph-o_id229?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded pump in in-line design with flange connection",
+  "application": "For pumping heat transfer oil in closed industrial circulation systems",
+  "tech": [
+   "Permissible temperature range ‐10 °C to +350 °C at max. 9 bar",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 20 to DN 80"
+  ],
+  "materials": [
+   "Pump housing: Cast steel 1.0625",
+   "Lantern: EN-GJS-400-15",
+   "Impeller: EN-GJL-250",
+   "Shaft: Stainless steel 1.4005",
+   "Mechanical seal: AQ1VGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000000002d7dd00010092/1167970/wilo_f_020000000002d7dd00010092_3.png"
+ },
+ {
+  "slug": "veroline-iph-w",
+  "name": "VeroLine-IPH-W",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/veroline-iph-w_id228?rcre1=50hz",
+  "type": "In-line pump",
+  "design": "Glanded pump in in-line design with flange connection",
+  "application": "For pumping hot water without abrasive matter in closed industrial circulation systems, district heating, closed heating systems, etc.",
+  "tech": [
+   "Permissible temperature range ‐10 °C to +210 °C at max. 23 bar",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 20 to DN 80"
+  ],
+  "materials": [
+   "Pump housing: Cast steel 1.0625",
+   "Lantern: EN-GJS-400-15",
+   "Impeller: EN-GJL-250",
+   "Shaft: Stainless steel 1.4005",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_020000000002d7dd00010092/1167970/wilo_f_020000000002d7dd00010092_3.png"
+ },
+ {
+  "slug": "stratos-giga2-0-b",
+  "name": "Stratos GIGA2.0-B",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/stratos-giga2-0-b_id249?rcre1=50hz",
+  "type": "Monobloc pump",
+  "design": "High-efficiency glanded pump in close-coupled design with IE5 motor and electronic power adjustment. Version with single-stage low-pressure centrifugal pump with flange connection and mechanical seal.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permitted temperature range of the fluid: -20 °C to +140 °C",
+   "Ambient temperature: -30 °C to +50 °C",
+   "Mechanical seal for pumping water up to Tmax = +140 °C. Up to T ≤ +40 °C, a glycol admixture of 20% to 40% by volume is permissible. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection: 3~440 V ±10%, 50/60 Hz, 3~400 V ±10%, 50/60 Hz, 3~380 V -5% +10%, 50/60 Hz",
+   "Compliance with electromagnetic compatibility without additional measures: Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP55 rating",
+   "Flange nominal diameter DN 32 to DN 150",
+   "Max. operating pressure 16 bar up to +120 °C, 13 bar up to +140 °C"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Pump housing and motor flange with cataphoretic coating as standard",
+   "Impeller (depending on type): PPS-GF40 or EN-GJL-200",
+   "Shaft: 1.4057",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo798475/11859270/wilo798475_3.png"
+ },
+ {
+  "slug": "yonos-giga2-0-b",
+  "name": "Yonos GIGA2.0-B",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-giga2-0-b_id250?rcre1=50hz",
+  "type": "Monobloc pump",
+  "design": "Glanded single pump in closed-coupled design with IE5 motor (1.5 – 7.5 kW) or IE4 motor (11 – 22 kW) and electronic power adjustment in glanded pump design. Version as single-stage low-pressure centrifugal pump with flange connection and mechanical seal.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Permitted temperature range of the fluid: -20 °C to +140 °C",
+   "Ambient temperature: -30 °C to +50 °C",
+   "Minimum efficiency index (MEI) ≥ 0.4",
+   "Mechanical seal for pumping water up to Tmax. = +140 °C. A glycol admixture of 20% to 40% by volume is permissible up to T ≤ +40 °C. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection: 3~440 V ±10%, 50/60 Hz, 3~400 V ±10%, 50/60 Hz, 3~380 V -5% +10%, 50/60 Hz",
+   "Variant M-: 1~220 V … 240 V ±10 %, 50/60 Hz",
+   "Compliance with electromagnetic compatibility without additional measures: Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP55 rating",
+   "Flange nominal diameter DN 32 to DN 150",
+   "Max. operating pressure 16 bar up to +120 °C"
+  ],
+  "materials": [
+   "Pump housing and lantern: EN-GJL-250",
+   "Impeller: EN-GJL-200 Special version: Bronze CuSn 10 (depending on type)",
+   "Special version: Stainless steel 1.4408 (depending on type)",
+   "Shaft: 1.4122",
+   "Mechanical seal: AQ1EGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo778662/11023282/wilo778662_3.png"
+ },
+ {
+  "slug": "atmos-giga-b",
+  "name": "Atmos GIGA-B",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-giga-b_id213?rcre1=50hz",
+  "type": "Monobloc pump",
+  "design": "Glanded pump in close-coupled design with flange connection",
+  "application": "For pumping heating water (in accordance with VDI 2035), water-glycol mixtures, cooling water and chilled water without abrasive substances in heating, chilled water and cooling water systems.",
+  "tech": [
+   "Permissible temperature range of -20 °C to +140 °C",
+   "Mechanical seal for pumping water up to Tmax = +140 °C. Up to T ≤ +40 °C, a glycol admixture of 20 % to 40 % by volume is permissible. An alternative mechanical seal must be provided for water-glycol mixtures with a glycol content of > 40% to max. 50% by volume and a fluid temperature of > +40 °C to max. +120 °C or other fluids that differ from water. When using water-glycol mixtures, the use of an S1 variant with a corresponding mechanical seal is generally recommended.",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 150",
+   "Max. operating pressure 16 bar (optionally 25 bar on request)"
+  ],
+  "materials": [
+   "Pump housing and lantern: Standard: EN-GJL-250; optional: Spheroidal cast iron EN-GJS-400-18-LT (depending on type)",
+   "Impeller: Standard: EN-GJL-200; special version: Bronze CuSn 10 stainless steel 1.4408",
+   "Shaft: 1.4122",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo457968/5764294/wilo457968_3.png"
+ },
+ {
+  "slug": "bm",
+  "name": "BM",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/bm_id245?rcre1=50hz",
+  "type": "Monobloc pump",
+  "design": "Glanded pump in close-coupled design with flange connection",
+  "application": "For pumping heating water (in accordance with VDI 2035), water-glycol mixtures, cooling water and chilled water without abrasive substances in heating, chilled water and cooling water systems.",
+  "tech": [
+   "Minimum efficiency index (MEI) ≥ 0.4",
+   "Permissible temperature range of -10 °C to +90 °C",
+   "Mains connection 3~400 V, 50 Hz",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 125",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing BM-B: Bronze CuSn10",
+   "Pump housing BM-S: Cast stainless steel 1.4408",
+   "Impeller BM-B: Bronze CuSn 10",
+   "Impeller BM-S: Cast stainless steel 1.4408",
+   "Shaft: 1,4362",
+   "Mechanical seal: Q1Q1VGG"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo248136/3329142/wilo248136_3.png"
+ },
+ {
+  "slug": "bac",
+  "name": "BAC",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/bac_id243?rcre1=50hz",
+  "type": "Monobloc pump",
+  "design": "Glanded pump in close-coupled design with Victaulic connection",
+  "application": "For pumping cooling and cold water, water-glycol mixtures and other fluids without abrasive substances. The BAC50 can be used in R290 heat pumps (in accordance with IEC 60335-2-40).",
+  "tech": [
+   "Permissible temperature range: -15 °C to +60 °C (BAC70)",
+   "Permissible temperature range: -15 °C to +90 °C (BAC50)",
+   "Mains connection 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Victaulic connection: DN 50 (60.3 mm) or DN 65 (76.1 mm)",
+   "Max. operating pressure 10 bar (BAC50) or 6.5 bar (BAC70)"
+  ],
+  "materials": [
+   "Pump housing: PA 6.6 50 % GF (BAC70)",
+   "Pump housing: EN-GJL-250 (BAC50)",
+   "Impeller: PA/PPO, fibreglass-reinforced",
+   "Shaft: X30Cr13",
+   "Mechanical seal: BQEGG"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo462403/5794679/wilo462403_3.png"
+ },
+ {
+  "slug": "atmos-bst",
+  "name": "Atmos BST",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-bst_id278?rcre1=50hz",
+  "type": "Monobloc pump",
+  "design": "Glanded pump in close-coupled design with flange or threaded connection",
+  "application": "For pumping heating water (in accordance with VDI 2035), water-glycol mixtures, cooling water and chilled water without abrasive substances in heating, chilled water and cooling water systems.",
+  "tech": [
+   "Permissible temperature range of -20 °C to +120 °C",
+   "Mains connection 1~230 V, 3~400 V, 50 Hz (others on request)",
+   "IP rating IP55",
+   "Nominal diameter DN 25 to DN 80",
+   "Max. operating pressure 10 bar"
+  ],
+  "materials": [
+   "Pump housing: 1.4301, 1.4401",
+   "Impeller: 1.4301, 1.4401",
+   "Pump shaft: 1.4301, 1.4401",
+   "Mechanical seal: B3Q1EF, B3Q1EG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo609868/8072707/wilo609868_3.png"
+ },
+ {
+  "slug": "yonos-giga-n",
+  "name": "Yonos GIGA-N",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/yonos-giga-n_id274?rcre1=50hz",
+  "type": "Norm pump",
+  "design": "Electronically controlled, single-stage low-pressure centrifugal pump with axial suction. Mounted on a baseplate with flange connection and automatic power adjustment.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems. Applications for irrigation, building services, general industry, power stations, etc.",
+  "tech": [
+   "Fluid temperature -20 °C to +140 °C",
+   "Mains connection 3~440 V ±10 %, 50/60 Hz",
+   "3~400 V ±10 %, 50/60 Hz",
+   "3~380 V -5/+10 %, 50/60 Hz",
+   "Interference emission for residential environment according to EN 61800-3:2018",
+   "Interference immunity for industrial environments according to EN 61800-3:2018",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 150",
+   "Max. operating pressure 16 bar"
+  ],
+  "materials": [
+   "Pump housing and lantern. Standard: EN-GJL-250",
+   "Impeller: Standard: EN-GJL-200; others on request",
+   "Shaft: 1.4021",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo355237/4648743/wilo355237_3.png"
+ },
+ {
+  "slug": "atmos-giga-n",
+  "name": "Atmos GIGA-N",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-giga-n_id272?rcre1=50hz",
+  "type": "Norm pump",
+  "design": "Single-stage, low-pressure centrifugal pump with axial suction, mounted on a baseplate. Standard version with spacer coupling.",
+  "application": "The pumping of heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures without abrasive substances in heating, chilled water and cooling systems. Applications for irrigation, building services, general industry, power stations, etc.",
+  "tech": [
+   "Permissible temperature range: -20 °C ... +140 °C",
+   "Mains connection 3~400 V, 50 Hz",
+   "IP rating IP55",
+   "Nominal diameter DN 32 ... DN 150",
+   "Max. operating pressure 16 bar"
+  ],
+  "materials": [
+   "Pump housing and lantern. Standard: EN-GJL-250",
+   "Impeller: Standard: EN-GJL-200; others on request",
+   "Shaft: 1.4021",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo191964/2205613/wilo191964_3.png"
+ },
+ {
+  "slug": "atmos-giga-nht",
+  "name": "Atmos GIGA-NHT",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-giga-nht_id259?rcre1=50hz",
+  "type": "Norm pump",
+  "design": "Single-stage, low-pressure centrifugal pump with axial suction, mounted on a baseplate. Standard version with spacer coupling.",
+  "application": "Hot-water heating systems Cooling and chilled water circulation systems District heating loops up to 200 °C Industrial water cycles up to 200 °C Industrial heat transfer oil circuit systems up to 350 °C",
+  "tech": [
+   "Permissible temperature range: -20 °C … +350 °C (heat carrier oil)",
+   "0 … +200 °C (water)",
+   "Mains connection 3~400 V, 50 Hz",
+   "IP rating IP55",
+   "Nominal diameter DN 32 to DN 150",
+   "Max. operating pressure 25 bar"
+  ],
+  "materials": [
+   "Pump housing and lantern. Standard: EN-GJS-400-15",
+   "Impeller: EN-GJL-250",
+   "Shaft: 1.4021",
+   "Mechanical seal: AQ7EGG (water)",
+   "AQ1VGG (heat carrier oil)"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo559524/8327788/wilo559524_3.png"
+ },
+ {
+  "slug": "crononorm-nlg",
+  "name": "CronoNorm-NLG",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/crononorm-nlg_id266?rcre1=50hz",
+  "type": "Norm pump",
+  "design": "Single-stage, low-pressure centrifugal pump with axial suction, mounted on a baseplate.",
+  "application": "Pumping of heating water (acc. to VDI 2035), chilled water and water/glycol mixtures without abrasive substances in heating, chilled water and cooling systems. Applications for irrigation, building services, general industry, power stations, etc.",
+  "tech": [
+   "Permissible temperature range -20°C to +120°C",
+   "Mains connection 3~400 V, 50 Hz",
+   "IP rating: IP55",
+   "Nominal diameter DN 150 to DN 300",
+   "Max. operating pressure 16 bar"
+  ],
+  "materials": [
+   "Pump housing and pressure lid: EN-GJS-500-7",
+   "Bearing bracket: EN-GJL-250",
+   "Impeller: EN-GJL-250(special version: G-CuSn10)",
+   "Shaft: 1.4028",
+   "Stationary wear rings: G-CuSn10",
+   "Mechanical seal: AQ1EGG;(other mechanical seals on request)"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo_f_0200001f000300f800010092/1168366/wilo_f_0200001f000300f800010092_3.png"
+ },
+ {
+  "slug": "atmos-giga-nx",
+  "name": "Atmos GIGA-NX",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-giga-nx_id279?rcre1=50hz",
+  "type": "Norm pump",
+  "design": "Single-stage, low-pressure centrifugal pump with axial suction, mounted on a baseplate. Standard version with spacer coupling.",
+  "application": "Pumping heating water (in accordance with VDI 2035), chilled water and water-glycol mixtures in heating, chilled water and cooling systems. Applications for irrigation, building services, general industry, power stations, etc.",
+  "tech": [
+   "Permissible temperature range: -20 °C to +140 °C",
+   "Mains connection 3~400 V, 50 Hz",
+   "IP rating IP55",
+   "Nominal diameter DN 32 ... DN 150",
+   "Max. operating pressure 16/25 bar"
+  ],
+  "materials": [
+   "Pump housing: Standard; Stainless steel 1.4308; others on request",
+   "Impeller: Standard, Stainless steel 1.4308; others on request",
+   "Mechanical seal: AQEGG; other mechanical seals on request"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo675341/9183272/wilo675341_3.png"
+ },
+ {
+  "slug": "veronorm-npg",
+  "name": "VeroNorm NPG",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/veronorm-npg_id261?rcre1=50hz",
+  "type": "Norm pump",
+  "design": "Single-stage low-pressure centrifugal pump mounted on the baseplate",
+  "application": "Pumping of heating water (acc. to VDI 2035), chilled water and water/glycol mixtures without abrasive substances in heating, chilled water and cooling systems. Applications in municipal water supply, irrigation, building services, general industry, power stations, etc.",
+  "tech": [],
+  "materials": [
+   "Pump housing: EN-GJL-250",
+   "Impeller: EN-GJL-250",
+   "Shaft: depending on type X30Cr13"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo29562/1168582/wilo29562_3.png"
+ },
+ {
+  "slug": "atmos-tera-sch",
+  "name": "Atmos TERA-SCH",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/atmos-tera-sch_id273?rcre1=50hz",
+  "type": "Axially split pump",
+  "design": "Pump with axially split housing mounted on a base frame",
+  "application": "Raw water intake, pressure boosting and general transport in power plants, waterworks and municipal drinking water supply networks Cooling water and industrial water supply in power plants and industrial facilities Irrigation in professional irrigation/agriculture Pumping of heating water (in accordance with VDI 2035 Germany) and water/glycol mixtures",
+  "tech": [
+   "Fluid temperature -20 °C to +120 °C",
+   "Mains connection 3~400 V, 50 Hz",
+   "Nominal diameters on the suction side: DN 150 to DN 600",
+   "on the discharge side: DN 125 to DN 450",
+   "Max. operating pressure: PN 10, PN 16"
+  ],
+  "materials": [
+   "Pump housing: EN-GJL-250",
+   "Impeller: G-CuSn10",
+   "Shaft: X12Cr13"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo317177/4092769/wilo317177_3.png"
+ },
+ {
+  "slug": "scp",
+  "name": "SCP",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/scp_id260?rcre1=50hz",
+  "type": "Axially split pump",
+  "design": "Axially split case pump mounted on a baseplate",
+  "application": "Pumping heating water in accordance with VDI 2035, water/glycol mixtures, cooling/cold water and domestic hot water Applications in municipal water supply, irrigation, building services, general industry, power stations, etc.",
+  "tech": [
+   "Fluid temperature (mechanical seal) [°C]： -20 ~ 90 ° C Standard，",
+   "90 ~ 120° C: High-temperature Type，",
+   ">120° C on request",
+   "Max.operating pressure [bar] ：10/16/25",
+   "Mains connection：3~380V(±10%)-50Hz",
+   "IP rating：IP55",
+   "Insulation class: F",
+   "Energy efficiency class: CL 2",
+   "Number of motor poles/speed[rpm]：6 poles/980、4 poles/1480、2 poles/2900"
+  ],
+  "materials": [
+   "Pump housing: EN-GJL-250",
+   "Impeller: G-CuSn10",
+   "Shaft: X12Cr13"
+  ],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo6778/1525883/wilo6778_3.png"
+ },
+ {
+  "slug": "siflux",
+  "name": "SiFlux",
+  "url": "https://wilo.com/ae/en/Catalogue/en/products/siflux_id909?rcre1=50hz",
+  "type": "HVAC system",
+  "design": "Fully automatic, ready-for-connection multi-pump system for high volume flows in heating, chilled water and cooling systems. 3 to 4 electronically controlled, glanded in-line pumps connected in parallel from the Yonos GIGA2.0-I series. One of these pumps acts as a standby pump. Incl. Smart Controller SCe.",
+  "application": "For pumping heating water (in accordance with VDI 2035), water-glycol mixtures, cooling water and cold water without abrasive substances in heating, chilled water and cooling systems.",
+  "tech": [
+   "Pump type: Yonos GIGA2.0-I",
+   "Number of pumps: 2 + 1 or 3 + 1 (2 or 3 pumps in operation, 1 standby pump each)",
+   "Mains connection: 3~400 V, 50 Hz ±10%",
+   "In-line pump with high energy efficiency with a motor of efficiency class IE5 (≤ 7.5 kW) or IE4 (11 – 22 kW) in accordance with IEC TS 60034-30-2",
+   "Permitted fluids: Heating water (complying with VDI 2035), water-glycol mixtures, cooling and chilled water (other fluids on request)",
+   "Volume flow: 10 to 510 m 3 /h",
+   "Delivery head: 62 m",
+   "Storage temperature: -10° C to +50° C",
+   "Perm. ambient temperature: 0° C to +40° C",
+   "Perm. fluid temperature: 0 °C to +100 °C",
+   "Pipe connections manifold: DN 125 to DN 300",
+   "Flanges: PN 16, drilled according to EN 1092-2",
+   "Max. operating pressure: 16 bar"
+  ],
+  "materials": [],
+  "image": "https://cms.media.wilo.com/dcipicpfinder/wilo760212/10793001/wilo760212_3.png"
+ }
+]

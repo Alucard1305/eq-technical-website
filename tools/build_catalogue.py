@@ -226,6 +226,18 @@ if os.path.exists(pj_):
                         summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
                         page=o['page_url'], pdf=o['datasheet_url']))
 
+# Wilo pumps, batch A heating and cooling (raw/catalogue/wilo/wilo.json, built by make_wilo.py from wilo.com/ae/en, 50 Hz)
+wj_ = os.path.join(R, 'raw/catalogue/wilo/wilo.json')
+if os.path.exists(wj_):
+    for o in json.load(open(wj_, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        out.append(dict(slug=s_, cat=o['cat'], name=ov.get('name') or o['name'], line=ov.get('line') or o['line'], maker='Wilo', model=o['model'],
+                        summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
+                        page=o['page_url'], pdf=o['datasheet_url']))
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):
@@ -245,7 +257,7 @@ for p in out:
 # Country of origin for brands (shown as "Italian product" etc.; non-European brands get none)
 ORIGIN = {'Riello': 'Italian', 'ICI Caldaie': 'Italian', 'Coterm': 'Italian', 'PHE Thermal': 'Italian', 'Unical': 'Italian', 'Cordivari': 'Italian',
           'Wieland Onda': 'Italian', 'Caleffi': 'Italian', 'Pedrollo': 'Italian', 'Ariston': 'Italian', 'Ecoflam': 'Italian',
-          'KLINGER Schöneberg': 'German', 'Siemens': 'German', 'Dungs': 'German', 'Jeremias': 'Spanish', 'Gestra': 'German', 'WIKA': 'German',
+          'KLINGER Schöneberg': 'German', 'Siemens': 'German', 'Dungs': 'German', 'Jeremias': 'Spanish', 'Gestra': 'German', 'WIKA': 'German', 'Wilo': 'German',
           'Klinger': 'Austrian', 'Danfoss': 'Danish', 'Alfa Laval': 'Swedish', 'Spirax Sarco': 'British'}
 for p in out:
     if ORIGIN.get(p['maker']): p['origin'] = ORIGIN[p['maker']] + ' product'
