@@ -1,0 +1,784 @@
+[
+ {
+  "slug": "sx-balanced-pressure-steam-traps",
+  "name": "Balanced pressure steam traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models BPC32, BPC32Y, BPC32F, BPC32YF …",
+  "summary": "Balanced pressure thermostatic steam traps adjust automatically to varying steam pressures. Excellent air venting characteristics during plant start-up and during normal operation. Large discharge capacities for their size. Robust design of the internals gives a good life expectancy.",
+  "specs": {
+   "Models": "BPC32, BPC32Y, BPC32F, BPC32YF, BPM21L, BPS32, BPS32Y, BPT13, BPT13T, BPT13TGX, BPW32, BT6, BT6B, BTM7, BTS7, BTS7.1, IBPC32, IBPS32, MST21"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/balanced-pressure-steam-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/bt6-b-sb-p061-10-en.ashx?rev=25cdfeef176d4194b20e48489afa8918",
+  "has_img": true
+ },
+ {
+  "slug": "sx-ball-float-steam-traps",
+  "name": "Ball float steam traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models FTC32, FT14, FT14HC, FTGS14 …",
+  "summary": "Extremely versatile traps. Work efficiently on both light and heavy condensate loads. Compact in size. Discharge capacity is high and continuous, ensuring maximum heat transfer. Ball float steam traps are the best choice for draining plant with automatic temperature control. An integral air vent is fitted as standard and a steam lock release is an option.",
+  "specs": {
+   "Models": "FTC32, FT14, FT14HC, FTGS14, FTGS14HC, FT44, FT46, FT47, FT43, FT53, FT54, FT57, FTC62, FTC80, FTS14, FTS23, FTC23, FTS62, IFT14, IFT53, IFT54, IFT57, IFTGS14, UFT32"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/ball-float-steam-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/ftc62_and_fts62_high_pressure_float_trap-sb-p179-16-en.ashx?rev=2dea9b8ab4e94f598884c4b4f06b0e1f",
+  "has_img": true
+ },
+ {
+  "slug": "sx-bimetallic-steam-traps",
+  "name": "Bimetallic steam traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models HP45, HP70, PC90, SM45 …",
+  "summary": "Bimetallic steam traps can conserve energy by discharging sub-cooled condensate in those applications which utilise sensible heat. The most robust of all the thermostatic steam traps. Able to withstand waterhammer and corrosive condensate.",
+  "specs": {
+   "Models": "HP45, HP70, PC90, SM45, SMC32, SMC32Y, SMC32F, SMC32YF, SP80, SP100, USM21, USM90, UTDS90"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/bimetallic-steam-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/hp45-ti-p623-02-en.ashx?rev=93abd745f9804130930a16cd54906ff9",
+  "has_img": true
+ },
+ {
+  "slug": "sx-fixed-temperature-discharge-steam-traps",
+  "name": "Fixed temperature discharge steam traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Spirax Sarco range",
+  "summary": "Liquid expansion steam traps that discharge condensate at a fixed temperature, including the No.8 trap and the Bydrain frost protection trap.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/fixed-temperature-discharge-steam-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/bydrain-ti-p670-02-en.ashx?rev=570df8a1f295484389dcfbc6012c5f6e",
+  "has_img": true
+ },
+ {
+  "slug": "sx-inverted-bucket-steam-traps",
+  "name": "Inverted bucket steam traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models HM34, LF2",
+  "summary": "Inverted bucket traps are the most robust type of the mechanical traps. Able to resist waterhammer. With check valve fitted in the inlet, they can be used with superheated steam. Available with a wide selection of valve orifices for precise pressure and load matching.",
+  "specs": {
+   "Models": "HM34, LF2"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/inverted-bucket-steam-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/s_sf_series-ti-p077-03-en.ashx?rev=a8affbbe98b74542883901af9b692c34",
+  "has_img": true
+ },
+ {
+  "slug": "sx-manifolds-and-insulation-jackets",
+  "name": "Manifolds and insulation jackets",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models UFT14HC, MSC04, MSC08, MSC12",
+  "summary": "MSC manifolds for steam distribution and condensate collection (ASTM and DIN versions, MSC-210 long pitch), with matching IJ-MSC insulation jackets.",
+  "specs": {
+   "Models": "UFT14HC, MSC04, MSC08, MSC12"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/manifolds-and-insulation-jackets",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/ij-msc-ti-p117-10-en.ashx?rev=542f1b5f19e948a7848c455acb5c4d47",
+  "has_img": true
+ },
+ {
+  "slug": "sx-sealed-steam-traps",
+  "name": "Sealed steam traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models SBP30, SIB30, SIB30H, SIB45 …",
+  "summary": "Treating small traps as replaceable items makes more sense. The cost and complication of stocking spare parts are avoided. The planning of maintenance schedules is minimised. Replacement sealed traps utilise a non-remakeable joint, eliminating the risk of leaks to atmosphere.",
+  "specs": {
+   "Models": "SBP30, SIB30, SIB30H, SIB45, T3, TSS21, USM32"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/sealed-steam-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/sbp30-ti-p120-01-en.ashx?rev=f0b2c93b98f448e881475a140852e8f7",
+  "has_img": true
+ },
+ {
+  "slug": "sx-swivel-connectors-and-traps",
+  "name": "Swivel connectors and traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models STS17.2, STS17, UFT14HC, IPC20 …",
+  "summary": "Pipeline connectors with swivel steam traps: PC3000 / PC4000 and IPC20 / IPC21 connectors, the STS17.2 quick-fit trapping solution and the UFT14HC universal float trap, with insulation jackets.",
+  "specs": {
+   "Models": "STS17.2, STS17, UFT14HC, IPC20, IPC21, PBX20, PBX30, PC10HP, PC20, PC3, PC3001, PC3000, PC30, PC4, PC4001, PC4000, PC40, UBP32, UIB30, UIB30H, UIB45, UTD26, UTD26Y, UTDS46M"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/swivel-connectors-and-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/pc4000_and_pc3000_pipeline_connectors-sb-p128-32-en.ashx?rev=6d80eb222a504c838d9c75f3c798117f",
+  "has_img": true
+ },
+ {
+  "slug": "sx-thermodynamic-steam-traps",
+  "name": "Thermodynamic steam traps",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models BTD52L, ITD32, PC90, TD120M …",
+  "summary": "Thermodynamic steam traps combine reliability, simplicity and efficiency of operation. With just one moving part - a hardened stainless steel disc - they give a blast discharge with clean, tight shut-off. Able to withstand superheat, water hammer, corrosive condensate, freezing and vibration. The TD trap is the first choice for removal of condensate from steam distribution systems.",
+  "specs": {
+   "Models": "BTD52L, ITD32, PC90, TD120M, TD259, TD259A, TD32F, TD42, TD42A, TD42L, TD42H, TD52M, TD52MLC, TD52MA, TD52MLCA, TD62LM, TD62M, TDC46M, TDS46M, USM90, UTD26, UTD26Y, UTDS90"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/steam-traps/thermodynamic-steam-traps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/btd52l-ti-p181-01-en.ashx?rev=5f0e1715f2244e5faadf4fc246a2ccec",
+  "has_img": true
+ },
+ {
+  "slug": "sx-blowdown-vessels",
+  "name": "Blowdown vessels",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Blowdown and condensate",
+  "line": "Models BDV60, BTS1050",
+  "summary": "Used to accommodate the blowdown water from the boiler(s). Supplied with full manufacturing data dossier. Strictly compliant with CEA Guidance Note BG03.",
+  "specs": {
+   "Models": "BDV60, BTS1050"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/blowdown-vessels",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/abv21i-ti-p405-45-en.ashx?rev=03530beba99f4b3493b0142acdb275b7",
+  "has_img": true
+ },
+ {
+  "slug": "sx-boiler-house-energy-monitor",
+  "name": "Boiler house energy monitor",
+  "model": "",
+  "cat": "Control panels",
+  "sub": "Boiler house monitoring",
+  "line": "Models B850",
+  "summary": "The B850 offers a flexible solution for monitoring energy transfer throughout the boiler house. Often overlooked, the efficiency of your boiler represents a financially attractive opportunity to make substantial energy savings and reductions in CO2 emissions. Even a small improvement in boiler efficiency can realise significant savings over your boiler’s operational lifetime.",
+  "specs": {
+   "Models": "B850"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/boiler-house-energy-monitor",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/b850-ti-p408-01-en.ashx?rev=8cf12b7a9dd64ae0b6e3f4a3e09d5b28",
+  "has_img": true
+ },
+ {
+  "slug": "sx-bottom-blowdown-systems",
+  "name": "Bottom blowdown systems",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Blowdown",
+  "line": "Spirax Sarco range",
+  "summary": "Efficient blowdown (removal of impurities) is essential to maintaining steam quality. Systems for precise and regular blowdown of precipitated solids from the bottom of the boiler. Key operated manual systems and fully automated systems are available.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/bottom-blowdown-systems",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/bbv_bottom_blowdown_valve-sb-p405-56-en.ashx?rev=0c4f8590700743fea94e9958bb7a4e69",
+  "has_img": true
+ },
+ {
+  "slug": "sx-conductivity-meters",
+  "name": "Conductivity meters",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Sensors and switches",
+  "line": "Models CP40, CP42, MS1, S20",
+  "summary": "Measures the conductivity of a liquid, degree of purity is established. The amount of dissolved solids in boiler water can be directly related to its conductivity level. Checks boiler water. Checks feedwater TDS levels. Calibrates control instrumentation.",
+  "specs": {
+   "Models": "CP40, CP42, MS1, S20"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/conductivity-meters",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/cp40-ti-p693-19-en.ashx?rev=902c85f668c54482953dace01c71b526",
+  "has_img": true
+ },
+ {
+  "slug": "sx-feedtanks",
+  "name": "Feedtanks",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Deaerators and water treatment",
+  "line": "Models RFS1, RFS2, WG2",
+  "summary": "Our feedtanks are designed as atmospheric deaerators to increase efficiency and keep ongoing maintenance costs low. Stainless steel throughout. No rusting. No linings, coatings or joints to leak. Flash condensing deaerator head efficiently combines cold makeup, condensate return and flash recovery.",
+  "specs": {
+   "Models": "RFS1, RFS2, WG2"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/feedtanks",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/boiler_feedtank_systems-sb-p401-01-en.ashx?rev=1257fa62fae74c0ba828789abffe2361",
+  "has_img": true
+ },
+ {
+  "slug": "sx-heat-recovery-systems",
+  "name": "Heat recovery systems",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Blowdown and condensate",
+  "line": "Models M3, M6",
+  "summary": "Flash steam recovery from blowdown an efficient way to save energy and money. Efficient heat recovery. Flash steam condensed to 'pure' water - reducing amount of make-up water and chemical treatment required.",
+  "specs": {
+   "Models": "M3, M6"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/heat-recovery-systems",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/fv-ti-p404-03-en.ashx?rev=92930e526b2548dc90d6a918ec6fecc2",
+  "has_img": true
+ },
+ {
+  "slug": "sx-level-controls",
+  "name": "Level controls",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Level control",
+  "line": "Models APS1, C2, DCV3, LCR2250 …",
+  "summary": "A level control system consists of a sensor, controller, valve or pump and may be on-off or modulating. It is vital that your boiler water levels be monitored safely and accurately. Products compliant with all relevant European standards and regulations. Safe working environment for your employees. Reduce the risk of accidents in the boiler house.",
+  "specs": {
+   "Models": "APS1, C2, DCV3, LCR2250, LCR2251, LCR2652, BHD50, LCS1350, LCS3050, LCS3051, LP11, LP21, LP40, LP41"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/level-controls",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/aps1-ti-p402-68-en.ashx?rev=786d947933e04bf4bf2fd5a3ca2edd50",
+  "has_img": true
+ },
+ {
+  "slug": "sx-sample-coolers",
+  "name": "Sample coolers",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Deaerators and water treatment",
+  "line": "Models SC20, SCS20, SSC20",
+  "summary": "Stainless steel sampler coolers. Take boiler water samples safely. Suppresses flash steam ensuring an accurate sample.",
+  "specs": {
+   "Models": "SC20, SCS20, SSC20"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/sample-coolers",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/sc20-ti-p403-09-en.ashx?rev=195f55044ebb4d4290aa7eebb6f26473",
+  "has_img": true
+ },
+ {
+  "slug": "sx-steam-injectors",
+  "name": "Steam injectors",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Deaerators and water treatment",
+  "line": "Models IN15, IN25M, IN40M, INS6 …",
+  "summary": "Steam injectors are used to inject live steam into feedtanks to drive off the dissolved oxygen. Considerably reducing the amount of oxygen scavenging chemicals required. Maintaining high and consistent feedwater temperature to the steam boiler.",
+  "specs": {
+   "Models": "IN15, IN25M, IN40M, INS6, INS10"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/steam-injectors",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/in15_in25m-ti-p401-05-en.ashx?rev=a62a81607c88411199fe360ca533ff90",
+  "has_img": true
+ },
+ {
+  "slug": "sx-tds-blowdown-controls",
+  "name": "TDS blowdown controls",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Blowdown",
+  "line": "Models BCR3150, BCR3250, BHD50, BCS1 …",
+  "summary": "During formation in the boiler, steam leaves behind impurities (TDS - total dissolved solids). If left these concentrate and cause damage to the boiler. High TDS results in plant and production problems. Low TDS results in increased fuel and chemical treatment costs. Accurate blowdown methods are essential to maintain your steam quality, contact our engineers for advice on the best methods for your business.",
+  "specs": {
+   "Models": "BCR3150, BCR3250, BHD50, BCS1, BCV1, BCV20, TF56"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/tds-blowdown-controls",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/gb/sb/bcv_blowdown_control_valves-sb-p403-104-uk.ashx?rev=cd32d924cb40488d8487d08e642a60b9",
+  "has_img": true
+ },
+ {
+  "slug": "sx-vent-heads",
+  "name": "Vent heads",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Blowdown and condensate",
+  "line": "Spirax Sarco range",
+  "summary": "Fitted to the top of a vent pipe, dissipates the velocity of vapour ejected to atmosphere. Separates out condensate. Vents flash steam safely without overspray. Stainless steel, allowing you to fit and forget.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/boiler-controls-and-systems/vent-heads",
+  "datasheet_url": "",
+  "has_img": true
+ },
+ {
+  "slug": "sx-electrical-pumps",
+  "name": "Electrical pumps",
+  "model": "",
+  "cat": "Pumps",
+  "sub": "Condensate pumps",
+  "line": "Spirax Sarco range",
+  "summary": "Our condensate recovery units are designed to handle hot condensate, which is commonly returned for use as boiler feedwater.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/condensate-and-heat-recovery-systems/electrical-pumps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/condensate_recovery_solutions-sb-s71-02-en.ashx?rev=3299fc58722148a6b6e89ff13b118bcd",
+  "has_img": true
+ },
+ {
+  "slug": "sx-mechanical-pumps",
+  "name": "Mechanical pumps",
+  "model": "",
+  "cat": "Pumps",
+  "sub": "Condensate pumps",
+  "line": "Models APT10, APT10SS, APT14, APT14HC …",
+  "summary": "Automatic pumps specifically designed to remove and recover condensate. Self-contained units using steam or other pressurised gas as their motive power. No electric motors or level switches, simplifying installation and making ideal for hazardous areas. One pump design covers all applications. Pumps high temperature fluids without cavitation, reducing plant maintenance problems. Suited to pump other industrial fluids.",
+  "specs": {
+   "Models": "APT10, APT10SS, APT14, APT14HC, APT14SHC, MFP14, MFP14S, MFP14SS, PTF4"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/condensate-and-heat-recovery-systems/mechanical-pumps",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/apt10-ti-p612-28-en.ashx?rev=3ae5915dbbf244bbab291a925b79d7dd",
+  "has_img": true
+ },
+ {
+  "slug": "sx-sp7",
+  "name": "SP7 smart positioner",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Valve accessories",
+  "line": "Models SP7",
+  "summary": "SP7 smart positioners for pneumatic control valves, in the SP7-10/11/12 and SP7-20/21/22 versions.",
+  "specs": {
+   "Models": "SP7"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/sp7",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/sp7-10_11-ti-p706-01-en.ashx?rev=f483b3fd7c954d78a582ec0dd234fd14",
+  "has_img": false
+ },
+ {
+  "slug": "sx-control-valves",
+  "name": "Control valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "Models PF51G, PF6",
+  "summary": "Comprehensive selection of control valves to meet every application. Self-acting temperature control. Self-acting pressure control. Piston actuated. Ball valves. Globe valves.",
+  "specs": {
+   "Models": "PF51G, PF6"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/control-valves",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/controls_and_instrumentation-sb-gcm-25-en.ashx?rev=17efd8daec784f40a7c192291ac7ae33",
+  "has_img": true
+ },
+ {
+  "slug": "sx-desuperheaters",
+  "name": "Desuperheaters",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Desuperheaters and thermocompressors",
+  "line": "Spirax Sarco range",
+  "summary": "The Spirax Sarco desuperheater range offers an efficient solution for the transfer of thermal energy in a range of applications. Spirax Sarco desuperheaters provide the answer when the precise control and reduction of superheated steam temperature is required. Our engineers are able to design the correct desuperheater for your application, ensuring a perfect fit for a wide range of industries including combined heat and power, oil and petrochemical and pharmaceutical.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/desuperheaters",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/da_series-ti-p605-10-en.ashx?rev=27b8a9155f4b4430846f44d8a48eee60",
+  "has_img": true
+ },
+ {
+  "slug": "sx-electric-actuators",
+  "name": "Electric actuators",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Actuators",
+  "line": "Models AEL3, AEL6, AEL7, AEL8",
+  "summary": "Fitted to a valve that allows the valve to be operated remotely by an electrical signal. Comprehensive selection of electric actuators to meet every application.",
+  "specs": {
+   "Models": "AEL3, AEL6, AEL7, AEL8"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/electric-actuators",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/ael6_smart_electric_actuators_series-sb-p358-22-en.ashx?rev=2a7f9653c8a447d7876b8a9e392c1157",
+  "has_img": true
+ },
+ {
+  "slug": "sx-pneumatic-actuators",
+  "name": "Pneumatic actuators",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Actuators",
+  "line": "Models SLM1, SLM2, SLI1, SLI2 …",
+  "summary": "Valve actuator that moves according to the amount of air pressure applied to a diaphragm. Comprehensive selection of pneumatic actuators to meet every application.",
+  "specs": {
+   "Models": "SLM1, SLM2, SLI1, SLI2, TN2000"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/pneumatic-actuators",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/controls_and_instrumentation-sb-gcm-25-en.ashx?rev=17efd8daec784f40a7c192291ac7ae33",
+  "has_img": true
+ },
+ {
+  "slug": "sx-positioners-controllers-and-sensors",
+  "name": "Positioners, controllers and sensors",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Valve accessories",
+  "line": "Models SP7, EP6, IPC6, PP6 …",
+  "summary": "Fitted to a pneumatically actuated control valve that maximises its operational efficiency by guaranteeing a set valve position relative to the input control signal. equipment or program within a control system which responds to changes in a measured value by initiating a control action to affect that value. in control terms, the element which responds directly to the value of the controlled condition.",
+  "specs": {
+   "Models": "SP7, EP6, IPC6, PP6, X1, X2, X3, SP8, SPC30, SPC35"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/positioners-controllers-and-sensors",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/sp7-10_11-ti-p706-01-en.ashx?rev=f483b3fd7c954d78a582ec0dd234fd14",
+  "has_img": true
+ },
+ {
+  "slug": "sx-pressure-reducing-and-surplussing-valves",
+  "name": "Pressure reducing and surplussing valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Pressure reducing valves",
+  "line": "Models BRV2, SRV2, BRV2S, BRV2B …",
+  "summary": "Well designed steam systems produce clean dry steam for delivery at high pressure - the best quality steam at the lowest cost. Lower pressure steam is usually needed at the point of use. Effective control demands an automatic valve that can reduce steam pressure accurately, reliably and at a cost to suit the application. Self-acting valves (can operate without the need of external power). Pneumatic signal and actuator operated valves.",
+  "specs": {
+   "Models": "BRV2, SRV2, BRV2S, BRV2B, BRV71, BRV73, DEP4, DEP7, DP143, DP143G, DP143H, DP163, DP163G, DP163Y, DP17T, DP17TE, DP27, DP27E, DP27G, DP27GY, DP27R, DP27Y, DP27T, DP27TE, DRV4, DRV4G, DRV7, DRV7G, LRV2, LRV2B"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/pressure-reducing-and-surplussing-valves",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/controls_and_instrumentation-sb-gcm-25-en.ashx?rev=17efd8daec784f40a7c192291ac7ae33",
+  "has_img": true
+ },
+ {
+  "slug": "sx-safety-valves",
+  "name": "Safety valves",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "Models SV17H, SV405, SV405P, SV405X …",
+  "summary": "Safety valves are essential wherever a hazardous overpressure situation could occur. Mechanical damage to equipment and surroundings. Loss of product and production. Damage to the environment. Injury and loss of life.",
+  "specs": {
+   "Models": "SV17H, SV405, SV405P, SV405X, SV406, SVL606, SV66H, SV568L, SVL488, SV615, SV60H, SV47H, SV44H, SV73, SV60, SV74"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/safety-valves",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/br/sb/sb_g13_03_rev09-br.ashx?rev=62ebb64f0c5c4040bdefb94e4b45b7af",
+  "has_img": true
+ },
+ {
+  "slug": "sx-self-acting-controls",
+  "name": "Self-Acting controls",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Control valves",
+  "line": "Models HL17, KA31, KA33, KB31 …",
+  "summary": "Self-acting controls, the simplest and most reliable solution for controlling temperature. Accurate. Reliable. Easy to use. Easy to install. Easy to commission.",
+  "specs": {
+   "Models": "HL17, KA31, KA33, KB31, KB33, KA43, KB43, KC43, KA61, KA63, KC63, KB51, KC51, KX31, KX33, KY51, SA121, SA122, SA128, SA1219, TA10A, TA10P, HL10"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/control-systems/self-acting-controls",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/2-port-ti-s21-07-en.ashx?rev=0e9948921be84a11a4d9a8427b95eb58",
+  "has_img": true
+ },
+ {
+  "slug": "sx-air-vents-and-air-eliminators",
+  "name": "Air vents and air eliminators",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Air vents",
+  "line": "Models AE10S, AE14, AE30, AE30A …",
+  "summary": "Air vents and eliminators to suit your application. Automatic air vents. Air vents for liquid systems. Thermostatic air vents for steam systems. Avoid leaving air in the system or wasting steam by venting air accurately.",
+  "specs": {
+   "Models": "AE10S, AE14, AE30, AE30A, AE30B, AE30C, AE30LV, AE36, AE36A, AE44, AE44S, AE50S, AES14, AES14S, AES14E, AV13, AV45, AVC32, AVM6.1, AVM7, AVS32"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/air-vents-and-air-eliminators",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/ae10s-ti-p149-07-en.ashx?rev=0d26867384d24866ade1792825a1e2f9",
+  "has_img": true
+ },
+ {
+  "slug": "sx-check-valves",
+  "name": "Check valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Check valves",
+  "line": "Models CVS10, DCV1, DCV10, DCV10C …",
+  "summary": "Complete range of lift and check valves available to suit any application. Effective minimal maintenance free solutions. Preventing reverse flow in pipelines. Compact design.",
+  "specs": {
+   "Models": "CVS10, DCV1, DCV10, DCV10C, DCV3, DCV3LT, DCV4, DCV41, DCV6, DCV8, LCV1, LCV3, LCV4, LCV6, LCV7, SDCV3, SDCV4, SDCV7, SDCV8"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/check-valves",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/check_valves_overview-sb-f04-02-en.ashx?rev=6f8df9b06fa04e8fa2b33d232c264b5e",
+  "has_img": true
+ },
+ {
+  "slug": "sx-depressurisation-valves",
+  "name": "Depressurisation valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Special valves",
+  "line": "Spirax Sarco range",
+  "summary": "Complete range of depressurisation valves to suit your needs. Reliable. Designed for industrial steam applications. Safe.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/depressurisation-valves",
+  "datasheet_url": "",
+  "has_img": true
+ },
+ {
+  "slug": "sx-diffusers",
+  "name": "Diffusers",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Diffusers",
+  "line": "Models DF1, DF2",
+  "summary": "Create a safe and silent environment when discharging to atmosphere, essential for Health and Safety compliance. Designed to be fitted to the outlet of a steam trap, air trap or valve discharging to atmosphere. Reduces the problem of noise (a reduction of 80% of sound pressure level at 1 meter). Reduce erosion by cushioning high velocity discharge. Meet factory noise level legislation.",
+  "specs": {
+   "Models": "DF1, DF2"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/diffusers",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/df1-ti-p155-02-en.ashx?rev=75dda41169f44905be2df406aad86e33",
+  "has_img": false
+ },
+ {
+  "slug": "sx-hosedown-stations",
+  "name": "Hosedown stations",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Hosedown stations",
+  "line": "Models TCO1",
+  "summary": "Wall mounted unit that allows steam to mix with cold water to provide a hot water source for hosing down. Designed to provide hot water economically by blending steam and cold water quickly to the required user temperature. Unique single source supply for wash down installations.",
+  "specs": {
+   "Models": "TCO1"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/hosedown-stations",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/hosedown-ti-p157-05-en.ashx?rev=b14902c03b4c4a529b283d2326d83db4",
+  "has_img": true
+ },
+ {
+  "slug": "sx-insulation-jackets",
+  "name": "Insulation jackets",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Insulation jackets",
+  "line": "Models S2, S12, S3, S13 …",
+  "summary": "The ultimate solution for optimising energy efficiency and thermal performance in industrial processes. Our innovative insulation jackets are designed to fit with optimum thermal benefit to the core range of Spirax Sarco products, providing superior insulation and minimising heat loss. By reducing energy consumption and preventing condensation, Spirax Sarco insulation jackets enhance operational efficiency, reduce greenhouse gas emissions, and save costs in the long run.",
+  "specs": {
+   "Models": "S2, S12, S3, S13, STS17.2, STS17, UFT14HC"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/insulation-jackets",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/ij-mfp-ti-p136-07-en.ashx?rev=2046e66771a141bf99448e98069acce0",
+  "has_img": true
+ },
+ {
+  "slug": "sx-pressure-and-temperature-gauges",
+  "name": "Pressure and temperature gauges",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Gauges",
+  "line": "Spirax Sarco range",
+  "summary": "Range of pressure and temperature gauges to suit any application, including a hygienic option. Accurate. Low maintenance.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/pressure-and-temperature-gauges",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/ti-p109-02-en.ashx?rev=3d95b9cfc5504bb1a1687c575bcb38e3",
+  "has_img": true
+ },
+ {
+  "slug": "sx-separators",
+  "name": "Separators",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Steam separators",
+  "line": "Models CS10, S1, S2, S12 …",
+  "summary": "Separators - designed to gather small water droplets from steam and separate them from the pipeflow. Reduce wet steam. Maintain heat transfer efficiency. Reduce erosion and corrosion in your steam system. Reduce pipework and heating surface scaling.",
+  "specs": {
+   "Models": "CS10, S1, S2, S12, S3, S13, S5, S6, S7, S8, S8F"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/separators",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/conditioning_of_steam_and_air-sb-gst-40-en.ashx?rev=ce0e6b63f2af40b8b0655908c6e32371",
+  "has_img": true
+ },
+ {
+  "slug": "sx-sight-glasses",
+  "name": "Sight glasses",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Steam traps and sight glasses",
+  "line": "Models SG253, SGC40, SGS40",
+  "summary": "Sight glasses allow quick and easy visual inspection throughout your system. Assess correct flow indication. Detect blocked flow. Identify any live steam or vapour leakage. Inspect colour of product throughout process.",
+  "specs": {
+   "Models": "SG253, SGC40, SGS40"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/sight-glasses",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/sg253-ti-p130-01-en.ashx?rev=8cf63040839f4073861a31ddba31edac",
+  "has_img": true
+ },
+ {
+  "slug": "sx-strainers-and-filters",
+  "name": "Strainers and filters",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Strainers",
+  "line": "Models HP1, TP1, TP2, TP3",
+  "summary": "High efficiency steam strainers & filters for better quality steam. Designed to remove solid particles from the steam supply. Reduce levels of contamination. Maintain quality of end product.",
+  "specs": {
+   "Models": "HP1, TP1, TP2, TP3"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/strainers-and-filters",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/gst_40.ashx?rev=b12581b0580240499a7fa1111d941cef",
+  "has_img": true
+ },
+ {
+  "slug": "sx-vacuum-breakers",
+  "name": "Vacuum breakers",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Air vents",
+  "line": "Spirax Sarco range",
+  "summary": "Used to break the vacuum in a system when the system pressure drops below atmospheric pressure. Protect your plant & process equipment against vacuum. At the same time allow condensate to drain effectively from pipework and storage vessels.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/pipeline-ancillaries/vacuum-breakers",
+  "datasheet_url": "",
+  "has_img": true
+ },
+ {
+  "slug": "sx-ball-valves",
+  "name": "Ball valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Ball valves",
+  "line": "Models BVA300, LSB31, LSB32, LSB33 …",
+  "summary": "Manufactured to stringent specification providing reliable tight shut-off and less maintenance. Wide range of sizes, materials and body design option providing a suitable model for any application. Precision design providing compact valves. Quarter turn on/off ensuring easy operation and maintenance. ISO mounting models which are quick and easy to automate. Low torque valves with smaller actuators for automation. Unrestricted flow allowing low pressure drop and high capacity.",
+  "specs": {
+   "Models": "BVA300, LSB31, LSB32, LSB33, LSB34, LSB71, LSB72, LSB73, LSB74, M10, ECF4, M10S, M15, M31S, F1, F4, M31V, M33F, M33H, M33HT, M33S, M33T, M33V, M40, M40F, M40S, M45"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/isolation-valves/ball-valves",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/isolation_valve_overview-sb-f05-03-en.ashx?rev=d5b3f5bb76e04737a2e00ba4e0f2e6fa",
+  "has_img": true
+ },
+ {
+  "slug": "sx-bellows-sealed-stop-valves",
+  "name": "Bellows sealed stop valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Stop valves",
+  "line": "Models A3S, A3SS, BSA3BD, BSA3HP …",
+  "summary": "Ultimate solution to on/off stop valve needs. Environmentally sound solution. Bellows sealed design ensures stem seal leaks are totally eliminated. Meets most stringent worldwide emissions legislation. Vital to maintain plant safety. Save energy, promote a cleaner environment. Zero emissions are guaranteed.",
+  "specs": {
+   "Models": "A3S, A3SS, BSA3BD, BSA3HP, DBB3"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/isolation-valves/bellows-sealed-stop-valves",
+  "datasheet_url": "",
+  "has_img": false
+ },
+ {
+  "slug": "sx-hv3-stop-valves",
+  "name": "HV3 stop valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Stop valves",
+  "line": "Spirax Sarco range",
+  "summary": "Bronze bodied globe stop valves in sizes to suit your application. Robust. Safe. Accurate. Low cost of ownership.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/isolation-valves/hv3-stop-valves",
+  "datasheet_url": "",
+  "has_img": true
+ },
+ {
+  "slug": "sx-piston-valves",
+  "name": "Piston valves",
+  "model": "",
+  "cat": "Valves",
+  "sub": "Piston valves",
+  "line": "Spirax Sarco range",
+  "summary": "Screwed and socket weld carbon steel piston type, in line stop valve for use on steam, condensate and liquid systems. Efficient. Accurate. Easy to maintain.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/isolation-valves/piston-valves",
+  "datasheet_url": "",
+  "has_img": false
+ },
+ {
+  "slug": "sx-electromagnetic-flowmeters",
+  "name": "Electromagnetic flowmeters",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Flowmeters",
+  "line": "Spirax Sarco range",
+  "summary": "Our ELM (electromagnetic) flowmeter allows users to accurately measure and monitor the flow rate of electrically conductive liquids such as impure water, pulps and pastes.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/flowmetering/electromagnetic-flowmeters",
+  "datasheet_url": "",
+  "has_img": true
+ },
+ {
+  "slug": "sx-flowmetering-computers",
+  "name": "Flowmetering computers",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Flowmeters",
+  "line": "Models EL2270, EL2271, EL2600, F50C …",
+  "summary": "We offer a wide selection of computers, displays & transmitters to suit your application. Temperature probes. Pressure transmitter. Steam and gas flow computers. Steam mass flow computers. Conditioning units.",
+  "specs": {
+   "Models": "EL2270, EL2271, EL2600, F50C, M750, M850"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/flowmetering/flowmetering-computers",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/el2270-ti-p322-06-en.ashx?rev=e03f4ce34d634387ae6a4dcd1e1e022b",
+  "has_img": true
+ },
+ {
+  "slug": "sx-gilflo-flowmeters",
+  "name": "Gilflo flowmeters",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Flowmeters",
+  "line": "Models ILVA20, MVT10, M610",
+  "summary": "Variable area pipeline flowmeter with high turndown capability. Comes as spring loaded variable version and in-line variable area version. Unrivaled 100:1 turndown. Can meter most industrial fluids, steams & gases. Comprehensive range of associated sensors & instrumentation available.",
+  "specs": {
+   "Models": "ILVA20, MVT10, M610"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/flowmetering/gilflo-flowmeters",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/sb/gilflo_ilva_flowmeters_for_steam_liquids_and_gases-sb-p337-07-en.ashx?rev=c82545474c52420aad6400eeff0cf742",
+  "has_img": true
+ },
+ {
+  "slug": "sx-ilva",
+  "name": "ILVA flowmeter",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Flowmeters",
+  "line": "Models ILVA20, MVT10",
+  "summary": "ILVA in-line variable area flowmeter.",
+  "specs": {
+   "Models": "ILVA20, MVT10"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/flowmetering/ilva",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/gilflo_ilva-ti-p337-06-en.ashx?rev=3a494e0c7b044f8fb758624a020ddb44",
+  "has_img": false
+ },
+ {
+  "slug": "sx-orifice-plate-flowmeters",
+  "name": "Orifice plate flowmeters",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Flowmeters",
+  "line": "Models M410",
+  "summary": "Orifice plates are still the most widely used type of flowmeter today. Significant cost benefits over other types of flowmeter especially in larger line sizes. Proved to be rugged, effective and reliable over many years. Low installation cost. Turndown of not more than 4:1. A very competitive solution.",
+  "specs": {
+   "Models": "M410"
+  },
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/flowmetering/orifice-plate-flowmeters",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/m410-ti-p176-02-en.ashx?rev=643f539fba5a404d917d3bdb7d13485e",
+  "has_img": true
+ },
+ {
+  "slug": "sx-target-flowmeters",
+  "name": "Target flowmeters",
+  "model": "",
+  "cat": "Piping accessories",
+  "sub": "Flowmeters",
+  "line": "Spirax Sarco range",
+  "summary": "Target Flowmeters allow you to measure the complete flow range. Capturing all steam used within your maximum and minimum flowrate. Allowing accurate and comprehensive steam energy management to identify energy saving and waste reduction opportunities.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/flowmetering/target-flowmeters",
+  "datasheet_url": "",
+  "has_img": true
+ },
+ {
+  "slug": "sx-heat-exchangers",
+  "name": "Heat exchangers",
+  "model": "",
+  "cat": "Heat exchangers",
+  "sub": "Steam heat exchanger units",
+  "line": "Spirax Sarco range",
+  "summary": "Steam heat exchange solutions allow heat to pass from a primary heat source to a secondary fluid without direct contact, the two main 'steam to water' types are 'shell & tube' and 'plate' heat exchangers. Used in indirect heating applications. Fluids can be heated in large volumes. Safe, efficient & sterile. Pre-assembled or un-assembled to suit your needs.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/heat-transfer-solutions/heat-exchangers",
+  "datasheet_url": "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/gb/sb/compact_freme-sb-uk-cfreme-01-uk.ashx?rev=bea191c41622430c9b416afeb68aa97f",
+  "has_img": true
+ },
+ {
+  "slug": "sx-thermocompressors",
+  "name": "Thermocompressors",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Desuperheaters and thermocompressors",
+  "line": "Spirax Sarco range",
+  "summary": "Reusing waste steam with a Steam Jet Thermocompressor will improve steam generation efficiency and reduce your energy costs. It’s simple, compact and lightweight construction means it’s easy to install into a pipeline and enables overhead installations. It has low capital and operating costs. There are no moving or rotating parts. Minimal maintenance is needed meaning the units can be installed in remote or locations. Oil free discharge ensures there is no lubrication contamination. Suitable for hazardous areas.",
+  "specs": {},
+  "page_url": "https://www.spiraxsarco.com/global/en-GB/products/heat-transfer-solutions/thermocompressors",
+  "datasheet_url": "",
+  "has_img": true
+ }
+]
