@@ -3,8 +3,7 @@
 One entry per Spirax range page in the boiler-room categories. Summary = Spirax's own overview sentences (photo
 captions and footer text dropped); for the five pages without an overview, SUM gives a line built only from the
 page's document titles. 'Models' lists the model codes named in the page's TI documents. The link goes to the
-range page, where every TI datasheet sits; the PDF link is the range brochure (SB) when there is one, else the
-first TI. Left out: clean steam / Food+ items, the SPC3x page (empty), STS17 (same as Swivel connectors) and two
+range page, where every TI datasheet sits; the PDF link is set only for a brochure (SB) on the whole range. Left out: clean steam / Food+ items, the SPC3x page (empty), STS17 (same as Swivel connectors) and two
 marketing pages. Photos are Spirax studio shots on a light grey background, used uncut (max 1200 px).
 """
 import json, os, re
@@ -89,9 +88,10 @@ for r in json.load(open(os.path.join(H, 'spirax-raw.json'), encoding='utf-8')):
     ms = models(r)
     specs = {}
     if ms: specs['Models'] = ', '.join(ms[:30])
-    sb = [d for d in r['docs'] if d['ref'].startswith('SB')]
-    ti = [d for d in r['docs'] if d['ref'].startswith('TI')]
-    pdf = (sb or ti or [{'url': ''}])[0]['url']
+    # only a brochure about the whole range (its title starts like the range name); otherwise the range page link is enough
+    key = ' '.join(r['title'].lower().split()[:2])
+    sb = [d for d in r['docs'] if d['ref'].startswith('SB') and key in d['name'].lower()]
+    pdf = sb[0]['url'] if sb else ''
     slug = 'sx-' + k[:40]
     if r.get('img'):
         im = Image.open(os.path.join(H, 'img', r['img'])).convert('RGB'); im.thumbnail((1200, 1200))
