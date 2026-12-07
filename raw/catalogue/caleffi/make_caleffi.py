@@ -79,27 +79,51 @@ def body(o):  # the page splits a sentence over several lines; rejoin, and stop 
     return (m.group(1) if m else t).rstrip('.'), t[m.end():].strip() if m else ''
 
 
-groups = {}
-for o in json.load(open(os.path.join(D, 'boiler-raw.json'), encoding='utf-8')):
-    title, rest = body(o)
-    if (o['series'], title) in DROP: continue
-    groups.setdefault((o['series'], title.replace('cooling systems', 'cooling')), []).append((o, title, rest))
-names = [t for t, *_ in [(v[0][1],) for v in groups.values()]]
-for (series, _), items in groups.items():
-    o, title, rest = items[0]
-    cat, sub = place(o['sub'], series)
-    name = title if names.count(title) == 1 else title + ', series ' + series
-    slug = 'cf-' + series.lower(); n = 2
-    while any(x['slug'] == slug for x in out): slug = 'cf-%s-%d' % (series.lower(), n); n += 1
-    specs = {}
-    for i, *_ in items:
-        for k, v in i['tech'].items(): specs.setdefault(k, v)
-    src = os.path.join(D, 'img', o['code'] + os.path.splitext(o['image'])[1])
-    im = Image.open(src).convert('RGBA'); bg = Image.new('RGB', im.size, 'white'); bg.paste(im, mask=im.split()[3])
-    bg.thumbnail((1200, 1200)); bg.save(os.path.join(R, 'public/a/cat', slug + '.webp'), quality=90)
-    out.append(dict(slug=slug, name=name, model='Series ' + series + ' · ' + ', '.join(i['code'] for i, *_ in items), cat=cat, sub=sub,
-                    line=' · '.join(list(dict.fromkeys(v for k, v in specs.items() if re.search(r'pressure|temperature|scale|setting|discharge|rating', k, re.I)))[:2]), summary=title + '.' + (' ' + rest if rest else ''), specs=specs,
-                    page_url=o['url'], datasheet_url=o['brochure']))
+def batch(rawname, skip, norm, place):  # one entry per series + product title; photo from the first code
+    groups = {}
+    for o in json.load(open(os.path.join(D, rawname), encoding='utf-8')):
+        title, rest = body(o)
+        title = title.replace('deareator', 'deaerator')
+        if skip(o['series'], title): continue
+        groups.setdefault((o['series'], norm(o['series'], title)), []).append((o, title, rest))
+    names = [v[0][1] for v in groups.values()]
+    for (series, _), items in groups.items():
+        o, title, rest = items[0]
+        cat, sub = place(o['sub'], series, title)
+        name = title if names.count(title) == 1 else title + ', series ' + series
+        slug = 'cf-' + series.lower(); n = 2
+        while any(x['slug'] == slug for x in out): slug = 'cf-%s-%d' % (series.lower(), n); n += 1
+        specs = {}
+        for i, *_ in items:
+            for k, v in i['tech'].items(): specs.setdefault(k, v)
+        src = os.path.join(D, 'img', o['code'] + os.path.splitext(o['image'])[1])
+        im = Image.open(src).convert('RGBA'); bg = Image.new('RGB', im.size, 'white'); bg.paste(im, mask=im.split()[3])
+        bg.thumbnail((1200, 1200)); bg.save(os.path.join(R, 'public/a/cat', slug + '.webp'), quality=90)
+        out.append(dict(slug=slug, name=name, model='Series ' + series + ' · ' + ', '.join(i['code'] for i, *_ in items), cat=cat, sub=sub,
+                        line=' · '.join(list(dict.fromkeys(v for k, v in specs.items() if re.search(r'pressure|temperature|scale|setting|discharge|rating', k, re.I)))[:2]),
+                        summary=title + '.' + (' ' + rest if rest else ''), specs=specs, page_url=o['url'], datasheet_url=o['brochure']))
+
+
+batch('boiler-raw.json', lambda se, t: (se, t) in DROP, lambda se, t: t.replace('cooling systems', 'cooling'), lambda f, se, t: place(f, se))
+assert len(out) == 18 + 46, len(out)
+
+# Air vents, air/dirt separators, balancing and mixing (vents-raw.json). Insulation shells, radiator parts, spares and the
+# 161 system extras are left out (agreed with the owner 2026-12-07).
+SKIP3 = ('Insulation', 'cap', 'radiators', 'Flushing', 'Protection pack', 'Union with gasket', 'Optional drain cock', 'Manual actuator',
+         'Pressure gauge for high-efficiency', 'Outside temperature probe', 'Remote regulator', 'Pressure safety switch', 'Dew point detector')
+
+
+def place3(fam, series, title):
+    if fam == 'automatic-air-vents': return PA, 'Air vents'
+    if fam.startswith(('deaerators', 'dirt-separators')): return BR, 'Air and dirt separators'
+    if 'actuator' in title.lower(): return VA, 'Valve accessories'
+    if fam in ('static-balancing-devices', 'dynamic-balancing-and-control-devices'): return VA, 'Balancing valves'
+    if 'mixing valve' in title: return VA, 'Mixing valves'
+    return 'Control panels', 'Temperature controllers'
+
+
+batch('vents-raw.json', lambda se, t: any(w.lower() in t.lower() for w in SKIP3),
+      lambda se, t: 'sector' if se == '612' else t.lower().replace('high performance', 'high-performance'), place3)
 json.dump(out, open(os.path.join(D, 'caleffi.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-assert len(out) == len({o['slug'] for o in out}) == 18 + 46, len(out)
+assert len(out) == len({o['slug'] for o in out}), 'duplicate slug'
 print(len(out), 'Caleffi entries')
