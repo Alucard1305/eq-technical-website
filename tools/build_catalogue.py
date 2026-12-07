@@ -202,6 +202,18 @@ if os.path.exists(gj_):
                         summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
                         page=o['page_url'], pdf=o['datasheet_url']))
 
+# Caleffi safety relief valves (raw/catalogue/caleffi/caleffi.json, built by make_caleffi.py from caleffi.com en-int)
+cj_ = os.path.join(R, 'raw/catalogue/caleffi/caleffi.json')
+if os.path.exists(cj_):
+    for o in json.load(open(cj_, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        out.append(dict(slug=s_, cat=o['cat'], name=ov.get('name') or o['name'], line=ov.get('line') or o['line'], maker='Caleffi', model=o['model'],
+                        summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
+                        page=o['page_url'], pdf=o['datasheet_url']))
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):

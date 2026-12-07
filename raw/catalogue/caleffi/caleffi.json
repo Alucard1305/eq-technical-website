@@ -1,0 +1,276 @@
+[
+ {
+  "slug": "cf-527est",
+  "name": "Safety relief valve 527, special settings",
+  "model": "Series 527 EST · 527410-EST, 527422-EST",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 10 %. Closing differential: 20 %.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Medium temperature range": "-5–110 °C",
+   "Settings": "1 - 1,5 - 2 - 7 - 8 bar; 2,25 - 2,5 - 3 - 3,5 - 4 - 4,5 - 5 - 5,4 - 6 bar"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-527-est-caleffi-527410-est",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-311",
+  "name": "Safety relief valve 311, female connections",
+  "model": "Series 311 · 311425",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-female-connections-311-caleffi-311425",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-513",
+  "name": "Safety relief valve 513, female connections",
+  "model": "Series 513 · 513415, 513615",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-female-connections-513-caleffi-513415",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-313",
+  "name": "Safety relief valve 313, female connections, with pressure gauge",
+  "model": "Series 313 · 313425",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · 5–90 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Medium temperature range": "5–90 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-female-connections-with-pressure-gauge-313-caleffi-313425",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-312",
+  "name": "Safety relief valve 312, male-female connections",
+  "model": "Series 312 · 312425",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-male--female-connections-312-caleffi-312425",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-514",
+  "name": "Safety relief valve 514, male-female connections",
+  "model": "Series 514 · 514420",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-male--female-connections-514-caleffi-514420",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-314",
+  "name": "Safety relief valve 314, male-female connections, with pressure gauge",
+  "model": "Series 314 · 314425",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · 5–90 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Medium temperature range": "5–90 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-male--female-connections-with-pressure-gauge-314-caleffi-314425",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-530",
+  "name": "Safety relief valve 530, TÜV certified",
+  "model": "Series 530 · 530525, 530625",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "5–120 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Medium": "glycol solutions, water",
+   "Maximum percentage of glycol": "50 %",
+   "Medium temperature range": "5–120 °C",
+   "Settings": "4 - 5 - 6 - 7 - 8 - 9 bar without TUV certification"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-530-caleffi-530525",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01048_EN.pdf"
+ },
+ {
+  "slug": "cf-5320",
+  "name": "Safety relief valve 5320, TÜV certified",
+  "model": "Series 5320 · 532042",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "up to 50 kW · 5–120 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Medium": "water, glycol solutions",
+   "Maximum percentage of glycol": "50 %",
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "5–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-5320-caleffi-532042",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01048_EN.pdf"
+ },
+ {
+  "slug": "cf-5321",
+  "name": "Safety relief valve 5321, with pressure gauge, TÜV certified",
+  "model": "Series 5321 · 532142",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "up to 50 kW · 5–120 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Medium": "glycol solutions, water",
+   "Maximum percentage of glycol": "50 %",
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "5–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-5321-caleffi-532142",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01048_EN.pdf"
+ },
+ {
+  "slug": "cf-5322",
+  "name": "Safety relief valve 5322, with pressure gauge connection, TÜV certified",
+  "model": "Series 5322 · 532242",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "up to 50 kW · 5–120 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Medium": "glycol solutions, water",
+   "Maximum percentage of glycol": "50 %",
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "5–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-5322-caleffi-532242",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01048_EN.pdf"
+ },
+ {
+  "slug": "cf-5327",
+  "name": "Safety relief valve 5327, TÜV certified",
+  "model": "Series 5327 · 532742",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "up to 50 kW · 5–120 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 20 %.",
+  "specs": {
+   "Medium": "water, glycol solutions",
+   "Maximum percentage of glycol": "50 %",
+   "Maximum discharge rating": "50 kW",
+   "Medium temperature range": "5–120 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-5327-caleffi-532742",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01048_EN.pdf"
+ },
+ {
+  "slug": "cf-311-nf",
+  "name": "Safety relief valve 311, NF certified",
+  "model": "Series 311 · 311431",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · up to 100 kW · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure 20 %. Closing differential: 15 %. Certified to NF P 52-001 standard - Class 2.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Maximum discharge rating": "100 kW",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-311-caleffi-311431",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-313-nf",
+  "name": "Safety relief valve 313, NF certified",
+  "model": "Series 313 · 313433",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "PN 10 · up to 100 kW · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure: 20 %. Closing differential: 15 %. Certified to NF P 52-001 standard - Class 2.",
+  "specs": {
+   "Nominal pressure": "PN 10",
+   "Maximum discharge rating": "100 kW",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-313-caleffi-313433",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-5121-nf",
+  "name": "Safety relief valve 5121, NF certified",
+  "model": "Series 5121 · 512131",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "up to 110 kW · -5–110 °C",
+  "summary": "Caleffi safety relief valve for central heating systems. Discharge overpressure 20 %. Closing differential 15 %. Certified to NF P 52-001 - Class 2 standard.",
+  "specs": {
+   "Maximum discharge rating": "110 kW",
+   "Medium temperature range": "-5–110 °C"
+  },
+  "page_url": "https://www.caleffi.com/en-int/safety-relief-valve-5121-caleffi-512131",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/REACH-Caleffi%20declaration.pdf"
+ },
+ {
+  "slug": "cf-552140",
+  "name": "Elbow tundish",
+  "model": "Series 5521 · 552140",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "Safety valve accessory",
+  "summary": "Tundish that takes the discharge of a safety relief valve to the drain, so the outflow stays visible and is led away safely.",
+  "specs": {},
+  "page_url": "https://www.caleffi.com/en-int/elbow-tundish-5521-caleffi-552140",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-552080",
+  "name": "Pre-formed special tundish",
+  "model": "Series 5520 · 552080",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "Safety valve accessory",
+  "summary": "Tundish that takes the discharge of a safety relief valve to the drain, so the outflow stays visible and is led away safely.",
+  "specs": {},
+  "page_url": "https://www.caleffi.com/en-int/pre-formed-special-tundish-5520-caleffi-552080",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ },
+ {
+  "slug": "cf-552050",
+  "name": "Straight tundish",
+  "model": "Series 5520 · 552050",
+  "cat": "Boiler spare parts",
+  "sub": "Safety valves",
+  "line": "Safety valve accessory",
+  "summary": "Tundish that takes the discharge of a safety relief valve to the drain, so the outflow stays visible and is led away safely.",
+  "specs": {},
+  "page_url": "https://www.caleffi.com/en-int/straight-tundish-5520-caleffi-552050",
+  "datasheet_url": "https://www.caleffi.com/sites/default/files/media/external-file/01253_EN.pdf"
+ }
+]
