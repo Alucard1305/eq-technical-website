@@ -6,7 +6,7 @@ Deploy with Wrangler from this folder. **Do not drag and drop `public/` in the d
 ## Current state
 
 - Cloudflare Pages project `eq-technical-website`, served at https://eq-technical.net (and www.eq-technical.net), custom domains on the Pages project; https://eq-technical-website.pages.dev still works. `npm run deploy` publishes there.
-- No custom domain yet. The page carries `noindex` and `robots.txt` blocks crawlers until launch.
+- Launched 2026-12-08 on eq-technical.net: indexing allowed, canonical URL https://eq-technical.net/. `datasheet.html` stays `noindex`.
 - The form uses Cloudflare's **test** Turnstile key and has no mail settings yet, so it falls back to "open in your email app". That is expected until the steps below are done.
 
 ## First deploy
