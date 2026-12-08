@@ -490,10 +490,11 @@ function draw(){
     :`<div class="empty" style="grid-column:1/-1"><b>No products match.</b>Try another word, or <a href="#" data-ask>ask us for the part</a> and we'll source it.</div>`;
 }
 function setCat(c){cat=c;sub=op=nx=kw='';$$('#cats [data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));drawSide();drawFacets();drawBrands();draw()}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;if(b.matches('a'))e.preventDefault();setCat(b.dataset.c);
-  const r=$('#shop').getBoundingClientRect().top-$('.top').offsetHeight;if(r>innerHeight*.35||r<-8)scrollTo({top:r+scrollY-8,behavior:'smooth'})});
-$('#sideBrands').addEventListener('change',e=>{const i=e.target;i.checked?brands.add(i.value):brands.delete(i.value);drawBrands();draw()});
-$('#brandM').addEventListener('change',e=>{brands=new Set(e.target.value?[e.target.value]:[]);drawBrands();draw()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;if(b.matches('a'))e.preventDefault();setCat(b.dataset.c);toShop()});
+// After a filter, bring the top of the product list into view if it is far off screen.
+function toShop(){const r=$('#shop').getBoundingClientRect().top-$('.top').offsetHeight;if(r>innerHeight*.35||r<-8)scrollTo({top:r+scrollY-8,behavior:'smooth'})}
+$('#sideBrands').addEventListener('change',e=>{const i=e.target;i.checked?brands.add(i.value):brands.delete(i.value);drawBrands();draw();toShop()});
+$('#brandM').addEventListener('change',e=>{brands=new Set(e.target.value?[e.target.value]:[]);drawBrands();draw();toShop()});
 $('#sort').addEventListener('change',e=>{sort=e.target.value;draw()});
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-chip]');if(!b)return;const t=b.dataset.chip;
   if(t==='c'||t==='all'){if(t==='all'){brands.clear();setQ('')}setCat('All');return}
