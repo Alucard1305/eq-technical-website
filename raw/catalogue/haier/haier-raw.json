@@ -1,0 +1,484 @@
+[
+ {
+  "key": "vacuumtubetyperembseries",
+  "url": "https://www.haier.com/ae/water-heaters/vacuumtubetyperembseries.shtml",
+  "name": "Vacuum Tube Type  REMB Series",
+  "group": "Solar Water Heaters",
+  "features": [
+   "Easy to Install",
+   "Heat Insulation Ring",
+   "Heat Loss Proof"
+  ],
+  "head": {
+   "System Type": "Direct",
+   "Water Tank Capacity": "100/150/200/300L",
+   "No. of Tube": "10/16/20/30pcs",
+   "Electric Backup Power": "1500W"
+  },
+  "specs": {
+   "Type": "Solar Water Heater",
+   "Tube dimensions (mm)": "Ø58*1800",
+   "Angle": "35°",
+   "Frame Material": "Galvanized Steel",
+   "Frame Color": "Glaze Blue",
+   "Tank volume (L)": "100/150/200/300",
+   "Inner tank material": "Stainless steel",
+   "Case material": "PCM",
+   "Electric backup power (kW)": "1.5",
+   "Insulation Material": "PUF",
+   "Pipe size": "G3/4\"",
+   "Pipe material": "SUS304"
+  },
+  "pdf": "https://download.haier.com/ae/water-heaters/W020190812612659783856.pdf",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260618426723596757_1200_p1911.png",
+  "img": "vacuumtubetyperembseries.png"
+ },
+ {
+  "key": "flatplatetypeflatroof",
+  "url": "https://www.haier.com/ae/water-heaters/flatplatetypeflatroof.shtml",
+  "name": "Flat Plate Type  Flat Roof",
+  "group": "Solar Water Heaters",
+  "features": [
+   "Super Enamel Tank",
+   "Fully Runner Welding",
+   "Double Bionic Breather Valve"
+  ],
+  "head": {
+   "System Type": "Indirect/Direct",
+   "Water Tank Capacity": "200L/300L",
+   "No. of Collector": "1pc/2pcs",
+   "Absorber Performance": "95%±2%",
+   "高效能源炮": "二级标题"
+  },
+  "specs": {
+   "Type": "Solar Water Heater",
+   "Tank Volume (L)": "200/300",
+   "Frame Material": "Galvanzied Steel",
+   "Installation Type": "Flat Roof",
+   "Colour of Outer Case": "Gray",
+   "Insulation Material": "PUF",
+   "Insulation thickness (mm)": "50",
+   "Electric backup power (kW)": "1.6"
+  },
+  "pdf": "",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260618391246299549_1200_p1911.png",
+  "img": "flatplatetypeflatroof.png"
+ },
+ {
+  "key": "flatplatetypesloperoof",
+  "url": "https://www.haier.com/ae/water-heaters/flatplatetypesloperoof.shtml",
+  "name": "Flat Plate Type Slope Roof",
+  "group": "Solar Water Heaters",
+  "features": [
+   "Double Bionic Breather Valve",
+   "Easy to Install",
+   "icon_Heat loss proof"
+  ],
+  "head": {
+   "System Type": "Indirect/Direct",
+   "Water Tank Capacity": "200L/300L",
+   "No. of Collector": "1pc/2pcs",
+   "Absorber Performance": "95%±2%"
+  },
+  "specs": {
+   "Type": "Solar Water Heater",
+   "Tank Volume (L)": "180/200/300",
+   "Collector Number": "1/2",
+   "System Type": "Direct/Indirect",
+   "Support Frame Material": "Galvanzied Steel",
+   "Installation Type": "Slope Roof",
+   "Outer Casing Material": "Color Steel Plate",
+   "Insulation Thickness (mm)": "50",
+   "Electric Backup Power (kW)": "1.6"
+  },
+  "pdf": "https://download.haier.com/ae/water-heaters/W020190812611427241854.pdf",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020190813374732476649_1200_p1911.png",
+  "img": "flatplatetypesloperoof.png"
+ },
+ {
+  "key": "splittypes1series",
+  "url": "https://www.haier.com/ae/water-heaters/splittypes1series.shtml",
+  "name": "Split Type S1 Series",
+  "group": "Heat Pump Water Heaters",
+  "features": [
+   "Fast Heating",
+   "Micro-channel Condenser",
+   "Dual Power Heating"
+  ],
+  "head": {
+   "Tank Protection": "Mg. Rod",
+   "Refrigerant Type": "R134a",
+   "Backup Heating Power": "2150W",
+   "Water Tank Capacity": "195L/293L"
+  },
+  "specs": {
+   "Type": "Heat Pump Water Heater",
+   "Certification": "CE/CB/NF(safety+performance)/ERP/ ROHS",
+   "COP@7°C (EN16147)": "3.09+",
+   "COP@14°C (EN16147)": "3.54+",
+   "Power input by electric backup(W)": "2150",
+   "Rated power input by heat pump(W)": "665+",
+   "Refrigerant Type / Weight (kg)": "R134a",
+   "Total cylinder capacity(L)": "195L/293L",
+   "Rated voltage/frequency(V/Hz)": "230/50",
+   "Corrosion  protection": "Magnesium anode",
+   "Insulation protection rating": "IPX4"
+  },
+  "pdf": "",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260610512729292592_1200_p1911.png",
+  "img": "splittypes1series.png"
+ },
+ {
+  "key": "atwtypelinkwarmseries",
+  "url": "https://www.haier.com/ae/water-heaters/atwtypelinkwarmseries.shtml",
+  "name": "ATW Type Linkwarm Series",
+  "group": "Heat Pump Water Heaters",
+  "features": [
+   "Micro-channel Condenser",
+   "Fast Heating",
+   "Quiet Operation"
+  ],
+  "head": {
+   "Water Tank Capacity": "8L",
+   "Refrigerant Type": "R290",
+   "Electric Backup Heating Power": "3KW/6KW",
+   "Rated Heating Output(kW)": "6/8/10/12/14/16",
+   "高效能源炮": "二级标题"
+  },
+  "specs": {
+   "Type": "Heat Pump Water Heater",
+   "Power Source(V/Ph/Hz)": "230/400",
+   "Rated Heating Output(kW)": "6/8/10/12/14/16",
+   "Energy Efficiency Class": "A++",
+   "Refrigerant Type": "R290",
+   "Compressor Type": "DC Inverter",
+   "Expansion capacity(L)": "8",
+   "Rated voltage/frequency(V/Hz)": "230V or 350V/50Hz",
+   "Electric Heating Power(kW)": "3/6",
+   "Insulation protection rating": "IPX4"
+  },
+  "pdf": "",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260610555042527551_1200_p1911.png",
+  "img": "atwtypelinkwarmseries.png"
+ },
+ {
+  "key": "floorstandingtypem1series",
+  "url": "https://www.haier.com/ae/water-heaters/floorstandingtypem1series.shtml",
+  "name": "Floor Standing Type M1 Series",
+  "group": "Heat Pump Water Heaters",
+  "features": [
+   "Dual Power Heating",
+   "Fast Heating",
+   "Quiet Operation"
+  ],
+  "head": {
+   "Tank Protection": "Mg. Rod",
+   "Refrigerant Type": "R290",
+   "Backup Heating Power": "1500W",
+   "COP": "4.5",
+   "高效能源炮": "二级标题"
+  },
+  "specs": {
+   "Type": "Heat Pump Water Heater",
+   "Certification": "SAA/Water mark/Standard mark",
+   "COP": "4.5",
+   "Power input by electric backup(W)": "1500",
+   "Rated power input by heat pump(W)": "750",
+   "Refrigerant Type": "R290",
+   "Total cylinder capacity(L)": "195L/246L",
+   "Rated voltage/frequency(V/Hz)": "220-240/50",
+   "Corrosion  protection": "Mg. Rod",
+   "Insulation protection rating": "IPX4"
+  },
+  "pdf": "https://download.haier.com/ae/water-heaters/W020260610498935913750.pdf",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260610451614601450_1200_p1911.png",
+  "img": "floorstandingtypem1series.png"
+ },
+ {
+  "key": "floorstandingtypem3series",
+  "url": "https://www.haier.com/ae/water-heaters/floorstandingtypem3series.shtml",
+  "name": "Floor Standing Type M3 series",
+  "group": "Heat Pump Water Heaters",
+  "features": [
+   "Micro-channel Condenser",
+   "Dual Power Heating",
+   "Quiet Operation"
+  ],
+  "head": {
+   "Tank Protection": "Mg. Rod",
+   "Refrigerant Type": "R134a",
+   "Backup Heating Power": "1500W",
+   "Water Tank Capacity": "195/240/246L"
+  },
+  "specs": {
+   "Tank volume (L)": "195/246/240",
+   "Rated voltage/ frequency (V/Hz)": "220-240V/50Hz",
+   "Tank rated pressure (bar)": "7",
+   "Corrosion proof": "Magnesium anode",
+   "Type of extraction": "Ambient / Exterior",
+   "COP@7 °C (EN16147)": "3.02+",
+   "COP@14 °C (EN16147)": "3.39+",
+   "Electric backup power (W)": "1500",
+   "Temperature setting range with heater (°C)": "35-75",
+   "Temperature setting range heat pump only (°C)": "35-65",
+   "Refrigerant type / Weight (kg)": "R134a/0.9"
+  },
+  "pdf": "https://download.haier.com/ae/water-heaters/W020190812612319313536.pdf",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020190813373283250517_1200_p1911.png",
+  "img": "floorstandingtypem3series.png"
+ },
+ {
+  "key": "floorstandingtypem7bseries",
+  "url": "https://www.haier.com/ae/water-heaters/floorstandingtypem7bseries.shtml",
+  "name": "Floor Standing Type M7B Series",
+  "group": "Heat Pump Water Heaters",
+  "features": [
+   "Dual Anti-Correction Protection",
+   "Dual Power Heating",
+   "Quiet Operation"
+  ],
+  "head": {
+   "Tank Protection": "Mg & E-Anode",
+   "Refrigerant Type": "R290",
+   "Backup Heating Power": "1500W",
+   "BMS connection": "MODBUS"
+  },
+  "specs": {
+   "Type": "Heat Pump Water Heater",
+   "Certification": "CE/CB/NF/ERP/ROHS/REACH/POPS/PFAS/WEEE/SG",
+   "COP@7°C(EN16147)": "3.21+",
+   "COP@14°C(EN16147)": "3.45+",
+   "Power input by electric backup(W)": "1500",
+   "Rated power input by heat pump(W)": "320",
+   "Total cylinder capacity(L)": "192L/185L/246L/240L",
+   "Rated voltage/frequency(V/Hz)": "220-240/50",
+   "Tank Max pressure(kPa)": "700",
+   "Thermal insulation(mm)": "50",
+   "Corrosion  protection": "Magnesium Rod & Electronic Anode",
+   "Insulation protection rating": "IPX4"
+  },
+  "pdf": "",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260610403583684970_1200_p1911.png",
+  "img": "floorstandingtypem7bseries.png"
+ },
+ {
+  "key": "wallhangingtypem8bseries",
+  "url": "https://www.haier.com/ae/water-heaters/wallhangingtypem8bseries.shtml",
+  "name": "Wall Hanging Type M8B Series",
+  "group": "Heat Pump Water Heaters",
+  "features": [
+   "Dual Power Heating",
+   "Dual Anti-Correction Protection",
+   "Fast Heating"
+  ],
+  "head": {
+   "Tank Protection": "Mg & E-Anode",
+   "Refrigerant Type": "R290",
+   "Backup Heating Power": "1200W",
+   "BMS connection": "MODBUS"
+  },
+  "specs": {
+   "Certification": "CE/CB/NF/ERP/ROHS/REACH/POPS/PFAS/WEEE/ SG",
+   "COP@7°C(EN16147)": "2.91+",
+   "COP@14°C(EN16147)": "3.07+",
+   "Power input by electric backup(W)": "1200",
+   "Rated power input by heat pump(W)": "250",
+   "Total cylinder capacity(L)": "82L/102L/149L",
+   "Rated voltage/frequency(V/Hz)": "220-240/50",
+   "Tank Max pressure(MPa)": "0.8",
+   "Corrosion  protection": "Magnesium Rod&Electronic Anode",
+   "Insulation protection rating": "IPX4"
+  },
+  "pdf": "",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260610436072930508_1200_p1911.png",
+  "img": "wallhangingtypem8bseries.png"
+ },
+ {
+  "key": "minitypesqm1series",
+  "url": "https://www.haier.com/ae/water-heaters/minitypesqm1series.shtml",
+  "name": "Mini Type SQM1 Series",
+  "group": "Electric Storage Water Heaters",
+  "features": [
+   "Patent Shockproof",
+   "IPX4 Water Proof",
+   "360° PUF Anti-heat Loss"
+  ],
+  "head": {
+   "Heating Power(kw)": "1500W",
+   "Tank Capacity(L)": "15/20/30",
+   "Water Proof Level": "IPX4",
+   "ESMA Energy Effciency": "Star 5",
+   "Shockproof Technology": "Adopts patented anti-electricity leakage technology; it can keep heating while bathing without power shutdown, with ample hot water supply for multiple consecutive users.",
+   "Reinforced Mag. Anode Rod": "Extended & thickened magnesium rod slows down consumption rate to deliver long-term protection for the inner tank.",
+   "Mo Heating Tube": "8mm-diameter heating element with 33% larger heating area and 40 times higher anti-corrosion performance versus SUS tubes.",
+   "Dual Anti-bacterial System": "Combines U-Turn water inlet bacteriostasis & high-temperature pasteurization, eliminating 99.99% of E. coli and Staphylococcus aureus.",
+   "Five Fold Safety Protection": "Haier water heater offers comprehensive safety protection for you and your family.",
+   "Titanium coating tank": "Titanium Coating Tank boasts ultra-strong anti-corrosion performance, better durability and premium quality.",
+   "Flexible Installation": "SQM1 water heater offers both upward and downward water outlet options, making it suitable for all kinds of installation."
+  },
+  "specs": {
+   "Type": "Electric Storage Water Heater",
+   "Capacity(L)": "15/20/30",
+   "Rated Voltage/Frequency": "220-240V/50Hz",
+   "Rated power(KW):": "1.5",
+   "Water-proof Grade": "IPX4",
+   "Material of Inner Tank": "Enamelled",
+   "Material of Heating Element": "Mo Heating Element",
+   "Rated Pressure (Bar)": "7.5",
+   "Certificate": "GCC/CB/EMC/Rohs/EQM"
+  },
+  "pdf": "",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260623492239521161_1200_p1911.png",
+  "img": "minitypesqm1series.png"
+ },
+ {
+  "key": "verticaltypea3series",
+  "url": "https://www.haier.com/ae/water-heaters/verticaltypea3series.shtml",
+  "name": "Vertical Type A3 Series",
+  "group": "Electric Storage Water Heaters",
+  "features": [
+   "Over-heat Proof",
+   "Patent Shock Proof",
+   "IPX4 Water Proof"
+  ],
+  "head": {
+   "Heating Power(kw)": "1500",
+   "Tank Capacity(L)": "30/50/80/100",
+   "Water Proof Level": "IPX4",
+   "ESMA Energy Effciency": "Star 5",
+   "Five Fold Safety Protection": "Haier water heater offers comprehensive safety protection for you and your family.",
+   "Shockproof Technology": "Adopts patented anti-electricity leakage technology; it can keep heating while bathing without power shutdown, with ample hot water supply for multiple consecutive users.",
+   "Reinforced Mag. Anode Rod": "Extended & thickened magnesium rod slows down consumption rate to deliver long-term protection for the inner tank.",
+   "Dual Anti-bacterial System": "Combines U-Turn water inlet bacteriostasis & high-temperature pasteurization, eliminating 99.99% of E. coli and Staphylococcus aureus.",
+   "Mo Heating Tube": "8mm-diameter heating element with 33% larger heating area and 40 times higher anti-corrosion performance versus SUS tubes.",
+   "Triple-layer Enamel Tank": "Passes 1,000,000 cycles fatigue test and 21kg pressure resistance test; anti-corrosion and long service life."
+  },
+  "specs": {
+   "Type": "Electric Storage Water Heater",
+   "Installation Type": "Vertical",
+   "Control Method": "Mechanical",
+   "Tank volume (L)": "30/50/80/100",
+   "Rated voltage (V) / Frequence (Hz)": "220~240/50",
+   "Rated power (kW)": "1.5",
+   "Rated temperature (°C)": "75",
+   "Certificate": "GCC/CB/EMC/Rohs/EQM",
+   "Tap water pressure (Bar)": "≥0.5",
+   "Water-proof grade": "IPX 4",
+   "Material of Inner Tank": "Enamelled",
+   "Material of Heating Element": "Mo Heating Element"
+  },
+  "pdf": "https://download.haier.com/ae/water-heaters/W020190812616647228846.pdf",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260623489854693697_1200_p1911.png",
+  "img": "verticaltypea3series.png"
+ },
+ {
+  "key": "horizontaltypeck1series",
+  "url": "https://www.haier.com/ae/water-heaters/horizontaltypeck1series.shtml",
+  "name": "Horizontal Type CK1 Series",
+  "group": "Electric Storage Water Heaters",
+  "features": [
+   "Mo Heating Element",
+   "IPX4 Water Proof",
+   "Patent Shockproof"
+  ],
+  "head": {
+   "Heating Power(kw)": "1200",
+   "Tank Capacity(L)": "50/80/100",
+   "Water Proof Level": "IPX4",
+   "Certificate": "GCC/CB/EMC/Rohs/EQM",
+   "Shockproof Technology": "Adopts patented anti-electricity leakage technology; it can keep heating while bathing without power shutdown, with ample hot water supply for multiple consecutive users.",
+   "20mm Foam Insulation Layer": "More than 20mm thick eco-friendly PUF， integral foaming layer for superior heat preservation and reduced standby heat loss.",
+   "Reinforced  Meg. Anode Rod": "Extended & thickened magnesium rod slows down consumption rate to deliver long-term protection for the inner tank.",
+   "Mo Heating Tube": "8mm-diameter heating element with 33% larger heating area and 40 times higher anti-corrosion performance versus  SUS tubes.",
+   "Ergonomic Knob Control": "Human-oriented rotary knob design for convenient and precise water temperature adjustment.",
+   "Triple-layer Enamel Tank": "Passes 1,000,000 cycle fatigue test and 21kg pressure resistance test; anti-corrosion and long service life."
+  },
+  "specs": {
+   "Type": "Electric Storage Water Heater",
+   "Installation Method": "horizontal",
+   "Control Method": "mechanical",
+   "Capacity(L)": "50/80/100",
+   "Rated Voltage/Frequence": "220-240V/50Hz",
+   "Rated Power(KW)": "1.2",
+   "Rated Temperature(℃)": "75",
+   "Rated Pressure (MPa)": "0.8",
+   "Water-proof Grade": "IPX4",
+   "Material of Inner Tank": "Enamelled",
+   "Material of Heating Element": "Mo Heating Element"
+  },
+  "pdf": "https://download.haier.com/ae/water-heaters/W020230710404786639169.pdf",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260618555225930240_1200_p1911.png",
+  "img": "horizontaltypeck1series.png"
+ },
+ {
+  "key": "horizontaltypehybridseries",
+  "url": "https://www.haier.com/ae/water-heaters/horizontaltypehybridseries.shtml",
+  "name": "Horizontal Type Hybrid Series",
+  "group": "Photovoltaic Electric Water Heaters",
+  "features": [
+   "Easy to Install",
+   "Heat loss proof",
+   "Super Enamel Tank"
+  ],
+  "head": {
+   "Capacity": "60/80L",
+   "AC Rated Voltage/Frequency": "220-240V/50Hz",
+   "DC Voltage": "12V-50V",
+   "AC Rated Power": "2400W",
+   "高效能源炮": "二级标题"
+  },
+  "specs": {
+   "Certification": "CB",
+   "Type": "Electric Storage Water Heater,Photovoltaic Water Heaters",
+   "Capacity": "60L/80L",
+   "AC Rated Voltage, Frequency": "220-240V/50Hz",
+   "AC Rated Power": "2400W",
+   "DC Voltage": "12-50V",
+   "DC Power": "32-545W/32-590W",
+   "Rated Pressure": "0.8Mpa",
+   "Rated Highest Temperature": "75℃"
+  },
+  "pdf": "",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260618442029577235_1200_p1911.png",
+  "img": "horizontaltypehybridseries.png"
+ },
+ {
+  "key": "freestandingtypejtldseries",
+  "url": "https://www.haier.com/ae/water-heaters/freestandingtypejtldseries.shtml",
+  "name": "FreestandingType  JTLD Series",
+  "group": "Electric Storage Water Heaters",
+  "features": [
+   "Mo Heating Element",
+   "IPX4 Water Proof",
+   "Electric Shockproof"
+  ],
+  "head": {
+   "Heating Power(kw)": "2150/2700",
+   "Tank Capacity(L)": "150/200",
+   "Water Proof Level": "IPX4",
+   "Certificate": "CB",
+   "Five Fold Safety Protection": "Haier water heater offers comprehensive safety protection for you and your family.",
+   "Shockproof Technology": "Adopts patented anti-electricity leakage technology; it can keep heating while bathing without power shutdown, with ample hot water supply for multiple consecutive users.",
+   "Reinforced Mag. Rod": "Extended & thickened magnesium rod slows down consumption rate to deliver long-term protection for the inner tank.",
+   "Mo Heating Tube": "8mm-diameter heating element with 33% larger heating area and 40 times higher anti-corrosion performance versus SUS tubes.",
+   "Dual Anti-bacterial System": "Combines U-Turn water inlet bacteriostasis & high-temperature pasteurization, eliminating 99.99% of E. coli and Staphylococcus aureus.",
+   "Triple-layer Enamel Tank": "Passes 1,000,000 cycle fatigue test and 21kg pressure resistance test; anti-corrosion and long service life."
+  },
+  "specs": {
+   "Type": "Electric Storage Water Heater",
+   "Capacity(L)": "150/200",
+   "Rated voltage(V)": "220-240",
+   "Rated frequence(Hz)": "50",
+   "Rated Pressure (MPa)": "0.85",
+   "Water-Proof Grade": "IPX4",
+   "Material of Inner Tank": "Enamelled",
+   "Material of Heating Element": "Mo Heating Element",
+   "Material of Outer Body": "PCM",
+   "Rated Power (W)": "2150/2700",
+   "Rated Temperature (°C)": "75"
+  },
+  "pdf": "https://download.haier.com/ae/water-heaters/W020230710408373722801.pdf",
+  "image_url": "https://image.haier.com/ae/water-heaters/W020260618562914706514_1200_p1911.png",
+  "img": "freestandingtypejtldseries.png"
+ }
+]
