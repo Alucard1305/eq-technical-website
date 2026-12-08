@@ -262,9 +262,9 @@ if os.path.exists(xj_):
                         summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
                         page=o['page_url'], pdf=o['datasheet_url']))
 
-# Batch of Dad #214 #219 #222 (2026-12-08): ICI accessories, Haier water heaters and solar, Unical industrial and professional, KLINGER level gauges.
+# Batch of Dad #214 #219 #222 (2026-12-08): ICI accessories, Haier water heaters and solar, Unical industrial and professional, KLINGER level gauges; WIKA measurement (#251 #253 #255).
 # Each JSON is built by the make_*.py next to it and already carries cat, sub, name, line and summary.
-for rel, maker in (('ici/accessories.json', 'ICI Caldaie'), ('haier/haier.json', 'Haier'), ('unical/unical.json', 'Unical'), ('klinger/gauges.json', 'KLINGER Schöneberg')):
+for rel, maker in (('ici/accessories.json', 'ICI Caldaie'), ('haier/haier.json', 'Haier'), ('unical/unical.json', 'Unical'), ('klinger/gauges.json', 'KLINGER Schöneberg'), ('wika/wika.json', 'WIKA')):
     jp = os.path.join(R, 'raw/catalogue', rel)
     if not os.path.exists(jp): continue
     for o in json.load(open(jp, encoding='utf-8')):

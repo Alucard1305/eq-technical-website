@@ -1,0 +1,346 @@
+[
+ {
+  "slug": "wk-pressure-gauges",
+  "name": "Pressure gauges",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Bourdon tube, diaphragm and capsule · 0 … 0.5 mbar to 0 … 6,000 bar",
+  "summary": "Mechanical pressure gauges for gauge, absolute and differential pressure, with Bourdon tube, diaphragm or capsule measuring systems. Scale ranges from 0 … 0.5 mbar to 0 … 6,000 bar and indication accuracy up to 0.1 %, in copper alloy, stainless steel or special materials.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/pressure_gauges.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-digital-pressure-gauges",
+  "name": "Digital pressure gauges",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Fixed or portable · data logger versions",
+  "summary": "Digital pressure gauges that measure and show the pressure on an integrated display, for fixed or mobile use. High accuracy makes them common in calibration work; versions with a data logger record up to 50 readings per second.",
+  "specs": {
+   "Example models": "DTK1X00, DMK1200, CPG1500, CPG1200"
+  },
+  "page_url": "https://www.wika.com/en-ae/digital_pressure_gauges.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-pressure-sensors",
+  "name": "Pressure sensors",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Gauge, absolute and differential · standard output signals",
+  "summary": "Pressure sensors and transmitters that convert pressure into an electrical signal, with standardised pressure connections, output signals and electrical connections. For gauge, absolute and differential pressure.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/pressure_sensors.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-process-transmitters",
+  "name": "Process transmitters",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Adjustable range (turndown) · rotating display head",
+  "summary": "Process transmitters with adjustable measuring range, zero point and other parameters (turndown). Digital display, case rotatable through 330°, in plastic, aluminium or stainless steel.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/pressure_transmitters.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-intelligauge",
+  "name": "Pressure gauges with output signal",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "intelliGAUGE · analogue dial + electrical signal",
+  "summary": "intelliGAUGE hybrid instruments: the analogue reading of a mechanical pressure gauge, which needs no power, combined with the electrical output signal of a pressure sensor. Available with all common output signals, including differential pressure versions (DELTA-trans).",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/pressure_gauges_with_output_signal.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-pressure-switches",
+  "name": "Pressure switches",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Mechanical and electronic",
+  "summary": "Mechanical and electronic pressure switches that open or close a contact at a set pressure, to keep pumps, valves and boosters within a set span. Mechanical versions need no supply voltage.",
+  "specs": {
+   "Example models": "PSD-4, PCA, PSD-4-ECO, MW, PSM01, PSM-520, PSM-700, MA, PSM02, PSM03"
+  },
+  "page_url": "https://www.wika.com/en-ae/pressure_switches.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-contact-pressure-gauges",
+  "name": "Contact pressure gauges",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Local reading + switch (alarm) contacts",
+  "summary": "Pressure gauges with switch contacts (alarm contacts) that make or break a circuit at the pointer position, for local indication plus alarms or starting and stopping processes.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/contact_pressure_gauges.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-diaphragm-seals",
+  "name": "Diaphragm seals",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "-90 to +400 °C · aggressive and viscous media",
+  "summary": "Diaphragm seals (chemical or remote seals) that separate pressure gauges, transmitters or switches from the medium and transfer the pressure to them. They allow use from -90 to +400 °C and with aggressive, corrosive, abrasive, highly viscous or toxic media, and come off easily for cleaning and calibration.",
+  "specs": {
+   "Example models": "990.10, 990.34, 990.36, 990.40, 990.31, 970.10, 970.11, 970.12, 990.27, 990.28, 990.26, 990.45"
+  },
+  "page_url": "https://www.wika.com/en-ae/diaphragm_seals.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-diaphragm-seal-systems",
+  "name": "Diaphragm seal systems",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Ready-made seal + instrument assemblies",
+  "summary": "Common combinations of diaphragm seals with pressure gauges, transmitters and switches, supplied as one assembly with fast availability.",
+  "specs": {
+   "Example models": "DSSA11SA, DMS34, DMS27, DMSU21SA, DMS-FP, DMSU22SA, Hydra-Gauge, SA-11, Hydra-Sensor, DSS22F"
+  },
+  "page_url": "https://www.wika.com/en-ae/diaphragm_seal_systems.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-instrument-valves",
+  "name": "Instrument valves and protective devices",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Isolation valves · syphons · snubbers · overload protection",
+  "summary": "Instrumentation valves to isolate pressure gauges, switches and transmitters safely for commissioning, maintenance or calibration, plus protective devices (syphons, overload protectors, snubbers, cooling elements and in-line filters) that extend instrument life.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/valves_and_protective_devices.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-mounting-accessories",
+  "name": "Mounting accessories",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "Adapters, brackets and sealings for pressure instruments",
+  "summary": "Mounting accessories for WIKA pressure instruments: adapters, mounting brackets, sealings and similar parts.",
+  "specs": {
+   "Example models": "910.61, 910.19, 910.20, 910.23, 910.27, 910.33, 910.14, CPK-MM, 910.17, 910.16"
+  },
+  "page_url": "https://www.wika.com/en-ae/mounting_accessories.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-electrical-accessories",
+  "name": "Electrical accessories",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Pressure measurement",
+  "line": "NETRIS radio units · digital indicators · signal converters",
+  "summary": "Electrical accessories for WIKA instruments: NETRIS wireless radio units, digital indicators and signal converters.",
+  "specs": {
+   "Example models": "NETRIS®1, NETRIS®3, NETRIS®2, 904, DI30, A-AI-1, A-IAI-1, DI10, DI32-1, DI35, GCS-1"
+  },
+  "page_url": "https://www.wika.com/en-ae/electrical_accessories.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-bypass-level-indicators",
+  "name": "Bypass level indicators",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Magnetic bypass, models BNA and UTN",
+  "summary": "Bypass level indicators mounted on the side of a vessel, showing the liquid level locally with a magnetic float, models BNA and UTN.",
+  "specs": {
+   "Example models": "BNA, UTN"
+  },
+  "page_url": "https://www.wika.com/en-ae/level_indicators.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-glass-level-gauges",
+  "name": "Glass level gauges",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Direct reading, no supply voltage · model LGG",
+  "summary": "Glass level gauges for continuous, direct level reading with no supply voltage. A gauge body with a machined liquid channel, valve heads, process connections, glasses and optional mica shields for high temperatures.",
+  "specs": {
+   "Example models": "LGG"
+  },
+  "page_url": "https://www.wika.com/en-ae/glass_level_gauges.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-submersible-level-sensors",
+  "name": "Submersible level sensors",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Hydrostatic level in tanks, wells and shafts",
+  "summary": "Submersible pressure sensors (level probes) lowered into the liquid to measure the hydrostatic pressure and from it the level, in tanks, wells, shafts and storage systems.",
+  "specs": {
+   "Example models": "LS-1000, LS-10, LF-1, IL-10, LH-10"
+  },
+  "page_url": "https://www.wika.com/en-ae/submersible_pressure_sensors.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-level-transmitters",
+  "name": "Level transmitters with float",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Continuous level · 4 … 20 mA / HART",
+  "summary": "Float level transmitters for continuous level measurement, unaffected by foaming, conductivity, pressure, temperature or vapour. Output 4 … 20 mA / HART, with interface and total level measured in parallel.",
+  "specs": {
+   "Example models": "FLR-SBDF, FLM-T, FLM-P, FLRU-SFI, FLR-S, FLR-P, FLR-H, FLR-F, FLR-SC, FLM-CA, FLM-CM, FLM-H, RLT-1000"
+  },
+  "page_url": "https://www.wika.com/en-ae/continuous_measurement_with_float.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-radar-level-sensors",
+  "name": "Radar level sensors",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Liquids and solids · models ILT-C01, ILT-C05",
+  "summary": "Compact radar level sensors for liquids and solids that keep measuring through dust, foaming and vibration.",
+  "specs": {
+   "Example models": "ILT-C01, ILT-C05"
+  },
+  "page_url": "https://www.wika.com/en-ae/radar_sensors.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-float-switches",
+  "name": "Float switches",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Point level detection · no auxiliary power",
+  "summary": "Float switches for point level detection at one or several levels in almost any liquid. Contact-free, wear-free switching with no auxiliary power, often used with pumps.",
+  "specs": {
+   "Example models": "RLS-1000, FLS, RLS-2000, HLS-S, HLS-P, RLS-3000, ELS, RLS-4000, HLS-M, RLS-5000, SLS"
+  },
+  "page_url": "https://www.wika.com/en-ae/float_switches.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-optoelectronic-level-switches",
+  "name": "Optoelectronic level switches",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "No moving parts · glass measuring tip",
+  "summary": "Compact optoelectronic switches for limit level detection in liquids, with no moving parts, a borosilicate or quartz glass tip and stainless steel case. Largely independent of density, conductivity and colour of the liquid.",
+  "specs": {
+   "Example models": "OLS-S, OLS-H, OLS-2, OSA-SC, OLS-C51, OLS-C01, OLS-C02, OLS-C05, OLS-C04, OLS-5200"
+  },
+  "page_url": "https://www.wika.com/en-ae/optoelectronic_switches.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-vibrating-level-switches",
+  "name": "Vibrating level switches",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Tuning fork · liquids and solids",
+  "summary": "Tuning-fork level switches for limit level detection of liquids and solids, unaffected by mounting position, pressure, temperature, foaming or viscosity.",
+  "specs": {
+   "Example models": "TLS-S, TLS-C, TLS-H"
+  },
+  "page_url": "https://www.wika.com/en-ae/vibrating_level_switches.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-external-chambers",
+  "name": "External chambers",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Side-mounted chamber for level instruments · model BZG",
+  "summary": "External chambers mounted on the side of a vessel, so that the level in the chamber follows the level in the vessel, for fitting level instruments. Corrosion-resistant materials.",
+  "specs": {
+   "Example models": "BZG"
+  },
+  "page_url": "https://www.wika.com/en-ae/external_chambers.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-level-accessories",
+  "name": "Level measurement accessories",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Level measurement",
+  "line": "Floats, magnetic gauges, reed sensors, switches",
+  "summary": "Accessories for WIKA level instruments: floats (cylindrical, ball, plastic and foam), magnetic level gauges with rollers or flaps, reed and magnetostrictive sensors, magnetic switches and illumination units.",
+  "specs": {
+   "Example models": "NETRIS®1, NETRIS®3, NETRIS®2, BFT, BMD, BLR, BLM, BLM-TB, BLM-TH, BGU, MSA"
+  },
+  "page_url": "https://www.wika.com/en-ae/accessories_level.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-primary-flow-elements",
+  "name": "Primary flow elements",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Flow measurement",
+  "line": "Orifice plates, meter runs, nozzles, Venturi and pitot tubes",
+  "summary": "Differential-pressure flow elements for liquids and gases: orifice plates, meter runs, flow nozzles, Venturi tubes and pitot tubes.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/primary_flow_elements.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-flow-switches",
+  "name": "Flow switches",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Flow measurement",
+  "line": "Liquids and gases · PNP, NPN or 4 … 20 mA",
+  "summary": "Flow switches for display and monitoring of liquid and gas flow, with adjustable switch point and low hysteresis. Electronic versions show the flow locally and output PNP, NPN or 4 … 20 mA.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/flow_switches.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-air-flow-sensors",
+  "name": "Air flow sensors",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Flow measurement",
+  "line": "Ventilation and air conditioning · 0 … 10 V / 4 … 20 mA",
+  "summary": "Air flow sensors and meters for ventilation and air-conditioning, measuring total and static pressure and average air velocity. The A2G-25 calculates volume flow from the fan constant (K factor) with 0 … 10 V or 4 … 20 mA output.",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/air_flow_sensors.WIKA",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "wk-ultrasonic-flow-meters",
+  "name": "Ultrasonic gas flow meters",
+  "model": "",
+  "cat": "Measuring instruments",
+  "sub": "Flow measurement",
+  "line": "In-line · ATEX/IECEx · custody transfer approved",
+  "summary": "In-line ultrasonic flow meters for accurate gas flow measurement, intrinsically safe (ATEX/IECEx) and approved for custody transfer (MID 2014/32/EU, OIML R137).",
+  "specs": {},
+  "page_url": "https://www.wika.com/en-ae/ultrasonic_flow_meters.WIKA",
+  "datasheet_url": ""
+ }
+]

@@ -1,0 +1,1355 @@
+[
+ {
+  "key": "pressure_gauges",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/pressure_gauges.WIKA",
+  "title": "Pressure gauges",
+  "paras": [
+   "Our pressure gauges (mechanical pressure measuring instruments) for gauge, absolute and differential pressure have been proven millions of times over. For the optimal solution for the widest range of applications, there is a choice of measuring systems in Bourdon tube, diaphragm element and capsule element technologies. The pressure gauges cover scale ranges from 0 … 0.5 mbar to 0 … 6,000 bar and indication accuracies of up to 0.1 %. For the various requirements in industrial and process instrumentation there are pressure elements from copper alloys, stainless steel or special materials available.",
+   "Pressure gauges are instruments for measuring and displaying the pressure of a medium. Pressure gauges are pressure measuring instruments with elastic pressure elements, which have been used millions of times in various industrial applications. Depending on the area of application of the pressure gauge, Bourdon tubes, diaphragm elements or capsule elements are used as pressure elements.",
+   "Pressure gauges measure gauge pressure, absolute pressure and differential pressure. Furthermore, not only can WIKA pressure gauges be used for measuring positive gauge pressure, but also for measuring negative gauge pressure.",
+   "Pressure gauges work differently depending on the type. In industrial measurement technology, two different types of pressure gauges are used - Bourdon tube pressure gauges and diaphragm pressure gauges. They have different functional principles and are therefore suitable for different applications. With Bourdon tube pressure gauges, the pressure is measured by a Bourdon tube transmitting pressure directly to the pointer. Inside the case there is a curved tube, into which the medium enters and causes the Bourdon tube to stretch. This stretching is transmitted to the movement via a link and a toothed segment and displayed on the dial as a corresponding deflection."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [
+   "Show morekeyboard_arrow_down",
+   "Show morekeyboard_arrow_down"
+  ],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/pressuregauges_en_co.png",
+  "teaser_file": "pressure_gauges-t.png"
+ },
+ {
+  "key": "digital_pressure_gauges",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/digital_pressure_gauges.WIKA",
+  "title": "Digital pressure gauges",
+  "paras": [
+   "Digital pressure gauges are used to measure and display pressures. They can be operated both fixed and mobile and show the measured values on an integrated display. The reading is simple, direct and precise. Due to their high accuracy, digital pressure gauges are often used in calibration services and cover different measuring ranges. For example, the model CPG1500 is suitable for applications up to 10,000 bar.",
+   "In the case of digital pressure gauges with an integrated data logger, the frequency of the measured values recorded can be set individually. Up to 50 readings per second are possible.",
+   "Digital pressure gauges are used to measure both gauge and absolute pressure and their areas of application are diverse - in measurement and control workshops, for quality assurance or for simple on-site calibration. For maintenance and service work, WIKA offers various test cases, for example model DTK1X00 incl. digital pressure gauge model CPG1200 or CPG1500.",
+   "Digital pressure gauges feature a particularly high level of accuracy and, in comparison to analogue pressure gauges, can be read very easily and precisely thanks to the digital display of the measured values. Since the measuring element cannot deform in the event of overpressure, digital pressure gauges are also more durable than analogue pressure gauges."
+  ],
+  "models": [
+   {
+    "model": "Model DTK1X00",
+    "name": "Test case",
+    "desc": "Incl. digital pressure gauge model CPG1200 or CPG1500",
+    "href": "https://www.wika.com/en-ae/dtk1x00.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Calibration/dtk1x00_en_co.jpg"
+   },
+   {
+    "model": "Model DMK1200",
+    "name": "Measuring case",
+    "desc": "Incl. digital pressure gauge model CPG1200",
+    "href": "https://www.wika.com/en-ae/dmk1200.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Calibration/dmk1200_en_co.jpg"
+   },
+   {
+    "model": "Model CPG1500",
+    "name": "Precision digital pressure gauge",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/cpg1500.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Calibration/cpg1500_en_co.jpg"
+   },
+   {
+    "model": "Model CPG1200",
+    "name": "Digital pressure gauge",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/cpg1200.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Calibration/cpg1200_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "digital_pressure_gauges-1.jpg",
+    "model": "Model DTK1X00"
+   },
+   {
+    "file": "digital_pressure_gauges-2.jpg",
+    "model": "Model DMK1200"
+   },
+   {
+    "file": "digital_pressure_gauges-3.jpg",
+    "model": "Model CPG1500"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/digitalpressuregauges_en_co.png",
+  "teaser_file": "digital_pressure_gauges-t.png"
+ },
+ {
+  "key": "pressure_sensors",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/pressure_sensors.WIKA",
+  "title": "Pressure sensors",
+  "paras": [
+   "Pressure sensors serve as measuring elements and convert the physical quantity pressure into an electrical variable. WIKA defines a pressure transmitter as a pressure sensor with standardised electrical and mechanical interfaces and a standardised output signal. Pressure sensors are generally used to measure absolute pressure as well as gauge pressure and differential pressure with little effort and in a short time. WIKA manufactures pressure sensors using the three most-common pressure measurement principles from industrial measurement technology - thin-film sensors, thick-film sensors and piezoresistive pressure sensors.",
+   "Pressure sensors are generally differentiated by their measuring ranges, the pressure connection thread, the output signal and the electrical connection. The standardised pressure connection directs the pressure being measured onto the pressure sensor element. The electronics of the pressure sensor converts the signal into a scaled signal, which is passed on to the subsequent signal evaluation via a standardised connector or cable.",
+   "A piezoresistive pressure sensor has a silicon-based diaphragm. The functional principle of a piezoresistive pressure sensor is based on the piezoresistive effect for pressure measurement. The piezoresistive effect specifies that the electrical resistance in semiconductor materials, such as the silicon diaphragm, changes due to tension or compression.",
+   "In our overview of the different pressure sensors at WIKA, you can learn more about the different pressure sensor types, application areas and how to select the right pressure sensor."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/pressuresensors_en_co.png",
+  "teaser_file": "pressure_sensors-t.png"
+ },
+ {
+  "key": "pressure_transmitters",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/pressure_transmitters.WIKA",
+  "title": "Pressure transmitters",
+  "paras": [
+   "Process transmitters are differentiated from pressure sensors and pressure transmitters through their extensive functionality. With conventional pressure sensors, the measuring range is always fixed within a predefined pressure interval. With a process transmitter, on the other hand, the measuring range, the zero point and other parameters can be adjusted individually. This process is called turndown, scale-down or span adjustment. Process transmitters can be combined with various diaphragm seals. WIKA process transmitters offer high measurement accuracy, scalable measuring ranges and selection of case variants. WIKA differentiates between universal process transmitters (model UPT-20 and model UPT-21), industrial process transmitters (models IPT-20, IPT-21, CPT-20, CPT-21) and differential pressure transmitters (model DPT-20).",
+   "A WIKA process transmitter basically consists of a digital display, a pressure connection, a pressure sensor, the instrument electronics and a case. With WIKA process transmitters, the case itself can be rotated through 330° and is available in plastic, aluminium and stainless steel. The mobility of the indicator heads makes mounting easier and ensures good readability. For applications with very high requirements, such as the food or pharmaceutical industries, the process transmitters are also available with electropolished stainless steel cases. The measured value can either be read directly on site or transferred remotely to a process control system.",
+   "Process transmitters are used in many industrial measuring requirements. For example, when monitoring pumps, detecting levels in vessels or determining quantities during flow measurements in pipelines. Process transmitters are used when there are a variety of specific requirements for each individual measuring location of the application on site. For this reason, they are mainly employed in process engineering. But process transmitters are also used in machine building and plant construction, in the pharmaceutical industry and in the food and beverage industry.",
+   "The universal process transmitters (models UPT-20, UPT-21) are suitable for hazardous areas due to their surface and stainless steel housing. In addition, these models are particularly protected against dust and liquids and are therefore suitable for outdoor use. The IPT industrial process transmitter and the CPT transmitter with ceramic measuring cell offer seven case variants, depending on requirements. The universal and industrial process transmitters are used for measurements of gauge and absolute pressure, whereas the differential pressure transmitter is used for differential pressure measurements. When you combine the WIKA model DPT-20 differential process transmitter with primary flow elements, it also enables the measurement of flow in pipelines."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/processtransmitters_en_co.png",
+  "teaser_file": "pressure_transmitters-t.png"
+ },
+ {
+  "key": "pressure_gauges_with_output_signal",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/pressure_gauges_with_output_signal.WIKA",
+  "title": "Pressure gauges with output signal",
+  "paras": [
+   "The multi-functional intelliGAUGEs present a cost-effective and, at the same time, reliable solution for nearly all pressure measurement applications. They combine the analogue indication of a mechanical pressure gauge, needing no external power, with the electrical output signal of a pressure sensor. These hybrid instruments are available with all commonly used electrical signals. The sensor works in a non-contact way, without any influence on the measuring signal. Many of the instruments can be delivered in accordance with ATEX Ex ia. For pressure gauges with nominal sizes 100 and 160 mm, the electrical output signals can also be combined with switch contacts. In addition to Bourdon tube, diaphragm and capsule pressure gauges with output signal, WIKA also offers absolute pressure gauges with output signal and also differential pressure transmitters and differential pressure gauges with output signal.",
+   "The model DPGT40 differential pressure transmitter from WIKA is a differential pressure gauge with integrated working pressure indication and output signal. As soon as a signal transmission is required and, at the same time, a differential pressure should be readable on site, the DELTA-trans of the DELTA-line product family is used. In addition to the differential pressure, the DELTA-trans differential pressure transmitter with output signal can also display the working pressure with the aid of the integrated working pressure indication.",
+   "The isolating amplifier transmits digital signals from the hazardous area. The signal transmitters can be either sensors per DIN 19234 (NAMUR) or mechanical contacts. The input is securely isolated from the output and the power supply in accordance ...",
+   "What is the difference between a standard pressure gauge and a safety pattern version?"
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/pressuregaugeswithoutputsignal_en_co.png",
+  "teaser_file": "pressure_gauges_with_output_signal-t.png"
+ },
+ {
+  "key": "pressure_switches",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/pressure_switches.WIKA",
+  "title": "Pressure switches",
+  "paras": [
+   "A pressure switch is a central element in pressure measurement for monitoring and controlling pressure in industrial processes. It works either mechanically or electronically and opens or closes the switch contact depending on the measured pressure of a medium. Pressure switches are often used with pumps, valves or boosters and have the task of keeping the pressure within a predefined span, without exceeding the upper or lower limit.",
+   "Mechanical pressure switches are inexpensive instruments based on mechanical measuring principles such as Bourdon tubes, diaphragm elements or diaphragm-piston measuring systems. If, with a mechanical pressure switch, the defined pressure is reached and the switch is actuated, the switch will send an electrical signal. The special feature of the mechanical pressure switch is that no further supply voltage is required for the electrical signal. The resulting reliability is one of the advantages of mechanical pressure switches.",
+   "WIKA pressure switches are fitted with high-quality microswitches. They feature high long-term stability and precision. Even the switching of electrical loads up to 15 A / 220 V is possible without problems with a mechanical pressure switch from WIKA. For the switching of very low voltages, such as those used in PLCs, WIKA offers argon-gas-filled microswitches with gold-plated contacts. Electronic pressure switches are also very well suited for low-power switching.",
+   "For operation in hazardous areas of process engineering, WIKA mechanical pressure switches are available in Ex ia or Ex d versions. The Ex d-approved switches are available in epoxy-resin-coated cases made from copper-free aluminium."
+  ],
+  "models": [
+   {
+    "model": "Model PSD-4",
+    "name": "Electronic pressure switch",
+    "desc": "With display",
+    "href": "https://www.wika.com/en-ae/psd_4.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/psd_4_en_co.jpg"
+   },
+   {
+    "model": "Model PCA",
+    "name": "Compact pressure switch, flameproof enclosure Ex d",
+    "desc": "For the process industry",
+    "href": "https://www.wika.com/en-ae/pca.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/pca_en_co.jpg"
+   },
+   {
+    "model": "Model PSD-4-ECO",
+    "name": "OEM pressure switch with display",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/psd_4_eco.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/psd_4_eco_en_co.jpg"
+   },
+   {
+    "model": "Model MW",
+    "name": "Diaphragm pressure switch",
+    "desc": "Stainless steel case",
+    "href": "https://www.wika.com/en-ae/mw.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/mw1_en_co.jpg"
+   },
+   {
+    "model": "Model PSM01",
+    "name": "Compact pressure switch",
+    "desc": "For industrial applications",
+    "href": "https://www.wika.com/en-ae/psm01.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/psm01_en_co.jpg"
+   },
+   {
+    "model": "Model PSM-520",
+    "name": "Pressure switch",
+    "desc": "For industrial applications",
+    "href": "https://www.wika.com/en-ae/psm_520.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/psm_520_en_co.jpg"
+   },
+   {
+    "model": "Model PSM-700",
+    "name": "Pressure switch, high adjustability of switch differential",
+    "desc": "For the process industry, with robust aluminium case",
+    "href": "https://www.wika.com/en-ae/psm_700.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/psm_700_en_co.jpg"
+   },
+   {
+    "model": "Model MA",
+    "name": "Diaphragm pressure switch, flameproof enclosure Ex d",
+    "desc": "For the process industry",
+    "href": "https://www.wika.com/en-ae/ma.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/ma1_en_co.jpg"
+   },
+   {
+    "model": "Model PSM02",
+    "name": "Compact pressure switch",
+    "desc": "For industrial applications, adjustable switch hysteresis",
+    "href": "https://www.wika.com/en-ae/psm02.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/psm02_en_co.jpg"
+   },
+   {
+    "model": "Model PSM03",
+    "name": "OEM compact pressure switch",
+    "desc": "Case in block design",
+    "href": "https://www.wika.com/en-ae/psm03.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/psm03_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "pressure_switches-1.jpg",
+    "model": "Model PSD-4"
+   },
+   {
+    "file": "pressure_switches-2.jpg",
+    "model": "Model PCA"
+   },
+   {
+    "file": "pressure_switches-3.jpg",
+    "model": "Model PSD-4-ECO"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/pressureswitches_en_co.png",
+  "teaser_file": "pressure_switches-t.png"
+ },
+ {
+  "key": "contact_pressure_gauges",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/contact_pressure_gauges.WIKA",
+  "title": "Contact pressure gauges",
+  "paras": [
+   "Wherever the process pressure has to be indicated locally and, at the same time, circuits need to be switched, contact pressure gauges find their application. The switch contacts (also called alarm contacts) make or break circuits dependent upon the pointer position of the indicating measuring instrument.",
+   "The switch contacts or alarm contacts in contact pressure gauges make or break the circuit depending on the pointer position. If the reading is significantly above or below a set value, they trigger an alarm (hence also the term alarm contact). They are also suitable for starting, stopping or switching processes.",
+   "Magnetic snap-action, inductive and electronic contacts of a contact pressure gauge are usually mounted behind the dial and can be set to any point across the entire scale range via the set pointer. The instrument pointer (actual value pointer) of the contact pressure gauge moves freely. Depending on the instrument version, the switch contacts are factory-set or can be adjusted using an adjustment key in the window.",
+   "Depending on the switch contact, contact pressure gauges are distinguished as follows:"
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [
+   "Show morekeyboard_arrow_down",
+   "Show morekeyboard_arrow_down"
+  ],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/contactpressuregauges_en_co.png",
+  "teaser_file": "contact_pressure_gauges-t.png"
+ },
+ {
+  "key": "diaphragm_seals",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/diaphragm_seals.WIKA",
+  "title": "Diaphragm seals",
+  "paras": [
+   "WIKA diaphragm seals (often also referred to as chemical seals), mounted with pressure gauges, process transmitters, pressure switches etc., are recognised and valued internationally for the most difficult of measuring tasks. By using diaphragm seals, the measuring instruments can be used at extreme temperatures from -90 to +400 °C and with aggressive, corrosive, heterogeneous, abrasive, highly viscous or toxic media. The optimal diaphragm seal designs, materials and filling media are available for each application.",
+   "Diaphragm seals, also known as remote seals or chemical seals, basically have two tasks. Firstly, they separate the measuring device from the medium and secondly, they transfer the pressure to the measuring device and can be disassembled very easily and quickly for cleaning and calibration purposes.",
+   "They are typically used in application areas where the process medium should not come into contact with the pressurised parts of the measuring instrument. This protects the measuring instrument and extends its service life.",
+   "Sanitary diaphragm seals are used primarily in industries that require a high level of sanitation. For example, in the pharmaceutical and beverage industries as well as in the water purification industry. Sanitation-conscious manufacturers gain a high level of safety and efficiency by using WIKA measuring instruments that are equipped with sanitary diaphragm seals.To achieve the required degree of purity in these areas, high temperatures and various chemicals are used in sterile or sanitary facilities. A diaphragm seal is therefore required in this environment to protect the measuring device and helps to extend its service life."
+  ],
+  "models": [
+   {
+    "model": "Model 990.10",
+    "name": "Diaphragm seal with threaded connection",
+    "desc": "Threaded design",
+    "href": "https://www.wika.com/en-ae/990_10.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.10_en_co.jpg"
+   },
+   {
+    "model": "Model 990.34",
+    "name": "Diaphragm seal with threaded connection",
+    "desc": "Welded design",
+    "href": "https://www.wika.com/en-ae/990_34.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.34_en_co.jpg"
+   },
+   {
+    "model": "Model 990.36",
+    "name": "Diaphragm seal with threaded connection",
+    "desc": "Flush diaphragm or with protective plate",
+    "href": "https://www.wika.com/en-ae/990_36.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.36_en_co.jpg"
+   },
+   {
+    "model": "Model 990.40",
+    "name": "Diaphragm seal with threaded connection",
+    "desc": "Threaded design, for low pressure ranges",
+    "href": "https://www.wika.com/en-ae/990_40.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.40_en_co.jpg"
+   },
+   {
+    "model": "Model 990.31",
+    "name": "Diaphragm seal with threaded connection",
+    "desc": "Plastic version",
+    "href": "https://www.wika.com/en-ae/990_31.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.31_en_co.jpg"
+   },
+   {
+    "model": "Models 970.10, 970.11, 970.12",
+    "name": "Diaphragm Probe Seals",
+    "desc": "Male Thread or Male Running Nut or Female Union Nut",
+    "href": "https://www.wika.com/en-ae/970_10_970_11_970_12.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/970.10_970.11_970.12_en_co.jpg"
+   },
+   {
+    "model": "Model 990.27",
+    "name": "Diaphragm seal with flange connection",
+    "desc": "With flush diaphragm",
+    "href": "https://www.wika.com/en-ae/990_27.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.27_en_co.jpg"
+   },
+   {
+    "model": "Model 990.28",
+    "name": "Flanged Process Connection, Diaphragm Seals",
+    "desc": "Cell-Type (Sandwich) Seals",
+    "href": "https://www.wika.com/en-ae/990_28.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.28_en_co.jpg"
+   },
+   {
+    "model": "Model 990.26",
+    "name": "Diaphragm seal with flange connection",
+    "desc": "With internal diaphragm",
+    "href": "https://www.wika.com/en-ae/990_26.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.26_en_co.jpg"
+   },
+   {
+    "model": "Model 990.45",
+    "name": "Diaphragm seal with flange connection",
+    "desc": "High-temperature version to 450 °C [842 °F], with internal diaphragm",
+    "href": "https://www.wika.com/en-ae/990_45.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/990.45_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "diaphragm_seals-1.jpg",
+    "model": "Model 990.10"
+   },
+   {
+    "file": "diaphragm_seals-2.jpg",
+    "model": "Model 990.34"
+   },
+   {
+    "file": "diaphragm_seals-3.jpg",
+    "model": "Model 990.36"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/diaphragmseals_en_co.png",
+  "teaser_file": "diaphragm_seals-t.png"
+ },
+ {
+  "key": "diaphragm_seal_systems",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/diaphragm_seal_systems.WIKA",
+  "title": "Diaphragm seal systems",
+  "paras": [
+   "In our section “Diaphragm seal systems” you will find a selection of the common combinations of diaphragm seals with pressure measuring instruments. All the diaphragm seal systems presented here feature fast availability and are particularly suitable for demanding measuring tasks in the pharmaceutical and biotechnology industries, food and beverage industries etc.. The complete WIKA diaphragm seal portfolio can be found in the “Diaphragm seals” section.",
+   "With the ID, the respective planning can be called up again at any time, changed or, in the event of support, further processed and ordered with a WIKA employee. Sharing a configuration is also easier than ever before."
+  ],
+  "models": [
+   {
+    "model": "Model DSSA11SA",
+    "name": "Compact diaphragm seal system",
+    "desc": "Hygienic design, with IO-Link and switching outputs",
+    "href": "https://www.wika.com/en-ae/dssa11sa.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/dssa11sa_en_co.jpg"
+   },
+   {
+    "model": "Model DMS34",
+    "name": "Diaphragm monitoring system with threaded connection",
+    "desc": "For the chemical and petrochemical industries",
+    "href": "https://www.wika.com/en-ae/dms34.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/dms34_en_co.jpg"
+   },
+   {
+    "model": "Model DMS27",
+    "name": "Diaphragm monitoring system with flange connection",
+    "desc": "For the chemical and petrochemical industries",
+    "href": "https://www.wika.com/en-ae/dms27.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/dms27_en_co.jpg"
+   },
+   {
+    "model": "Model DMSU21SA",
+    "name": "Diaphragm monitoring system with HART® protocol",
+    "desc": "Hygienic design",
+    "href": "https://www.wika.com/en-ae/dmsu21sa.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/dmsu21sa_en_co.jpg"
+   },
+   {
+    "model": "Model DMS-FP",
+    "name": "Diaphragm monitoring system with clamp connection",
+    "desc": "For sanitary applications",
+    "href": "https://www.wika.com/en-ae/dms_fp.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/dms_fp_en_co.jpg"
+   },
+   {
+    "model": "Model DMSU22SA",
+    "name": "In-line process transmitter",
+    "desc": "Hygienic design",
+    "href": "https://www.wika.com/en-ae/dmsu22sa.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/dmsu22sa_en_co.jpg"
+   },
+   {
+    "model": "Model Hydra-Gauge",
+    "name": "Ultra High Purity Pressure Gauge",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/hydra_gauge.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/hydragauge_en_co.jpg"
+   },
+   {
+    "model": "Model SA-11",
+    "name": "Pressure sensor SA-11",
+    "desc": "For sanitary applications",
+    "href": "https://www.wika.com/en-ae/sa_11.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/sa_11_en_co.jpg"
+   },
+   {
+    "model": "Model Hydra-Sensor",
+    "name": "HYDRA-Sensors",
+    "desc": "Ultra High Purity Pressure Transducer",
+    "href": "https://www.wika.com/en-ae/hydra_sensor.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/hydrasensor_en_co.jpg"
+   },
+   {
+    "model": "Model DSS22F",
+    "name": "Pressure gauge per EN 837-1 with mounted diaphragm seal",
+    "desc": "With clamp connection",
+    "href": "https://www.wika.com/en-ae/dss22f.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/dss22f_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "diaphragm_seal_systems-1.jpg",
+    "model": "Model DSSA11SA"
+   },
+   {
+    "file": "diaphragm_seal_systems-2.jpg",
+    "model": "Model DMS34"
+   },
+   {
+    "file": "diaphragm_seal_systems-3.jpg",
+    "model": "Model DMS27"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/diaphragmsealsystems_en_co.png",
+  "teaser_file": "diaphragm_seal_systems-t.png"
+ },
+ {
+  "key": "valves_and_protective_devices",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/valves_and_protective_devices.WIKA",
+  "title": "Valves and protective devices",
+  "paras": [
+   "In order to be able to perform commissioning, maintenance or calibration of pressure measuring instruments, they must be securely isolated from the process. For this purpose, WIKA offers a wide range of instrumentation valves, which safely disconnect instruments, such as pressure gauges, switches or transmitters, by closing them off:",
+   "To increase the service life of pressure measuring instruments, protective devices such as syphons, overload devices, snubbers, cooling elements and pressure gauge in-line filters are used. At the same time, these serve to extend the range of application.",
+   "A monoblock is a compact, reducing station which is used for the high-pressure range. The entire high-pressure part of a natural gas reduction station is provided by a filter with optional separating section and a heat exchanger with stainless steel pipes. A distinction is made between monoblocks with threaded connection, which are used for the limited space conditions of control panels and valve batteries and monoblocks with flange connections, which are used in applications with natural gas and aggressive media. In addition, there are monoblocks for sampling and injection processes, which have a probe for sampling and are also used for injection processes.",
+   "Ball valves have a diverse range of application in industry. They are used in the simple distribution of compressed air through to demanding applications in the oil and gas industry, and are especially suitable for applications with natural gas and aggressive media. Due to their very easy cleaning, ball valves are recommended in industry, above all, for liquid and gaseous media. A distinction is also made based the type of use: The model PBV-FS industrial ball-valve with split valve body is used for pipelines, especially for natural gas applications and applications with aggressive media. The model HPBV ball valve, on the other hand, is suitable for liquid media in high-pressure applications."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/valvesandprotectivedevices_en_co.png",
+  "teaser_file": "valves_and_protective_devices-t.png"
+ },
+ {
+  "key": "mounting_accessories",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/mounting_accessories.WIKA",
+  "title": "Mounting accessories",
+  "paras": [],
+  "models": [
+   {
+    "model": "Model 910.61",
+    "name": "Adapter system for measuring instruments with G1 hygienic connection",
+    "desc": "Process adapter",
+    "href": "https://www.wika.com/en-ae/910_61.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/910.61_en_co.jpg"
+   },
+   {
+    "model": "Models 910.19, 910.20, 910.23",
+    "name": "Accessories for diaphragm seals",
+    "desc": "Block flange and saddle flange",
+    "href": "https://www.wika.com/en-ae/910_19_910_20_910_23.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/910.19_910.20_910.23_en_co.jpg"
+   },
+   {
+    "model": "Model 910.27",
+    "name": "Flushing ring",
+    "desc": "For flange-connection diaphragm seals",
+    "href": "https://www.wika.com/en-ae/910_27.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/910.27_en_co.jpg"
+   },
+   {
+    "model": "Model 910.33",
+    "name": "Adhesive label set for red and green circular arcs",
+    "desc": "For NS 63, 100 and 160 pressure gauges and dial thermometers",
+    "href": "https://www.wika.com/en-ae/910_33.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/910.33_en_co.jpg"
+   },
+   {
+    "model": "Model 910.14",
+    "name": "Gauge adapter",
+    "desc": "For pressure measuring instruments",
+    "href": "https://www.wika.com/en-ae/910_14.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/910.14_en_co.jpg"
+   },
+   {
+    "model": "Model CPK-MM",
+    "name": "Test couplings \"MINIMESS® system\"",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/cpk_mm.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Calibration/cpk_mm_en_co.jpg"
+   },
+   {
+    "model": "Model 910.17",
+    "name": "Sealings",
+    "desc": "For measuring instruments and instrumentation accessories",
+    "href": "https://www.wika.com/en-ae/910_17.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/910.17_en_co.jpg"
+   },
+   {
+    "model": "Model 910.16",
+    "name": "Instrument mounting bracket for pointer measuring instruments",
+    "desc": "Instrument mounting bracket for pointer measuring instruments",
+    "href": "https://www.wika.com/en-ae/910_16.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/910.16_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "mounting_accessories-1.jpg",
+    "model": "Model 910.61"
+   },
+   {
+    "file": "mounting_accessories-2.jpg",
+    "model": "Models 910.19, 910.20, 910.23"
+   },
+   {
+    "file": "mounting_accessories-3.jpg",
+    "model": "Model 910.27"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/mountingaccessories_en_co.png",
+  "teaser_file": "mounting_accessories-t.png"
+ },
+ {
+  "key": "electrical_accessories",
+  "group": "pressure",
+  "url": "https://www.wika.com/en-ae/electrical_accessories.WIKA",
+  "title": "Electrical accessories",
+  "paras": [],
+  "models": [
+   {
+    "model": "Model NETRIS®1",
+    "name": "WIKA radio unit with LPWAN for WIKA measuring instruments",
+    "desc": "For applications in areas with standard signals",
+    "href": "https://www.wika.com/en-ae/netris_1.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/EN-US/netris1_en_co.jpg"
+   },
+   {
+    "model": "Model NETRIS®3",
+    "name": "Radio unit with LoRaWAN® for WIKA measuring instruments",
+    "desc": "For applications in hazardous areas",
+    "href": "https://www.wika.com/en-ae/netris_3.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/netris3_en_co.jpg"
+   },
+   {
+    "model": "Model NETRIS®2",
+    "name": "Radio unit with LoRaWAN®, 4 ... 20 mA input signal",
+    "desc": "For applications in hazardous areas",
+    "href": "https://www.wika.com/en-ae/netris_2.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/netris2_en_co.jpg"
+   },
+   {
+    "model": "Model 904",
+    "name": "Control unit",
+    "desc": "For pointer instruments with inductive contacts",
+    "href": "https://www.wika.com/en-ae/904.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/904_en_co.jpg"
+   },
+   {
+    "model": "Model DI30",
+    "name": "Digital indicator for panel mounting",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/di30.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/di30_en_co.jpg"
+   },
+   {
+    "model": "Models A-AI-1, A-IAI-1",
+    "name": "Attachable indicator for transmitters",
+    "desc": "Standard version or Ex version",
+    "href": "https://www.wika.com/en-ae/a_ai_1_a_iai_1.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/a_iai_1_en_co.jpg"
+   },
+   {
+    "model": "Model DI10",
+    "name": "Digital indicator for panel mounting",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/di10.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/di10_en_co.jpg"
+   },
+   {
+    "model": "Model DI32-1",
+    "name": "Digital indicator with multi-function input",
+    "desc": "For panel mounting, 48 x 24 mm",
+    "href": "https://www.wika.com/en-ae/di32_1.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/di32_1_en_co.jpg"
+   },
+   {
+    "model": "Model DI35",
+    "name": "High-quality digital indicator for panel mounting",
+    "desc": "With multi-function input or with two inputs for standard signals",
+    "href": "https://www.wika.com/en-ae/di35.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Pressure/di35_en_co.jpg"
+   },
+   {
+    "model": "Model GCS-1",
+    "name": "Gas cylinder scale",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/gcs_1.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/SF6/gcs_1_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "electrical_accessories-1.jpg",
+    "model": "Model NETRIS®1"
+   },
+   {
+    "file": "electrical_accessories-2.jpg",
+    "model": "Model NETRIS®3"
+   },
+   {
+    "file": "electrical_accessories-3.jpg",
+    "model": "Model NETRIS®2"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/electricalaccessories_en_co.png",
+  "teaser_file": "electrical_accessories-t.png"
+ },
+ {
+  "key": "level_indicators",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/level_indicators.WIKA",
+  "title": "Level indicators",
+  "paras": [
+   "In most cases, the WIKA Build ID is available on request. The ID can be requested in all accessible online configurators. The ID can be created in the “Configuration” tab using “Share Configuration”."
+  ],
+  "models": [
+   {
+    "model": "Model BNA",
+    "name": "Bypass level indicator",
+    "desc": "With magnetic display",
+    "href": "https://www.wika.com/en-ae/bna.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/bna_en_co.jpg"
+   },
+   {
+    "model": "Model UTN",
+    "name": "Top-mounted level indicator",
+    "desc": "For level measurement in liquid media",
+    "href": "https://www.wika.com/en-ae/utn.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/utn_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "level_indicators-1.jpg",
+    "model": "Model BNA"
+   },
+   {
+    "file": "level_indicators-2.jpg",
+    "model": "Model UTN"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/levelindicators_en_co.png",
+  "teaser_file": "level_indicators-t.png"
+ },
+ {
+  "key": "glass_level_gauges",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/glass_level_gauges.WIKA",
+  "title": "Glass level gauges",
+  "paras": [
+   "Continuous and direct level indication without supply voltage: glass level gauges from WIKA consist of a gauge body that constitutes the main element. A liquid channel is machined into it. Other elements are valve heads, process connections, glasses and/or mica shields. The use of mica shields is recommended for certain applications and high temperatures.",
+   "With the ID, the respective planning can be called up again at any time, changed or, in the event of support, further processed and ordered with a WIKA employee. Sharing a configuration is also easier than ever before."
+  ],
+  "models": [
+   {
+    "model": "Model LGG",
+    "name": "Glass level gauge",
+    "desc": "For direct indication of levels",
+    "href": "https://www.wika.com/en-ae/lgg.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/lgg_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "glass_level_gauges-1.jpg",
+    "model": "Model LGG"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/sightglasslevelindicators_en_co.png",
+  "teaser_file": "glass_level_gauges-t.png"
+ },
+ {
+  "key": "submersible_pressure_sensors",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/submersible_pressure_sensors.WIKA",
+  "title": "Submersible pressure sensors",
+  "paras": [
+   "Submersible pressure sensors, also known as level probes or submersible pressure transmitters, are pressure sensors with a specific design. They are responsible for hydrostatic level measurement in tanks, wells, shafts and boreholes and guarantee unsurpassed leak tightness as well as media resistance. Submersible pressure sensors for general applications are used in rivers and lakes as well as tank and storage systems, assist in the control of sewage lifting and pumping stations and are used to monitor clarifiers, settling tanks and rainwater retention basins. Submersible pressure sensors for demanding applications are additionally used in deep well and groundwater monitoring and battery-operated level measurement systems as well as in overfill and dry-running monitoring.",
+   "The submersible pressure sensor, also called a level probe or submersible pressure transmitter, is immersed in the liquid to be detected and lowered to near the bottom. The submersible pressure sensor should be installed at the lowest measuring location, suspended above the bottom. There, the submersible pressure transmitter measures the hydrostatic pressure, which enables a direct conclusion regarding the current level.",
+   "The submersible pressure sensor consists of the sensor or measuring cell, the electronics, the case, the cable inlet and the connection cable itself. In addition to the signal line, the connection cable also includes a venting capillary in order to be able to measure the hydrostatic pressure relative to the ambient pressure. The sensor is used for measuring the hydrostatic pressure at the measuring point. Even in the toughest applications, such as in wastewater treatment plants and septic tanks, the submersible pressure sensor guarantees the greatest process reliability. The electronics of a submersible pressure sensor are similar to those of a conventional pressure sensor. The pressure signal from the measuring cell is converted, with high accuracy, into a scaled industrial signal. The advantage of a submersible pressure sensor over a conventional pressure sensor is the integrated overvoltage protection, which is designed to protect the pressure sensor from the effects of a nearby lightning strike. The case material must always be selected to suit the medium to be measured in order to avoid chemical degradation processes and corrosion. The connection of the cable to the case requires an optimal, hermetically sealed design and must be specially developed for many applications. The cable material must also be selected to suit the application and the aggressiveness of the liquid to be measured in order to guarantee maximum media resistance and to prevent the liquid from entering the cable.",
+   "Hydrostatics is the science of fluids not in motion. A hydrostatic level sensor is a form of level probe that is used especially for level monitoring by measuring the hydrostatic pressure in a virtually static liquid at a pre-determined level of submersion. So hydrostatic pressure, also called gravitational pressure, is the pressure that occurs within a fluid at rest due to the influence of the gravitational force. A fluid is a liquid or a gas."
+  ],
+  "models": [
+   {
+    "model": "Model LS-1000",
+    "name": "Submersible pressure sensor",
+    "desc": "For general applications",
+    "href": "https://www.wika.com/en-ae/ls_1000.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ls_1000_en_co.jpg"
+   },
+   {
+    "model": "Model LS-10",
+    "name": "Submersible pressure sensor",
+    "desc": "For general applications",
+    "href": "https://www.wika.com/en-ae/ls_10.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ls_10_en_co.jpg"
+   },
+   {
+    "model": "Model LF-1",
+    "name": "Submersible pressure sensor",
+    "desc": "For superior applications",
+    "href": "https://www.wika.com/en-ae/lf_1.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/lf_1_en_co.jpg"
+   },
+   {
+    "model": "Model IL-10",
+    "name": "Submersible pressure sensor",
+    "desc": "Intrinsic safety Ex ia",
+    "href": "https://www.wika.com/en-ae/il_10.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/il_10_en_co.jpg"
+   },
+   {
+    "model": "Model LH-10",
+    "name": "High-performance submersible pressure transmitter",
+    "desc": "For level measurement",
+    "href": "https://www.wika.com/en-ae/lh_10.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/lh_10_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "submersible_pressure_sensors-1.jpg",
+    "model": "Model LS-1000"
+   },
+   {
+    "file": "submersible_pressure_sensors-2.jpg",
+    "model": "Model LS-10"
+   },
+   {
+    "file": "submersible_pressure_sensors-3.jpg",
+    "model": "Model LF-1"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/submersiblepressuresensors_en_co.png",
+  "teaser_file": "submersible_pressure_sensors-t.png"
+ },
+ {
+  "key": "continuous_measurement_with_float",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/continuous_measurement_with_float.WIKA",
+  "title": "Level transmitter",
+  "paras": [
+   "Our level transmitters enable the continuous detection of levels, independent of physical and chemical changes of the media such as foaming, conductivity, dielectric, pressure, vacuum, temperature, vapours, condensation, bubble formation, boiling effects and density change. Via the HART® interface, parallel measurement of interface layer and overall level is possible. The level can be displayed proportional to height or volume. Process connection, guide tube and float can be manufactured from stainless steel 1.4571, 1.4435, 1.4539, titanium or various plastics.",
+   "Level transmitters are sensors that are used to measure the level of liquids in vessels or tanks. They convert the measured fill level into an electrical signal (for example 4 ... 20 mA/HART) which can then be used for display or control of a process. These instruments are crucial for many industrial processes to ensure that the fill level is within safe and efficient limits. They can also be used for interface measurement.",
+   "A magnetostrictive level transmitter, for example, the model FLM-CA, uses a magnetic float along a waveguide. When an electrical impulse is sent through the waveguide, the interaction with the magnetic field of the float creates a torsional wave. The time between the impulse and the wave is measured to determine the level precisely. This technology is particularly useful in applications that require high precision and reliability.",
+   "A reed chain level transmitter consists of a large number of reed contacts connected in series and installed on a printed circuit board. When the liquid level changes, the float moves up and down along the reed chain. The magnetic system inside the float closes the respective reed contacts at the different liquid levels as it moves. The change in level thus causes an analogue change in the output signal. The rastering of the reed chain, in turn, defines the resolution and accuracy of the reed chain level transmitter."
+  ],
+  "models": [
+   {
+    "model": "Model FLR-SBDF",
+    "name": "Reed level transmitter",
+    "desc": "FLR-SBDF",
+    "href": "https://www.wika.com/en-ae/flr_sbdf.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/flr_sbdf_en_co.jpg"
+   },
+   {
+    "model": "Models FLM-T, FLM-P",
+    "name": "Magnetostrictive level transmitter",
+    "desc": "High-resolution measurement principle",
+    "href": "https://www.wika.com/en-ae/flm_p_flm_t.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ffg_en_co.jpg"
+   },
+   {
+    "model": "Model FLRU-SFI",
+    "name": "Reed level transmitter for connection to WIKA radio unit",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/flru_sfi.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/flru_en_co.jpg"
+   },
+   {
+    "model": "Models FLR-S, FLR-P, FLR-H",
+    "name": "Reed level transmitter",
+    "desc": "For the process industry",
+    "href": "https://www.wika.com/en-ae/flr_h_flr_p_flr_s.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/rmg_en_co.jpg"
+   },
+   {
+    "model": "Model FLR-F",
+    "name": "Reed level transmitter",
+    "desc": "For food applications",
+    "href": "https://www.wika.com/en-ae/flr_f.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/flr_f_en_co.png"
+   },
+   {
+    "model": "Model FLR-SC",
+    "name": "Reed level transmitter",
+    "desc": "With Bluetooth® function",
+    "href": "https://www.wika.com/en-ae/flr_sc.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/flr_sc_en_co.jpg"
+   },
+   {
+    "model": "Model FLM-CA",
+    "name": "Magnetostrictive level transmitter",
+    "desc": "High-resolution measurement principle, compact design",
+    "href": "https://www.wika.com/en-ae/flm_ca.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/flm_ca_en_co.jpg"
+   },
+   {
+    "model": "Model FLM-CM",
+    "name": "Magnetostrictive level transmitter",
+    "desc": "High-resolution measurement principle, for industrial applications",
+    "href": "https://www.wika.com/en-ae/flm_cm.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/flm_cm_en_co.jpg"
+   },
+   {
+    "model": "Model FLM-H",
+    "name": "Magnetostrictive level transmitter",
+    "desc": "For sanitary applications, high-resolution measurement principle",
+    "href": "https://www.wika.com/en-ae/flm_h.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/flm_h_en_co.jpg"
+   },
+   {
+    "model": "Model RLT-1000",
+    "name": "Reed-chain level sensor",
+    "desc": "For industrial applications",
+    "href": "https://www.wika.com/en-ae/rlt_1000.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/rlt_1000_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "continuous_measurement_with_float-1.jpg",
+    "model": "Model FLR-SBDF"
+   },
+   {
+    "file": "continuous_measurement_with_float-2.jpg",
+    "model": "Models FLM-T, FLM-P"
+   },
+   {
+    "file": "continuous_measurement_with_float-3.jpg",
+    "model": "Model FLRU-SFI"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/continuousmeasurementwithfloat_en_co.png",
+  "teaser_file": "continuous_measurement_with_float-t.png"
+ },
+ {
+  "key": "radar_sensors",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/radar_sensors.WIKA",
+  "title": "Radar sensors",
+  "paras": [
+   "The new ILT-C01 provides reliable level measurement in industrial applications. While other technologies reach their limits under demanding conditions, the radar sensor measures reliably and accurately, even in the event of dust, foaming or vibrations.",
+   "The compact ILT-C01 measures the level of liquids and solids with high precision in a variety of applications, for example in mobile working machines. With WIKA’s new level sensor there is no need for the hassle or cost of complex high-end solutions. Easy to implement. Easy to trust. Long service life.",
+   "With its combination of absolute reliability, cost-effectiveness and compact design, the ILT-C01 is perfectly suited for a wide range of applications.",
+   "A radar level sensor emits electromagnetic waves (microwaves) in the direction of the measured medium. The waves are reflected at the surface and received by the sensor. Based on the transit time, the sensor calculates the distance to the surface and derives the level. The ILT uses FMCW radar technology for precise measurements."
+  ],
+  "models": [
+   {
+    "model": "Model ILT-C01",
+    "name": "Industrial radar level sensor",
+    "desc": "For industrial applications",
+    "href": "https://www.wika.com/en-ae/ilt_c01.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ilt_3_en_co.png"
+   },
+   {
+    "model": "Model ILT-C05",
+    "name": "Industrial radar level sensor",
+    "desc": "High-temperature version",
+    "href": "https://www.wika.com/en-ae/ilt_c05.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ilt_c05_en_co.png"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "radar_sensors-1.png",
+    "model": "Model ILT-C01"
+   },
+   {
+    "file": "radar_sensors-2.png",
+    "model": "Model ILT-C05"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/radarsensors_en_co.jpg",
+  "teaser_file": "radar_sensors-t.jpg"
+ },
+ {
+  "key": "float_switches",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/float_switches.WIKA",
+  "title": "Float switches",
+  "paras": [
+   "Float switches in (the process) industry are used for the point-based limit level detection of one or several levels. They work independently of foaming, conductivity, dielectric, pressure, vacuum, temperature, vapours, condensation, bubble formation, boiling effects and vibrations and are suitable for almost all liquid media. The switching operation is contact-free, wear-free and needs no auxiliary power. The simple and proven functional principle of float switches enables a very wide range of applications from general industrial applications to use in process plants or in the shipbuilding industry.",
+   "Floats play an important role in float-based measuring systems for level monitoring, for example of liquids. These systems are often used in combination with pumps and comprise different types of instruments. They include float switches, level sensors, level switches and bypass level indicators.Float switches are special switches that are used for point-based limit level detection in various liquids. They use floats to precisely determine the level inside of a tank. In particular, they are used for controlling pumps and can be used to monitor one or several fill levels. Because they are simple, universally applicable and exceptionally reliable, float switches have a very wide range of applications. Depending on accuracy requirements, level sensors and level switches are available with reed contacts, reed chains or magnetostrictive measuring systems. Bypass level indicators, similar to level switches, are mounted on the side of the tank and are often combined with a magnetic indication for visual level indication.",
+   "Level measurement technology is based on the buoyancy of a hollow body, the so-called float. Due to its low density and buoyancy, the float is raised when the level of the liquid rises and lowered when the level of the liquid falls. A float-based measurement technology uses the movement generated by the level change to measure the level. The switch point, which is often realised using a reed contact, plays a key role when it comes to determining the accurate level. Modern float switches have a very sophisticated design. The size of the float switch also plays an important role for the use in various application areas and has to be carefully selected. In its simplest form, a float switch is made up of the following components:",
+   "A reed contact, also known as a reed switch, which is, for example, used in pumps, involves contact leaves that are located inside the hermetically encapsulated glass body. These contact leaves move towards or away from each other due to a magnetic field. If a float switch is used with a reed switch with the switching function of normally open and a magnetic field is applied, the contact leaves move towards each other. Current can then flow through the contact of the leaves and a switching signal can be detected. If a float switch with the switching function of normally closed is being used, the contact leaves move away from each other and the circuit is interrupted as soon as a magnetic field is applied. Another option is the use of a change-over contact, where three contact leaves are used within the glass body. Three contact leaves allow one normally closed and one normally open switch to be used simultaneously in each operating state. To generate the desired switching signal, i.e. to close or open the contact leaves, a magnetic field must be applied. Adjusting collars are used to limit the movement of the float at the desired position and are fitted by the manufacturer. Thus, when the level rises to the defined level, the defined switching signal can follow."
+  ],
+  "models": [
+   {
+    "model": "Model RLS-1000",
+    "name": "Float switch",
+    "desc": "For industrial applications",
+    "href": "https://www.wika.com/en-ae/rls_1000.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/rls_1000_en_co.jpg"
+   },
+   {
+    "model": "Model FLS",
+    "name": "Float switch",
+    "desc": "For the process industry, vertical installation",
+    "href": "https://www.wika.com/en-ae/fls.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/fls_en_co.jpg"
+   },
+   {
+    "model": "Model RLS-2000",
+    "name": "Float switch",
+    "desc": "For industrial applications, plastic version",
+    "href": "https://www.wika.com/en-ae/rls_2000.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/rls_2000_en_co.jpg"
+   },
+   {
+    "model": "Models HLS-S, HLS-P",
+    "name": "Float switch",
+    "desc": "For the process industry, horizontal installation",
+    "href": "https://www.wika.com/en-ae/hls_p_hls_s.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/hif_en_co.jpg"
+   },
+   {
+    "model": "Model RLS-3000",
+    "name": "Float switch",
+    "desc": "For industrial applications, with temperature output",
+    "href": "https://www.wika.com/en-ae/rls_3000.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/rls_3000_en_co.jpg"
+   },
+   {
+    "model": "Model ELS",
+    "name": "Level switch",
+    "desc": "For the process industry, in laterally mounted external chamber",
+    "href": "https://www.wika.com/en-ae/els.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/els_en_co.jpg"
+   },
+   {
+    "model": "Model RLS-4000",
+    "name": "Float switch",
+    "desc": "For industrial applications, intrinsic safety Ex i",
+    "href": "https://www.wika.com/en-ae/rls_4000.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/rls_4000_en_co.jpg"
+   },
+   {
+    "model": "Model HLS-M",
+    "name": "Float switch",
+    "desc": "For horizontal installation, miniature design",
+    "href": "https://www.wika.com/en-ae/hls_m.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/hls_m_en_co.jpg"
+   },
+   {
+    "model": "Model RLS-5000",
+    "name": "Bilge float switch",
+    "desc": "For the shipbuilding industry",
+    "href": "https://www.wika.com/en-ae/rls_5000.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/rls_5000_en_co.jpg"
+   },
+   {
+    "model": "Model SLS",
+    "name": "Suspended float switch",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/sls.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/sls_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "float_switches-1.jpg",
+    "model": "Model RLS-1000"
+   },
+   {
+    "file": "float_switches-2.jpg",
+    "model": "Model FLS"
+   },
+   {
+    "file": "float_switches-3.jpg",
+    "model": "Model RLS-2000"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/floatswitches_en_co.png",
+  "teaser_file": "float_switches-t.png"
+ },
+ {
+  "key": "optoelectronic_switches",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/optoelectronic_switches.WIKA",
+  "title": "Optoelectronic switches",
+  "paras": [
+   "Optoelectronic switches are used for the detection of limit levels in liquids. The detection is widely independent of physical characteristics of the liquids such as density, dielectric constant, conductivity and refractive index. The instruments are notable for their compact design and do not feature any moving components. With a measuring tip from borosilicate or quartz glass, and robust stainless steel cases, they offer a high media compatibility.",
+   "The optoelectronic level switch is used for level detection for liquids. Due to the variety in designs, the use of optoelectronic sensors is suitable for many industries. The determination of the level with the cone tip is, across wide ranges, independent of physical characteristics such as refractive index, colour, density, dielectric constant and conductivity. The measurement procedure is thus not influenced by the properties of the liquid and offers high media compatibility. They are mostly used in industrial applications, the food and beverage industry or even the pharmaceutical industry.",
+   "WIKA offers the appropriate optoelectronic level sensor (also known as an optical sensor for short) for every application. The model OLS-C20 optoelectronic level switch is suitable, due to its compact design, for high-pressure designs. WIKA also offers suitable optoelectronic sensors for refrigeration technology or the shipbuilding industry. The model OLS-C51 level switch, as an explosion-protected version, is suitable for use in extreme environments.",
+   "The most important components of an optoelectronic switch are the glass prism and an LED light source. Inside the glass prism there is a transmitter, a receiver and an infrared light. The light from the LED is shone into the glass prism, causing infrared light to reach the receiver. So long as the tip does not come into contact with the liquid to be measured, the light is reflected within the prism to the receiver. However, if the liquid in the container rises and envelops the tip of the optoelectronic switch, the light is refracted by the glass prism into the liquid and no longer reaches the receiver, or only very weakly. The switch then outputs this change as a modified switching signal and the LED display lights up. If the liquid in the vessel then drops again and the glass prism is no longer covered by liquid, the infrared light is also able to reach the receiver again and the LED display goes out. Learn more about how optoelectronic sensors work in our video “WIKA - Level monitoring with optoelectronic switches”."
+  ],
+  "models": [
+   {
+    "model": "Models OLS-S, OLS-H",
+    "name": "Optoelectronic level switch",
+    "desc": "For the process industry",
+    "href": "https://www.wika.com/en-ae/ols_h_ols_s.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_s_ols_h_en_co.jpg"
+   },
+   {
+    "model": "Models OLS-2, OSA-SC",
+    "name": "Optoelectronic level switch and switching amplifier",
+    "desc": "For the process industry",
+    "href": "https://www.wika.com/en-ae/ols_2_osa_sc.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_2_en_co.jpg"
+   },
+   {
+    "model": "Model OLS-C51",
+    "name": "Optoelectronic level switch",
+    "desc": "For industrial applications, intrinsic safety Ex i",
+    "href": "https://www.wika.com/en-ae/ols_c51.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_c51_en_co.jpg"
+   },
+   {
+    "model": "Model OLS-C01",
+    "name": "Optoelectronic level switch",
+    "desc": "For industrial applications",
+    "href": "https://www.wika.com/en-ae/ols_c01.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_c01_en_co.jpg"
+   },
+   {
+    "model": "Model OLS-C02",
+    "name": "Optoelectronic level switch",
+    "desc": "Selectable switch length",
+    "href": "https://www.wika.com/en-ae/ols_c02.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_c02_en_co.jpg"
+   },
+   {
+    "model": "Model OLS-C05",
+    "name": "Optoelectronic level switch",
+    "desc": "High-temperature version",
+    "href": "https://www.wika.com/en-ae/ols_c05.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_c05_en_co.jpg"
+   },
+   {
+    "model": "Model OLS-C04",
+    "name": "Optoelectronic level switch",
+    "desc": "For refrigeration technology",
+    "href": "https://www.wika.com/en-ae/ols_c04.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_c04_en_co.jpg"
+   },
+   {
+    "model": "Model OLS-5200",
+    "name": "Optoelectronic level switch",
+    "desc": "For the shipbuilding industry",
+    "href": "https://www.wika.com/en-ae/ols_5200.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/ols_5200_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "optoelectronic_switches-1.jpg",
+    "model": "Models OLS-S, OLS-H"
+   },
+   {
+    "file": "optoelectronic_switches-2.jpg",
+    "model": "Models OLS-2, OSA-SC"
+   },
+   {
+    "file": "optoelectronic_switches-3.jpg",
+    "model": "Model OLS-C51"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/optoelectronicswitches_en_co.png",
+  "teaser_file": "optoelectronic_switches-t.png"
+ },
+ {
+  "key": "vibrating_level_switches",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/vibrating_level_switches.WIKA",
+  "title": "Vibrating level switches",
+  "paras": [
+   "The functionality of a vibrating level switch is based on a tuning fork that vibrates at its resonance frequency. When the fill level of the tank changes and the tuning fork is either covered or uncovered, the oscillation frequency changes. This change is analysed precisely, enabling reliable limit level detection. This is unaffected by the mounting position, pressure, temperature, foaming or viscosity of the liquid. This technology therefore offers a reliable way of detecting limit levels in a wide variety of container types and pipelines.",
+   "A vibrating level switch is a limit level switch for monitoring fill levels. It is used in many industries to detect the presence of liquids or solids in a container.",
+   "The core element of the vibrating level switch is the so-called tuning fork with integrated vibration drive. When the vibrating tuning fork is immersed in the medium, the resonance frequency of the tuning fork decreases. The frequency change is detected by the electronic circuit and is converted to a switching signal.",
+   "In general, vibrating level switches are used for two very important functions: On the one hand, the vibrating level switches are used as an overflow control to prevent containers from overflowing when reaching a certain limit level. On the other hand, vibrating level switches are used as a dry run protection so that, for example, pumps switch off in time if there is not enough medium in the intake pipe. The vibrating level switch can detect when a pump runs dry and thereby prevent damage to the pump."
+  ],
+  "models": [
+   {
+    "model": "Model TLS-S",
+    "name": "Vibrating level switch",
+    "desc": "Ex, Non-Ex version",
+    "href": "https://www.wika.com/en-ae/tls_s.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/tls_s_en_co.jpg"
+   },
+   {
+    "model": "Model TLS-C",
+    "name": "Vibrating level switch",
+    "desc": "Compact version",
+    "href": "https://www.wika.com/en-ae/tls_c.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/tls_c_2_en_co.jpg"
+   },
+   {
+    "model": "Model TLS-H",
+    "name": "Vibrating level switch",
+    "desc": "Hygienic Design",
+    "href": "https://www.wika.com/en-ae/tls_h.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/tls_h_2_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "vibrating_level_switches-1.jpg",
+    "model": "Model TLS-S"
+   },
+   {
+    "file": "vibrating_level_switches-2.jpg",
+    "model": "Model TLS-C"
+   },
+   {
+    "file": "vibrating_level_switches-3.jpg",
+    "model": "Model TLS-H"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/vibratinglevelswitches_en_co.png",
+  "teaser_file": "vibrating_level_switches-t.png"
+ },
+ {
+  "key": "external_chambers",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/external_chambers.WIKA",
+  "title": "External chambers",
+  "paras": [
+   "External chambers from WIKA are offered in an unique design and allow a broad range of applications due to their corrosion-resistant materials. External chambers consist of an external chamber vessel and are mounted on the side of the vessel. Due to the lateral mounting, the level in the chamber vessel always corresponds to the level in the vessel. External chambers from WIKA are available with a large variety of process connections and materials."
+  ],
+  "models": [
+   {
+    "model": "Model BZG",
+    "name": "External chamber",
+    "desc": "For level measurement with inserted sensors",
+    "href": "https://www.wika.com/en-ae/bzg.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/bzg_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "external_chambers-1.jpg",
+    "model": "Model BZG"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/externalchambers_en_co.png",
+  "teaser_file": "external_chambers-t.png"
+ },
+ {
+  "key": "accessories_level",
+  "group": "level",
+  "url": "https://www.wika.com/en-ae/accessories_level.WIKA",
+  "title": "Accessories level",
+  "paras": [
+   "For level measuring instruments from WIKA, there are a range of accessories and add-on elements available, for example, floats (cylindrical, corrugated, ball-segment, plastic and foam floats), magnetic level gauges with plastic rollers or stainless steel flaps, reed sensors, magnetostrictive sensors, magnetic switches and illumination units."
+  ],
+  "models": [
+   {
+    "model": "Model NETRIS®1",
+    "name": "WIKA radio unit with LPWAN for WIKA measuring instruments",
+    "desc": "For applications in areas with standard signals",
+    "href": "https://www.wika.com/en-ae/netris_1.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/EN-US/netris1_en_co.jpg"
+   },
+   {
+    "model": "Model NETRIS®3",
+    "name": "Radio unit with LoRaWAN® for WIKA measuring instruments",
+    "desc": "For applications in hazardous areas",
+    "href": "https://www.wika.com/en-ae/netris_3.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/netris3_en_co.jpg"
+   },
+   {
+    "model": "Model NETRIS®2",
+    "name": "Radio unit with LoRaWAN®, 4 ... 20 mA input signal",
+    "desc": "For applications in hazardous areas",
+    "href": "https://www.wika.com/en-ae/netris_2.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/netris2_en_co.jpg"
+   },
+   {
+    "model": "Model BFT",
+    "name": "Float",
+    "desc": "For bypass level indicators",
+    "href": "https://www.wika.com/en-ae/bft.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/bft_en_co.jpg"
+   },
+   {
+    "model": "Model BMD",
+    "name": "Magnetic display",
+    "desc": "For bypass level indicators",
+    "href": "https://www.wika.com/en-ae/bmd.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/bmd_en_co.jpg"
+   },
+   {
+    "model": "Model BLR",
+    "name": "Reed level transmitter",
+    "desc": "For bypass level indicators",
+    "href": "https://www.wika.com/en-ae/blr.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/blr_en_co.jpg"
+   },
+   {
+    "model": "Model BLM",
+    "name": "Magnetostrictive level transmitter",
+    "desc": "For bypass level indicators",
+    "href": "https://www.wika.com/en-ae/blm.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/blm_en_co.jpg"
+   },
+   {
+    "model": "Models BLM-TB, BLM-TH",
+    "name": "Magnetostrictive level transmitter",
+    "desc": "Version with local indication",
+    "href": "https://www.wika.com/en-ae/blm_tb_blm_th.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/blm_tb_blm_th_en_co.jpg"
+   },
+   {
+    "model": "Model BGU",
+    "name": "Magnetic switch",
+    "desc": "For bypass level indicators",
+    "href": "https://www.wika.com/en-ae/bgu.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/bgu_en_co.jpg"
+   },
+   {
+    "model": "Model MSA",
+    "name": "Magnetic switch",
+    "desc": "",
+    "href": "https://www.wika.com/en-ae/msa.WIKA",
+    "img": "https://www.wika.com/media/Images/Product_700x700/Level/msa_en_co.jpg"
+   }
+  ],
+  "imgs": [
+   {
+    "file": "accessories_level-1.jpg",
+    "model": "Model NETRIS®1"
+   },
+   {
+    "file": "accessories_level-2.jpg",
+    "model": "Model NETRIS®3"
+   },
+   {
+    "file": "accessories_level-3.jpg",
+    "model": "Model NETRIS®2"
+   }
+  ],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Level/accessorieslevel_en_co.png",
+  "teaser_file": "accessories_level-t.png"
+ },
+ {
+  "key": "primary_flow_elements",
+  "group": "flow",
+  "url": "https://www.wika.com/en-ae/primary_flow_elements.WIKA",
+  "title": "Primary flow elements",
+  "paras": [
+   "Numerous industrial processes require an exact monitoring of the values for the flow of liquids and gases. The selection of the optimal flow measurement technology depends on the specific application and the type of process media. Crucial criteria here include process pressure and temperature ranges of the medium, viscosity and chemical aggressivity. WIKA offers an extensive portfolio of primary flow elements: among them, orifice plates, meter runs, flow nozzles / Venturi nozzles, Venturi tubes, pitot tubes and restriction orifices.",
+   "The method most widely used in industrial measurement technology is based on the principle of differential pressure measurement. A narrowing of the cross-section in the pipeline causes a decrease in pressure and a proportional increase in the flow rate.",
+   "Thus, the exact determination of the differential pressure before and after the restriction is sufficient to calculate the mass flow or the volume flow. The derivation of the quantities is based on the determination of the flow coefficients with the help of the Bernoulli equation. These methods are known as differential pressure methods.",
+   "Due to the simple design in accordance with ISO 5167-2 and their ease of installation, even in existing piping systems, orifice plates are ideal for flow measurement in numerous applications in the chemical and petrochemical industries and also in water treatment. A number of variants can be used for the exact flow measurement of gases, liquids and vapours."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Flow/primaryflowelements_en_co.png",
+  "teaser_file": "primary_flow_elements-t.png"
+ },
+ {
+  "key": "flow_switches",
+  "group": "flow",
+  "url": "https://www.wika.com/en-ae/flow_switches.WIKA",
+  "title": "Flow switches",
+  "paras": [
+   "Flow switches are used for the display and monitoring of the flow of liquid and gaseous media. The instruments feature a high switching accuracy and functional safety, low switch hysteresis and continuous switch point setting by the user.",
+   "Electronic flow switches offer the operator a local display of the flow values and, at the same time, an output of an electrical signal (PNP, NPN or 4-20 mA) for transmission to a remote control room. Thus, flow switches are used for the display and monitoring of the flow of liquid and gaseous media.",
+   "The FSD-4 flow switch is based on the calorimetric measurement principle. The temperature difference that occurs due to the cooling effect of flowing media is measured here. The flow rate can thus be calculated on the basis of the temperature difference.",
+   "Furthermore, the design of these flow measuring instruments allows exact monitoring of the temperature without the need to set up an additional measuring location. Calorimetric flow switches are also known as thermal flow monitors and are ideal for monitoring coolant circuits or for controlling filter units. Flow monitors / flow switches do not need any auxiliary power and work on the float measurement principle. A float activates a reed contact as soon as the flow velocity exceeds a preset value."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Flow/flowswitches_en_co.png",
+  "teaser_file": "flow_switches-t.png"
+ },
+ {
+  "key": "air_flow_sensors",
+  "group": "flow",
+  "url": "https://www.wika.com/en-ae/air_flow_sensors.WIKA",
+  "title": "Air flow sensors",
+  "paras": [
+   "Air flow sensors and air flow meters are suitable for the measurement and control of air flows in ventilation and air-conditioning. Air flow sensors are easy to install and measure the total pressure, the static pressure of the air flow and the average air velocity. In combination with the model A2G-100 PID controller, the user has efficient volume flow control of the ventilation or air-conditioning system.",
+   "The air flow meters of the model A2G-25 determine the volume flow using a configurable fan constant (K factor) for all common manufacturers. The electrical output signals of 0 ... 10 V or 4 ... 20 mA can be selected directly in the instrument using jumpers.",
+   "In refineries, flow nozzles are used, for example, to measure the volume flow of steam flows that, under high pressure, escape into the atmosphere. For the monitoring of coolant circuits, calorimetric flow switches with integrated LED displays are suitable.",
+   "The measurement of volume flows in ventilation pipes in air-conditioning technology is carried out by compact air flow meters with electrical output signals. The exact control of the room air supply is used for energy-efficient air conditioning in accordance with applicable EU standards."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Product_700x700/Flow/a2g_25_en_co.jpg",
+  "teaser_file": "air_flow_sensors-t.jpg"
+ },
+ {
+  "key": "ultrasonic_flow_meters",
+  "group": "flow",
+  "url": "https://www.wika.com/en-ae/ultrasonic_flow_meters.WIKA",
+  "title": "Ultrasonic flow meters",
+  "paras": [
+   "In-line ultrasonic flow meters provide accurate gas flow measurement by calculating the transit time difference ratios between ultrasonic paths into a pipe. WIKA ultrasonic flow meters are intrinsically safe (ATEX/IECEx) and approved for custody transfer (MID 2014/32/EU, OIML R137). These solutions ensure low power consumption and easy and quick installation and commissioning, and are suitable even in the most demanding applications. Sound velocity, signal-to-noise ratio and other additional measured variables are available for condition monitoring, as well as connectable pressure and temperature sensors for achieving integrated volume conversion.",
+   "Ultrasonic flow meters are instruments that measure the flow rate of liquids or gases using high-frequency sound waves. They are increasingly being adopted for applications requiring high-precision measurements.",
+   "Ultrasonic flow meters can rely on two physical principles: the transit-time method and the Doppler effect. WIKA offers solution based on transit-time method where two ultrasonic transducers are positioned on a pipe and alternately send and receive sound pulses both in the direction of the flow and against it. Because the fluid is moving, the pulse traveling in the direction of the flow arrives faster than the one traveling against it. The difference in transit times is directly proportional to the velocity of the fluid, and from this, the volume flow rate can be calculated. This principle is used in both our ultrasonic liquid flow meter and ultrasonic gas flow meter, enabling precise measurement of liquid and gas flow.",
+   "Ultrasonic flow meters are becoming a compelling alternative to traditional volumetric and differential pressure-based instruments and are increasingly considered even in applications involving conductive liquids, where electromagnetic meters have long been dominant. In gas flow measurement, such as with biogas, variants like the Ultrasonic gas flow meter stand out for their resilience. Unlike thermal mass flow meters, which often suffer from reduced accuracy and reliability due to moisture and impurities, ultrasonic technology remains stable and dependable, maintaining measurement integrity even in the presence of such disturbances."
+  ],
+  "models": [],
+  "imgs": [],
+  "more": [],
+  "teaser": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Flow/ultrasonicflowmeters_en_co.jpg",
+  "teaser_file": "ultrasonic_flow_meters-t.jpg"
+ }
+]
