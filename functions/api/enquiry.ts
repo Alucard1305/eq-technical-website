@@ -28,9 +28,8 @@ const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
 const oneLine = (s: string) => s.replace(/[\r\n]+/g, ' ');
 
 export async function onRequestPost({ request, env }: { request: Request; env: Env }) {
-  if (!env.RESEND_API_KEY || !env.TURNSTILE_SECRET || !env.MAIL_FROM || !env.MAIL_TO) {
-    return json(503, { ok: false, error: 'not-configured' });
-  }
+  const unset = (['RESEND_API_KEY', 'TURNSTILE_SECRET', 'MAIL_FROM', 'MAIL_TO'] as const).filter((k) => !env[k]?.trim());
+  if (unset.length) return json(503, { ok: false, error: 'not-configured', unset }); // names only, never values
 
   let form: FormData;
   try { form = await request.formData(); } catch { return json(400, { ok: false, error: 'bad-request' }); }
