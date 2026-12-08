@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "klg-reflex-level-gauges",
+  "name": "Reflex level gauges",
+  "model": "",
+  "cat": "Gauge glass",
+  "sub": "Level gauges",
+  "line": "R 25 – R 250 · K · up to 400 bar process, 32 bar steam",
+  "summary": "Level gauges with a reflex glass: the liquid appears dark and the gas or steam space bright, giving the clearest reading for clean liquids. For process media up to 400 bar and saturated steam up to 32 bar. Body in carbon steel, carbon steel with stainless wetted parts, or stainless steel.",
+  "specs": {
+   "Models (process)": "R 25, R 50, R 100, R 160, R 250 (PN 25 – PN 250 / ANSI 150 – 1500, up to 400 °C); A400 (400 bar, 120 °C)",
+   "Models (steam)": "K (32 bar, 239 °C); R 25, R 50 (20 bar); R 100 (22 bar); R 160 (32 bar)",
+   "Other designs": "UOR large chamber (PN 63); weld-pad UWR and USR (PN 100)",
+   "Shut-off valves": "DG, D, RAV, DVK2.IT",
+   "Media": "Water, clean and coloured liquids",
+   "Materials": "FS/H carbon steel (A105N), M/H stainless wetted parts, M stainless steel (316L)",
+   "Glass": "\"Extra-hard\" borosilicate to DIN 7081",
+   "Gasket": "KLINGERgraphit laminate PSM / PDM"
+  },
+  "page_url": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-liquid-level-gauges",
+  "datasheet_url": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Productinfo%20Liquid%20Level%20Gauges-eng.pdf"
+ },
+ {
+  "slug": "klg-transparent-level-gauges",
+  "name": "Transparent level gauges",
+  "model": "",
+  "cat": "Gauge glass",
+  "sub": "Level gauges",
+  "line": "T 50 – T 250 · TA 120 · up to 120 bar steam",
+  "summary": "Level gauges with two flat glasses, for viscous, dirty or aggressive media, interface reading and steam. Mica shields protect the glass in steam above 35 bar, and an illuminator can be fitted at the back. Process media up to 250 bar, saturated steam up to 120 bar.",
+  "specs": {
+   "Models (process)": "T 50, T 100, T 160, T 160-XS, T 250 (PN 50 – PN 250 / ANSI 300 – 1500, up to 400 °C); R-D glass tube (16 bar)",
+   "Models (steam)": "T 50 (15 bar), T 100 (30 bar), T 160 / T 160-XS (40 – 60 bar), T 85 (85 bar), TA 120 (120 bar, 323 °C)",
+   "Other designs": "UOR large chamber (PN 63); weld-pad UWT and UST (PN 100); MW-T with guided-wave radar 4-20 mA output",
+   "Shut-off valves": "DG, D, DA, DVK2, RAV",
+   "Materials": "FS/H carbon steel (A105N), M/H stainless wetted parts, M stainless steel (316L)",
+   "Glass": "\"Extra-hard\" borosilicate to DIN 7081, mica shield above 35 bar steam"
+  },
+  "page_url": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-liquid-level-gauges",
+  "datasheet_url": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Productinfo%20Liquid%20Level%20Gauges-eng.pdf"
+ },
+ {
+  "slug": "klg-bicolor-level-gauges",
+  "name": "Bi-color level gauges",
+  "model": "",
+  "cat": "Gauge glass",
+  "sub": "Level gauges",
+  "line": "KT 25 – KTA 225 · steam up to 225 bar",
+  "summary": "Level gauges for high-pressure boiler steam. Two flat glasses set at an angle and a red and green illuminator show water green and steam red. Developed only for steam service.",
+  "specs": {
+   "Models": "KT 25 (25 bar, 225 °C), KT 75 (75 bar, 291 °C), KTA 180 (180 bar, 356 °C), KTA 225 (225 bar, 360 °C)",
+   "Shut-off valves": "D, DA, DVK2",
+   "Standard material": "A105",
+   "Indication": "Water green, steam red, back illuminated"
+  },
+  "page_url": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-liquid-level-gauges",
+  "datasheet_url": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Productinfo%20Liquid%20Level%20Gauges-eng.pdf"
+ },
+ {
+  "slug": "klg-long-gauge-glasses",
+  "name": "Reflex and transparent gauge glasses (long)",
+  "model": "",
+  "cat": "Gauge glass",
+  "sub": "Gauge glasses",
+  "line": "Types A, B, H, TA 28 · sizes 0 – X (95 – 370 mm)",
+  "summary": "Long gauge glasses made by KLINGER from thermally toughened \"extra-hard\" borosilicate glass, for liquid level gauges of almost any make. Reflex glasses up to 35 bar saturated steam; transparent glasses with a mica shield above 35 bar. Each glass is boxed with its sealing and cushion gasket, ready to fit.",
+  "specs": {
+   "Reflex glasses": "Type A (30 x 17 mm), B (34 x 17 mm), H (34 x 22 mm)",
+   "Transparent glasses": "Type A, B, H and TA 28 (27.6 x 16.8 mm, with mica shield only)",
+   "Lengths": "Size 0 95 mm, I 115, II 140, III 165, IV 190, V 220, VI 250, VII 280, VIII 320, IX 340, X 370 mm (not all sizes in every type)",
+   "Steam limit, unprotected": "35 bar / 243 °C (reflex A and B)",
+   "Steam limit, transparent with mica": "up to 85 bar (B, H); TA 28 up to 180 bar",
+   "Standards": "DIN 7081, OeNORM M 7354, JIS B 8211, BS 3463, MIL-G-16356 D",
+   "Spares": "Sealing and cushion gaskets, mica shields (A and B micas stained first quality, TA 28 micas stained A quality), KEL-F shields"
+  },
+  "page_url": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-gauge-glasses",
+  "datasheet_url": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Product%20catalog%20KLINGER%20Borosilicate%20gauge%20glasses-eng.pdf"
+ },
+ {
+  "slug": "klg-circular-sight-glasses",
+  "name": "Circular sight glasses",
+  "model": "",
+  "cat": "Gauge glass",
+  "sub": "Gauge glasses",
+  "line": "Ø 31.75 – 200 mm · up to 175 bar",
+  "summary": "Round sight glasses in thermally toughened \"extra-hard\" borosilicate glass for vessels, tanks, ovens, filters and flow lines. Boxed with sealing and cushion gasket; other diameters made to order.",
+  "specs": {
+   "Diameters": "31.75, 40, 45, 50, 60, 63, 70, 80, 90, 100, 110, 120, 125, 150, 170, 175, 200 mm",
+   "Thickness": "10 – 30 mm",
+   "Working pressure": "up to 175 bar (31.75 x 12.7 mm), e.g. 100 x 20 mm 25 bar, 150 x 30 mm 25 bar",
+   "Temperature": "-273 to +300 °C (31.75/12.7 up to 356 °C)",
+   "Standards": "DIN 7080, OeNORM M 7353, BS 3463, JIS 8211"
+  },
+  "page_url": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-gauge-glasses",
+  "datasheet_url": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Product%20catalog%20KLINGER%20Borosilicate%20gauge%20glasses-eng.pdf"
+ },
+ {
+  "slug": "klg-level-gauge-accessories",
+  "name": "Level gauge illuminators and accessories",
+  "model": "",
+  "cat": "Gauge glass",
+  "sub": "Accessories and valves",
+  "line": "LED illuminators · bi-color illuminators · anti-frost blocks",
+  "summary": "Accessories that fit KLINGER level gauges: LED illuminators for transparent gauges, red and green illuminators for bi-color gauges, anti-frost blocks, mica protective shields, body heating systems and graduated scales.",
+  "specs": {
+   "Range": "LED illuminators, bi-color illuminators, anti-frost blocks, mica protective shields, level gauge body heating, graduated scales"
+  },
+  "page_url": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-liquid-level-gauges",
+  "datasheet_url": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Productinfo%20Liquid%20Level%20Gauges-eng.pdf"
+ },
+ {
+  "slug": "klg-gauge-valves",
+  "name": "Level gauge shut-off valves DVK2 and RAV",
+  "model": "",
+  "cat": "Gauge glass",
+  "sub": "Accessories and valves",
+  "line": "Gauge valves with integral safety ball",
+  "summary": "Metal-seated shut-off valves that connect a level gauge to the boiler or vessel, with an integral safety ball and a rotatable union to the gauge. Approved for high-pressure steam.",
+  "specs": {
+   "Models": "DVK2, RAV (also D, DA, DG valves for KLINGER level gauges)",
+   "Seat": "Metal seated",
+   "Safety": "Integral safety ball"
+  },
+  "page_url": "https://www.klinger-schoeneberg.de/en/products/measuring-instruments-gauge-glasses/klinger-liquid-level-gauges",
+  "datasheet_url": "https://www.klinger-schoeneberg.de/files/KLINGER/downloads/KS%20datenblaetter/Anzeiger-Schauglas/Productinfo%20Liquid%20Level%20Gauges-eng.pdf"
+ }
+]

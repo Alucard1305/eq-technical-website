@@ -103,7 +103,7 @@ COT_CAT = {'Industrial Gas Fired Water Heaters': ('Water heaters', 'Gas water he
 COT_SUB = {'coterm-bslo': ('Water heaters', 'Solar cylinders', 'Solar cylinder'), 'coterm-bslc': ('Water heaters', 'Solar cylinders', 'Solar cylinder')}
 KLS_CAT = {'Ball Valves': ('Valves', 'Ball valves', 'Ball valve'), 'Innovation': ('Valves', 'Ball valves', ''), 'Ball Valves Accessories': ('Valves', 'Valve accessories', ''),
            'Automation solutions': ('Valves', 'Actuated valves', ''), 'Special Applications': ('Valves', 'Special valves', ''), 'AB-Cocks': ('Valves', 'Gauge cocks', ''),
-           'Measuring Instruments / Gauge Glasses': ('Boiler spare parts', 'Level control', '')}
+           'Measuring Instruments / Gauge Glasses': ('Gauge glass', 'Level gauges', '')}  # own category since Dad #224
 def ext_line(sp, keys):
     return ' · '.join(sp[k].replace(' ÷ ', '–').replace('÷', '–') for k in keys if sp.get(k))[:90]
 for mk, maker in (('ici', 'ICI Caldaie'), ('coterm', 'Coterm'), ('klinger', 'KLINGER Schöneberg')):

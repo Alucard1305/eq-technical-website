@@ -410,7 +410,7 @@
  "k-gauge": {
   "name": "Level gauge and gaskets",
   "line": "Klinger reflex",
-  "sub": "Level control"
+  "sub": "Level gauges"
  },
  "k-lc": {
   "name": "Level controller",
@@ -540,7 +540,8 @@
   "name": "Liquid level gauges (reflex and transparent)"
  },
  "kls-gauge-glasses": {
-  "name": "Gauge glasses"
+  "name": "Gauge glasses",
+  "sub": "Gauge glasses"
  },
  "kls-magnetic-level-gauges": {
   "name": "Magnetic level gauges"

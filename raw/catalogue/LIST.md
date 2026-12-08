@@ -93,7 +93,7 @@ f-nozzle | Oil nozzles | Fuel line | Danfoss / Delavan
 
 ## Boiler spare parts
 k-tds | Blowdown controls – TDS | Boiler spares | Gestra / Spirax (blue DIN-rail controllers)
-k-gauge | Level gauges and gaskets | Boiler spares |
+k-gauge | Level gauges and gaskets | Gauge glass |
 k-lc | Level controls – LC series | Boiler spares | Spirax Sarco LC
 k-wlc | Water level controller | Boiler spares | (red, float switch)
 k-gasket | Inspection gasket | Boiler spares |
