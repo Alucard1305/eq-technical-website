@@ -1,0 +1,2051 @@
+[
+ {
+  "key": "el7",
+  "pid": "2091",
+  "path": "industriale-369/vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/2091/el7",
+  "name": "EL7",
+  "text": [
+   "Generatore di vapore elettrico istantaneo, efficienza 99% (1).",
+   "La serie EL7 è una famiglia di generatori di vapore istantanei elettrici, completamente automatici. È progettata per una pressione di esercizio di 5,0 bar (a richiesta fino a 8,5 bar).",
+   "La gamma comprende vari modelli con producibilità di vapore da 20 a 250 kg/h (15-180 kW). Ai sensi della legislazione vigente, la famiglia dei generatori di vapore EL7 è marcata CE PED 2014/68/UE."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2091allegatoDEPLIANT1-1X_el7_it_11-2020.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2091allegatoDEPLIANT2-1X_pieghevole-gamma-industriale-2021_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2091foto1-1X_el-7-generatore-vapore-elettrico-electric-steam-generator.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2091foto2-1X_el7_unical_generatore-di-vapore-elettrico_2.jpg"
+  ],
+  "imgs": [
+   "u2091-1.jpg",
+   "u2091-2.jpg"
+  ]
+ },
+ {
+  "key": "stem",
+  "pid": "5082",
+  "path": "industriale-369/vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/5082/stem",
+  "name": "StEM",
+  "text": [
+   "Generatore di vapore elettrico istantaneo, efficienza 99%",
+   ".",
+   "La serie StEM è una famiglia di generatori di vapore istantanei elettrici, completamente automatici. È progettata per una pressione di esercizio fino a 7,5 bar. La gamma comprende vari modelli con producibilità di vapore da 40 a 320 kg/h (30-240 kW). Ai sensi della legislazione vigente, la famiglia dei generatori di vapore StEM è marcata CE PED 2014/68/UE."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X5082allegatoDEPLIANT1-1X_stem_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X5082allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X5082foto2-1X_stem-generatore-di-vapore-elettrico-istantaneo-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X5082foto1-1X_stem-doppio-generatore-di-vapore-elettrico-istantaneo-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X5082foto4-1X_stem-aperta-generatore-di-vapore-elettrico-istantaneo-unical.jpg"
+  ],
+  "imgs": [
+   "u5082-1.jpg",
+   "u5082-2.jpg",
+   "u5082-3.jpg"
+  ]
+ },
+ {
+  "key": "bahr-12",
+  "pid": "375",
+  "path": "industriale-369/vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/375/bahr-12",
+  "name": "BAHR'12",
+  "text": [
+   "Generatore di vapore a media pressione, ad inversione di fiamma, tubo liscio con turbolatori. Efficienza 90%",
+   "per versione OR, 94%",
+   "per versione HP, e fino a 96%",
+   "per versioni EC.",
+   "La serie BAHR’12 è una famiglia di generatori di vapore a tubi da fumo, del tipo ad inversione di fiamma con fondo bagnato.",
+   "La versione standard è progettata per una pressione di sicurezza fino a 12 bar (pressione superiore disponibile su richiesta) ed una producibilità di vapore da 300 a 6000 kg/h.",
+   "Può funzionare con combustibili liquidi o gassosi. Ogni modello è completo di regolazioni ed accessori di sicurezza per un funzionamento automatico ed un facile avviamento.",
+   "Ai sensi della legislazione vigente, ogni gamma di generatore è sottoposto a valutazione di conformità da parte di un Organismo Notificato. La conformità ai Requisiti Essenziali di Sicurezza della Direttiva Europea PED 2014/68/UE è testimoniata dalla marcatura CE."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X375allegatoDEPLIANT1-1X_bahr-12_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X375allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X375foto1-1X_bahr-12-2021-generatore-vapore-inversione-fiamma-reserved-flame-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X375foto2-1X_bahr-12-2021-laterale-generatore-vapore-inversione-fiamma-reserved-flame-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X375foto3-1X_tubi-esa.jpg"
+  ],
+  "imgs": [
+   "u375-1.jpg",
+   "u375-2.jpg",
+   "u375-3.jpg"
+  ]
+ },
+ {
+  "key": "bahr-12-3g",
+  "pid": "2092",
+  "path": "industriale-369/vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/2092/bahr-12-3g",
+  "name": "BAHR'12 3G",
+  "text": [
+   "Generatore di vapore monoblocco a media pressione, a 3 giri di fumo effettivi, orizzontale, efficienza 90%",
+   "per versione OR, 94%",
+   "per versione HP, e fino a 96%",
+   "per versioni EC",
+   "Grazie all’ampia camera evaporante dimensionata in modo ottimale, il titolo del vapore saturo in uscita dal generatore è di altissima qualità."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2092allegatoDEPLIANT1-1X_bahr-12-3g_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2092allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2092foto1-1X_bahr-12-3g-generatore-3-giri-fumo-steam-generator-three-pass-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2092foto2-1X_bahr-12-3g-laterale-generatore-3-giri-fumo-steam-generator-three-pass-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2092foto3-1X_bahr-12-3g-frontale-generatore-3-giri-fumo-steam-generator-three-pass-unical.jpg"
+  ],
+  "imgs": [
+   "u2092-1.jpg",
+   "u2092-2.jpg",
+   "u2092-3.jpg"
+  ]
+ },
+ {
+  "key": "trypass-",
+  "pid": "378",
+  "path": "industriale-369/vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/378/trypass-",
+  "name": "TRYPASS'",
+  "text": [
+   "Generatore di vapore monoblocco ad alta pressione, a 3 giri di fumo effettivi, con fondo bagnato, orizzontale, efficienza 90%, fino al 96% per versione EC",
+   "È progettata per una pressione di sicurezza massima fino a 12 bar (o superiore a richiesta). La gamma comprende vari modelli con producibilità di vapore da 2000 a 22000 kg/h.",
+   "Ai sensi della legislazione vigente, la famiglia dei generatori di vapore ad alta pressione TRYPASS’ è stata sottoposta a valutazione di conformità da parte di un Organismo Notificato. La conformità ai Requisiti Essenziali di Sicurezza della Direttiva PED 2014/68/UE del corpo in pressione è testimoniata dalla marcatura CE P.E.D."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X378allegatoDEPLIANT1-1X_trypass_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X378allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X378foto1-1X_trypass-2021-generatore-vapore-3-giri-fumo-three-pass-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X378foto2-1X_trypass-2021-laterale-generatore-vapore-3-giri-fumo-three-pass-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X378foto3-1X_trypass-2021-frontale-generatore-vapore-3-giri-fumo-three-pass-steam-generator-unical.jpg"
+  ],
+  "imgs": [
+   "u378-1.jpg",
+   "u378-2.jpg",
+   "u378-3.jpg"
+  ]
+ },
+ {
+  "key": "trypass--hyb",
+  "pid": "13602",
+  "path": "industriale-369/vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/13602/trypass--hyb",
+  "name": "TRYPASS' HYB",
+  "text": [
+   "Generatore di vapore monoblocco ad alta pressione, a 3 giri di fumo effettivi, con fondo bagnato, orizzontale, efficienza fino al 92% con funzionamento ibrido, fino al 97% per versione EC",
+   "È progettata per una pressione di sicurezza massima fino a 12 bar (o superiore a richiesta). La gamma comprende vari modelli con producibilità di vapore da 3000 a 12000 kg/h.",
+   "Ai sensi della legislazione vigente, la famiglia dei generatori di vapore ad alta pressione TRYPASS’ HYB è stata sottoposta a valutazione di conformità da parte di un Organismo Notificato. La conformità ai Requisiti Essenziali di Sicurezza della Direttiva PED 2014/68/UE del corpo in pressione è testimoniata dalla marcatura CE P.E.D"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X13602allegatoDEPLIANT1-1X_trypass-hyb_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X13602allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X13602foto1-1X_trypass-hyb-generatore-vapore-ibrido-3-giri-fumo-three-pass-steam-hybrid-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X13602foto3-1X_trypass-hyb-generatore-vapore-ibrido-3-giri-fumo-three-pass-steam-hybrid-generator-unical_2.jpg",
+   "https://www.unicalag.it/upload/blocchi/X13602foto4-1X_trypass-hyb-frontale-generatore-vapore-ibrido-3-giri-fumo-three-pass-steam-hybrid-generator-unical_2.jpg"
+  ],
+  "imgs": [
+   "u13602-1.jpg",
+   "u13602-2.jpg",
+   "u13602-3.jpg"
+  ]
+ },
+ {
+  "key": "suhr-",
+  "pid": "2090",
+  "path": "industriale-369/acqua-surriscaldata",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/2090/suhr-",
+  "name": "SUHR'",
+  "text": [
+   "Generatore di acqua surriscaldata, ad inversione di fiamma, tubi speciali ad alto rendimento, efficienza 90-95%(1).",
+   "La serie SÅ¨HR è una famiglia di generatori di acqua surriscaldata a media e ad alta pressione, monoblocco, a tubi da fumo del tipo ad inversione di fiamma con fondo bagnato. È progettata per una pressione fino a 5 bar (SÅ¨HR’5)/10 bar (SÅ¨HR’10) o superiore su richiesta. La gamma comprende vari modelli con potenzialità termica da 140 a 2900 kW utili.",
+   "Ai sensi della legislazione vigente, la famiglia dei generatori di acqua surriscaldata SÅ¨HR è stata sottoposta a valutazione di conformità da parte di un Organismo Notificato. La conformità ai Requisiti Essenziali di Sicurezza della Direttiva Europea 2014/68/UE del corpo in pressione è testimoniata dalla marcatura CE P.E.D.",
+   "I generatori sono di tipo monoblocco, completi di tutti gli accessori necessari al funzionamento. La fornitura comprende i seguenti componenti ausiliari premontati sul generatore:",
+   "- apparecchiature di regolazione e sicurezza;",
+   "- valvole ed accessori."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2090allegatoDEPLIANT1-1X_suhr_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2090allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2090foto1-1X_suhr-2021-generatore-acqua-surriscaldata-superheated-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2090foto2-1X_suhr-2021-laterale-generatore-acqua-surriscaldata-superheated-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2090foto3-1X_suhr-2021-frontale-generatore-acqua-surriscaldata-superheated-water-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u2090-1.jpg",
+   "u2090-2.jpg",
+   "u2090-3.jpg"
+  ]
+ },
+ {
+  "key": "trysuhr-",
+  "pid": "386",
+  "path": "industriale-369/acqua-surriscaldata",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/386/trysuhr-",
+  "name": "TRYSUHR'",
+  "text": [
+   "Generatore di acqua surriscaldata, a 3 giri di fumo effettivi, efficienza 91%(1).",
+   "La serie TRYSÅ¨HR’ è una famiglia di generatori di acqua surriscaldata, monoblocco, progettata per una pressione di sicurezza massima fino a 10 bar, o superiore su richiesta, ed una potenza utile da 1200 a 18000 kW. Può funzionare con combustibili liquidi o gassosi. Ogni modello è completo di regolazioni ed accessori di sicurezza per un funzionamento automatico ed una facile messa in servizio. Ai sensi della legislazione vigente, la famiglia dei generatori di acqua surriscaldata TRYSÅ¨HR’ è stata sottoposta a valutazione di conformità da parte di un Organismo Notificato. La conformità ai Requisiti Essenziali di Sicurezza della Direttiva Europea PED 2014/68/UE è garantita dalla marcatura CE."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X386allegatoDEPLIANT1-1X_trysuhr_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X386allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X386foto1-1X_trisuhr-2021-generatore-acqua-surriscaldata-superheated-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X386foto2-1X_trisuhr-2021-laterale-generatore-acqua-surriscaldata-superheated-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X386foto4-1X_trisuhr-2021-frontale-generatore-acqua-surriscaldata-superheated-water-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u386-1.jpg",
+   "u386-2.jpg",
+   "u386-3.jpg"
+  ]
+ },
+ {
+  "key": "v_suhr-",
+  "pid": "2765",
+  "path": "industriale-369/acqua-surriscaldata",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/2765/v_suhr-",
+  "name": "V_SUHR'",
+  "text": [
+   "Vaso d’espansione in acciaio al carbonio per impianti ad acqua surriscaldata.",
+   "Capacità: da 500 a 5000 litri",
+   "Esecuzione cilindrica verticale. Dotato di basamento d’acciaio che consente l’installazione sia a terra che su adeguato supporto.",
+   "Valvola di sicurezza per il fluido gassoso(*) di pressurizzazione vaso, dimensionata per una portata massima del fluido in ingresso dal riduttore di pressione ≤ 200 m",
+   "3",
+   "/h.",
+   "Accessoriamento a richiesta per abbinamento a caldaie",
+   "in esenzione dalla conduzione (pressostato di minima e sonda livello minimo tipo fail safe)."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2765allegatoDEPLIANT1-1X_v_suhr_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2765allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2765foto1-1X_v_suhr_vaso-espansione-acqua-surriscaldata.jpg"
+  ],
+  "imgs": [
+   "u2765-1.jpg"
+  ]
+ },
+ {
+  "key": "diather-",
+  "pid": "388",
+  "path": "industriale-369/olio-diatermico",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/olio-diatermico/388/diather-",
+  "name": "DIATHER'",
+  "text": [
+   "Caldaia ad olio diatermico a tre giri effettivi di fumo, in versione standard orizzontale con possibilità di realizzare la versione verticale (fino al mod. 2900).",
+   "Gamma potenza: da 116 a 8000 kW",
+   "La serie DÄ¨ATHER’ è una famiglia di caldaie ad olio diatermico a tre giri di fumo, mono o pluritubolare a combustione pressurizzata. Può operare con combustibili liquidi o gassosi."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X388allegatoDEPLIANT1-1X_diather_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X388allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X388foto1-1X_diather_generatore-calore-olio-diatermico-heat-generator-diathermic-oil-fired-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X388foto2-1X_diather-2021-laterale-generatore-calore-olio-diatermico-heat-generator-diathermic-oil-fired-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X388foto3-1X_diather-2021-frontale-generatore-calore-olio-diatermico-heat-generator-diathermic-oil-fired-unical.jpg"
+  ],
+  "imgs": [
+   "u388-1.jpg",
+   "u388-2.jpg",
+   "u388-3.jpg"
+  ]
+ },
+ {
+  "key": "ternox-2s",
+  "pid": "2089",
+  "path": "industriale-369/acqua-calda",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/2089/ternox-2s",
+  "name": "TERNOX 2S",
+  "text": [
+   "La serie TERNOX 2S è una famiglia di generatori di acqua calda, monoblocco, del tipo a 3 giri fumo effettivi con fondo bagnato.",
+   "È progettata per una pressione di sicurezza massima fino a 6 bar o superiore su richiesta. La gamma comprende vari modelli con potenzialità termica da 2200 a 10200 kW utili."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT1-1X_ternox-2s_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2089allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2089foto1-1X_ternox-2s-ufly-p-generatore-di-calore-hot-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2089foto2-1X_ternox-2s-laterale-ufly-p-generatore-di-calore-hot-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2089foto3-1X_economizzatore_ternox.jpg"
+  ],
+  "imgs": [
+   "u2089-1.jpg",
+   "u2089-2.jpg",
+   "u2089-3.jpg"
+  ]
+ },
+ {
+  "key": "ternox-d-2p",
+  "pid": "4142",
+  "path": "industriale-369/acqua-calda",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/4142/ternox-d-2p",
+  "name": "TERNOX D 2P",
+  "text": [
+   "Generatore di acqua calda, a 3 giri di fumo effettivi, fondo bagnato, orizzontale.",
+   "La serie TERNOX D 2P è una famiglia di generatori di acqua calda, monoblocco, del tipo a 3 giri fumo effettivi con fondo bagnato.",
+   "È progettata per una pressione di sicurezza massima fino a 6 bar o superiore su richiesta. La gamma comprende vari modelli con potenzialità termica da 2000 a 22000 kW utili."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X4142allegatoDEPLIANT1-1X_ternox-d-2p_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X4142allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X4142foto1-1X_ternox-d-2p-generatore-di-calore-hot-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X4142foto2-1X_ternox-d-2p-laterale-generatore-di-calore-hot-water-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X4142foto3-1X_economizzatore_ternox.jpg"
+  ],
+  "imgs": [
+   "u4142-1.jpg",
+   "u4142-2.jpg",
+   "u4142-3.jpg"
+  ]
+ },
+ {
+  "key": "ct-ext",
+  "pid": "2095",
+  "path": "industriale-369/centrale-termica-da-esterno",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/centrale-termica-da-esterno/2095/ct-ext",
+  "name": "CT EXT",
+  "text": [
+   "CENTRALE TERMICA MOBILE DA ESTERNO",
+   "Centrale termica in container da esterno,",
+   "soluzione ottimale che consente il posizionamento nel luogo più idoneo,",
+   "a fianco dello stabilimento/edificio oppure sul tetto.",
+   "La soluzione proposta, viene studiata e realizzata in base alla reali esigenze del cliente.",
+   "Possibilità di allestimento con la vasta gamma di generatori industriali ed accessori di Unical.",
+   "La centrale termica risulta completa di tutti i componenti necessari al funzionamento, pronta per l’uso e inserita in una struttura preassemblata, con possibilità di coibentazione interna",
+   "impiegando materiali in classe A1 secondo EN 13501-1,",
+   "completa di porte pedonali e portelloni a doppia anta, per facilitare l’accesso e la manutenzione.",
+   "Tutte le centrali termiche realizzate da Unical sono in conformità alla direttiva dei V.V.F,",
+   "per l’impiego di combustibili liquidi e gassosi."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2095allegatoDEPLIANT1-1X_ct-ext_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2095allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2095foto1-1X_ct-ext-centale-termica-mobile-esterno-mobile-outdoor-boiler-room.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2095foto2-1X_ct-ext-2-centale-termica-mobile-esterno-mobile-outdoor-boiler-room.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2095foto4-1X_ct-ext-4-centale-termica-mobile-esterno-mobile-outdoor-boiler-room.jpg"
+  ],
+  "imgs": [
+   "u2095-1.jpg",
+   "u2095-2.jpg",
+   "u2095-3.jpg"
+  ]
+ },
+ {
+  "key": "alkon-50-c",
+  "pid": "306",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/306/alkon-50-c",
+  "name": "ALKON 50 C",
+  "text": [
+   "Caldaia murale a condensazione, gas naturale / GPL / H",
+   "2",
+   "20% (omologata per funzionare con il 20% di idrogeno nel metano), per riscaldamento. Classe A di efficienza energetica, Low NO",
+   "x",
+   "classe 6, installabile in batteria",
+   "Gamma potenza: da 50 a 200 kW (in batteria)",
+   "Rapporto di modulazione 1:5",
+   "Bruciatore a premiscelazione totale a CO",
+   "2",
+   "costante",
+   "Scambiatore primario in alluminio/silicio/magnesio interamente bagnato, ultrapiatto < 12 cm",
+   "Accensione elettronica",
+   "Termostato limite di sicurezza (EN 483)",
+   "Sensore di temperatura in mandata / ritorno",
+   "Disaeratore automatico",
+   "Sifone di scarico condensa",
+   "Pannello comandi con protezione dell’impianto elettrico IPX4D",
+   "Collegamento eBUS",
+   "Regolazione temperatura in riscaldamento da 30 a 85°C",
+   "Contenuto acqua primario 3,9 litri",
+   "Modulazione della fiamma in funzione della potenza assorbita",
+   "Funzione di post-circolazione",
+   "Funzioni accessorie: diagnostica parametri di funzionamento e guasti, antigelo, spazzacamino e segnalazione guasti digitale",
+   "Pressostato di minima (mancanza acqua) con taratura 0,5 bar",
+   "Installabile in batteria (max 4)"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X306allegatoDEPLIANT1-1X_alkon-50-70_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X306allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X306foto1-1X_alkon-50-70_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X306foto4-1X_alkon-50-70-ap_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X306foto5-1X_scambiatore-al-sil-ma-unical.jpg"
+  ],
+  "imgs": [
+   "u306-1.jpg",
+   "u306-2.jpg",
+   "u306-3.jpg"
+  ]
+ },
+ {
+  "key": "alkon-70-c",
+  "pid": "308",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/308/alkon-70-c",
+  "name": "ALKON 70 C",
+  "text": [
+   "Caldaia murale a condensazione, gas naturale / GPL / H",
+   "2",
+   "20% (omologata per funzionare con il 20% di idrogeno nel metano), per riscaldamento. Classe A di efficienza energetica, Low NO",
+   "x",
+   "classe 6, installabile in batteria",
+   "Gamma potenza: da 70 a 280 kW (in batteria)",
+   "Rapporto di modulazione 1:7",
+   "Bruciatore a premiscelazione totale a CO",
+   "2",
+   "costante",
+   "Scambiatore primario in alluminio/silicio/magnesio interamente bagnato, ultrapiatto < 12 cm",
+   "Accensione elettronica",
+   "Termostato limite di sicurezza (EN 483)",
+   "Sensore di temperatura in mandata / ritorno",
+   "Disaeratore automatico",
+   "Sifone di scarico condensa",
+   "Pannello comandi con protezione dell’impianto elettrico IPX4D",
+   "Collegamento eBUS",
+   "Regolazione temperatura in riscaldamento da 30 a 85°C",
+   "Contenuto acqua primario 3,9 litri",
+   "Modulazione della fiamma in funzione della potenza assorbita",
+   "Funzione di post-circolazione",
+   "Funzioni accessorie: diagnostica parametri di funzionamento e guasti, antigelo, spazzacamino e segnalazione guasti digitale",
+   "Pressostato di minima (mancanza acqua) con taratura 0,5 bar",
+   "Circolatore modulante alta efficienza",
+   "Installabile in batteria (max 4)"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X308allegatoDEPLIANT1-1X_alkon-50-70_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X308allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X308foto1-1X_alkon-50-70_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X308foto4-1X_alkon-50-70-ap_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X308foto3-1X_alkon-09-4-scambiatore-al-sil-ma-unical.jpg"
+  ],
+  "imgs": [
+   "u308-1.jpg",
+   "u308-2.jpg",
+   "u308-3.jpg"
+  ]
+ },
+ {
+  "key": "konf-90-115",
+  "pid": "2075",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/2075/konf-90-115",
+  "name": "KONf 90-115",
+  "text": [
+   "Generatore termico modulante a condensazione a basamento, a gas naturale o GPL, con bruciatore premix Low NO",
+   "x",
+   ", per interno e esterno (IPX5D), installabile in batteria (fino a 8 elementi), ErP A, Low NO",
+   "x",
+   "classe 6",
+   "Gamma potenza: da 90 a 920 kW in batteria (115 kW x 8)",
+   "Armadio contenitore speciale per esterno",
+   "Rapporto di modulazione fino a 1:5,8",
+   "Bassissime emissioni inquinanti, Low NO",
+   "x",
+   ", classe Va EN 15502-1",
+   "Flange di collegamento idraulico rapido tra più elementi termici DN80",
+   "Valvola a 3 vie di intercettazione idraulica sulla mandata e sfogo in atmosfera",
+   "Valvola a 2 vie con Flow-stop d’intercettazione ritorno",
+   "Flangia di collegamento gas tra più elementi termici DN 50",
+   "Scarico fumi diametro 100 mm con presa analisi",
+   "Pressione minima gas di funzionamento 15 mbar",
+   "Massima pressione disponibile alla base del camino 150 Pa",
+   "Temperatura massima ammissibile 100°C",
+   "Temperatura massima funzionamento 85°C",
+   "Scambiatore primario in alluminio al Al/Si/Mg interamente bagnato ultracompatto ad alta circolazione d’acqua (garanzia 5 anni)",
+   "Pannello di comando standard (regolazione riscaldamento) , sblocco, antigelo, visualizzazione anomalie, regolazione sanitario se presente kit sanitario opzionale.",
+   "Funzioni accessorie: diagnostica parametri di funzionamento e guasti, antigelo, spazzacamino, post-circolazione e segnalazione guasti digitali.",
+   "Pompa a basso consumo modulante di serie",
+   "Pressostato di minima pressione gas",
+   "Pressostato di minima pressione acqua",
+   "Livellostato di sicurezza drenaggio condensa",
+   "Valvola di sicurezza 6 bar non omologata (vedere KIT INAIL per dispositivi di legge)",
+   "Rubinetto di scarico caldaia",
+   "Disareatore automatico e disareatore manuale",
+   "FUNZIONI BCM 2.0",
+   "- Segnale 0-10 V alla pompa modulante in funzione dei parametri dell’impianto (compresa nella fornitura)",
+   "- Uscita analogica 0÷10V per il controllo di un circolatore modulante.",
+   "- Operatività di emergenza: anti black-out tramite BCM.",
+   "- Ripristino dopo 60 secondi del normale funzionamento dello stesso a “Setpoint costante”: 70°C (o impostabile diversamente), pot. max 50%",
+   "- Segnalazione Allarme",
+   "- Collegamento a pompa anello primario",
+   "- Collegamento sonda esterna",
+   "- Collegamento pompa accumulo/bollitore (A.C.S.)",
+   "2 diversi standard di comunicazione: disponibili in alternativa",
+   "Interfaccia locale eBUS",
+   "Interfaccia remota MODBUS"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2075allegatoDEPLIANT1-1X_konf-90-115_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2075allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2075foto1-1X_konf-115_chiusa-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2075foto6-1X_konf-115-chiusa-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2075foto7-1X_konf-115-aperta_condensazione-condensation-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u2075-1.jpg",
+   "u2075-2.jpg",
+   "u2075-3.jpg"
+  ]
+ },
+ {
+  "key": "kon-90-115",
+  "pid": "2081",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/2081/kon-90-115",
+  "name": "KON 90-115",
+  "text": [
+   "Generatore termico modulante a condensazione a basamento, a gas naturale o GPL, con bruciatore premix Low NO",
+   "x",
+   ", per interno e esterno (IPX5D), installabile in batteria (fino a 8 elementi), ErP A, Low NO",
+   "x",
+   "classe 6",
+   "Gamma potenza: da 90 a 920 kW in batteria (115 kW x 8)",
+   "Rapporto di modulazione 1:5,75",
+   "Porta frontale con chiusura ad aggancio e fissaggio mediante viti",
+   "Diametro attacchi mandata /ritorno 1” ¼",
+   "Scarico fumi diametro 100 mm",
+   "Ingresso aria comburente diametro 80/100",
+   "Pressione minima gas di funzionamento 15 mbar",
+   "Massima pressione disponibile alla base del camino 150 Pa",
+   "Temperatura massima ammissibile 100°C",
+   "Temperatura massima funzionamento 85°C",
+   "Scambiatore primario in Al/Si/Mg interamente bagnato ultracompatto ad alta circolazione d’acqua (garanzia 5 anni)",
+   "Potenza autoadattante in funzione della lunghezza degli scarichi fumi",
+   "Bassissime emissioni inquinanti, Low NOx, classe 5 EN 15502/2",
+   "Pompa alta efficienza ErP di serie",
+   "Sensori NTC per il rilevamento della temperatura mandata/ritorno.",
+   "Termostato di sicurezza (no INAIL)",
+   "Termostato di sicurezza scambiatore",
+   "Pressostato di minima pressione gas 15 mbar",
+   "Pressostato di minima pressione acqua 0,5 bar",
+   "Pressosto sicurezza fumi",
+   "Sensore livello condensa",
+   "Valvola di sicurezza non omologata INAIL ½” 6 bar",
+   "Rubinetto di scarico caldaia",
+   "Disareatore automatico - disareatore manuale",
+   "Elettrodo accensione - elettrodo rilevazione",
+   "Temporizzatore antibloccaggio pompa",
+   "Pannello di comando base all’interno del mantello completo di display, tasti impostazione menù, programmazione, e funzione riscaldamento e sanitario base",
+   "FUNZIONI BCM 2.0",
+   "- Segnale 0-10 V alla pompa modulante in funzione dei parametri dell’impianto (compresa nella fornitura)",
+   "- Uscita analogica 0÷10V per il controllo di un circolatore modulante.",
+   "- Operatività di emergenza: anti black-out.",
+   "- Ripristino dopo 60 secondi del normale funzionamento dello stesso a “Setpoint costante”: 70°C (o impostabile diversamente), pot. max 50%",
+   "- Segnalazione Allarme",
+   "- Collegamento a pompa anello primario",
+   "- Collegamento sonda esterna",
+   "- Collegamento pompa accumulo/bollitore (A.C.S.)",
+   "2 diversi standard di comunicazione: disponibili in alternativa",
+   "Interfaccia locale eBUS",
+   "Interfaccia remota MODBUS"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2081allegatoDEPLIANT1-1X_kon-90-115_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2081allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2081foto1-1X_kon-115_caldaia-condensazione-wall-hung-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2081foto2-1X_kon-115-ap_caldaia-condensazione-wall-hung-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2081foto3-1X_kon-115-scamb_caldaia-condensazione-wall-hung-condensing-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u2081-1.jpg",
+   "u2081-2.jpg",
+   "u2081-3.jpg"
+  ]
+ },
+ {
+  "key": "alkon-140-ext",
+  "pid": "1639",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/1639/alkon-140-ext",
+  "name": "ALKON 140 EXT",
+  "text": [
+   "Generatore termico modulare a condensazione, a gas naturale o GPL, per interno e esterno (IPX5D), con doppio bruciatore premix Low NOx e doppio scambiatore condensatore Al/Si/Mg, installabile in batteria, ErP A, LOW NOx classe 6",
+   "Gamma potenza: da 115 a 560 kW (in batteria)",
+   "Logica di funzionamento a ripartizione della potenza su 2 elementi termici fino al carico minimo possibile (10,5+10,5 kW) per l’ottenimento del massimo rendimento e spegnimento di un elemento termico con funzionamento in modulazione del secondo da circa 20,5 kW fino a 10,5 kW",
+   "Potenza 10,5-136 kW (mod. 140), 10,5÷117 kW (mod. 115) e rapporto di modulazione 1:13",
+   "Doppia elettrovalvola gas di sicurezza a rapporto aria-gas costante.",
+   "Doppio ventilatore alta prevalenza a controllo elettronico della velocità.",
+   "Combustore in \"spugna metallica\", ad irraggiamento",
+   "Sifone per scarico della condensa",
+   "Predisposizione elettrica per collegamento sist. di sicurezza INAIL",
+   "Predisposizione per controllo con segnale 0-10 volt mediante BCM",
+   "Diagnostica completa delle funzioni con segnalazione degli eventuali blocchi",
+   "Funzionamento a temperatura scorrevole",
+   "Sensori NTC per il rilevamento della temperatura di mandata e ritorno",
+   "Accensione elettronica",
+   "Programmazione a più livelli, visualizzazione parametri su LCD e comunicazione e-BUS",
+   "Doppio circolatore modulante ad alta efficienza (uno per ogni elemento termico) con funzione antigelo e antibloccaggio e post circolazione",
+   "Pressostato di minima circuito impianto",
+   "Gruppi idraulici opzionali comprendenti:",
+   "-Tronchetto predisposizione sicurezze ed accessori",
+   "-Pressostato differenziale controllo circolazione acqua",
+   "-Separatore idraulico",
+   "Pannello di REGOLAZIONE a bordo di serie",
+   "Termoregolazione Ufly P, manometro pressione acqua ed interruttore sistema “On/Off”",
+   "Gestione fino ad un massimo di 12 circuiti di riscaldamento completamente indipendenti e di un accumulo di acqua calda",
+   "Funzione antilegionella",
+   "n°1 Modulo SHC di serie: -Scheda programmabile di gestione fino a 3 circuitazioni d’impianto e quindi fino a 12 circuiti di riscaldamento -dispone di 2 ingressi per sensori di temperatura esterna o ambiente",
+   "FUNZIONI BCM 2.0",
+   "- Segnale 0-10 V alla pompa modulante in funzione dei parametri dell’impianto (compresa nella fornitura)",
+   "- Uscita analogica 0÷10V per il controllo di un circolatore modulante.",
+   "- Operatività di emergenza: anti black-out.",
+   "- Ripristino dopo 60 secondi del normale funzionamento dello stesso a \"Setpoint costante\": 70°C (o impostabile diversamente), pot. max 50%",
+   "- Segnalazione Allarme",
+   "- Collegamento a pompa anello primario",
+   "- Collegamento sonda esterna",
+   "- Collegamento pompa accumulo/bollitore (A.C.S.)",
+   "2 diversi standard di comunicazione: disponibili in alternativa",
+   "Interfaccia locale eBUS",
+   "Interfaccia remota MODBUS"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X1639allegatoDEPLIANT1-1X_alkon-140-ext_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X1639allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X1639foto5-1X_alkon-140-ext_chiusa-caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1639foto2-1X_alkon-140-ext-ap_caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1639foto3-1X_alkon-140-ext-particolari_caldaia-a-condensazione-condensing-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u1639-1.jpg",
+   "u1639-2.jpg",
+   "u1639-3.jpg"
+  ]
+ },
+ {
+  "key": "kon-50-70-swp",
+  "pid": "3305",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/3305/kon-50-70-swp",
+  "name": "KON 50-70 SWP",
+  "text": [
+   "Generatori a condensazione murali a gas naturale o GPL ad alta efficienza",
+   "per riscaldamento a scambio diretto in piscina",
+   "Gamma potenza: da 50 a 560 kW (in batteria)",
+   "DISPONIBILI IN 4 POTENZE DA 50 A 70 kW, INSTALLABILI ANCHE IN BATTERIE FINO A 8 CALDAIE (560 kW)",
+   "SCAMBIATORE IN ALLUMINIO/SILICIO/MAGNESIO, CON ESCLUSIVO TRATTATAMENTO NANOTECNOLOGICO 10",
+   "-9",
+   "ELEVATA CAPACITÀ DI MODULAZIONE PER RAGGIUNGIMENTO E MANTENIMENTO DELLA TEMPERATURA COMFORT IN TEMPI RAPIDI",
+   "ACQUA CONVOGLIATA IN CALDAIA DIRETTAMENTE DALLA POMPA DELLA PISCINA",
+   "COMPATIBILITÀ SIA CON ACQUA CLORURATA CHE ACQUA SALATA",
+   "ALTA EFFICIENZA DI COMBUSTIONE E DI SCAMBIO TERMICO A GARANZIA DI BASSI CONSUMI ENERGETICI",
+   "Vantaggi del riscaldamento diretto",
+   "Collegamento facilitato",
+   "è possibile installare KON SWP direttamente sull’impianto già esistente senza cambiare nulla.",
+   "Impiego della pompa di ricircolo della piscina",
+   "non è necessario installare una seconda pompa per la circolazione, la stessa pompa utilizzata per la circolazione dell’acqua della piscina servirà anche per l’impianto di riscaldamento, tramite un by-pass manuale, per poter calibrare la portata dell’impianto di riscaldamento.",
+   "Non è necessario lo scambiatore di calore a piastre in titanio",
+   "l’acqua della piscina (clorurata o salata) entra direttamente in KON SWP senza ulteriori componenti.",
+   "Funzionamento a basse temperature",
+   "KON SWP, a condensazione, funziona alla stessa temperatura della piscina 28-30° C, massimizzandone l’efficienza.",
+   "Componenti idonei sia per acqua clorurata che per acqua salata",
+   "lo scambiatore di KON SWP è rivestito di uno speciale Trattamento di Nanotecnologia 10-9 per la protezione delle parti a contatto con l’acqua.",
+   "Grande risparmio economico",
+   "sia per la realizzazione che per il mantenimento dell’impianto, oltre che consumi energetici ridotti, grazie all’alta efficienza di KON SWP."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X3305allegatoDEPLIANT1-1X_kon-swp_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X3305foto1-1X_kon-50-70-swp-ch_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3305foto2-1X_kon-50-70-swp-ap_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3305foto3-1X_kon-swp_logo-nanoprom.jpg"
+  ],
+  "imgs": [
+   "u3305-1.jpg",
+   "u3305-2.jpg",
+   "u3305-3.jpg"
+  ]
+ },
+ {
+  "key": "kon-100-115-swp",
+  "pid": "3306",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/3306/kon-100-115-swp",
+  "name": "KON 100-115 SWP",
+  "text": [
+   "Generatori a condensazione murali a gas naturale o GPL ad alta efficienza",
+   "per riscaldamento a scambio diretto in piscina",
+   "Gamma potenza: da 100 a 920 kW (in batteria)",
+   "DISPONIBILI IN 2 POTENZE DA 100 A 115 kW, INSTALLABILI ANCHE IN BATTERIE FINO A 8 CALDAIE (920 kW)",
+   "SCAMBIATORE IN ALLUMINIO/SILICIO/MAGNESIO, CON ESCLUSIVO TRATTATAMENTO NANOTECNOLOGICO 10-9",
+   "ELEVATA CAPACITÀ DI MODULAZIONE PER RAGGIUNGIMENTO E MANTENIMENTO DELLA TEMPERATURA COMFORT IN TEMPI RAPIDI",
+   "ACQUA CONVOGLIATA IN CALDAIA DIRETTAMENTE DALLA POMPA DELLA PISCINA",
+   "COMPATIBILITÀ SIA CON ACQUA CLORURATA CHE ACQUA SALATA",
+   "ALTA EFFICIENZA DI COMBUSTIONE E DI SCAMBIO TERMICO A GARANZIA DI BASSI CONSUMI ENERGETICI",
+   "Vantaggi del riscaldamento diretto",
+   "Collegamento facilitato",
+   "è possibile installare KON SWP direttamente sull’impianto già esistente senza cambiare nulla.",
+   "Impiego della pompa di ricircolo della piscina",
+   "non è necessario installare una seconda pompa per la circolazione, la stessa pompa utilizzata per la circolazione dell’acqua della piscina servirà anche per l’impianto di riscaldamento, tramite un by-pass manuale, per poter calibrare la portata dell’impianto di riscaldamento.",
+   "Non è necessario lo scambiatore di calore a piastre in titanio",
+   "l’acqua della piscina (clorurata o salata) entra direttamente in KON SWP senza ulteriori componenti.",
+   "Funzionamento a basse temperature",
+   "KON SWP, a condensazione, funziona alla stessa temperatura della piscina 28-30° C, massimizzandone l’efficienza.",
+   "Componenti idonei sia per acqua clorurata che per acqua salata",
+   "lo scambiatore di KON SWP è rivestito di uno speciale Trattamento di Nanotecnologia 10-9 per la protezione delle parti a contatto con l’acqua.",
+   "Grande risparmio economico",
+   "sia per la realizzazione che per il mantenimento dell’impianto, oltre che consumi energetici ridotti, grazie all’alta efficienza di KON SWP."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X3306allegatoDEPLIANT1-1X_kon-swp_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X3306foto1-1X_kon-100-115-swp-ch_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3306foto2-1X_kon-100-115-swp-ap_caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3306foto3-1X_kon-swp_logo-nanoprom.jpg"
+  ],
+  "imgs": [
+   "u3306-1.jpg",
+   "u3306-2.jpg",
+   "u3306-3.jpg"
+  ]
+ },
+ {
+  "key": "konf-200-400",
+  "pid": "2400",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/2400/konf-200-400",
+  "name": "KONf 200-400",
+  "text": [
+   "Generatore termico modulante a condensazione a basamento, a gas naturale o GPL, con bruciatore premix Low NOx, per interno e esterno (IPX5D)",
+   "Gamma potenza: da 200 a 400 kW",
+   "Armadio contenitore speciale per esterno",
+   "Flange di collegamento idraulico rapido tra più elementi termici DN80",
+   "Valvola a 3 vie di intercettazione idraulica sulla mandata e sfogo in",
+   "atmosfera",
+   "Valvola a 2 vie con Flow-stop d’intercettazione ritorno",
+   "Flangia di collegamento gas tra più elementi termici DN 50",
+   "Scarico fumi diametro 100 mm con presa analisi",
+   "Prese aria comburente protette",
+   "Pressione minima gas di funzionamento 15 mbar",
+   "Massima pressione disponibile alla base del camino 150 Pa",
+   "Temperatura massima ammissibile 100°C",
+   "Temperatura massima funzionamento 90°C",
+   "Rapporto di modulazione 1:10 (1:21)",
+   "Scambiatore primario in Al/Si/Mg interamente bagnato ultracompatto ad alta circolazione d’acqua (garanzia 5 anni) (1 per ogni elemento termico)",
+   "Regolatore elettronico digitale U-FLY con funzione di termoregolazione ed inoltre per controllo e gestione batteria",
+   "Funzioni accessorie: diagnostica parametri di funzionamento e guasti, antigelo, spazzacamino, post-circolazione e segnalazione guasti digitali",
+   "BCM 2.0: Porta di collegamento funzione ingresso 0-10 V per controllo esterno di modulazione temperatura generatore",
+   "Bassissime emissioni inquinanti, Low NOx, classe Va EN 15502-1",
+   "Pompa a basso consumo modulante di serie (1 per ogni elemento termico) (2: 200), (4: 400)",
+   "Pressostato di minima pressione gas",
+   "Pressostato di minima pressione acqua (1 per ogni elemento)",
+   "Livellostato di sicurezza drenaggio condensa (1 per ogni elemento)",
+   "Termostato fumi di sicurezza (1 per ogni elemento)",
+   "Grado di protezione IPX5D",
+   "Flange cieche"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2400allegatoDEPLIANT1-1X_konf-200-400_05-2021_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2400foto1-1X_konf-200-400-caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2400foto2-1X_konf-ap-caldaia-condensazione-condensation-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2400foto3-1X_konf-200-ap-caldaia-condensazione-condensation-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u2400-1.jpg",
+   "u2400-2.jpg",
+   "u2400-3.jpg"
+  ]
+ },
+ {
+  "key": "modulex-ext-100-1500",
+  "pid": "347",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/347/modulex-ext-100-1500",
+  "name": "MODULEX EXT 100-1500",
+  "text": [
+   "Sistema composto da generatore termico modulante a condensazione con anello primario, a gas naturale o GPL, pluribruciatore, sia da interno che da esterno (IPX5D), ErP A, Low NO",
+   "x",
+   "classe 6, Pressione sonora 52 dB(A)",
+   "Gamma potenza: da 100 a 1500 kW",
+   "Pressione d’esercizio: 6 bar",
+   "Per funzionamento in temperatura scorrevole profonda, a gas naturale o GPL.",
+   "Anello primario con separatore idraulico (mod. GT)",
+   "Scambiatore a piastre (mod. GTS), pompa modulante, filtro ad “Y” (ad esclusione della calza filtrante), kit INAIL completo di sicurezze",
+   "Ogni elemento termico in fusione di alluminio/magnesio/silicio, è costituito da camera di combustione con bruciatore ad irraggiamento totale, ventilatore modulante, valvola gas modulante, dispositivo di accensione e controllo fiamma BMM, sensore NTC di controllo temperatura e proprio termostato di sicurezza",
+   "Bruciatori a premiscelazione nel ventilatore con valvola clapet antireflusso integrata modulanti con combustore in “spugna metallica” ad irraggiamento.",
+   "Costituito da più elementi termici preassemblati contigui privi di intercettazione idraulica",
+   "Sistema di aspirazione/alimentazione dell’aria comburente dal locale caldaia o direttamente dall’esterno canalizzabile (optional)",
+   "Per installazione interna/esterna, realizzata con mantellatura totalmente impermeabile IPX5D elettrozincata con verniciatura a polveri epossipoliestere nel colore grigio",
+   "Installabile in batteria di 2 o più caldaie MODULEX fino a 8",
+   "Logica di funzionamento: ripartizione della potenza sul numero maggiore di elementi termici possibile al carico minimo possibile (fino a 12 kW fino a 350 oppure 22 kW da 440 a 1500) per l’ottenimento del massimo rendimento",
+   "Monitoraggio dello stato di funzionamento e delle temperature",
+   "Gestione degli allarmi e impostazione dei parametri",
+   "Sonde: Mandata e ritorno globali, esterna, bollitore",
+   "Completa di Termoregolazione Ufly P inserita nel pannello di comando a scomparsa",
+   "Attacchi idraulici, gas reversibili (fino a 350 kW)",
+   "Scarico fumi accessibile da 3 lati (per tutti i modelli)",
+   "FUNZIONI BCM 2.0",
+   "- Segnale 0-10 V alla pompa modulante in funzione dei parametri dell’impianto (compresa nella fornitura)",
+   "- Uscita analogica 0÷10V per il controllo di un circolatore modulante.",
+   "- Operatività di emergenza: anti black-out tramite BCM.",
+   "- Ripristino dopo 60 secondi del normale funzionamento dello stesso a “Setpoint costante”: 70°C (o impostabile diversamente), pot. max 50%",
+   "- Segnalazione Allarme",
+   "- Collegamento a pompa anello primario",
+   "- Collegamento sonda esterna",
+   "- Collegamento pompa accumulo/bollitore (A.C.S.)",
+   "2 diversi standard di comunicazione: disponibili in alternativa",
+   "- Interfaccia locale eBUS",
+   "- Interfaccia remota MODBUS"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X347allegatoDEPLIANT1-1X_modulex-ext_05_2023.pdf",
+   "https://www.unicalag.it/upload/blocchi/X347allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X347foto1-1X_modulex-ext_caldaia-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X347foto2-1X_modulex-ext-frontale_caldaia-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X347foto3-1X_modulex-ext-3-caldaia-condensazione-condensing-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u347-1.jpg",
+   "u347-2.jpg",
+   "u347-3.jpg"
+  ]
+ },
+ {
+  "key": "modulex-h-1500",
+  "pid": "5274",
+  "path": "caldaie-professionali-300/condensazione-alluminio",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/5274/modulex-h-1500",
+  "name": "MODULEX H% 1500",
+  "text": [
+   "PREMI E MENZIONI di",
+   "MODULEX H% 1500",
+   "â RED DOT DESIGN AWARD 2024",
+   "â ADI Design Index 2023",
+   "â GOOD DESIGN AWARD 2023",
+   "â Menzione Speciale della giuria tecnica (presieduta dal Politecnico di Milano) per MCE 2024 Excellence Awards",
+   "â Premio Eccellenze Lombarde 2023 (Regione ed ADI Lombardia)",
+   "Sistema composto da generatore termico modulante a condensazione con anello primario, a gas naturale o GPL, Low NOx, pluribruciatore, ErP A, Low NOx classe 6, Pressione sonora 52 dB(A)",
+   "Omologata per funzionare con il 20% di idrogeno nel metano",
+   "Potenza: fino a 1500 kW",
+   "Pressione d’esercizio: 6 bar",
+   "Design ad alto profilo tecnologico",
+   "Nuova mantellatura a sezioni studiata nei minimi particolari estetici e funzionali",
+   "Manutenzione ordinaria e straordinaria agevolata e velocizzata (anche da un singolo operatore) grazie alla completa removibilità della mantellatura, suddivisibile in sezioni dai pesi ridotti",
+   "Coperchio ultraleggero in fibra di carbonio (di appena 6 kg circa) per semplificare le operazioni sul generatore (operatore singolo)",
+   "Led di illuminazione indicanti l’operatività del generatore",
+   "Per funzionamento in temperatura scorrevole profonda, a gas naturale o GPL",
+   "Anello primario con separatore idraulico (mod. H% GT 1500 )",
+   "Scambiatore a piastre (mod. H% GTS 1500), pompa modulante, filtro ad “Y” (ad esclusione della calza filtrante), kit INAIL completo di sicurezze",
+   "Ogni elemento termico in fusione di alluminio/magnesio/silicio, è costituito da camera di combustione con bruciatore ad irraggiamento totale, ventilatore modulante, valvola gas modulante, dispositivo di accensione e controllo fiamma BMM, sensore NTC di controllo temperatura e proprio termostato di sicurezza",
+   "Bruciatori a premiscelazione nel ventilatore con valvola clapet antireflusso integrata modulanti con combustore in “spugna metallica” ad irraggiamento.",
+   "Costituito da più elementi termici preassemblati contigui privi di intercettazione idraulica",
+   "Sistema di aspirazione/alimentazione dell’aria comburente dal locale caldaia o direttamente dall’esterno canalizzabile (optional)",
+   "Installabile in batteria di 2 o più caldaie MODULEX H% fino a 8",
+   "Logica di funzionamento: ripartizione della potenza sul numero maggiore di elementi termici possibile al carico minimo possibile (22 kW) per l’ottenimento del massimo rendimento",
+   "Monitoraggio dello stato di funzionamento e delle temperature",
+   "Gestione degli allarmi e impostazione dei parametri",
+   "Sonde: Mandata e ritorno globali, esterna, bollitore",
+   "Regolazione Ufly P contenuta in un vano dedicato e protetto",
+   "Scarico fumi accessibile da 3 lati (per tutti i modelli)",
+   "Nuove e più efficienti prese d’aria per ottimizzare la combustione del generatore",
+   "FUNZIONI BCM 2.0",
+   "Segnale 0-10 V alla pompa modulante in funzione dei parametri dell’impianto (compresa nella fornitura)",
+   "- Uscita analogica 0÷10V per il controllo di un circolatore modulante.",
+   "- Operatività di emergenza: anti black-out tramite BCM.",
+   "- Ripristino dopo 60 secondi del normale funzionamento dello stesso a “Setpoint costante”: 70°C (o impostabile diversamente), pot. max 50%",
+   "- Segnalazione Allarme",
+   "- Collegamento a pompa anello primario",
+   "- Collegamento sonda esterna",
+   "- Collegamento pompa accumulo/bollitore (A.C.S.)",
+   "2 diversi standard di comunicazione: disponibili in alternativa",
+   "- Interfaccia locale eBUS",
+   "- Interfaccia remota MODBUS"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X5274allegatoDEPLIANT1-1X_modulex-h_22.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X5274foto1-1X_modulex-h-caldaia-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X5274foto2-1X_modulex-h-ap-caldaia-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X5274foto4-1X_modulex-h-laterale-caldaia-condensazione-condensing-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u5274-1.jpg",
+   "u5274-2.jpg",
+   "u5274-3.jpg"
+  ]
+ },
+ {
+  "key": "modal-64-291",
+  "pid": "315",
+  "path": "caldaie-professionali-300/pressurizzate-a-tubi-fumo",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/315/modal-64-291",
+  "name": "MODAL 64-291",
+  "text": [
+   "Caldaia pressurizzata in acciaio ad inversione di fiamma per bruciatori soffiati di gas, gasolio",
+   "Gamma potenza: da 64 a 291 kW",
+   "Pressione d’esercizio: 6 bar",
+   "Camera di combustione ad inversione di fiamma",
+   "Elevata resistenza alla condensa grazie a:",
+   "- decentramento del focolare rispetto al fasciame",
+   "- impiego di tubi fumo alto spessore",
+   "- effetto aletta sulle saldature tubi sulla piastra posteriore (Brevettato)",
+   "Turbolatori elicoidali anticondensa",
+   "Riduzione delle dispersioni del mantello grazie all’alta coibentazione con pannelli in lana minerale antistrappo (spessore 60 mm) e alla porta in fibra ceramica (- 30% dispersioni per irraggiamento)",
+   "Fondo irrobustito con profili a “C”",
+   "Porta registrabile con doppia apertura (a destra e a sinistra)",
+   "Pannello di comando e controllo situato all’esterno del mantello"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X315allegatoDEPLIANT1-1X_modal_05-2021_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X315foto1-1X_modal-caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X315foto2-1X_modal-2-caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X315foto3-1X_modal-3-caldaia-pressurizzata-pressurized-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u315-1.jpg",
+   "u315-2.jpg",
+   "u315-3.jpg"
+  ]
+ },
+ {
+  "key": "ellprex-420-7000",
+  "pid": "319",
+  "path": "caldaie-professionali-300/pressurizzate-a-tubi-fumo",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/319/ellprex-420-7000",
+  "name": "ELLPREX 420-7000",
+  "text": [
+   "Caldaia pressurizzata ad inversione di fiamma con focolare flottante dal modello 760, corpo in acciaio per bruciatori soffiati di gas, gasolio o nafta",
+   "Gamma potenza: da 420 a 7000 kW",
+   "Pressione di esercizio: 6 bar",
+   "Camera di combustione ad inversione di fiamma",
+   "Fasciame di forma ellittica fino a 970 kW",
+   "Elevata resistenza alla condensa grazie a: - decentramento del focolare rispetto al fasciame - effetto aletta su saldature tubi della piastra posteriore (Brevettato)",
+   "Ottima silenziosità di funzionamento dovuta alla bassa contropressione del lato fumi",
+   "Elevata resistenza meccanica grazie al focolare flottante (saldato solo anteriormente e quindi libero di dilatarsi) dal modello 760 e superiori",
+   "Turbolatori elicoidali anticondensa",
+   "Riduzione delle dispersioni del mantello grazie all’alta coibentazione con materassino in lana minerale antistrappo (spessore 80 mm) e alla porta con isolamento in cemento super leggero riciclabile (-30% dispersioni per irraggiamento)",
+   "Porta registrabile con doppia apertura (a destra e a sinistra)",
+   "Omologazione in gamma di potenza variabile",
+   "Pannello di comando e controllo di tipo termostatico, esterno al mantello (elettronico su richiesta)",
+   "Regolazione 2° stadio bruciatore per pannello standard",
+   "Costruz. sec. EN 303, 1a p. - tubi in acciaio al carbonio (DIN 1626)",
+   "Doppia guaina portabulbi (3 per ciascuna)"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X319allegatoDEPLIANT1-1X_ellprex_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X319allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X319foto1-1X_ellprex-fondo-nero-caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X319foto2-1X_ellprex-5000_caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X319foto5-1X_ellprex-5000-1_caldaia-pressurizzata-pressurized-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u319-1.jpg",
+   "u319-2.jpg",
+   "u319-3.jpg"
+  ]
+ },
+ {
+  "key": "tristar-2s-450-6100",
+  "pid": "1012",
+  "path": "caldaie-professionali-300/pressurizzate-a-tubi-fumo",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/1012/tristar-2s-450-6100",
+  "name": "TRISTAR 2S 450-6100",
+  "text": [
+   "Caldaia pressurizzata ad inversione di fiamma con focolare flottante, corpo in acciaio al carbonio, per bruciatori a gas anche LOW NOx",
+   "Gamma potenza: da 450 a 6100 kW",
+   "Pressione max di esercizio: 6 bar",
+   "Omologazione in banda di potenza",
+   "Fasciame di forma ellittica in acciaio al carbonio (fino a 870 kW) - dimensioni contenute in larghezza, riduzione condensazioni",
+   "Focolare vincolato fino a 560 kW, flottante, per riduzione stress termomeccanico, da 680 a 3100 kW e da 3500 a 6100 kW, dotato di appositi setti circolari di giunzione interposti tra il fondo del focolare dal lato acqua e la piastra tubiera posteriore, con possibilità di assorbimento delle dilatazioni",
+   "Terzo giro effettivo con tubi speciali multilamellari bimetallici, ø1” 1/2 - prima sezione d’invito con turbolatore, seconda sezione trafilata multiradiale in alluminio che assicura elevatissimo scambio termico resistendo alle condense (Brevetto) -effetto aletta sulle saldature tubi della piastra posteriore (Brevetto)",
+   "Percorso guidato e frenato dell’acqua all’interno del corpo mediante deflettori interni",
+   "Coibentazione ad alto spessore",
+   "Porta registrabile in senso verticale/trasversale/assiale con doppia apertura (a destra e a sinistra), con isolamento in cemento super leggero, riciclabile",
+   "Costruzione secondo EN 303, 1a parte, - tubi in acciaio al carbonio secondo DIN 1626, 2 attacchi da ½” per guaine con diametro interno da 15 mm (adatte per alloggiare 3 bulbi ciascuna)",
+   "Versione “SC” (scomposta)",
+   "- Fornita da assemblare in locale caldaia, disponibile fino al mod. 870"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X1012allegatoDEPLIANT1-1X_tristar-2s_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X1012allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X1012foto1-1X_tristar-2s_caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1012foto3-1X_tristar-2s-spaccato-caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1012foto2-1X_tubi-fumo-speciali-tristar.jpg"
+  ],
+  "imgs": [
+   "u1012-1.jpg",
+   "u1012-2.jpg",
+   "u1012-3.jpg"
+  ]
+ },
+ {
+  "key": "tristar-3g-2s-65-3000",
+  "pid": "327",
+  "path": "caldaie-professionali-300/pressurizzate-a-tubi-fumo",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/327/tristar-3g-2s-65-3000",
+  "name": "TRISTAR 3G 2S 65-3000",
+  "text": [
+   "Caldaia pressurizzata a 3 giri di fumo con focolare passante",
+   "Corpo in acciaio e tubi di fumo speciali progressivi in acciaio al carbonio con inserti in alluminio “EASYSTREAM PIPE” brevettati adatti per bruciatori a gas anche LOW NO",
+   "x",
+   "Gamma potenza: da 65 a 3000 kW",
+   "Pressione max esercizio: 6 bar",
+   "Basse emissioni inquinanti grazie alla riduzione del carico specifico",
+   "Percorso fumi a tre giri senza inversione in camera di combustione in un corpo ovale (focolare passante)",
+   "Effetto aletta anticondensa sulle saldature tubi piastra posteriore",
+   "Camera di combustione con assoluta resistenza termomeccanica alla condensa grazie al decentramento del focolare",
+   "Terzo giro effettivo con tubi speciali “EASYSTREAM PIPE”, Ø 1” 1/2",
+   "Prima sezione d’invito con turbolatore",
+   "Seconda sezione trafilata multiradiale in Alluminio che assicura elevatissimo scambio resistendo alle condense (Brevetto Unical)",
+   "Percorso guidato e frenato dell’acqua all’interno del corpo mediante deflettore interno",
+   "Camera fumi in acciaio al carbonio predisposta per ispezione e scarico condensa",
+   "Fasciame circolare per potenze oltre 1000 kW",
+   "Pannello di comando e controllo di tipo termostatico esterno al mantello (PannellI elettronici con termoregolazione opzionali) posteriormente (posteriori per 65 ed 85 kW)",
+   "Coibentazione con materassino lana minerale antistrappo ø100 mm",
+   "Porta con isolamento in fibra ceramica (mod. 80÷125), cemento super leggero riciclabile per le potenze superiori",
+   "Porta interamente registrabile con doppia apertura",
+   "Cerniere di sostegno porta ancorate a contropiastra antivibrazione (fino a 1900 kW)",
+   "Omologazione in gamma di potenza variabile",
+   "Costruzione secondo EN 303, 1a parte",
+   "Parti in pressione e tubi in acciaio costruiti sec. Euronorm 25 e 28",
+   "Versione gasolio a richiesta, con tubi esalobati speciali completamente rullati, costituiti da un tubo esterno di 52 mm con all’interno una raggiera di sei settori in acciaio al carbonio.",
+   "Versione “SC” (scomposta)",
+   "- Fornita da assemblare in locale caldaia, disponibile fino al mod. 1320"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X327allegatoDEPLIANT1-1X_tristar-3g-2s_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X327allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X327foto1-1X_ellprex-fondo-nero-caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X327foto2-1X_tristar-3g-2s-caldaia-pressurizzata-pressurized-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X327foto4-1X_tubi-fumo-speciali-tristar.jpg"
+  ],
+  "imgs": [
+   "u327-1.jpg",
+   "u327-2.jpg",
+   "u327-3.jpg"
+  ]
+ },
+ {
+  "key": "sanical",
+  "pid": "351",
+  "path": "caldaie-professionali-300/bollitori-ad-accumulo",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/bollitori-ad-accumulo/351/sanical",
+  "name": "SANICAL",
+  "text": [
+   "Preparatore di A.C.S. ad accumulo con scambiatore elicoidale",
+   "Capacità: da 150 a 1000 litri",
+   "Serbatoio in acciaio al carbonio",
+   "Trattamento interno: vetrificazione a due mani",
+   "Scambiatore ellittico ad ampia superficie",
+   "Isolamento termico in poliuretano rigido da 50 mm (fino al 600) e morbido da 100 mm (per modelli 800 e 1000)",
+   "Flangia ispezionabile dotata di anodo sacrificale, termostato, termometro, attacco ricircolo",
+   "Integrabile su tutti i tipi di impianti, anche solari"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X351allegatoDEPLIANT1-1X_sanical_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X351foto1-1X_sanical-3-bollitore-verticale-storage-tank-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X351foto2-1X_sanical-1-bollitore-verticale-storage-tank-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X351foto3-1X_sanical-2-bollitore-verticale-storage-tank-unical.jpg"
+  ],
+  "imgs": [
+   "u351-1.jpg",
+   "u351-2.jpg",
+   "u351-3.jpg"
+  ]
+ },
+ {
+  "key": "ufly-p",
+  "pid": "6244",
+  "path": "caldaie-professionali-300/controlli-e-pannelli-comando",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/controlli-e-pannelli-comando/6244/ufly-p",
+  "name": "Ufly P",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X6244allegatoDEPLIANT1-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X6244foto1-1X_ufly-p-unical.jpg"
+  ],
+  "imgs": [
+   "u6244-1.jpg"
+  ]
+ },
+ {
+  "key": "pannello-master-ufly-p",
+  "pid": "6246",
+  "path": "caldaie-professionali-300/controlli-e-pannelli-comando",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/controlli-e-pannelli-comando/6246/pannello-master-ufly-p",
+  "name": "PANNELLO MASTER UFLY P",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X6246allegatoDEPLIANT1-1X_pannelli-comando_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X6246foto1-1X_pannello-master-ufly-p-unical.jpg"
+  ],
+  "imgs": [
+   "u6246-1.jpg"
+  ]
+ },
+ {
+  "key": "pannello-cascata-ufly-p",
+  "pid": "6248",
+  "path": "caldaie-professionali-300/controlli-e-pannelli-comando",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/controlli-e-pannelli-comando/6248/pannello-cascata-ufly-p",
+  "name": "PANNELLO CASCATA UFLY P",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X6248allegatoDEPLIANT1-1X_pannelli-comando_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X6248foto1-1X_pannello-cascata-ufly-p-unical.jpg"
+  ],
+  "imgs": [
+   "u6248-1.jpg"
+  ]
+ },
+ {
+  "key": "pannello-comandi-standard",
+  "pid": "6250",
+  "path": "caldaie-professionali-300/controlli-e-pannelli-comando",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/controlli-e-pannelli-comando/6250/pannello-comandi-standard",
+  "name": "PANNELLO COMANDI STANDARD",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X6250allegatoDEPLIANT1-1X_pannelli_comando_2023.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X6250foto1-1X_pannello-comandi-standard-unical.jpg"
+  ],
+  "imgs": [
+   "u6250-1.jpg"
+  ]
+ },
+ {
+  "key": "bahr-uno-cb",
+  "pid": "3699",
+  "path": "industriale-369/vapore/bahr-uno",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/bahr-uno/3699/bahr-uno-cb",
+  "name": "BAHR'UNO CB",
+  "text": [
+   "Generatore di vapore a bassa pressione, ad inversione di fiamma, con efficienza da 91% (STD) a 95% (HP) in funzione della tipologia di tubo impiegato.",
+   "La serie BAHR’UNO CB è una famiglia di generatori di vapore a bassa pressione, a tubi da fumo del tipo ad inversione di fiamma con fondo bagnato.",
+   "È progettata per una pressione di sicurezza massima fino a 0,98 bar. La gamma comprende vari modelli con producibilità di vapore da 100 a 1000 kg/h.",
+   "Ai sensi della legislazione vigente, la famiglia dei generatori di vapore a bassa pressione BAHR’UNO CB è stata sottoposta a valutazione di conformità da parte di un Organismo Notificato. La conformità ai Requisiti Essenziali di Sicurezza della Direttiva Europea 2014/68/UE del corpo in pressione è testimoniata dalla marcatura CE P.E.D."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X3699allegatoDEPLIANT1-1X_bahr-uno-cb_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X3699allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X3699foto3-1X_bahr-uno-cb-generatore-vapore-inversione-fiamma-reserved-flame-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3699foto1-1X_bahr-uno-cb-fr-generatore-vapore-inversione-fiamma-reserved-flame-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3699foto2-1X_bahr-uno-cb-lat-generatore-vapore-inversione-fiamma-reserved-flame-steam-generator-unical.jpg"
+  ],
+  "imgs": [
+   "u3699-1.jpg",
+   "u3699-2.jpg",
+   "u3699-3.jpg"
+  ]
+ },
+ {
+  "key": "bahrrsquouno",
+  "pid": "372",
+  "path": "industriale-369/vapore/bahr-uno",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/bahr-uno/372/bahrrsquouno",
+  "name": "BAHR’UNO",
+  "text": [
+   "Generatore di vapore a bassa pressione, ad inversione di fiamma, con efficienza da 91% a 97%",
+   "in funzione della tipologia di tubo impiegato (OR, HPO, HP).",
+   "La serie BAHR’UNO è una famiglia di generatori di vapore a bassa pressione, a tubi da fumo del tipo ad inversione di fiamma con fondo bagnato.",
+   "È progettata per una pressione di sicurezza massima fino a 0,98 bar. La gamma comprende vari modelli con producibilità di vapore da 140 a 4000 kg/h",
+   "Ai sensi della legislazione vigente, la famiglia dei generatori di vapore a bassa pressione BAHR’UNO è stata sottoposta a valutazione di conformità da parte di un Organismo Notificato. La conformità ai Requisiti Essenziali di Sicurezza della Direttiva Europea 2014/68/UE del corpo in pressione è testimoniata dalla marcatura CE P.E.D."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X372allegatoDEPLIANT1-1X_bahr-uno_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X372allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X372foto1-1X_bahr-uno-2021-generatore-vapore-inversione-fiamma-reserved-flame-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X372foto2-1X_bahr-uno-2021-laterale-generatore-vapore-inversione-fiamma-reserved-flame-steam-generator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X372foto3-1X_tubi-esa.jpg"
+  ],
+  "imgs": [
+   "u372-1.jpg",
+   "u372-2.jpg",
+   "u372-3.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-basic",
+  "pid": "3072",
+  "path": "industriale-369/vapore/quadri-elettrici-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/quadri-elettrici-vapore/3072/quadro-elettrico-basic",
+  "name": "Quadro elettrico BASIC",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X3072allegatoDEPLIANT1-1X_quadri-elettrici_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X3072allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X3072foto1-1X_quadro-comandi-basic-2021.jpg"
+  ],
+  "imgs": [
+   "u3072-1.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-basic-p",
+  "pid": "3073",
+  "path": "industriale-369/vapore/quadri-elettrici-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/quadri-elettrici-vapore/3073/quadro-elettrico-basic-p",
+  "name": "Quadro elettrico BASIC-P",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X3073allegatoDEPLIANT1-1X_quadri-elettrici_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X3073allegatoDEPLIANT2-1X_industrial-range_flyer_2026_en.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X3073foto1-1X_quadro-comandi-basic-p.jpg"
+  ],
+  "imgs": [
+   "u3073-1.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-iml-industrial-multi-logic",
+  "pid": "3074",
+  "path": "industriale-369/vapore/quadri-elettrici-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/quadri-elettrici-vapore/3074/quadro-elettrico-iml-industrial-multi-logic",
+  "name": "Quadro elettrico IML (Industrial Multi Logic)",
+  "text": [
+   "CARATTERISTICHE",
+   "Logica di controllo basata su PLC di primaria marca internazionale (eventuali marche specifiche a richiesta)",
+   "Schermo 10” touch screen con interfaccia grafica",
+   "Regolazione bruciatore mono, bistadio, tristadio, modulante",
+   "Regolazione livello acqua ON/OFF o modulante, con valvola o con inverter",
+   "Nr. 2 livellostato PED di sicurezza basso livello",
+   "Possibilità di realizzazione a cassetta oppure a basamento",
+   "Espandibilità mediante kits opzionali",
+   "Possibilità di visualizzazione statistiche utenze caldaia (e Impianto) e trend valori di interesse",
+   "Possibilità di gestione singolo generatore oppure cascata (se presenti più caldaie)",
+   "Capacità di comunicazione via Modbus TCP/IP o Profinet",
+   "Supervisione e gestione Caldaia e Impianto tramite VNC o VPN",
+   "Alimentazione standard: 400 Vac trifase con Neutro - 50 Hz (alimentazioni elettriche differenti a richiesta)",
+   "Grado di protezione IP54",
+   "Semplicità ed efficienza",
+   "Il quadro elettrico di caldaia contiene le apparecchiature di comando e controllo del generatore. Raccoglie i segnali digitali ed analogici provenienti dalla caldaia e dal bruciatore ed alimenta tutte le varie utenze a bordo del gruppo caldaia-bruciatore.",
+   "Il quadro di Caldaia è previsto per una alimentazione standard di 400 Vac trifase con Neutro a 50 Hz ed avrà un grado di protezione IP 54.",
+   "Viene equipaggiato con un PLC che gestisce tutte le logiche di controllo del gruppo Caldaia-Bruciatore.",
+   "Le sicurezze della caldaia sono realizzate con strumenti certificati e gestiti elettro-meccanicamente tramite modulo di sicurezza in terza categoria.",
+   "Possibilità di integrare nel sistema di controllo le sicurezze del bruciatore su specifica richiesta.",
+   "Il sistema prevede per tutte le utenze di caldaia (escluso il bruciatore) e dove ciò è possibile il comando manuale.",
+   "Lo scopo del comando manuale e per un semplice test funzionale oppure per il raggiungimento delle condizioni minime di accensione della caldaia in automatico."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X3074allegatoDEPLIANT1-1X_quadri-elettrici_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X3074allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X3074foto1-1X_quadro-comandi-iml-2020.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3074foto2-1X_pannello-a-terra-2020-iml.jpg",
+   "https://www.unicalag.it/upload/blocchi/X3074foto3-1X_interfaccia-iml-it-unical.jpg"
+  ],
+  "imgs": [
+   "u3074-1.jpg",
+   "u3074-2.jpg",
+   "u3074-3.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-iml-ft-industrial-multi-logic-full-touch",
+  "pid": "5550",
+  "path": "industriale-369/vapore/quadri-elettrici-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/quadri-elettrici-vapore/5550/quadro-elettrico-iml-ft-industrial-multi-logic-full-touch",
+  "name": "Quadro elettrico IML FT (Industrial Multi Logic Full Touch)",
+  "text": [
+   "Logica di controllo basata su PLC di primaria marca internazionale",
+   "Schermo 10” touch screen con interfaccia grafica attraverso il quale è possibile accedere a tutte le funzioni del quadro elettrico e del generatore, non dovendo ricorrere a pulsanti / selettori",
+   "Realizzazione a cassetta (no basamento)",
+   "Configurazione “chiusa” in n. 4 versioni diverse che ne consente la disponibilità immediata a magazzino per generatori di potenzialità fino a 3000 kg/h (superiori a richiesta, con medesime funzionalità)",
+   "Quadro configurato in 4 differenti versioni, ogni versione successiva comprende tutte le funzioni delle versioni inferiori:",
+   "- BASE (no esenzioni)",
+   "- ESENZIONE 24H",
+   "- ESENZIONE 72H",
+   "- INDUSTRIA 4.0",
+   "I set di funzioni predispostI consentono di rispondere alle richieste della maggior parte degli impianti",
+   "Regolazione bruciatore mono, bistadio, modulante (con modulatore esterno)",
+   "Regolazione livello acqua ON/OFF o modulante, con valvola o con inverter",
+   "Nr. 2 livellostati PED di sicurezza basso livello",
+   "Possibilità di visualizzazione statistiche utenze caldaia (e Impianto) e trend valori di interesse - dati variabili in base alla versione",
+   "Possibilità di gestione singolo generatore (in futuro: gestione cascata se presenti più caldaie)",
+   "Capacità di comunicazione via Modbus RS485",
+   "Supervisione e gestione caldaia tramite VNC o VPN (setup da remoto per parametri base - funzioni di sicurezza non remotabili)",
+   "Alimentazione standard: 400 Vac trifase con Neutro - 50 Hz",
+   "Grado di protezione IP54",
+   "Spazio disponibile interno quadro: ~ 15% (non previsti ampliamenti)",
+   "Per le funzioni specifiche di ogni versione, vedere tabella alla pagina seguente"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X5550allegatoDEPLIANT1-1X_quadri-elettrici_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X5550allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X5550foto1-1X_quadro-comandi-iml-ft-unica-steamer.jpg",
+   "https://www.unicalag.it/upload/blocchi/X5550foto2-1X_schermate-quadro-iml-ft-1.jpg",
+   "https://www.unicalag.it/upload/blocchi/X5550foto3-1X_schermate-quadro-iml-ft-2.jpg"
+  ],
+  "imgs": [
+   "u5550-1.jpg",
+   "u5550-2.jpg",
+   "u5550-3.jpg"
+  ]
+ },
+ {
+  "key": "src-or",
+  "pid": "2086",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/2086/src-or",
+  "name": "SRC OR",
+  "text": [
+   "Serbatoio di raccolta condense per generatore di vapore",
+   "Capacità: da 200 a 5000 litri",
+   "Serbatoio di alimentazione acqua per generatore di vapore, predisposto per la raccolta e lo stoccaggio della condensa e per l’eventuale reintegro con acqua trattata.",
+   "Esecuzione cilindrica verticale.",
+   "Dotato di basamento d’acciaio che consente l’installazione sia a terra che ad un’altezza adeguata per evitare il fenomeno della cavitazione.",
+   "Il serbatoio miscela automaticamente le condense di ritorno dell’impianto con l’acqua di reintegro chimicamente trattata.",
+   "Coibentato con isolante PU Flex sp. 50 mm e rivestito con mantello in PVC."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2086allegatoDEPLIANT1-1X_src-or_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2086allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2086foto1-1X_src-or-2021-serbatoio-raccolta-condense-tank-condensate-collection-unical.jpg"
+  ],
+  "imgs": [
+   "u2086-1.jpg"
+  ]
+ },
+ {
+  "key": "src",
+  "pid": "1096",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/1096/src",
+  "name": "SRC",
+  "text": [
+   "Serbatoio di raccolta condense per generatori di vapore",
+   "Capacità: da 500 a 16000 litri",
+   "Serbatoio di alimentazione acqua per generatore di vapore, predisposto per la raccolta e lo stoccaggio della condensa e per l’eventuale reintegro con acqua trattata.",
+   "Esecuzione cilindrica orizzontale con fondi bombati.",
+   "Basamento d’acciaio che consente l’installazione sia a terra che ad un’altezza adeguata per evitare il fenomeno della cavitazione.",
+   "Miscela automaticamente delle condense di ritorno dell’impianto con l’acqua di reintegro chimicamente trattata.",
+   "Sistema di gestione elettronico del livello dell’acqua e dei relativi allarmi (troppo basso e troppo alto).",
+   "Coibentazione con isolante in lana di roccia ad alte densità sp. 50 mm e rifinito con mantello in lamierino d’alluminio goffrato."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X1096allegatoDEPLIANT1-1X_src_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X1096allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X1096foto1-1X_src-2023-frontale-serbatoio-raccolta-condense-tank-condensate-collection-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1096foto2-1X_src-2023-laterale-serbatoio-raccolta-condense-tank-condensate-collection-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1096foto3-1X_src-2021-frontale-serbatoio-raccolta-condense-tank-condensate-collection-unical.jpg"
+  ],
+  "imgs": [
+   "u1096-1.jpg",
+   "u1096-2.jpg",
+   "u1096-3.jpg"
+  ]
+ },
+ {
+  "key": "dear",
+  "pid": "380",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/380/dear",
+  "name": "DEAR",
+  "text": [
+   "Degasatore atmosferico per generatori di vapore",
+   "Capacità: da 500 a 16000 litri",
+   "Serbatoio per la degassificazione (parziale) dell’acqua a pressione atmosferica.",
+   "Il vapore necessario a ridurre i gas disciolti nell’acqua è immesso per mezzo di lance posizionate nella parte bassa del serbatoio. L’alimentazione del vapore è regolata da un termostato elettromeccanico impostato alla temperatura di 95°C.",
+   "In esecuzione cilindrica orizzontale, con fondi bombati, dotato di basamento in acciaio che consente l’installazione ad un’altezza adeguata per evitare il fenomeno della cavitazione.",
+   "Dotato di un sistema di gestione elettronico del livello dell’acqua e dei relativi allarmi (troppo basso e troppo alto).",
+   "Coibentato con isolante in lana di roccia ad alte densità e rifinito con mantello in lamierino d’alluminio goffrato."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X380allegatoDEPLIANT1-1X_dear_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X380allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X380foto1-1X_dear-2023-degasatore-atmosferico-deaerator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X380foto2-1X_dear-2023-laterale-atmosferico-deaerator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X380foto3-1X_dear-2021-frontale-degasatore-atmosferico-deaerator-unical.jpg"
+  ],
+  "imgs": [
+   "u380-1.jpg",
+   "u380-2.jpg",
+   "u380-3.jpg"
+  ]
+ },
+ {
+  "key": "dete",
+  "pid": "382",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/382/dete",
+  "name": "DETE",
+  "text": [
+   "Degasatore termofisico pressurizzato per generatori di vapore.",
+   "Capacità: da 1000 a 24000 litri",
+   "Serbatoio per la degasazione totale dell’acqua, di tipo pressurizzato.",
+   "Le condizioni ottimali di lavoro (temperatura 105°C e pressione interna di circa 0,4 bar) sono gestiti da un sistema elettronico",
+   "Il vapore necessario a ridurre i gas disciolti nell’acqua è immesso per mezzo di lance posizionate nella parte bassa del serbatoio e da un sistema modulante che inietta vapore all’interno della torretta di degasazione.",
+   "Il serbatoio è in esecuzione cilindrica orizzontale, con fondi bombati, dotato di basamento in acciaio che consente l’installazione ad un’altezza adeguata per evitare il fenomeno",
+   "della cavitazione.",
+   "È dotato di un sistema di gestione elettronico del livello dell’acqua e dei relativi allarmi (troppo basso e troppo alto).",
+   "Coibentato con isolante in lana di roccia ad alte densità e rifinito con mantello in lamierino d’alluminio goffrato.",
+   "NOTA: alla degasazione termofisica va sempre abbinata una degasazione chimica."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X382allegatoDEPLIANT1-1X_dete_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X382allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X382foto1-1X_dete-2026-degasatore-atmosferico-deaerator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X382foto2-1X_dete-2026-laterale-degasatore-atmosferico-deaerator-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X382foto3-1X_dete-2026-frontale-degasatore-atmosferico-deaerator-unical.jpg"
+  ],
+  "imgs": [
+   "u382-1.jpg",
+   "u382-2.jpg",
+   "u382-3.jpg"
+  ]
+ },
+ {
+  "key": "serbha",
+  "pid": "1098",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/1098/serbha",
+  "name": "SERBHA",
+  "text": [
+   "Serbatoio raffreddatore di raccolta scarichi",
+   "Capacità: da 100 a 1200 litri",
+   "Serbatoio per l’espansione e il raffreddamento degli spurghi del generatore di vapore, per permetterne l’evacuazione alla temperatura adeguata e consentita.",
+   "Costruito in acciaio al carbonio, struttura verticale con gambe di sostegno per fissaggio a terra; verniciato esternamente.",
+   "Dispone di varie connessioni flangiate per collegamento agli spurghi ed alla rete fognaria; valvola di controllo temperatura per immissione di acqua fredda.",
+   "I serbatoi di spurgo SERBHA sono progettati in conformità alla Direttiva Europea 2014/68/UE."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X1098allegatoDEPLIANT1-1X_serbha_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X1098allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X1098foto1-1X_serbha-2021-serbatoio-raffreddatore-blow-down-cooler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1098foto2-1X_serbha-2021-alto-serbatoio-raffreddatore-blow-down-cooler-unical.jpg"
+  ],
+  "imgs": [
+   "u1098-1.jpg",
+   "u1098-2.jpg"
+  ]
+ },
+ {
+  "key": "soppalchi-di-sostegno",
+  "pid": "4210",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/4210/soppalchi-di-sostegno",
+  "name": "Soppalchi di sostegno",
+  "text": [
+   "Per serbatoi (tipo SRC) e degasatori (tipo DEAR, DETE)",
+   "progettati e costruiti secondo UNI EN 1090, provvisti di scaletta, passerella e relazione di calcolo strutturale ove necessario e richiesto.",
+   "Dimensionamento a specifica richiesta, da concordare con Ufficio Prevendita."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X4210allegatoDEPLIANT1-1X_pieghevole-gamma-industriale-2021_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X4210foto1-1X_soppalco-sostegno-vapore.jpg",
+   "https://www.unicalag.it/upload/blocchi/X4210foto2-1X_soppalco-ridotto.jpg"
+  ],
+  "imgs": [
+   "u4210-1.jpg",
+   "u4210-2.jpg"
+  ]
+ },
+ {
+  "key": "collettori-vapore",
+  "pid": "4211",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/4211/collettori-vapore",
+  "name": "Collettori Vapore",
+  "text": [
+   "Marcati CE secondo direttiva PED 2014/68/EU, dimensionati secondo richieste specifiche dell’impianto per quanto riguarda portata e pressione vapore, numero e diametro stacchi",
+   "A richiesta possibilità di fornire selle di sostegno, coibentazione, valvolame.",
+   "Dimensionamento a specifica richiesta, da concordare con Ufficio Prevendita."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X4211allegatoDEPLIANT1-1X_pieghevole-gamma-industriale-2023_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X4211foto1-1X_collettori-vapore.jpg"
+  ],
+  "imgs": [
+   "u4211-1.jpg"
+  ]
+ },
+ {
+  "key": "kit-opzionali-vapore",
+  "pid": "390",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/390/kit-opzionali-vapore",
+  "name": "Kit Opzionali Vapore",
+  "text": [
+   "KIT ESENZIONE 24H",
+   "Kit accessori per esercizio senza supervisione continua per 24h",
+   "KIT ESENZIONE 72H",
+   "Kit accessori per esercizio senza supervisione continua per 72h",
+   "KIT TDS",
+   "Gruppo controllo salinità",
+   "KIT BLOW DOWN",
+   "Gruppo scarico automatico",
+   "KIT 2a POMPA",
+   "Kit seconda elettropompa acqua di alimentazione",
+   "KIT EC (gas) / KIT EC (gasolio)",
+   "Kit economizzatore interno a cassa fumi per incremento rendimento",
+   "KIT ECONOMIZZATORE per preriscaldo circuito esterno a caldaia",
+   "KIT DOPPIO ECONOMIZZATORE",
+   "di primo e secondo stadio",
+   "KIT MODULAZIONE ALIMENTO ACQUA",
+   "con valvola elettrica / pneumatica / con inverter per pompa di alimentazione",
+   "KIT SAMPLE COOLER",
+   "Gruppo raffreddatore campioni",
+   "KIT DRY RUN PROTECTION",
+   "Protezione da funzionamento a secco per pompa e alimento acqua",
+   "KIT ANTI ALLAGAMENTO",
+   "Protezione caldaia da allagamento durante la fase di raffreddamento/abbassamento pressione",
+   "KIT VALVOLA ELETTRICA MODULANTE SU PRESA VAPORE",
+   "applicazione in abbinamento a quadro elettrico tipo IML",
+   "KIT U-fi (in abbinamento a quadri IML)",
+   "per connessione del gruppo termico ad internet senza stesura di cavi di rete e senza inserire l’impianto nella rete aziendale"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X390allegatoDEPLIANT1-1X_kit-opzionali-vapore_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X390allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X390foto1-1X_kit-opzionale-vapore-1.jpg",
+   "https://www.unicalag.it/upload/blocchi/X390foto2-1X_kit-opzionale-vapore-2.jpg",
+   "https://www.unicalag.it/upload/blocchi/X390foto3-1X_kit-opzionale-vapore-5.jpg"
+  ],
+  "imgs": [
+   "u390-1.jpg",
+   "u390-2.jpg",
+   "u390-3.jpg"
+  ]
+ },
+ {
+  "key": "av",
+  "pid": "13604",
+  "path": "industriale-369/vapore/accessori-vapore",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/13604/av",
+  "name": "AV",
+  "text": [
+   "Accumulatore di vapore in acciaio al carbonio per generatori di vapore.",
+   "Capacità: da 500 a 30000 litri",
+   "Serbatoio di accumulo vapore per generatori di vapore, la cui funzione di accumulo è quella di polmone in tutte le applicazioni dove la richiesta di vapore è molto variabile e in tutte le applicazioni nelle quali il contenuto di vapore della caldaia è insufficiente per gestire i numerosi transitori, permettendo a quest’ultimo di lavorare in modo lineare"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X13604allegatoDEPLIANT1-1X_av_it_10-2026.pdf",
+   "https://www.unicalag.it/upload/blocchi/X13604allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X13604foto1-1X_av-accumulatore-di-vapore-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X13604foto2-1X_av-laterale-accumulatore-di-vapore-unical.jpg"
+  ],
+  "imgs": [
+   "u13604-1.jpg",
+   "u13604-2.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-basic-p_sh",
+  "pid": "2107",
+  "path": "industriale-369/acqua-surriscaldata/quadri-elettrici-acqua-surriscaldata",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/quadri-elettrici-acqua-surriscaldata/2107/quadro-elettrico-basic-p_sh",
+  "name": "Quadro elettrico BASIC-P_SH",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2107allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2107foto1-1X_quadro-basic-p_sh.jpg"
+  ],
+  "imgs": [
+   "u2107-1.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-iml_sh",
+  "pid": "2108",
+  "path": "industriale-369/acqua-surriscaldata/quadri-elettrici-acqua-surriscaldata",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/quadri-elettrici-acqua-surriscaldata/2108/quadro-elettrico-iml_sh",
+  "name": "Quadro elettrico IML_SH",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2108allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2108foto1-1X_quadro-iml-sh_2020-ok.jpg"
+  ],
+  "imgs": [
+   "u2108-1.jpg"
+  ]
+ },
+ {
+  "key": "economizzatore",
+  "pid": "2102",
+  "path": "industriale-369/acqua-calda/accessori-ternox",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/accessori-ternox/2102/economizzatore",
+  "name": "ECONOMIZZATORE",
+  "text": [
+   "Disponibili come kit opzionali economizzatori per il recupero del calore residuo dai fumi in uscita dalla caldaia.",
+   "Recupero rendimento medio: 3÷4%, con notevole risparmio di combustibile.",
+   "Materiale: acciaio al carbonio (su richiesta Acciaio Inox).",
+   "CARATTERISTICHE COSTRUTTIVE",
+   "Scambiatore di calore fumi/acqua con batteria di scambio a tubi alettati, adatti al funzionamento con gas metano/GPL o gasolio.",
+   "- Attacchi flangiati ingresso e uscita acqua",
+   "- Casse di raccordo caldaia/camino",
+   "- Attacco per scarico condensa",
+   "- Attacco per rilevazione temperatura fumi",
+   "Gli economizzatori sono disponibili in",
+   "due versioni"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2102allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2102foto1-1X_economizzatore-ternox.jpg"
+  ],
+  "imgs": [
+   "u2102-1.jpg"
+  ]
+ },
+ {
+  "key": "kit-circolazione-economizzatore",
+  "pid": "13680",
+  "path": "industriale-369/acqua-calda/accessori-ternox",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/accessori-ternox/13680/kit-circolazione-economizzatore",
+  "name": "KIT CIRCOLAZIONE ECONOMIZZATORE",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X13680allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X13680foto1-1X_circolazione_economizzatore-unical.jpg"
+  ],
+  "imgs": [
+   "u13680-1.jpg"
+  ]
+ },
+ {
+  "key": "condensatore",
+  "pid": "2103",
+  "path": "industriale-369/acqua-calda/accessori-ternox",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/accessori-ternox/2103/condensatore",
+  "name": "CONDENSATORE",
+  "text": [
+   "Disponibili come kit opzionali condensatori per il recupero del calore residuo dai fumi in uscita dalla caldaia.",
+   "Recupero rendimento medio: 6÷8% a 100% carico, temp. ritorno 60°C",
+   "Materiale: acciaio Inox/alluminio",
+   "Le caldaie TERNOX con condensatore raggiungono le quattro stelle di rendimento.",
+   "La temperatura all'ingresso della connessione di ritorno della caldaia deve essere > 55°C in qualunque condizione di esercizio.",
+   "CARATTERISTICHE COSTRUTTIVE",
+   "Scambiatore di calore fumi/acqua realizzato a fascio tubiero con tubi in acciaio inox AISI 316 L:",
+   "- Attacchi flangiati ingresso e uscita acqua",
+   "- Cassa di raccordo caldaia/camino",
+   "- Attacco per scarico condensa",
+   "- Attacco per rilevazione temperatura fumi"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2103allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2103foto1-1X_condensatore-ternox.jpg"
+  ],
+  "imgs": [
+   "u2103-1.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-basic_w-ufly-p",
+  "pid": "13678",
+  "path": "industriale-369/acqua-calda/quadri-elettrici-acqua-calda",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/quadri-elettrici-acqua-calda/13678/quadro-elettrico-basic_w-ufly-p",
+  "name": "Quadro elettrico BASIC_W UFLY P",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X13678allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X13678foto1-1X_quadro-basic_w-ufly-p-unical.jpg"
+  ],
+  "imgs": [
+   "u13678-1.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-basic_w",
+  "pid": "2098",
+  "path": "industriale-369/acqua-calda/quadri-elettrici-acqua-calda",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/quadri-elettrici-acqua-calda/2098/quadro-elettrico-basic_w",
+  "name": "Quadro elettrico BASIC_W",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2098allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2098foto1-1X_basic_w-quadro-comandi-acqua-calda.jpg"
+  ],
+  "imgs": [
+   "u2098-1.jpg"
+  ]
+ },
+ {
+  "key": "quadro-elettrico-iml_w",
+  "pid": "2099",
+  "path": "industriale-369/acqua-calda/quadri-elettrici-acqua-calda",
+  "url": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/quadri-elettrici-acqua-calda/2099/quadro-elettrico-iml_w",
+  "name": "Quadro elettrico IML_W",
+  "text": [],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2099allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_ita.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2099foto1-1X_iml_w-quadro-comandi-acqua-calda.jpg"
+  ],
+  "imgs": [
+   "u2099-1.jpg"
+  ]
+ },
+ {
+  "key": "xc-k-oil-69-1550",
+  "pid": "1963",
+  "path": "caldaie-professionali-300/condensazione-inox/caldaie",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/1963/xc-k-oil-69-1550",
+  "name": "XC-K oil 69-1550",
+  "text": [
+   "Caldaia a condensazione, fasciame in acciaio al carbonio ad altissima resistenza, pressurizzata ad inversione di fiamma con focolare cieco, ad alto contenuto d’acqua",
+   "Gamma potenza: da 69 kW (67 kW focolare) a 1550 kW (1520 kW focolare)",
+   "Fascio tubiero per il giro fumi, composto da tubi fumo speciali, brevettati, in acciaio inox AISI 316 L, rullati su 6 tubi in acciaio inox AISI 304, a forma di settore di 60°, completi di turbolatori pure in inox AISI 304, che si trovano al loro interno",
+   "Idonea per bruciatori soffiati a gasolio in versione bistadio, bistadio progressivi modulanti, biodiesel",
+   "Completa di camera fumo posteriore in acciaio inox AISI 304 con attacco di drenaggio condensa",
+   "Camera di combustione, piastre tubiere anteriore e posteriore in acciaio inox AISI 316 L. La camera di combustione è posizionata sopra il fascio tubiero e l’acqua attorno ad essa è guidata in modo da ottimizzare lo scambio termico",
+   "Fascio tubiero leggermente inclinato verso la camera fumo per: - funzionale deflusso della condensa - assenza di depositi acidi bagnati - pulizia per gravità delle superfici di scambio",
+   "Ottima silenziosità di funzionamento grazie alla bassa contropressione del lato fumi",
+   "Porta in acciaio con isolamento in speciale cemento superleggero riciclabile, (riduzione del 30% delle dispersioni per irraggiamento)",
+   "Il collegamento di mandata ed i due collegamenti di ritorno (per i circuiti alta e bassa temperatura), sono posizionati sul lato posteriore per il mod. 100 e sul lato superiore per i mod. 250÷1550",
+   "Il ritorno ad alta temperatura è posto in modo da non interferire sul ritorno di bassa",
+   "Il ritorno a bassa è posizionato sull’involucro esterno del fascio tubiero per il massimo recupero del calore",
+   "Porta registrabile con doppia apertura",
+   "Camera fumi posteriore inox AISI 304 con attacco di drenaggio condensa",
+   "Isolamento con materassino in lana minerale antistrappo (spessore 100 mm) per la parte anteriore e posteriore del fasciame esterno",
+   "Pulizia e manutenzione facilitate dall’auto drenaggio nei tubi fumo e dalla leggera inclinazione verso lo scarico fumi sul piano orizzontale del corpo nonché da tutte le parti"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X1963allegatoDEPLIANT1-1X_xc-k-oil_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X1963allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X1963foto1-1X_xc-k-caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1963foto2-1X_xc-k-ap-caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1963foto3-1X_xc-k-spaccato-caldaia-a-condensazione-condensing-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u1963-1.jpg",
+   "u1963-2.jpg",
+   "u1963-3.jpg"
+  ]
+ },
+ {
+  "key": "xc-k-124-2160",
+  "pid": "341",
+  "path": "caldaie-professionali-300/condensazione-inox/caldaie",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/341/xc-k-124-2160",
+  "name": "XC-K 124-2160",
+  "text": [
+   "Caldaia a condensazione, fasciame in acciaio al carbonio ad altissima resistenza, pressurizzata ad inversione di fiamma con focolare cieco, ad alto contenuto d’acqua",
+   "Gamma potenza: da 124 (116 focolare) a 2160 kW",
+   "Pressione di esercizio: 6 bar",
+   "Idonea per bruciatori soffiati a gas in versione bistadio, bistadio progressivi modulanti",
+   "Fascio tubiero composto da tubi di fumo speciali progressivi brevettati - Tubo esterno di diametro 57 mm contenente una sezione trafilata multiradiale in Al/Si/Mg resistente alle condense - Fascio tubiero inclinato per: funzionale deflusso della condensa, assenza di depositi acidi bagnati, pulizia superfici di scambio",
+   "Camera fumo posteriore in acciaio inox AISI 304 con attacco di drenaggio condensa",
+   "Camera di combustione in acciaio inox AISI 316 L, bagnata, sovrastante i fasci tubieri",
+   "Percorso guidato e frenato dell’acqua all’interno del corpo",
+   "Porta in acciaio con isolamento in speciale cemento superleggero",
+   "Mandata impianto posteriore, doppio ritorno per alta/bassa temperatura posteriormente per mod. 124",
+   "Ritorno di bassa posto su particolare estensione del fasciame inferiore per il massimo recupero del calore",
+   "Cascata di più caldaie opzionale",
+   "Doppia guaina portabulbi 1/2” ø int 15 mm per sonde e termostati (3 per ciascuna)",
+   "Doppio isolamento del complesso termico in lana di roccia antistrappo (spessore 100 mm)",
+   "Costruzione secondo EN 303, 1a parte"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X341allegatoDEPLIANT1-1X_xc-k_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X341allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X341foto1-1X_xc-k-caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X341foto2-1X_xc-k_spaccato-caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X341foto3-1X_xc-k-porta_spaccato-caldaia-a-condensazione-condensing-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u341-1.jpg",
+   "u341-2.jpg",
+   "u341-3.jpg"
+  ]
+ },
+ {
+  "key": "xc-k-3-116-3000",
+  "pid": "2840",
+  "path": "caldaie-professionali-300/condensazione-inox/caldaie",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/2840/xc-k-3-116-3000",
+  "name": "XC-K 3 116-3000",
+  "text": [
+   "Caldaia a condensazione a basso NO",
+   "x",
+   ", fasciame in acciaio al carbonio ad altissima resistenza - pressurizzata a 3 giri di fumo - ad alto contenuto d’acqua - funzionamento a gas naturale - GPL",
+   "Gamma potenza: da 800 a 3000 kW",
+   "FIAMMA PASSANTE E PIASTRE TUBIERE ANTERIORE E POSTERIORE IN ACCIAIO INOX",
+   "AISI 316 L",
+   "CAMERA FUMO IN ACCIAIO AISI 304",
+   "con attacco drenaggio condensa",
+   "SECONDO E TERZO GIRO FUMI COMPOSTO CON TUBI DELLE STESSE DIMENSIONI",
+   "TUBI FUMO IN ACCIAIO INOX",
+   "contenenti una sezione trafilata multiradiale in Al/Si/Mg",
+   "FASCIAME ESTERNO CIRCOLARE IN ACCIAIO AL CARBONIO",
+   "BASSE EMISSIONI DI NOx",
+   "in abbinamento a bruciatori Low NOx",
+   "POSSIBILITÀ DI COSTRUZIONE IN CENTRALE",
+   "IDONEA PER BRUCIATORI SOFFIATI BISTADIO e BISTADIO MODULANTI PROGRESSIVI",
+   "DOPPIO RITORNO",
+   "PANNELLO DI COMANDO E CONTROLLO (optional)",
+   "di tipo elettronico con termoregolazione Ufly P",
+   "che permette il pilotaggio dei bruciatori monostadio,",
+   "bistadio o modulanti",
+   "PORTA REGISTRABILE CON DOPPIA APERTURA DI ISPEZIONE SECONDO/TERZO GIRO",
+   "PORTA POSTERIORE DELLA CAMERA D’INVERSIONE TRA PRIMO E SECONDO GIRO FUMI",
+   "SILENZIOSITÀ DI FUNZIONAMENTO",
+   "100 mm di isolante termico ed acustico"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2840allegatoDEPLIANT1-1X_xc-k-3_04-2024_ita.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2840allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2840foto1-1X_xck-3-caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2840foto2-1X_xck-3-sp-caldaia-a-condensazione-condensing-boiler-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2840foto3-1X_xck-3-ap-caldaia-a-condensazione-condensing-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u2840-1.jpg",
+   "u2840-2.jpg",
+   "u2840-3.jpg"
+  ]
+ },
+ {
+  "key": "inoxia-gj-150-1000",
+  "pid": "343",
+  "path": "caldaie-professionali-300/condensazione-inox/caldaie",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/343/inoxia-gj-150-1000",
+  "name": "INOXIA GJ 150-1000",
+  "text": [
+   "Caldaia pressurizzata a condensazione, fasciame in acciaio al carbonio ad altissima resistenza, ad inversione di fiamma con focolare cieco, ad alto contenuto d’acqua.",
+   "Gamma potenza: da 150 a 1000 kW",
+   "Pressione di esercizio: 5 bar",
+   "Idonea per bruciatori soffiati a gas, bistadio progressivi modulanti",
+   "Tubi progressivi blindati, (Brevetto Unical), in acciaio inox AISI 316 L all’esterno, con alette interne in alluminio, posti in 2 fasci tubieri verticali per funzionale deflusso della condensa, assenza di depositi acidi bagnati, pulizia per gravità delle superfici di scambio",
+   "Camera di combustione in acciaio inox AISI 316 L, completamente raffreddata ad acqua",
+   "Ottima silenziosità di funzionamento dovuta alla bassa contropressione del lato fumi",
+   "Camera fumi sottostante i 2 fasci tubieri in acciaio INOX con attacco di drenaggio condensa",
+   "Doppio isolamento del complesso termico",
+   "Coibentazione in lana minerale antistrappo (spessore 80/100 mm)",
+   "Porta con isolamento in cemento super leggero riciclabile (riduzione del 30% delle dispersioni per irraggiamento), registrabile",
+   "Dotata di mandata posta in alto anteriormente, e doppio ritorno, per alta e bassa temperatura, posteriormente in basso",
+   "Omologazione in gamma di potenza variabile",
+   "Facilità d’installazione del bruciatore mediante piastra da forare",
+   "Doppia guaina portabulbi sonde e termostati (3 per ciascuna).",
+   "Costruzione secondo EN 303, 1a parte",
+   "Pulizia e manutenzione facilitate dall’auto drenaggio nei tubi fumo e dalla leggera inclinazione verso lo scarico fumi sul piano orizzontale del corpo"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X343allegatoDEPLIANT1-1X_inoxia-gj_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X343allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X343foto5-1X_inoxia-gj_gruppo-termico-condensazione-condensation-thermal-group-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X343foto6-1X_inoxia-gj-corpo_gruppo-termico-condensazione-condensation-thermal-group-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X343foto3-1X_inoxia-gj-3-gruppo-termico-condensazione-condensation-thermal-group-unical.jpg"
+  ],
+  "imgs": [
+   "u343-1.jpg",
+   "u343-2.jpg",
+   "u343-3.jpg"
+  ]
+ },
+ {
+  "key": "spk-150-600",
+  "pid": "1395",
+  "path": "caldaie-professionali-300/condensazione-inox/gruppi-termici",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/gruppi-termici/1395/spk-150-600",
+  "name": "SPK 150-600",
+  "text": [
+   "Generatore termico a condensazione interamente in acciaio inox AISI 316 L, ad alto contenuto d’acqua, completo di bruciatore modulante premix Low NO",
+   "x",
+   "classe 6, a gas naturale o GPL",
+   "Gamma potenza: da 150 a 600 kW",
+   "Pressione d’esercizio: 6 bar",
+   "Alto rendimento grazie agli speciali tubi progressivi brevettati in acciaio inox AISI 316 L completamente rullati dotati di inserti speciali multilamellari in Al/Si/Mg, in un fascio tubiero verticale inclinati di 3°",
+   "Elemento termico ad alto contenuto d’acqua a sviluppo verticale con perdite di carico lato acqua ridotte. Non necessita di pompa di ricircolo (circolazione pari a zero a caldaia spenta)",
+   "Bruciatore verticale con valvola clapet antireflusso integrata soprastante la camera di combustione a (rapporto modulazione >1:4) con combustore in “spugna metallica” ad irraggiamento, antirisonante, con scudo termico di protezione",
+   "Dispositivo di accensione e controllo di fiamma mediante doppio elettrodo contrapposto ad altissima sicurezza, BMM, sensore NTC di controllo temperatura e proprio termostato di sicurezza",
+   "Ispezionabilità camera combustione garantita da dispositivo di apertura pneumatico",
+   "Pedana retraibile di serie (SPK 400÷600) opzionale per altri modelli",
+   "Termoregolazione HSCP inserita nel pannello di comando",
+   "Possibilità di gestire elettronicamente fino a 8 caldaie (cascata)",
+   "SCHEDA MULTIFUNZIONE Gestione zone: SHC: “Slave heating controller”, per i circuiti utilizzatori (1 di serie) completo di SONDA ESTERNA + 3 sonde di controllo è possibile pilotare fino ad un massimo di 4 schede SHC",
+   "BCM (compresa nella fornitura) con molteplici funzioni aggiuntive",
+   "2 diversi standard di comunicazione: disponibili in alternativa",
+   "Interfaccia locale eBUS / Interfaccia remota"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X1395allegatoDEPLIANT1-1X_spk_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X1395allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X1395foto2-1X_spk-150-1000_gruppo-termico-condensazione-condensation-thermal-group-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1395foto3-1X_spk-150-1000-ap_gruppo-termico-condensazione-condensation-thermal-group-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X1395foto5-1X_spk-600-ap_gruppo-termico-condensazione-condensation-thermal-group-unical.jpg"
+  ],
+  "imgs": [
+   "u1395-1.jpg",
+   "u1395-2.jpg",
+   "u1395-3.jpg"
+  ]
+ },
+ {
+  "key": "multiinox-69-116",
+  "pid": "2664",
+  "path": "caldaie-professionali-300/condensazione-inox/gruppi-termici",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/gruppi-termici/2664/multiinox-69-116",
+  "name": "MULTIINOX 69-116",
+  "text": [
+   "Caldaia a basamento a gas naturale o GPL, per interno IPX4D, a condensazione dei fumi, accensione elettronica, per riscaldamento, abbinabile in batteria, ErP A, Low NOx classe 6",
+   "Potenza: da 69 a 115 kW",
+   "in acciaio Inox Aisi 316 L - Monobruciatore",
+   "Rendimento: superiore al 107% al 100% di carico e superiore al 109% al 30% di carico grazie agli speciali tubi progressivi brevettati in acciaio inox aisi 316 L completamente rullati dotati di inserti speciali multilamellari in alluminio/silicio/magnesio. Garanzia 5 anni",
+   "Potenza utile (Hi) 98 kW (minima modulata 30,7 kW), 115 kW al focolare",
+   "Per funzionamento a gas naturale o GPL",
+   "Speciali tubi progressivi brevettati in acciaio inox aisi 316 L completamente rullati dotati di inserti speciali multilamellari in alluminio/silicio/magnesio",
+   "Elemento termico ad alto contenuto a stratificazione d’acqua a sviluppo verticale e perdite di carico ridotte",
+   "Camera di combustione sovrastante il fascio tubiero",
+   "Bruciatore verticale soprastante la camera di combustione premix a CO",
+   "2",
+   "costante modulante con combustore in “spugna metallica” ad irraggiamento a bassissime emissioni",
+   "Premiscelazione nel ventilatore con valvola clapet antireflusso integrata. Pressostato minima gas",
+   "Dispositivo di accensione e controllo fiamma BMM, sensore NTC di controllo temperatura e termostato di sicurezza.",
+   "Tubi fumo composti da un tubo esterno di diametro 42 mm contenente una sezione trafilata multiradiale in Alluminio che assicura elevatissimo scambio grazie all’eliminazione del flusso laminare (Conducibilità termica 10 volte l’inox), alta resistenza alle condense",
+   "Isolamento integrale di lana in fibra minerale protetta da carta d’alluminio spessore 50 mm",
+   "Pannello Comandi: - Termoregolazione Ufly P, manometro pressione acqua ed interruttore sistema On/Off - Gestione fino ad un massimo di 12 circuiti di riscaldamento completamente indipendenti e di un accumulo di acqua calda",
+   "Programmazione orari: - 3 fasce orarie all’interno della giornata associabili ad ognuna una diversa temperatura - Memorizzazione fino a 5 programmi giornalieri per il riscaldamento e fino a 3 programmi giornalieri per l’acqua calda sanitaria - Programmazione settimanale",
+   "Possibilità gestione pompa ricircolo sanitario",
+   "Funzione antilegionella",
+   "Gestione zone: SCHEDA MULTIFUNZIONE SHC di serie: “Slave heating controller”: CH,",
+   "DHW e risorse ausiliarie: relay temporizzati, accumuli solari."
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X2664allegatoDEPLIANT1-1X_multiinox-69-116_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X2664allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X2664foto1-1X_multiinox-69-116-gruppo-termico-condensazione-condensation-thermal-group-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2664foto3-1X_multiinox-69-116-ap2-gruppo-termico-condensazione-condensation-thermal-group-unical.jpg",
+   "https://www.unicalag.it/upload/blocchi/X2664foto2-1X_multiinox-69-116-ap-gruppo-termico-condensazione-condensation-thermal-group-unical.jpg"
+  ],
+  "imgs": [
+   "u2664-1.jpg",
+   "u2664-2.jpg",
+   "u2664-3.jpg"
+  ]
+ },
+ {
+  "key": "multiinox-250-1000",
+  "pid": "336",
+  "path": "caldaie-professionali-300/condensazione-inox/gruppi-termici",
+  "url": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/gruppi-termici/336/multiinox-250-1000",
+  "name": "MULTIINOX 250-1000",
+  "text": [
+   "Generatore termico modulante a condensazione - in acciaio inox AISI 316 L per installazione interna/esterna - IPX5D - Pluribruciatore - Costituito da più elementi termici ad alto contenuto d’acqua, per funzionamento a gas naturale o GPL",
+   "Gamma potenza: da 250 a 1000 kW",
+   "Alto rendimento grazie agli speciali tubi progressivi brevettati in acciaio inox AISI 316 L con inserti speciali multilamellari in Al/Si/Mg.",
+   "Elemento termico ad alto contenuto d’acqua a sviluppo verticale a stratificazione delle temperature doppi attacchi di ritorno,",
+   "Camera di combustione sovrastante il fascio tubiero",
+   "Bruciatore verticale soprastante la camera di combustione premix modulante con combustore in “spugna metallica” ad irraggiamento. Premiscelazione nel ventilatore con valvola clapet antireflusso integrata. Pressostato minima gas",
+   "Dispositivo di accensione e controllo fiamma BMM, sensore NTC di controllo temperatura e termostato di sicurezza.",
+   "Tubi fumo ø 42 mm, inserti multilamellari in Al/Si/Mg, posti in fascio tubiero verticale inclinati di 3° per: deflusso della condensa, assenza di depositi acidi bagnati, pulizia superfici di scambio, percorso guidato e frenato dell’acqua all’interno",
+   "Elementi termici isolati coibentazione integrale di lana in fibra minerale protetta da carta d’alluminio spessore 50 mm",
+   "Raccordi reversibili (modelli 250, 375, 500)",
+   "Raccordi reversibili gas e uscita fumi per tutti i modelli",
+   "Doppio ritorno alta e bassa temperatura per ottimale scambio termico",
+   "Mantellatura per esterno elettrozincata con verniciatura a polveri epossipoliestere nel colore grigio",
+   "Costruzione secondo EN 303 parte 1ª",
+   "Parti esposte al fuoco costruite in acciaio inox AISI 316L, secondo",
+   "EURONORM 25 ed EURONORM 28"
+  ],
+  "pdfs": [
+   "https://www.unicalag.it/upload/blocchi/X336allegatoDEPLIANT1-1X_multiinox-250-1000_2024_it.pdf",
+   "https://www.unicalag.it/upload/blocchi/X336allegatoDEPLIANT2-1X_termoregolazione-ufly-p_2024_it.pdf"
+  ],
+  "image_urls": [
+   "https://www.unicalag.it/upload/blocchi/X336foto1-1X_multiinox-ufly-p-caldaia-condensazione-condensation-boiler-unical.jpg"
+  ],
+  "imgs": [
+   "u336-1.jpg"
+  ]
+ }
+]

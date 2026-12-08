@@ -20812,6 +20812,1025 @@
 "pdf": "https://download.haier.com/ae/water-heaters/W020230710408373722801.pdf"
 },
 {
+"slug": "un-trypass-hyb",
+"cat": "Boilers",
+"name": "Hybrid three-pass steam boiler TRYPASS' HYB",
+"line": "3,000 – 12,000 kg/h · 12 bar",
+"maker": "Unical",
+"model": "TRYPASS' HYB",
+"summary": "High-pressure monobloc steam boiler, horizontal, with three genuine smoke passes and wet back, built for hybrid operation. Efficiency up to 92% in hybrid mode and up to 97% with the EC economiser version. PED certified by a notified body.",
+"specs": {
+"Steam output": "3,000 – 12,000 kg/h",
+"Max safety pressure": "12 bar (higher on request)",
+"Efficiency": "up to 92% hybrid, up to 97% EC version"
+},
+"img": "a/cat/un-trypass-hyb.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/13602/trypass--hyb",
+"pdf": "https://www.unicalag.it/upload/blocchi/X13602allegatoDEPLIANT1-1X_trypass-hyb_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-trypass-hyb-2.webp",
+"a/cat/g/un-trypass-hyb-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-bahr-uno",
+"cat": "Boilers",
+"name": "Low-pressure steam boiler BAHR'UNO",
+"line": "140 – 4,000 kg/h · 0.98 bar",
+"maker": "Unical",
+"model": "BAHR’UNO",
+"summary": "Low-pressure fire-tube steam boiler with reversed flame and wet back. Efficiency 91% to 97% depending on the tube type (OR, HPO, HP). PED certified by a notified body.",
+"specs": {
+"Steam output": "140 – 4,000 kg/h",
+"Max safety pressure": "0.98 bar",
+"Efficiency": "91 – 97% (OR, HPO, HP tubes)"
+},
+"img": "a/cat/un-bahr-uno.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/bahr-uno/372/bahrrsquouno",
+"pdf": "https://www.unicalag.it/upload/blocchi/X372allegatoDEPLIANT1-1X_bahr-uno_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-bahr-uno-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-bahr-uno-cb",
+"cat": "Boilers",
+"name": "Compact low-pressure steam boiler BAHR'UNO CB",
+"line": "100 – 1,000 kg/h · 0.98 bar",
+"maker": "Unical",
+"model": "BAHR'UNO CB",
+"summary": "Low-pressure fire-tube steam boiler with reversed flame and wet back. Efficiency from 91% (STD) to 95% (HP) depending on the tube type. PED certified by a notified body.",
+"specs": {
+"Steam output": "100 – 1,000 kg/h",
+"Max safety pressure": "0.98 bar",
+"Efficiency": "91% (STD) – 95% (HP)"
+},
+"img": "a/cat/un-bahr-uno-cb.webp",
+"sub": "Steam boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/bahr-uno/3699/bahr-uno-cb",
+"pdf": "https://www.unicalag.it/upload/blocchi/X3699allegatoDEPLIANT1-1X_bahr-uno-cb_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-bahr-uno-cb-2.webp",
+"a/cat/g/un-bahr-uno-cb-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-suhr",
+"cat": "Boilers",
+"name": "Superheated water boiler SUHR'",
+"line": "140 – 2,900 kW · 5 / 10 bar",
+"maker": "Unical",
+"model": "SUHR'",
+"summary": "Monobloc fire-tube superheated water boiler with reversed flame, wet back and special high-efficiency tubes, for medium and high pressure (SUHR'5 up to 5 bar, SUHR'10 up to 10 bar, higher on request). Efficiency 90 to 95%. PED certified.",
+"specs": {
+"Output": "140 – 2,900 kW",
+"Pressure": "5 bar (SUHR'5) / 10 bar (SUHR'10), higher on request",
+"Efficiency": "90 – 95%"
+},
+"img": "a/cat/un-suhr.webp",
+"sub": "Superheated water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/2090/suhr-",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2090allegatoDEPLIANT1-1X_suhr_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-suhr-2.webp",
+"a/cat/g/un-suhr-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-trysuhr",
+"cat": "Boilers",
+"name": "Three-pass superheated water boiler TRYSUHR'",
+"line": "1,200 – 18,000 kW · 10 bar",
+"maker": "Unical",
+"model": "TRYSUHR'",
+"summary": "Monobloc superheated water boiler with three genuine smoke passes, for liquid or gaseous fuels. Each model comes with its controls and safety accessories for automatic operation. Efficiency 91%. PED certified.",
+"specs": {
+"Output": "1,200 – 18,000 kW",
+"Max safety pressure": "10 bar (higher on request)",
+"Efficiency": "91%"
+},
+"img": "a/cat/un-trysuhr.webp",
+"sub": "Superheated water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/386/trysuhr-",
+"pdf": "https://www.unicalag.it/upload/blocchi/X386allegatoDEPLIANT1-1X_trysuhr_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-trysuhr-2.webp",
+"a/cat/g/un-trysuhr-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-v-suhr",
+"cat": "Boiler room equipment",
+"name": "Superheated water expansion vessel V_SUHR'",
+"line": "500 – 5,000 L",
+"maker": "Unical",
+"model": "V_SUHR'",
+"summary": "Vertical carbon steel expansion vessel for superheated water systems, on a steel base for floor or raised installation. Safety valve for the pressurising gas; minimum pressure switch and fail-safe level probe on request for unattended boiler operation.",
+"specs": {
+"Capacity": "500 – 5,000 L",
+"Material": "Carbon steel",
+"Design": "Vertical cylinder on steel base"
+},
+"img": "a/cat/un-v-suhr.webp",
+"sub": "Expansion and storage vessels",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/2765/v_suhr-",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2765allegatoDEPLIANT1-1X_v_suhr_it_10-2026.pdf",
+"origin": "Italian product"
+},
+{
+"slug": "un-diather",
+"cat": "Boilers",
+"name": "Thermal oil heater DIATHER'",
+"line": "116 – 8,000 kW",
+"maker": "Unical",
+"model": "DIATHER'",
+"summary": "Three-pass thermal oil heater with single or multiple coils and pressurised combustion, for liquid or gaseous fuels. Horizontal as standard, vertical version available up to model 2900.",
+"specs": {
+"Output": "116 – 8,000 kW",
+"Design": "Horizontal (vertical up to mod. 2900)",
+"Fuel": "Liquid or gaseous"
+},
+"img": "a/cat/un-diather.webp",
+"sub": "Thermal oil heaters",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/olio-diatermico/388/diather-",
+"pdf": "https://www.unicalag.it/upload/blocchi/X388allegatoDEPLIANT1-1X_diather_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-diather-2.webp",
+"a/cat/g/un-diather-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-ternox-d-2p",
+"cat": "Boilers",
+"name": "Three-pass hot water boiler TERNOX D 2P",
+"line": "2,000 – 22,000 kW · 6 bar",
+"maker": "Unical",
+"model": "TERNOX D 2P",
+"summary": "Monobloc horizontal hot water boiler with three genuine smoke passes and wet back, for large heating plants. Designed for a maximum safety pressure of 6 bar, higher on request.",
+"specs": {
+"Output": "2,000 – 22,000 kW",
+"Max safety pressure": "6 bar (higher on request)"
+},
+"img": "a/cat/un-ternox-d-2p.webp",
+"sub": "Hot water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/4142/ternox-d-2p",
+"pdf": "https://www.unicalag.it/upload/blocchi/X4142allegatoDEPLIANT1-1X_ternox-d-2p_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-ternox-d-2p-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-ct-ext",
+"cat": "Boilers",
+"name": "Outdoor containerised boiler room CT EXT",
+"line": "Built to order",
+"maker": "Unical",
+"model": "CT EXT",
+"summary": "Mobile boiler room in an outdoor container, placed beside the plant or on the roof. Built to the customer's needs with Unical industrial boilers and accessories, delivered pre-assembled with all components ready to run, internal insulation optional.",
+"specs": {
+"Design": "Pre-assembled outdoor container",
+"Equipment": "Unical industrial boilers and accessories, to order"
+},
+"img": "a/cat/un-ct-ext.webp",
+"sub": "Containerised boiler rooms",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/centrale-termica-da-esterno/2095/ct-ext",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2095allegatoDEPLIANT1-1X_ct-ext_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-ct-ext-2.webp",
+"a/cat/g/un-ct-ext-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-alkon-50-70-c",
+"cat": "Boilers",
+"name": "Wall-hung condensing boiler ALKON 50 C / 70 C",
+"line": "50 / 70 kW · up to 280 kW in battery",
+"maker": "Unical",
+"model": "ALKON 50 C / ALKON 70 C",
+"summary": "Wall-hung condensing boiler for heating, natural gas or LPG, approved for 20% hydrogen in natural gas. Constant-CO2 total premix burner and fully wetted aluminium/silicon/magnesium heat exchanger under 12 cm thick. ErP class A, Low NOx class 6, can be installed in battery.",
+"specs": {
+"Output": "50 – 200 kW (ALKON 50 C in battery), 70 – 280 kW (ALKON 70 C in battery)",
+"Modulation": "1:5 (50 C), 1:7 (70 C)",
+"Fuel": "Natural gas, LPG, H2 20%"
+},
+"img": "a/cat/un-alkon-50-70-c.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/306/alkon-50-c",
+"pdf": "https://www.unicalag.it/upload/blocchi/X306allegatoDEPLIANT1-1X_alkon-50-70_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-alkon-50-70-c-2.webp",
+"a/cat/g/un-alkon-50-70-c-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-kon-90-115",
+"cat": "Boilers",
+"name": "Floor-standing condensing boiler KON 90-115",
+"line": "90 – 920 kW in battery · IPX5D",
+"maker": "Unical",
+"model": "KON 90-115",
+"summary": "Modulating floor-standing condensing boiler, natural gas or LPG, with Low NOx premix burner, for indoor and outdoor use (IPX5D). Up to 8 units in battery. ErP A, Low NOx class 6.",
+"specs": {
+"Output": "90 – 115 kW, up to 920 kW in battery (8 units)",
+"Modulation": "1:5.75",
+"Protection": "IPX5D"
+},
+"img": "a/cat/un-kon-90-115.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/2081/kon-90-115",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2081allegatoDEPLIANT1-1X_kon-90-115_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-kon-90-115-2.webp",
+"a/cat/g/un-kon-90-115-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-konf-90-115",
+"cat": "Boilers",
+"name": "Outdoor condensing boiler KONf 90-115",
+"line": "90 – 920 kW in battery · outdoor cabinet",
+"maker": "Unical",
+"model": "KONf 90-115",
+"summary": "Modulating floor-standing condensing boiler in a special outdoor cabinet, natural gas or LPG, Low NOx premix burner, IPX5D. Quick DN80 flanges link up to 8 units in battery. ErP A, Low NOx class 6.",
+"specs": {
+"Output": "90 – 115 kW, up to 920 kW in battery (8 units)",
+"Modulation": "up to 1:5.8",
+"Protection": "IPX5D, outdoor cabinet"
+},
+"img": "a/cat/un-konf-90-115.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/2075/konf-90-115",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2075allegatoDEPLIANT1-1X_konf-90-115_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-konf-90-115-2.webp",
+"a/cat/g/un-konf-90-115-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-konf-200-400",
+"cat": "Boilers",
+"name": "Outdoor condensing boiler KONf 200-400",
+"line": "200 – 400 kW · outdoor cabinet",
+"maker": "Unical",
+"model": "KONf 200-400",
+"summary": "Modulating condensing boiler with 2 or 4 heat cells in an outdoor cabinet, natural gas or LPG, Low NOx premix burner, IPX5D. U-FLY digital controller with weather compensation and battery management, modulating pump per heat cell.",
+"specs": {
+"Output": "200 – 400 kW",
+"Modulation": "1:10 (1:21)",
+"Max operating temperature": "90 °C",
+"Protection": "IPX5D, outdoor cabinet"
+},
+"img": "a/cat/un-konf-200-400.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/2400/konf-200-400",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2400allegatoDEPLIANT1-1X_konf-200-400_05-2021_it.pdf",
+"imgs": [
+"a/cat/g/un-konf-200-400-2.webp",
+"a/cat/g/un-konf-200-400-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-alkon-140-ext",
+"cat": "Boilers",
+"name": "Twin-burner condensing boiler ALKON 140 EXT",
+"line": "115 – 560 kW in battery · IPX5D",
+"maker": "Unical",
+"model": "ALKON 140 EXT",
+"summary": "Modular condensing boiler with two Low NOx premix burners and two Al/Si/Mg heat exchangers, natural gas or LPG, for indoor and outdoor use (IPX5D). The load is shared between the two heat cells down to 10.5 kW. ErP A, Low NOx class 6.",
+"specs": {
+"Output": "10.5 – 136 kW (mod. 140), 115 – 560 kW in battery",
+"Modulation": "1:13",
+"Protection": "IPX5D"
+},
+"img": "a/cat/un-alkon-140-ext.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/1639/alkon-140-ext",
+"pdf": "https://www.unicalag.it/upload/blocchi/X1639allegatoDEPLIANT1-1X_alkon-140-ext_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-alkon-140-ext-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-kon-swp",
+"cat": "Boilers",
+"name": "Swimming pool condensing boiler KON SWP",
+"line": "50 – 115 kW · up to 920 kW in battery",
+"maker": "Unical",
+"model": "KON 50-70 SWP / KON 100-115 SWP",
+"summary": "Wall-hung condensing boilers, natural gas or LPG, for direct heating of swimming pool water, which the pool pump sends straight through the boiler. Al/Si/Mg exchanger with nanotech treatment, suitable for chlorinated or salt water. Up to 8 boilers in battery.",
+"specs": {
+"Output": "50 – 70 kW (4 sizes), 100 – 115 kW (2 sizes)",
+"Battery": "up to 8 boilers (560 / 920 kW)",
+"Water": "Chlorinated or salt pool water"
+},
+"img": "a/cat/un-kon-swp.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/3305/kon-50-70-swp",
+"pdf": "https://www.unicalag.it/upload/blocchi/X3305allegatoDEPLIANT1-1X_kon-swp_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-kon-swp-2.webp",
+"a/cat/g/un-kon-swp-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-modulex-ext",
+"cat": "Boilers",
+"name": "Multi-burner condensing boiler MODULEX EXT",
+"line": "100 – 1,500 kW · 6 bar",
+"maker": "Unical",
+"model": "MODULEX EXT 100-1500",
+"summary": "Modulating multi-burner condensing boiler with primary ring, natural gas or LPG, for indoor or outdoor use (IPX5D). Cast Al/Mg/Si heat cells with radiant premix burners; GT version with hydraulic separator, GTS version with plate heat exchanger. ErP A, Low NOx class 6, 52 dB(A).",
+"specs": {
+"Output": "100 – 1,500 kW",
+"Operating pressure": "6 bar",
+"Protection": "IPX5D",
+"Sound pressure": "52 dB(A)"
+},
+"img": "a/cat/un-modulex-ext.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/347/modulex-ext-100-1500",
+"pdf": "https://www.unicalag.it/upload/blocchi/X347allegatoDEPLIANT1-1X_modulex-ext_05_2023.pdf",
+"imgs": [
+"a/cat/g/un-modulex-ext-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-modulex-h-1500",
+"cat": "Boilers",
+"name": "Multi-burner condensing boiler MODULEX H% 1500",
+"line": "up to 1,500 kW · H2 20%",
+"maker": "Unical",
+"model": "MODULEX H% 1500",
+"summary": "Modulating multi-burner condensing boiler with primary ring, natural gas or LPG, approved for 20% hydrogen in natural gas. Sectioned casing and 6 kg carbon fibre lid for one-person maintenance. Red Dot Design Award 2024. ErP A, Low NOx class 6, 52 dB(A).",
+"specs": {
+"Output": "up to 1,500 kW",
+"Operating pressure": "6 bar",
+"Fuel": "Natural gas, LPG, H2 20%",
+"Sound pressure": "52 dB(A)"
+},
+"img": "a/cat/un-modulex-h-1500.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-alluminio/5274/modulex-h-1500",
+"pdf": "https://www.unicalag.it/upload/blocchi/X5274allegatoDEPLIANT1-1X_modulex-h_22.pdf",
+"imgs": [
+"a/cat/g/un-modulex-h-1500-2.webp",
+"a/cat/g/un-modulex-h-1500-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-xc-k-oil",
+"cat": "Boilers",
+"name": "Oil condensing boiler XC-K oil",
+"line": "69 – 1,550 kW",
+"maker": "Unical",
+"model": "XC-K oil 69-1550",
+"summary": "Pressurised condensing boiler with reversed flame and high water content, carbon steel shell, for forced-draught oil or biodiesel burners. Patented stainless steel AISI 316 L flue tubes with AISI 304 turbulators.",
+"specs": {
+"Output": "69 – 1,550 kW",
+"Fuel": "Oil, biodiesel",
+"Flue tubes": "Stainless steel AISI 316 L"
+},
+"img": "a/cat/un-xc-k-oil.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/1963/xc-k-oil-69-1550",
+"pdf": "https://www.unicalag.it/upload/blocchi/X1963allegatoDEPLIANT1-1X_xc-k-oil_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-xc-k-oil-2.webp",
+"a/cat/g/un-xc-k-oil-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-xc-k",
+"cat": "Boilers",
+"name": "Gas condensing boiler XC-K",
+"line": "124 – 2,160 kW · 6 bar",
+"maker": "Unical",
+"model": "XC-K 124-2160",
+"summary": "Pressurised condensing boiler with reversed flame and high water content, carbon steel shell, for two-stage or modulating forced-draught gas burners. Patented progressive flue tubes, 57 mm outer tube with an Al/Si/Mg multi-radial insert, in an inclined bundle for condensate drainage.",
+"specs": {
+"Output": "124 – 2,160 kW",
+"Operating pressure": "6 bar",
+"Fuel": "Gas"
+},
+"img": "a/cat/un-xc-k.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/341/xc-k-124-2160",
+"pdf": "https://www.unicalag.it/upload/blocchi/X341allegatoDEPLIANT1-1X_xc-k_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-xc-k-2.webp",
+"a/cat/g/un-xc-k-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-xc-k-3",
+"cat": "Boilers",
+"name": "Three-pass condensing boiler XC-K 3",
+"line": "800 – 3,000 kW · Low NOx",
+"maker": "Unical",
+"model": "XC-K 3 116-3000",
+"summary": "Low NOx three-pass pressurised condensing boiler with high water content, natural gas or LPG. Through flame, tube plates in stainless AISI 316 L, smoke chamber in AISI 304, stainless flue tubes with Al/Si/Mg inserts.",
+"specs": {
+"Output": "800 – 3,000 kW",
+"Fuel": "Natural gas, LPG",
+"Tube plates": "Stainless steel AISI 316 L"
+},
+"img": "a/cat/un-xc-k-3.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/2840/xc-k-3-116-3000",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2840allegatoDEPLIANT1-1X_xc-k-3_04-2024_ita.pdf",
+"imgs": [
+"a/cat/g/un-xc-k-3-2.webp",
+"a/cat/g/un-xc-k-3-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-inoxia-gj",
+"cat": "Boilers",
+"name": "Condensing boiler INOXIA GJ",
+"line": "150 – 1,000 kW · 5 bar",
+"maker": "Unical",
+"model": "INOXIA GJ 150-1000",
+"summary": "Pressurised condensing boiler with reversed flame and high water content, for modulating forced-draught gas burners. Patented armoured tubes, AISI 316 L outside with aluminium fins inside, in two vertical bundles for gravity cleaning and condensate drainage.",
+"specs": {
+"Output": "150 – 1,000 kW",
+"Operating pressure": "5 bar",
+"Fuel": "Gas"
+},
+"img": "a/cat/un-inoxia-gj.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/caldaie/343/inoxia-gj-150-1000",
+"pdf": "https://www.unicalag.it/upload/blocchi/X343allegatoDEPLIANT1-1X_inoxia-gj_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-inoxia-gj-2.webp",
+"a/cat/g/un-inoxia-gj-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-spk",
+"cat": "Boilers",
+"name": "Stainless steel condensing boiler SPK",
+"line": "150 – 600 kW · 6 bar",
+"maker": "Unical",
+"model": "SPK 150-600",
+"summary": "Condensing boiler made entirely of stainless steel AISI 316 L with high water content and a modulating Low NOx class 6 premix burner, natural gas or LPG. Low water-side pressure loss, so no recirculation pump is needed. Cascade control of up to 8 boilers.",
+"specs": {
+"Output": "150 – 600 kW",
+"Operating pressure": "6 bar",
+"Material": "Stainless steel AISI 316 L"
+},
+"img": "a/cat/un-spk.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/gruppi-termici/1395/spk-150-600",
+"pdf": "https://www.unicalag.it/upload/blocchi/X1395allegatoDEPLIANT1-1X_spk_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-spk-2.webp",
+"a/cat/g/un-spk-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-multiinox-69-116",
+"cat": "Boilers",
+"name": "Stainless steel condensing boiler MULTIINOX 69-116",
+"line": "69 – 115 kW · IPX4D",
+"maker": "Unical",
+"model": "MULTIINOX 69-116",
+"summary": "Floor-standing condensing boiler in stainless steel AISI 316 L with a single premix burner, natural gas or LPG, for indoor use (IPX4D). Can be combined in battery. ErP A, Low NOx class 6, 5-year warranty.",
+"specs": {
+"Output": "69 – 115 kW",
+"Efficiency": "over 107% at full load, over 109% at 30% load",
+"Protection": "IPX4D"
+},
+"img": "a/cat/un-multiinox-69-116.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/gruppi-termici/2664/multiinox-69-116",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2664allegatoDEPLIANT1-1X_multiinox-69-116_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-multiinox-69-116-2.webp",
+"a/cat/g/un-multiinox-69-116-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-multiinox-250-1000",
+"cat": "Boilers",
+"name": "Multi-burner condensing boiler MULTIINOX 250-1000",
+"line": "250 – 1,000 kW · IPX5D",
+"maker": "Unical",
+"model": "MULTIINOX 250-1000",
+"summary": "Modulating multi-burner condensing boiler in stainless steel AISI 316 L, built from several high water content heat cells, natural gas or LPG, for indoor or outdoor installation (IPX5D). Double high and low temperature return.",
+"specs": {
+"Output": "250 – 1,000 kW",
+"Material": "Stainless steel AISI 316 L",
+"Protection": "IPX5D"
+},
+"img": "a/cat/un-multiinox-250-1000.webp",
+"sub": "Condensing boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/condensazione-inox/gruppi-termici/336/multiinox-250-1000",
+"pdf": "https://www.unicalag.it/upload/blocchi/X336allegatoDEPLIANT1-1X_multiinox-250-1000_2024_it.pdf",
+"origin": "Italian product"
+},
+{
+"slug": "un-modal",
+"cat": "Boilers",
+"name": "Steel boiler MODAL",
+"line": "64 – 291 kW · 6 bar",
+"maker": "Unical",
+"model": "MODAL 64-291",
+"summary": "Pressurised steel boiler with reversed-flame combustion chamber, for forced-draught gas or oil burners. Offset furnace and thick flue tubes for condensation resistance, 60 mm mineral wool insulation.",
+"specs": {
+"Output": "64 – 291 kW",
+"Operating pressure": "6 bar",
+"Fuel": "Gas or oil (forced-draught burner)"
+},
+"img": "a/cat/un-modal.webp",
+"sub": "Hot water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/315/modal-64-291",
+"pdf": "https://www.unicalag.it/upload/blocchi/X315allegatoDEPLIANT1-1X_modal_05-2021_it.pdf",
+"imgs": [
+"a/cat/g/un-modal-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-ellprex",
+"cat": "Boilers",
+"name": "Steel boiler ELLPREX",
+"line": "420 – 7,000 kW · 6 bar",
+"maker": "Unical",
+"model": "ELLPREX 420-7000",
+"summary": "Pressurised steel boiler with reversed flame, for forced-draught gas, oil or heavy oil burners. Floating furnace from model 760, elliptical shell up to 970 kW, quiet operation thanks to low flue-side back pressure.",
+"specs": {
+"Output": "420 – 7,000 kW",
+"Operating pressure": "6 bar",
+"Fuel": "Gas, oil or heavy oil"
+},
+"img": "a/cat/un-ellprex.webp",
+"sub": "Hot water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/319/ellprex-420-7000",
+"pdf": "https://www.unicalag.it/upload/blocchi/X319allegatoDEPLIANT1-1X_ellprex_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-ellprex-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-tristar-2s",
+"cat": "Boilers",
+"name": "Steel boiler TRISTAR 2S",
+"line": "450 – 6,100 kW · 6 bar",
+"maker": "Unical",
+"model": "TRISTAR 2S 450-6100",
+"summary": "Pressurised carbon steel boiler with reversed flame and floating furnace, for gas burners including Low NOx. Elliptical shell up to 870 kW for a narrow footprint and less condensation.",
+"specs": {
+"Output": "450 – 6,100 kW",
+"Max operating pressure": "6 bar",
+"Fuel": "Gas, including Low NOx burners"
+},
+"img": "a/cat/un-tristar-2s.webp",
+"sub": "Hot water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/1012/tristar-2s-450-6100",
+"pdf": "https://www.unicalag.it/upload/blocchi/X1012allegatoDEPLIANT1-1X_tristar-2s_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-tristar-2s-2.webp",
+"a/cat/g/un-tristar-2s-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-tristar-3g-2s",
+"cat": "Boilers",
+"name": "Three-pass steel boiler TRISTAR 3G 2S",
+"line": "65 – 3,000 kW · 6 bar",
+"maker": "Unical",
+"model": "TRISTAR 3G 2S 65-3000",
+"summary": "Pressurised three-pass boiler with through furnace in an oval body, steel shell and patented EASYSTREAM PIPE flue tubes with aluminium inserts, for gas burners including Low NOx.",
+"specs": {
+"Output": "65 – 3,000 kW",
+"Max operating pressure": "6 bar",
+"Fuel": "Gas, including Low NOx burners"
+},
+"img": "a/cat/un-tristar-3g-2s.webp",
+"sub": "Hot water boilers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/pressurizzate-a-tubi-fumo/327/tristar-3g-2s-65-3000",
+"pdf": "https://www.unicalag.it/upload/blocchi/X327allegatoDEPLIANT1-1X_tristar-3g-2s_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-tristar-3g-2s-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-sanical",
+"cat": "Water heaters",
+"name": "Hot water storage cylinder SANICAL",
+"line": "150 – 1,000 L",
+"maker": "Unical",
+"model": "SANICAL",
+"summary": "Domestic hot water storage cylinder with a large elliptical coil, carbon steel tank with two-coat vitrified lining. Inspection flange with sacrificial anode, thermostat, thermometer and recirculation connection. Works with all systems, solar included.",
+"specs": {
+"Capacity": "150 – 1,000 L",
+"Lining": "Two-coat vitrified",
+"Insulation": "50 mm rigid PU (up to 600), 100 mm soft (800, 1000)"
+},
+"img": "a/cat/un-sanical.webp",
+"sub": "Indirect cylinders",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/bollitori-ad-accumulo/351/sanical",
+"pdf": "https://www.unicalag.it/upload/blocchi/X351allegatoDEPLIANT1-1X_sanical_2024_it.pdf",
+"imgs": [
+"a/cat/g/un-sanical-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-ufly-p",
+"cat": "Control panels",
+"name": "Boiler controller Ufly P",
+"line": "Touch screen controller",
+"maker": "Unical",
+"model": "Ufly P",
+"summary": "Touch screen heating controller for Unical professional boilers. Unical publishes the details in the Ufly P brochure linked below.",
+"specs": {},
+"img": "a/cat/un-ufly-p.webp",
+"sub": "Temperature controllers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/controlli-e-pannelli-comando/6244/ufly-p",
+"pdf": "https://www.unicalag.it/upload/blocchi/X6244allegatoDEPLIANT1-1X_termoregolazione-ufly-p_2024_it.pdf",
+"origin": "Italian product"
+},
+{
+"slug": "un-panels-professional",
+"cat": "Control panels",
+"name": "Professional boiler control panels",
+"line": "Standard · Master Ufly P · Cascade Ufly P",
+"maker": "Unical",
+"model": "PANNELLO COMANDI STANDARD / PANNELLO MASTER UFLY P / PANNELLO CASCATA UFLY P",
+"summary": "Control panels for Unical professional boilers: standard panel, master panel with Ufly P, and cascade panel with Ufly P for several boilers. Unical publishes the details in the control panel brochure linked below.",
+"specs": {
+"Models": "Pannello comandi standard, Pannello master Ufly P, Pannello cascata Ufly P"
+},
+"img": "a/cat/un-panels-professional.webp",
+"sub": "Boiler panels",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/caldaie-professionali-300/controlli-e-pannelli-comando/6250/pannello-comandi-standard",
+"pdf": "https://www.unicalag.it/upload/blocchi/X6250allegatoDEPLIANT1-1X_pannelli_comando_2023.pdf",
+"imgs": [
+"a/cat/g/un-panels-professional-2.webp",
+"a/cat/g/un-panels-professional-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-panels-steam",
+"cat": "Control panels",
+"name": "Steam boiler control panels BASIC / IML",
+"line": "BASIC · BASIC-P · IML · IML FT",
+"maker": "Unical",
+"model": "Quadro elettrico IML (Industrial Multi Logic) / Quadro elettrico IML FT (Industrial Multi Logic Full Touch) / Quadro elettrico BASIC / Quadro elettrico BASIC-P",
+"summary": "Electrical panels for Unical steam boilers. The IML panels run on a PLC with a 10\" touch screen: on/off to modulating burner control, on/off or modulating water level with valve or inverter, two PED low-level switches, Modbus or Profinet, remote supervision by VNC or VPN. IML FT comes in four set versions (base, 24 h and 72 h unattended, Industry 4.0). 400 V three-phase, IP54.",
+"specs": {
+"Models": "BASIC, BASIC-P, IML, IML FT",
+"Control": "PLC, 10\" touch screen (IML)",
+"Supply": "400 Vac 3-phase + N, 50 Hz",
+"Protection": "IP54"
+},
+"img": "a/cat/un-panels-steam.webp",
+"sub": "Boiler panels",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/quadri-elettrici-vapore/3074/quadro-elettrico-iml-industrial-multi-logic",
+"pdf": "https://www.unicalag.it/upload/blocchi/X3074allegatoDEPLIANT1-1X_quadri-elettrici_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-panels-steam-2.webp",
+"a/cat/g/un-panels-steam-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-panels-superheated",
+"cat": "Control panels",
+"name": "Superheated water boiler control panels",
+"line": "BASIC-P_SH · IML_SH",
+"maker": "Unical",
+"model": "Quadro elettrico IML_SH / Quadro elettrico BASIC-P_SH",
+"summary": "Electrical panels for Unical superheated water boilers (SUHR', TRYSUHR'), in BASIC-P and IML versions. Details in Unical's industrial range brochure linked below.",
+"specs": {
+"Models": "BASIC-P_SH, IML_SH"
+},
+"img": "a/cat/un-panels-superheated.webp",
+"sub": "Boiler panels",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-surriscaldata/quadri-elettrici-acqua-surriscaldata/2108/quadro-elettrico-iml_sh",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2108allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_it.pdf",
+"imgs": [
+"a/cat/g/un-panels-superheated-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-panels-hot-water",
+"cat": "Control panels",
+"name": "Hot water boiler control panels BASIC_W",
+"line": "BASIC_W · BASIC_W UFLY P",
+"maker": "Unical",
+"model": "Quadro elettrico BASIC_W / Quadro elettrico BASIC_W UFLY P",
+"summary": "Electrical panels for Unical industrial hot water boilers (TERNOX), basic version and version with Ufly P controller. Details in Unical's industrial range brochure linked below.",
+"specs": {
+"Models": "BASIC_W, BASIC_W UFLY P"
+},
+"img": "a/cat/un-panels-hot-water.webp",
+"sub": "Boiler panels",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/quadri-elettrici-acqua-calda/2098/quadro-elettrico-basic_w",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2098allegatoDEPLIANT1-1X_gamma-industriale_pieghevole_2026_ita.pdf",
+"imgs": [
+"a/cat/g/un-panels-hot-water-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-src-or",
+"cat": "Boiler room equipment",
+"name": "Vertical condensate tank SRC OR",
+"line": "200 – 5,000 L",
+"maker": "Unical",
+"model": "SRC OR",
+"summary": "Vertical feed water tank for steam boilers that collects the returning condensate and mixes it with treated make-up water. Steel base for floor or raised installation to avoid pump cavitation, 50 mm PU Flex insulation.",
+"specs": {
+"Capacity": "200 – 5,000 L",
+"Design": "Vertical cylinder on steel base"
+},
+"img": "a/cat/un-src-or.webp",
+"sub": "Blowdown and condensate",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/2086/src-or",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2086allegatoDEPLIANT1-1X_src-or_it_10-2026.pdf",
+"origin": "Italian product"
+},
+{
+"slug": "un-src",
+"cat": "Boiler room equipment",
+"name": "Horizontal condensate tank SRC",
+"line": "500 – 16,000 L",
+"maker": "Unical",
+"model": "SRC",
+"summary": "Horizontal feed water tank with dished ends for steam boilers, collecting the returning condensate and mixing it with treated make-up water. Steel base for raised installation, electronic level management.",
+"specs": {
+"Capacity": "500 – 16,000 L",
+"Design": "Horizontal cylinder, dished ends"
+},
+"img": "a/cat/un-src.webp",
+"sub": "Blowdown and condensate",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/1096/src",
+"pdf": "https://www.unicalag.it/upload/blocchi/X1096allegatoDEPLIANT1-1X_src_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-src-2.webp",
+"a/cat/g/un-src-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-dear",
+"cat": "Boiler room equipment",
+"name": "Atmospheric deaerator DEAR",
+"line": "500 – 16,000 L",
+"maker": "Unical",
+"model": "DEAR",
+"summary": "Tank for partial degassing of boiler feed water at atmospheric pressure. Steam is injected through lances at the bottom of the tank, controlled by a thermostat set at 95 °C. Horizontal with dished ends, on a steel base.",
+"specs": {
+"Capacity": "500 – 16,000 L",
+"Working temperature": "95 °C",
+"Pressure": "Atmospheric"
+},
+"img": "a/cat/un-dear.webp",
+"sub": "Deaerators and water treatment",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/380/dear",
+"pdf": "https://www.unicalag.it/upload/blocchi/X380allegatoDEPLIANT1-1X_dear_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-dear-2.webp",
+"a/cat/g/un-dear-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-dete",
+"cat": "Boiler room equipment",
+"name": "Pressurised deaerator DETE",
+"line": "1,000 – 24,000 L",
+"maker": "Unical",
+"model": "DETE",
+"summary": "Pressurised thermal deaerator for full degassing of boiler feed water, run electronically at about 105 °C and 0.4 bar. Steam enters through bottom lances and a modulating system on the deaerating tower. Horizontal with dished ends.",
+"specs": {
+"Capacity": "1,000 – 24,000 L",
+"Working conditions": "105 °C, about 0.4 bar"
+},
+"img": "a/cat/un-dete.webp",
+"sub": "Deaerators and water treatment",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/382/dete",
+"pdf": "https://www.unicalag.it/upload/blocchi/X382allegatoDEPLIANT1-1X_dete_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-dete-2.webp",
+"a/cat/g/un-dete-3.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-serbha",
+"cat": "Boiler room equipment",
+"name": "Blowdown cooling vessel SERBHA",
+"line": "100 – 1,200 L",
+"maker": "Unical",
+"model": "SERBHA",
+"summary": "Vertical carbon steel vessel that expands and cools steam boiler blowdown before it goes to drain. Flanged connections for blowdown and sewer, temperature control valve for cold water injection. PED design.",
+"specs": {
+"Capacity": "100 – 1,200 L",
+"Material": "Carbon steel"
+},
+"img": "a/cat/un-serbha.webp",
+"sub": "Blowdown and condensate",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/1098/serbha",
+"pdf": "https://www.unicalag.it/upload/blocchi/X1098allegatoDEPLIANT1-1X_serbha_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-serbha-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-steam-headers",
+"cat": "Boiler room equipment",
+"name": "Steam distribution headers",
+"line": "Built to order · PED",
+"maker": "Unical",
+"model": "Collettori Vapore",
+"summary": "Steam headers CE marked to PED 2014/68/EU, sized to the plant: steam flow and pressure, number and diameter of outlets. Saddles, insulation and valves on request.",
+"specs": {
+"Standard": "PED 2014/68/EU",
+"Sizing": "To order"
+},
+"img": "a/cat/un-steam-headers.webp",
+"sub": "Distribution headers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/4211/collettori-vapore",
+"pdf": "https://www.unicalag.it/upload/blocchi/X4211allegatoDEPLIANT1-1X_pieghevole-gamma-industriale-2023_it.pdf",
+"origin": "Italian product"
+},
+{
+"slug": "un-av",
+"cat": "Boiler room equipment",
+"name": "Steam accumulator AV",
+"line": "500 – 30,000 L",
+"maker": "Unical",
+"model": "AV",
+"summary": "Carbon steel steam accumulator that buffers the boiler where steam demand varies a lot or the boiler's own steam content is too small for frequent load changes, so the boiler can run steadily.",
+"specs": {
+"Capacity": "500 – 30,000 L",
+"Material": "Carbon steel"
+},
+"img": "a/cat/un-av.webp",
+"sub": "Expansion and storage vessels",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/vapore/accessori-vapore/13604/av",
+"pdf": "https://www.unicalag.it/upload/blocchi/X13604allegatoDEPLIANT1-1X_av_it_10-2026.pdf",
+"imgs": [
+"a/cat/g/un-av-2.webp"
+],
+"origin": "Italian product"
+},
+{
+"slug": "un-economiser",
+"cat": "Boiler room equipment",
+"name": "Flue gas economiser for TERNOX",
+"line": "+3 – 4% efficiency",
+"maker": "Unical",
+"model": "ECONOMIZZATORE",
+"summary": "Optional finned-tube flue gas to water economiser for Unical TERNOX boilers, recovering residual heat from the flue gas. Carbon steel, stainless on request, for natural gas, LPG or oil. Flanged water connections, condensate drain and flue temperature port.",
+"specs": {
+"Efficiency gain": "3 – 4% on average",
+"Material": "Carbon steel (stainless on request)"
+},
+"img": "a/cat/un-economiser.webp",
+"sub": "Economisers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/accessori-ternox/2102/economizzatore",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2102allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_ita.pdf",
+"origin": "Italian product"
+},
+{
+"slug": "un-condenser",
+"cat": "Boiler room equipment",
+"name": "Flue gas condenser for TERNOX",
+"line": "+6 – 8% efficiency",
+"maker": "Unical",
+"model": "CONDENSATORE",
+"summary": "Optional flue gas condenser for Unical TERNOX boilers, with an AISI 316 L stainless tube bundle. Raises efficiency by 6 to 8% at full load with 60 °C return; boiler return must stay above 55 °C.",
+"specs": {
+"Efficiency gain": "6 – 8% at 100% load, 60 °C return",
+"Material": "Stainless steel / aluminium, tubes AISI 316 L"
+},
+"img": "a/cat/un-condenser.webp",
+"sub": "Economisers",
+"op": "",
+"nox": "",
+"page": "https://www.unicalag.it/prodotti/industriale-369/acqua-calda/accessori-ternox/2103/condensatore",
+"pdf": "https://www.unicalag.it/upload/blocchi/X2103allegatoDEPLIANT2-1X_gamma-industriale_pieghevole_2026_ita.pdf",
+"origin": "Italian product"
+},
+{
 "slug": "klg-reflex-level-gauges",
 "cat": "Gauge glass",
 "name": "Reflex level gauges",
