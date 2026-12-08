@@ -42,8 +42,9 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
   const check = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
     method: 'POST',
     body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: get('cf-turnstile-response'), remoteip: ip }),
-  }).then((r) => r.json() as Promise<{ success: boolean }>).catch(() => ({ success: false }));
-  if (!check.success) return json(403, { ok: false, error: 'spam-check' });
+  }).then((r) => r.json() as Promise<{ success: boolean; 'error-codes'?: string[] }>).catch(() => ({ success: false, 'error-codes': ['siteverify-unreachable'] }));
+  // the codes tell a bad secret (invalid-input-secret) from a bad or missing visitor token
+  if (!check.success) return json(403, { ok: false, error: 'spam-check', codes: check['error-codes'] ?? [] });
 
   const v: Record<string, string> = {};
   for (const [k, max] of Object.entries(LIMITS)) {
