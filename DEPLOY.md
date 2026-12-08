@@ -5,7 +5,7 @@ Deploy with Wrangler from this folder. **Do not drag and drop `public/` in the d
 
 ## Current state
 
-- Cloudflare Pages project `eq-technical-website`, served at https://eq-technical-website.pages.dev. `npm run deploy` publishes there.
+- Cloudflare Pages project `eq-technical-website`, served at https://eq-technical.net (and www.eq-technical.net), custom domains on the Pages project; https://eq-technical-website.pages.dev still works. `npm run deploy` publishes there.
 - No custom domain yet. The page carries `noindex` and `robots.txt` blocks crawlers until launch.
 - The form uses Cloudflare's **test** Turnstile key and has no mail settings yet, so it falls back to "open in your email app". That is expected until the steps below are done.
 
@@ -20,7 +20,7 @@ npm run deploy
 
 ## Make the quote form send email
 
-1. **Turnstile**: in the Cloudflare dashboard, Turnstile, either add `eq-technical-website.pages.dev` (and later the real domain) to the existing widget, or add a new widget. Put its **site key** in `public/index.html` (done: `0x4AAAAAAGftTbzt6mLgOnao`).
+1. **Turnstile**: in the Cloudflare dashboard, Turnstile, the existing widget allows `eq-technical-website.pages.dev`, `eq-technical.net` and `www.eq-technical.net`; add any new hostname there or the form fails. Put its **site key** in `public/index.html` (done: `0x4AAAAAAGftTbzt6mLgOnao`).
 2. **Resend**: add and verify the domain mail will be sent from (for example `eq-technical.com`) by adding the DNS records Resend shows. Until then you can send from the already verified `eq-cooling.net`.
 3. **Settings**: Workers & Pages, eq-technical-website, Settings, Variables and Secrets, Production:
    - `RESEND_API_KEY` (Secret)
