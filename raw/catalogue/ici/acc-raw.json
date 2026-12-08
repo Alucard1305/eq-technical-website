@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "ici-condensate-separator",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/condensate-separator/",
+  "title": "Condensate Separator",
+  "text": [
+   "Water drops in the steam output of the boiler are a waste of energy for the plant and often cause damage to the production system that is using the steam.",
+   "The Condensate Separator is specially designed, according to the PED European Directive 2014/68/EU, separate and remove entrained water droplets from the steam: this results in the availability of dry saturated steam and herefore in the increase of the efficiency of all systems.",
+   "A steam trap is installed on the separator to discharge the condensate from the steam system.",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available...",
+   "Super-heated water boiler with fire tubes, waste heat recovery and monobloc type, compliant with the PED Directive 2014/68/..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/Separatore_condensa_principale.jpg",
+  "img": "ici-condensate-separator.jpg"
+ },
+ {
+  "slug": "ici-sample-cooler",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/sample-cooler/",
+  "title": "Sample Cooler",
+  "text": [
+   "To make sure that the boiler is working within the desired conductivity parameters, it is necessary to take water samples and analyse them. To take precise samples in a safe way it is essential to perform a proper cooling cycle in order to make any steam formed before the take-off point condense. The cooler reduces the water temperature up to 25°C, ready for immediate sampling.",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available...",
+   "Super-heated water boiler with fire tubes, waste heat recovery and monobloc type, compliant with the PED Directive 2014/68/..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/Raffreddatore_principale.jpg",
+  "img": "ici-sample-cooler.jpg"
+ },
+ {
+  "slug": "ici-backup-supply-pump",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/backup-supply-pump/",
+  "title": "Backup Supply Pump",
+  "text": [
+   "The backup pump is supplied to ensure the constant operation of the boiler, avoiding downtime in case of a main pump failure.",
+   "The pump is installed in parallel to the service pump and it is controlled in the same way as the service pump.",
+   "Both pumps, hydraulically connected to the same feed pipe, are equipped with a non-return valve and a shut-off valve dedicated to each pump to avoid the water flow towards the pump in stand-by conditions.",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available...",
+   "Super-heated water boiler with fire tubes, waste heat recovery and monobloc type, compliant with the PED Directive 2014/68/..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/Pompa_Riserva_principale.jpg",
+  "img": "ici-backup-supply-pump.jpg"
+ },
+ {
+  "slug": "ici-salinity-control-unit",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/salinity-control-unit/",
+  "title": "Salinity Control Unit",
+  "text": [
+   "The TDS control system limits the level of salts and minerals dissolved in the boiler water within the value allowed by the manufacturer thus avoiding any risks of carry over due to excessive levels of salinity and minimising the required blowdown volume and the relevant costs. The system makes measurements continuously, just below the evaporation surface. The electrical conductivity of boiler water, whose value is related to dissolved salts concentration, is compared with the set value. If this value is higher, the blowdown valve opens until the value drops below the setpoint.",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available...",
+   "Super-heated water boiler with fire tubes, waste heat recovery and monobloc type, compliant with the PED Directive 2014/68/..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/TDS_Pneumatico_principale.jpg",
+  "img": "ici-salinity-control-unit.jpg"
+ },
+ {
+  "slug": "ici-eterm-easy-manager-panel",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/eterm-easy-manager-panel/",
+  "title": "Eterm Easy Manager Panel",
+  "text": [
+   "Control panel with 15” touch screen for a personalised view of the heating plant room (synoptic diagram).",
+   "The panel must be connected via bus to the boiler Eterm control panels and to Nereix devices (plant and/flat metering devices)",
+   "From the graphic panel it is possible to:",
+   "– view the instantaneous values of temperature, operating status, modulation percentage values, alarms, etc.",
+   "– send starting, stopping, forcing, setpoint and other types of commands",
+   "– export images of the graphs and Excel tables of the log data",
+   "The ModBus RS485 port (2 wires) is available for only one of the following options:",
+   "ModBus slave device management, i.e. the ability to manage  other devices featuring the same interface from the graphic page.",
+   "(ICI Caldaie reserves the right to check the compatibility of the devices)",
+   "Conversion of all eterm parameters, both in reading and in writing mode, in ModBus protocol for external supervision systems provided with such interface.",
+   "The maximum number of parameters that can be provided is 500 and they can be chosen by the customer based on the system.",
+   "The control panel is provided with a device for Internet connection:",
+   "the type of preferred connection determines the type of device installed inside the panel.",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/Qceterm_sinottico.jpg",
+  "img": "ici-eterm-easy-manager-panel.jpg"
+ },
+ {
+  "slug": "ici-automatic-purging-system",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/automatic-purging-system/",
+  "title": "Automatic Purging System",
+  "text": [
+   "The automatic bottom blowdown unit prevents unnecessary duplication or omission of blowdown that is possible with the manual system. This system allows sludge accumulated at the bottom of the boiler to be regularly and automatically removed through a cyclical opening in the blowdown valve. The blowdown intervals and duration must be set by the user based on the features of the boiler water as indicated in the boiler technical manual. The system requires compressed air availability.",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available...",
+   "Super-heated water boiler with fire tubes, waste heat recovery and monobloc type, compliant with the PED Directive 2014/68/..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/SPURGO_AUTOMATICO_SIXEN_principale.jpg",
+  "img": "ici-automatic-purging-system.jpg"
+ },
+ {
+  "slug": "ici-modulating-feed-water-system",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/modulating-feed-water-system/",
+  "title": "Modulating Feed Water System",
+  "text": [
+   "Thanks to this system, the level in the boiler is constantly adjusted by a PID regulator that controls the speed of the supply pump with inverter. The water flow rate is constantly asjusted to meet the steam demand thus avoiding cycles of steam production as can occur with on/off level controls, thereby ensuring a constant feed water flow to the boiler. It is necessary to use a modulating feed valve when an economiser is installed in order to ensure correct operation.",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available...",
+   "Super-heated water boiler with fire tubes, waste heat recovery and monobloc type, compliant with the PED Directive 2014/68/..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/Regolaz_modulante_2_pompe_inverter_principale.jpg",
+  "img": "ici-modulating-feed-water-system.jpg"
+ },
+ {
+  "slug": "ici-self-monitoring-high-level-alarm-kit",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/self-monitoring-high-level-alarm-kit/",
+  "title": "Self Monitoring High Level Alarm Kit",
+  "text": [
+   "This system ensures that the level in the boiler does not exceed the allowed value thus avoiding flood problems.",
+   "It consists of a “fail safe” probe connected to an electronic level relay with self-diagnosis feature, capable of indicating:",
+   "– the presence of water above the set level;",
+   "– the lack of insulation inside the probe;",
+   "– faults inside the device (self-diagnosis);",
+   "– interruption of the connection between the probe and the device in compliance with EN 12953-9 point 5.4.8.",
+   "When it trips, the system triggers a visual and an acoustic alarm and stops the supply pump temporarily.",
+   "The alarm is reset automatically once the level is again below the allowed maximum value.",
+   "The system is supplied completely assembled to the boiler and tested. It complies with the main European Directives:",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/Kit_sicurezza_alto_livello_autodiagnosi_principale.jpg",
+  "img": "ici-self-monitoring-high-level-alarm-kit.jpg"
+ },
+ {
+  "slug": "ici-return-water-temperature-control-system",
+  "url": "https://www.icicaldaie.com/en/boiler-accessories/hot-water-boilers/return-water-temperature-control-system/",
+  "title": "Return Water Temperature Control System",
+  "text": [
+   "To maintain the minimum return temperature and the maximum flow/return ∆T within the allowed limits, a recirculation system is installed between the flow and return connections which recirculates a suitable water flow rate in order to raise the return temperature before it goes into the boiler.",
+   "The system is supplied hydraulically and electrically mounted on top of the boiler as an integral part of it. Connecting pipework with suitable supports and electrical wiring are included.",
+   "ASX – ASGX EN – TNX / EN – TNOX / EN – TNOX.e / EN",
+   "EVOSTEAM is a three-pass steam boiler designed to offer high efficiency and adaptability to advanced industrial needs. Available...",
+   "Super-heated water boiler with fire tubes, waste heat recovery and monobloc type, compliant with the PED Directive 2014/68/..."
+  ],
+  "image_url": "https://www.icicaldaie.com/wp-content/uploads/2023/06/CTR_001_caldaia_vista3_high-scaled.jpg",
+  "img": "ici-return-water-temperature-control-system.jpg"
+ }
+]

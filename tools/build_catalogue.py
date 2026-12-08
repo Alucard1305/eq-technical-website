@@ -262,6 +262,22 @@ if os.path.exists(xj_):
                         summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
                         page=o['page_url'], pdf=o['datasheet_url']))
 
+# Batch of Dad #214 #219 #222 (2026-12-08): ICI accessories, Haier water heaters and solar, Unical industrial and professional, KLINGER level gauges.
+# Each JSON is built by the make_*.py next to it and already carries cat, sub, name, line and summary.
+for rel, maker in (('ici/accessories.json', 'ICI Caldaie'), ('haier/haier.json', 'Haier'), ('unical/unical.json', 'Unical'), ('klinger/gauges.json', 'KLINGER Schöneberg')):
+    jp = os.path.join(R, 'raw/catalogue', rel)
+    if not os.path.exists(jp): continue
+    for o in json.load(open(jp, encoding='utf-8')):
+        s_ = o['slug']; ov = over.get(s_, {})
+        if ov.get('skip'): continue
+        img = ov.get('img') or ('a/cat/%s.webp' % s_)
+        if not os.path.exists(os.path.join(R, 'public', img)): continue
+        p = dict(slug=s_, cat=o['cat'], name=ov.get('name') or o['name'], line=ov.get('line') or o['line'], maker=maker, model=o['model'],
+                 summary=ov.get('summary') or o['summary'], specs=o['specs'], img=img, sub=ov.get('sub') or o['sub'], op='', nox='',
+                 page=o['page_url'], pdf=o['datasheet_url'])
+        if gallery(s_): p['imgs'] = gallery(s_)
+        out.append(p)
+
 # numeric firing range for the Output filter (burners only)
 import re
 def kwr(p):

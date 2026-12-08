@@ -1,0 +1,110 @@
+[
+ {
+  "slug": "ici-condensate-separator",
+  "name": "Condensate separator for steam boilers",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Steam separators",
+  "line": "PED 2014/68/EU · with steam trap",
+  "summary": "Separates and removes entrained water droplets from the boiler steam outlet, so the plant receives dry saturated steam. Built to the PED directive 2014/68/EU, with a steam trap that discharges the condensate.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/condensate-separator/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-sample-cooler",
+  "name": "Boiler water sample cooler",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Deaerators and water treatment",
+  "line": "Cools samples to 25 °C",
+  "summary": "Cools boiler water samples so that any steam condenses before the take-off point, for safe and accurate conductivity checks. Brings the sample down to 25 °C, ready for immediate analysis.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/sample-cooler/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-backup-supply-pump",
+  "name": "Backup boiler feed pump",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Deaerators and water treatment",
+  "line": "Installed in parallel to the service pump",
+  "summary": "Standby feed pump that keeps the boiler running if the main pump fails. Installed in parallel to the service pump and controlled the same way; each pump has its own non-return and shut-off valve.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/backup-supply-pump/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-salinity-control-unit",
+  "name": "TDS (salinity) control unit",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Blowdown",
+  "line": "Continuous conductivity measurement",
+  "summary": "Keeps the salts and minerals dissolved in the boiler water within the maker's limit, avoiding carry-over and reducing blowdown volume and cost. Measures conductivity continuously just below the evaporation surface.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/salinity-control-unit/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-automatic-purging-system",
+  "name": "Automatic bottom blowdown system",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Blowdown",
+  "line": "Timed bottom blowdown",
+  "summary": "Removes the sludge that collects at the bottom of the boiler by opening the blowdown valve automatically at set intervals, avoiding the missed or repeated blowdowns of a manual system. Interval and duration are set from the boiler water analysis.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/automatic-purging-system/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-modulating-feed-water-system",
+  "name": "Modulating feed water system",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Level control",
+  "line": "PID level control · inverter pumps",
+  "summary": "Keeps the boiler water level constant with a PID regulator that varies the speed of the inverter-driven feed pump, so the feed flow follows the steam demand instead of the on/off cycles of a level switch.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/steam-boilers/modulating-feed-water-system/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-self-monitoring-high-level-alarm-kit",
+  "name": "Self-monitoring high water level alarm kit",
+  "model": "",
+  "cat": "Boiler spare parts",
+  "sub": "Level control",
+  "line": "EN 12953-9 · fail-safe probe",
+  "summary": "Stops the boiler water level from exceeding its limit. A fail-safe probe with a self-diagnosing level relay signals high water, probe insulation loss, internal faults and a broken probe connection, as required by EN 12953-9 point 5.4.8.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/self-monitoring-high-level-alarm-kit/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-eterm-easy-manager-panel",
+  "name": "Eterm Easy Manager boiler room panel",
+  "model": "",
+  "cat": "Control panels",
+  "sub": "Boiler house monitoring",
+  "line": "15\" touch screen · bus to Eterm panels",
+  "summary": "Control panel with a 15\" touch screen showing the boiler room as a synoptic diagram. Connected by bus to the boilers' Eterm panels and Nereix metering devices: shows temperatures, status, modulation and alarms, sends start, stop and setpoint commands, and exports graphs and log data to Excel.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/all-boilers/eterm-easy-manager-panel/",
+  "datasheet_url": ""
+ },
+ {
+  "slug": "ici-return-water-temperature-control-system",
+  "name": "Return water temperature control system",
+  "model": "",
+  "cat": "Boiler room equipment",
+  "sub": "Hydraulic separators",
+  "line": "For ASX, ASGX, TNX and TNOX boilers",
+  "summary": "Recirculation set between the boiler flow and return that raises the return temperature and keeps the flow/return temperature difference within limits. Supplied mounted and wired on top of the boiler, with pipework and supports. For ICI ASX, ASGX EN, TNX and TNOX boilers.",
+  "specs": {},
+  "page_url": "https://www.icicaldaie.com/en/boiler-accessories/hot-water-boilers/return-water-temperature-control-system/",
+  "datasheet_url": ""
+ }
+]
