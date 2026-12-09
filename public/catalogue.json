@@ -1465,30 +1465,6 @@
 "origin": "Italian product"
 },
 {
-"slug": "t-electric",
-"cat": "Storage tanks",
-"name": "Wall electric water heater",
-"line": "50–150 L",
-"maker": "Ariston",
-"model": "PRO1 ECO",
-"summary": "Italian wall-mounted electric water heater with electronic temperature control and an energy-saving ECO mode. Sizes from 50 to 150 litres, vertical or horizontal.",
-"specs": {
-"Type": "Wall-mounted electric storage water heater",
-"Capacity": "50, 80, 100, 120, 150 L",
-"Energy class": "B (scale A+ to F)",
-"Lining": "Titanium-enamelled tank, magnesium anode",
-"Features": "Electronic temperature control with display, ECO EVO function, removable inspection flange, vertical or horizontal (H) mounting",
-"Origin": "Made in Italy"
-},
-"img": "a/cat/t-electric.webp",
-"sub": "Electric water heaters",
-"op": "",
-"nox": "",
-"page": "https://www.ariston.com/it-it/prodotti/scaldacqua/elettrici/pro1-eco",
-"pdf": "",
-"origin": "Italian product"
-},
-{
 "slug": "c-panel",
 "cat": "Control panels",
 "name": "Boiler control panel",

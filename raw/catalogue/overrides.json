@@ -226,7 +226,8 @@
  "t-electric": {
   "name": "Wall electric water heater",
   "line": "50–150 L",
-  "sub": "Electric water heaters"
+  "sub": "Electric water heaters",
+  "skip": true
  },
  "c-panel": {
   "name": "Boiler control panel",

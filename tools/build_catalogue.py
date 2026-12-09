@@ -296,7 +296,7 @@ for p in out:
     if ov.get('imgs'): p['imgs'] = ov['imgs']
 # Country of origin for brands (shown as "Italian product" etc.; non-European brands get none)
 ORIGIN = {'Riello': 'Italian', 'ICI Caldaie': 'Italian', 'Coterm': 'Italian', 'PHE Thermal': 'Italian', 'Unical': 'Italian', 'Cordivari': 'Italian',
-          'Wieland Onda': 'Italian', 'Caleffi': 'Italian', 'Pedrollo': 'Italian', 'Ariston': 'Italian', 'Ecoflam': 'Italian',
+          'Wieland Onda': 'Italian', 'Caleffi': 'Italian', 'Pedrollo': 'Italian', 'Ecoflam': 'Italian',
           'KLINGER Schöneberg': 'German', 'Siemens': 'German', 'Dungs': 'German', 'Jeremias': 'German', 'Gestra': 'German', 'WIKA': 'German', 'Wilo': 'German',
           'Klinger': 'Austrian', 'Danfoss': 'Danish', 'Alfa Laval': 'Swedish', 'Spirax Sarco': 'British'}
 for p in out:
